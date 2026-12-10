@@ -1,0 +1,21 @@
+{
+  "url" : "https://www.medizininformatik-initiative.de/fhir/modul-symptom/ImplementationGuide/mii-ig-symptom",
+  "name" : "MII_IG_Symptom",
+  "title" : "MII IG Symptom",
+  "description" : "Medizininformatik Initiative - Modul Symptom",
+  "ig-date" : "2026-09-11",
+  "status" : "active",
+  "package-id" : "de.medizininformatikinitiative.kerndatensatz.symptom",
+  "ig-ver" : "2027.0.0-ballot",
+  "date" : "Thu, 10 Dec, 2026 19:23:22 +0000",
+  "dateISO8601" : "2026-12-10T19:23:22+00:00",
+  "errs" : 10,
+  "warnings" : 175,
+  "hints" : 340,
+  "broken-links" : 0,
+  "suppressed-hints" : 0,
+  "suppressed-warnings" : 0,
+  "version" : "4.0.1",
+  "tool" : "6.0.0-snapshot1 (3)",
+  "maxMemory" : 1927263904
+}
