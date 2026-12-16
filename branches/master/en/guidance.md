@@ -1,11 +1,8 @@
 # Guidance - MII IG Symptom v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* **Guidance**
-
 ## Guidance
 
- This page includes translations from the original source language in which the guide was authored. Information on these translations and instructions on how to provide feedback on the translations can be found [here](translationinfo.html). 
+This page includes translations from the original source language in which the guide was authored. Information on these translations and instructions on how to provide feedback on the translations can be found [here](translationinfo.md).
 
 > **Written during migration - review before release.** This page describes scenarios for applying the Symptoms/clinical phenotype module. The subject-matter relationships to other KDS modules are described in the [Guidance for Implementers](implementer-guidance.md); the information model on the pages [Logical Models](logical-models.md) and [UML Diagrams](uml-diagrams.md).
 

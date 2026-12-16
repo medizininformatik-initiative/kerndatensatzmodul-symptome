@@ -1,8 +1,5 @@
 # Beispiele - MII IG Symptom v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* **Beispiele**
-
 ## Beispiele
 
 > **Written during migration - review before release.** Dieses Modul enthält die folgenden Beispielinstanzen. Da die beiden Profile dieses Moduls als **abstrakt** markiert sind, sind die Beispiele Instanzen der FHIR-Basisressourcen Observation bzw. Condition (siehe den Hinweis auf den Profil-Seiten).

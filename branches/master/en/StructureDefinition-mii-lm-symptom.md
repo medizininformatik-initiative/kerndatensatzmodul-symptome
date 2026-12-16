@@ -1,18 +1,6 @@
 # MII LM Symptom - MII IG Symptom v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII LM Symptom**
-
 ## Logical Model: MII LM Symptom 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-lm-symptom | *Version*:2027.0.0-ballot |
-| Active as of 2026-11-10 | *Computable Name*:MII_LM_Symptom |
-
- 
-Logische Repräsentation des Basismoduls Symptom/klinischer Phänotyp 
 
 **Usages:**
 
@@ -22,7 +10,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -41,7 +29,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-symptom.cs
   "name" : "MII_LM_Symptom",
   "title" : "MII LM Symptom",
   "status" : "active",
-  "date" : "2026-11-10T11:09:28+00:00",
+  "date" : "2026-12-16T16:11:32+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

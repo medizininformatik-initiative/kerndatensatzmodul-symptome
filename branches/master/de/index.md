@@ -1,14 +1,6 @@
 # Startseite - MII IG Symptom v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* **Startseite**
-
 ## Startseite
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-symptom/ImplementationGuide/mii-ig-symptom | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-09-11 | *Maschinenlesbarer Name*:MII_IG_Symptom |
 
 ### Einleitung
 

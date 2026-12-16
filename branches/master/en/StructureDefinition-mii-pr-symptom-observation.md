@@ -1,18 +1,6 @@
 # MII_PR_Symptom_Observation - MII IG Symptom v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII_PR_Symptom_Observation**
-
 ## Resource Profile: MII_PR_Symptom_Observation ( Abstract ) 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/finding-observation | *Version*:2027.0.0-ballot |
-| Active as of 2026-11-10 | *Computable Name*:MII_PR_Symptom_Observation |
-
- 
-Messungen oder Zuweisungen zu einem Patienten. Die meisten Beobachtungen sind einfache Entity/Value Paare, sie können aber auch komplex hierarchisch aufgebaut sein. 
 
 **Description**
 
@@ -122,7 +110,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -140,7 +128,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-symptom-ob
   "version" : "2027.0.0-ballot",
   "name" : "MII_PR_Symptom_Observation",
   "status" : "active",
-  "date" : "2026-11-10T11:09:28+00:00",
+  "date" : "2026-12-16T16:11:32+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

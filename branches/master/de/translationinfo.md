@@ -1,8 +1,5 @@
 # Hinweise zur Übersetzung - MII IG Symptom v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* **Hinweise zur Übersetzung**
-
 ## Hinweise zur Übersetzung
 
 Dieser Leitfaden ist **deutschsprachig** (Standardsprache); **Englisch** ist die Übersetzung. Deutsch ist damit sowohl die Basis-Darstellung des Leitfadens als auch die `/de/`-Darstellung; über den Sprachumschalter oben rechts wechseln Sie zwischen `/de/` und `/en/`.

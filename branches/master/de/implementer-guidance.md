@@ -1,9 +1,5 @@
 # Anleitung für Implementierende - MII IG Symptom v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Anleitung**](guidance.md)
-* **Anleitung für Implementierende**
-
 ## Anleitung für Implementierende
 
 ### Kontext im Gesamtprojekt / Bezüge zu anderen Modulen

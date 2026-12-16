@@ -1,8 +1,5 @@
 # Anleitung - MII IG Symptom v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* **Anleitung**
-
 ## Anleitung
 
 > **Written during migration - review before release.** Diese Seite beschreibt Szenarien für die Anwendung des Moduls Symptome/klinischer Phänotyp. Die fachlichen Bezüge zu anderen KDS-Modulen beschreibt die [Anleitung für Implementierende](implementer-guidance.md); das Informationsmodell die Seiten [Logische Modelle](logical-models.md) und [UML-Diagramme](uml-diagrams.md).

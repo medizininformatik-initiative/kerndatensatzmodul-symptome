@@ -1,18 +1,6 @@
 # MII_PR_Symptom_Condition - MII IG Symptom v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII_PR_Symptom_Condition**
-
 ## Ressourcenprofil: MII_PR_Symptom_Condition ( Abstrakt ) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/finding-condition | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-11-10 | *Maschinenlesbarer Name*:MII_PR_Symptom_Condition |
-
- 
-Klinische Zustände, Probleme, Diagnosen oder andere Ereignisse und Situationen. Conditions können als Beschreibung von Krankheiten von Health Professionals dokumentiert sein. Conditions können im Rahmen einer Anamnese vom Patienten selber geäußert werden (Symptom). 
 
 Klinische Zustände, Probleme, Diagnosen oder andere Ereignisse und Situationen. Conditions können als Beschreibung von Krankheiten von Health Professionals dokumentiert sein. Conditions können im Rahmen einer Anamnese vom Patienten selber geäußert werden (Symptom).
 
@@ -100,8 +88,8 @@ Siehe dazu auch Diagnosesicherheit in den [FHIR Basisprofilen](https://ig.fhir.d
 
 **Usages:**
 
-* CapabilityStatements using this Profile: [MII CPS Symptom CapabilityStatement](CapabilityStatement-mii-cps-symptom-capabilitystatement.md)
-* This Profile is not used by any profiles in this Specification
+* CapabilityStatements using this Profil: [MII CPS Symptom CapabilityStatement](CapabilityStatement-mii-cps-symptom-capabilitystatement.md)
+* This Profil is not used by any profiles in this Specification
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.symptom|current/StructureDefinition/StructureDefinition-mii-pr-symptom-condition.json)
 
@@ -129,30 +117,6 @@ Diese Struktur ist abgeleitet von [Condition](http://hl7.org/fhir/R4/condition.h
 
 Diese Struktur ist abgeleitet von [Condition](http://hl7.org/fhir/R4/condition.html) 
 
-** Summary **
-
-Must-Support: 22 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [BodyStructure (EU core) (http://hl7.eu/fhir/base/StructureDefinition/bodyStructure-eu-core)](http://hl7.eu/fhir/base/2.0.0/StructureDefinition-bodyStructure-eu-core.html)
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [http://hl7.org/fhir/StructureDefinition/condition-assertedDate](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-condition-assertedDate.html)
-* [http://hl7.org/fhir/StructureDefinition/bodySite](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-bodySite.html)
-* [http://fhir.de/StructureDefinition/lebensphase](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.de/StructureDefinition/lebensphase)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Condition.onset[x]
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -173,30 +137,6 @@ Diese Struktur ist abgeleitet von [Condition](http://hl7.org/fhir/R4/condition.h
 
 Diese Struktur ist abgeleitet von [Condition](http://hl7.org/fhir/R4/condition.html) 
 
-** Summary **
-
-Must-Support: 22 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [BodyStructure (EU core) (http://hl7.eu/fhir/base/StructureDefinition/bodyStructure-eu-core)](http://hl7.eu/fhir/base/2.0.0/StructureDefinition-bodyStructure-eu-core.html)
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [http://hl7.org/fhir/StructureDefinition/condition-assertedDate](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-condition-assertedDate.html)
-* [http://hl7.org/fhir/StructureDefinition/bodySite](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-bodySite.html)
-* [http://fhir.de/StructureDefinition/lebensphase](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.de/StructureDefinition/lebensphase)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Condition.onset[x]
-
  
 
 Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-symptom-condition.csv), [Excel](../StructureDefinition-mii-pr-symptom-condition.xlsx), [Schematron](../StructureDefinition-mii-pr-symptom-condition.sch) 
@@ -213,7 +153,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sympt
   "version" : "2027.0.0-ballot",
   "name" : "MII_PR_Symptom_Condition",
   "status" : "active",
-  "date" : "2026-11-10T11:09:28+00:00",
+  "date" : "2026-12-16T16:11:32+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

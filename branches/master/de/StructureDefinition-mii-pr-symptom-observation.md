@@ -1,18 +1,6 @@
 # MII_PR_Symptom_Observation - MII IG Symptom v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII_PR_Symptom_Observation**
-
 ## Ressourcenprofil: MII_PR_Symptom_Observation ( Abstrakt ) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/finding-observation | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-11-10 | *Maschinenlesbarer Name*:MII_PR_Symptom_Observation |
-
- 
-Messungen oder Zuweisungen zu einem Patienten. Die meisten Beobachtungen sind einfache Entity/Value Paare, sie können aber auch komplex hierarchisch aufgebaut sein. 
 
 **Beschreibung**
 
@@ -115,8 +103,8 @@ Diese StructureDefinition ist als abstrakt markiert und kann nicht direkt instan
 
 **Usages:**
 
-* CapabilityStatements using this Profile: [MII CPS Symptom CapabilityStatement](CapabilityStatement-mii-cps-symptom-capabilitystatement.md)
-* This Profile is not used by any profiles in this Specification
+* CapabilityStatements using this Profil: [MII CPS Symptom CapabilityStatement](CapabilityStatement-mii-cps-symptom-capabilitystatement.md)
+* This Profil is not used by any profiles in this Specification
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.symptom|current/StructureDefinition/StructureDefinition-mii-pr-symptom-observation.json)
 
@@ -144,23 +132,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
 
-** Summary **
-
-Must-Support: 17 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [BodyStructure (EU core) (http://hl7.eu/fhir/base/StructureDefinition/bodyStructure-eu-core)](http://hl7.eu/fhir/base/2.0.0/StructureDefinition-bodyStructure-eu-core.html)
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [http://hl7.org/fhir/StructureDefinition/workflow-supportingInfo](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-workflow-supportingInfo.html)
-* [http://hl7.org/fhir/StructureDefinition/bodySite](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-bodySite.html)
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -181,23 +152,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
 
-** Summary **
-
-Must-Support: 17 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [BodyStructure (EU core) (http://hl7.eu/fhir/base/StructureDefinition/bodyStructure-eu-core)](http://hl7.eu/fhir/base/2.0.0/StructureDefinition-bodyStructure-eu-core.html)
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [http://hl7.org/fhir/StructureDefinition/workflow-supportingInfo](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-workflow-supportingInfo.html)
-* [http://hl7.org/fhir/StructureDefinition/bodySite](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-bodySite.html)
-
  
 
 Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-symptom-observation.csv), [Excel](../StructureDefinition-mii-pr-symptom-observation.xlsx), [Schematron](../StructureDefinition-mii-pr-symptom-observation.sch) 
@@ -214,7 +168,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sympt
   "version" : "2027.0.0-ballot",
   "name" : "MII_PR_Symptom_Observation",
   "status" : "active",
-  "date" : "2026-11-10T11:09:28+00:00",
+  "date" : "2026-12-16T16:11:32+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

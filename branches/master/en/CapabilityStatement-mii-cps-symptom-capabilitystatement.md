@@ -1,18 +1,6 @@
 # MII CPS Symptom CapabilityStatement - MII IG Symptom v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII CPS Symptom CapabilityStatement**
-
 ## CapabilityStatement: MII CPS Symptom CapabilityStatement 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-symptom/CapabilityStatement/metadata | *Version*:2027.0.0-ballot |
-| Active as of 2026-01-14 | *Computable Name*:MII_CPS_Symptom_CapabilityStatement |
-
- 
-Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktionen die ein konformes System unterstützen muss, um das Modul Symptom/klinischer Phänotyp der Medizininformatik Initiative zu implementieren. 
 
  [Raw OpenAPI-Swagger Definition file](../mii-cps-symptom-capabilitystatement.openapi.json) | [Download](../mii-cps-symptom-capabilitystatement.openapi.json) 
 

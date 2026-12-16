@@ -1,11 +1,8 @@
 # Translation Information - MII IG Symptom v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* **Translation Information**
-
 ## Translation Information
 
- This page includes translations from the original source language in which the guide was authored. Information on these translations and instructions on how to provide feedback on the translations can be found [here](translationinfo.html). 
+This page includes translations from the original source language in which the guide was authored. Information on these translations and instructions on how to provide feedback on the translations can be found [here](translationinfo.md).
 
 This guide is **German-language** (default language); **English** is the translation. German is thus both the base rendering of the guide and the `/de/` rendering; use the language switcher at the top right to switch between `/de/` and `/en/`.
 

@@ -1,8 +1,5 @@
 # Änderungshistorie - MII IG Symptom v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* **Änderungshistorie**
-
 ## Änderungshistorie
 
 Diese Seite hält die Änderungen zwischen den veröffentlichten Versionen des Moduls **Symptom** fest, die neueste Version zuerst. Sie folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/) und dem KDS-CalVer-Schema, das die Seite [Versionierung](version-history.md) beschreibt.
@@ -18,7 +15,7 @@ Jede Version erhält einen eigenen Abschnitt mit dem Release-Datum und den nach 
 
 Kategorien ohne Inhalt werden weggelassen. Geht eine Änderung auf ein Issue oder einen Pull-Request zurück, wird darauf verlinkt.
 
-##### Breaking Changes MÜSSEN berichtet und erläutert werden
+#### Breaking Changes MÜSSEN berichtet und erläutert werden
 
 Ein Versionsabschnitt mit einer Breaking Change ist erst vollständig, wenn er ausdrücklich und in diesem Changelog beantwortet:
 
@@ -40,11 +37,11 @@ Kennzeichnen Sie solche Einträge deutlich (zum Beispiel mit dem Präfix **BREAK
 
 > **Written during migration - review before release.** Die folgenden Einträge wurden bei der Migration aus der Git- und Registry-Historie des Moduls rekonstruiert (v2026-Zyklus Jan–Feb 2026, Ballot-Paket 2023-11-17).
 
-#### Version 2027.0.0-ballot
+### Version 2027.0.0-ballot
 
 **Datum:** 2026-09-11 (Ballot-Release der Linie 2027. Der v2026-Zyklus endete beim ungetaggten Stand 2026.0.0-rc.1; seine Änderungen sind unten aufgeführt.)
 
-##### Geändert
+#### Geändert
 
 * **Migration des Implementierungsleitfadens von Simplifier auf den HL7 IG Publisher** mit dem MII-KDS-Modul-Template (2026-08-31; Details im Migrationsbericht des zugehörigen Pull Requests).
 * Abhängigkeiten für die Ballot-Linie 2027 angehoben: Meta-Modul `2026.0.0` → `2027.0.0-ballot`, Deutsche Basisprofile `1.5.4` → `1.6.0`, `hl7.fhir.eu.base` `0.1.0` → `2.0.0`.
@@ -53,15 +50,15 @@ Kennzeichnen Sie solche Einträge deutlich (zum Beispiel mit dem Präfix **BREAK
 * Deutsche Basisprofile von 1.4.0 auf 1.5.4 angehoben; `hl7.fhir.eu.base` (EU-Core-BodyStructure) ergänzt.
 * Beispiel `mii-exa-symptom-chestpain` ergänzt.
 
-##### Entfernt
+#### Entfernt
 
 * Glasgow-Coma-Score-Profil samt ValueSets und Beispiel (auskommentiert im FSH-Quelltext erhalten).
 
-#### Version 2024.0.0-ballot
+### Version 2024.0.0-ballot
 
 **Datum:** 2023-11-17
 
-##### Hinzugefügt
+#### Hinzugefügt
 
 * Ballot-Erstveröffentlichung des Moduls **Symptom/klinischer Phänotyp** (Simplifier-Paket `de.medizininformatikinitiative.kerndatensatz.symptom` 2024.0.0-ballot).
 

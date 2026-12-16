@@ -1,9 +1,5 @@
 # mii-exa-symptom-arachnodactyly - MII IG Symptom v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-exa-symptom-arachnodactyly**
-
 ## Example Observation: mii-exa-symptom-arachnodactyly
 
 -------

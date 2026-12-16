@@ -1,9 +1,5 @@
 # Beispiel-Patient (synthetisch) - MII IG Symptom v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Beispiel-Patient (synthetisch)**
-
 ## Beispiel Patient: Beispiel-Patient (synthetisch)
 
 -------

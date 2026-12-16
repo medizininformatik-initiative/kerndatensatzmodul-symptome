@@ -1,8 +1,5 @@
 # Profile - MII IG Symptom v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* **Profile**
-
 ## Profile
 
 ### FHIR-Profile
