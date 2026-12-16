@@ -1,0 +1,872 @@
+{
+  "date" : "Wed, 16 Dec, 2026 16:18:34 +0000",
+  "doco" : "For each file: start is seconds after start activity occurred. Length = milliseconds activity took",
+  "files" : [{
+    "name" : "/fsh-generated/resources/ImplementationGuide-mii-ig-symptom.json",
+    "size" : 15130,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 38,
+      "length" : 315
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 40,
+      "length" : 16
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 40,
+      "length" : 127
+    },
+    {
+      "activity" : "validate",
+      "start" : 45,
+      "length" : 8579
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 53,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 57,
+      "length" : 19
+    },
+    {
+      "activity" : "generate1",
+      "start" : 58,
+      "length" : 79
+    },
+    {
+      "activity" : "generate2",
+      "start" : 60,
+      "length" : 229
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 82,
+      "length" : 3
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 92,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CapabilityStatement-mii-cps-symptom-capabilitystatement.json",
+    "size" : 27807,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 38,
+      "length" : 8
+    },
+    {
+      "activity" : "load",
+      "start" : 38,
+      "length" : 58
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 40,
+      "length" : 3
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 40,
+      "length" : 6
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 40,
+      "length" : 39
+    },
+    {
+      "activity" : "validate",
+      "start" : 44,
+      "length" : 542
+    },
+    {
+      "activity" : "validate",
+      "start" : 53,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 57,
+      "length" : 12
+    },
+    {
+      "activity" : "generate1",
+      "start" : 58,
+      "length" : 30
+    },
+    {
+      "activity" : "generate2",
+      "start" : 60,
+      "length" : 157
+    },
+    {
+      "activity" : "makeDependencies",
+      "start" : 75,
+      "length" : 1
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 82,
+      "length" : 3
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 92,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Condition-mii-exa-symptom-vitreoretinochoroidopathy.json",
+    "size" : 899,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 38,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 38,
+      "length" : 3
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 40,
+      "length" : 10
+    },
+    {
+      "activity" : "validate",
+      "start" : 53,
+      "length" : 745
+    },
+    {
+      "activity" : "translate",
+      "start" : 57,
+      "length" : 10
+    },
+    {
+      "activity" : "generate1",
+      "start" : 58,
+      "length" : 5
+    },
+    {
+      "activity" : "generate2",
+      "start" : 60,
+      "length" : 34
+    },
+    {
+      "activity" : "generateExampleZip",
+      "start" : 82,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-mii-exa-symptom-arachnodactyly.json",
+    "size" : 516,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 38,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 40,
+      "length" : 8
+    },
+    {
+      "activity" : "validate",
+      "start" : 54,
+      "length" : 683
+    },
+    {
+      "activity" : "translate",
+      "start" : 57,
+      "length" : 9
+    },
+    {
+      "activity" : "generate1",
+      "start" : 58,
+      "length" : 4
+    },
+    {
+      "activity" : "generate2",
+      "start" : 60,
+      "length" : 52
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-mii-exa-symptom-chestpain.json",
+    "size" : 570,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 38,
+      "length" : 2
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 40,
+      "length" : 1
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 40,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 40,
+      "length" : 1393
+    },
+    {
+      "activity" : "validate",
+      "start" : 55,
+      "length" : 1988
+    },
+    {
+      "activity" : "translate",
+      "start" : 57,
+      "length" : 8
+    },
+    {
+      "activity" : "generate1",
+      "start" : 58,
+      "length" : 4
+    },
+    {
+      "activity" : "generate2",
+      "start" : 60,
+      "length" : 22
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Patient-example-patient.json",
+    "size" : 202,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 38,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 41,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 57,
+      "length" : 3
+    },
+    {
+      "activity" : "translate",
+      "start" : 57,
+      "length" : 7
+    },
+    {
+      "activity" : "generate1",
+      "start" : 58,
+      "length" : 4
+    },
+    {
+      "activity" : "generate2",
+      "start" : 60,
+      "length" : 34
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Patient-example.json",
+    "size" : 190,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 38,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 41,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 57,
+      "length" : 2
+    },
+    {
+      "activity" : "translate",
+      "start" : 57,
+      "length" : 8
+    },
+    {
+      "activity" : "generate1",
+      "start" : 58,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 60,
+      "length" : 21
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-lm-symptom.json",
+    "size" : 35467,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 38,
+      "length" : 18
+    },
+    {
+      "activity" : "load",
+      "start" : 38,
+      "length" : 32
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 38,
+      "length" : 82
+    },
+    {
+      "activity" : "scan",
+      "start" : 40,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 41,
+      "length" : 746
+    },
+    {
+      "activity" : "validate",
+      "start" : 42,
+      "length" : 1614
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 53,
+      "length" : 1
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 53,
+      "length" : 4
+    },
+    {
+      "activity" : "validate",
+      "start" : 57,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 57,
+      "length" : 7
+    },
+    {
+      "activity" : "generate1",
+      "start" : 58,
+      "length" : 124
+    },
+    {
+      "activity" : "generate2",
+      "start" : 60,
+      "length" : 2118
+    },
+    {
+      "activity" : "generate2",
+      "start" : 67,
+      "length" : 1258
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 82,
+      "length" : 15
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 92,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-pr-symptom-condition.json",
+    "size" : 6924,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 38,
+      "length" : 13
+    },
+    {
+      "activity" : "load",
+      "start" : 38,
+      "length" : 15
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 39,
+      "length" : 84
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 42,
+      "length" : 100
+    },
+    {
+      "activity" : "validate",
+      "start" : 44,
+      "length" : 359
+    },
+    {
+      "activity" : "validate",
+      "start" : 53,
+      "length" : 1
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 53,
+      "length" : 1
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 53,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 57,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 57,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 58,
+      "length" : 103
+    },
+    {
+      "activity" : "generate2",
+      "start" : 63,
+      "length" : 2370
+    },
+    {
+      "activity" : "generate2",
+      "start" : 68,
+      "length" : 332
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 82,
+      "length" : 11
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-pr-symptom-observation.json",
+    "size" : 5515,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 38,
+      "length" : 6
+    },
+    {
+      "activity" : "load",
+      "start" : 38,
+      "length" : 13
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 39,
+      "length" : 78
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 40,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 42,
+      "length" : 60
+    },
+    {
+      "activity" : "validate",
+      "start" : 44,
+      "length" : 256
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 53,
+      "length" : 1
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 53,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 57,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 58,
+      "length" : 101
+    },
+    {
+      "activity" : "generate2",
+      "start" : 65,
+      "length" : 1394
+    },
+    {
+      "activity" : "generate2",
+      "start" : 68,
+      "length" : 268
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 82,
+      "length" : 11
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 92,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "input/resources/Parameters-expansion-manifest.json",
+    "size" : 512,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 38,
+      "length" : 2
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 40,
+      "length" : 3
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 42,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 57,
+      "length" : 35
+    },
+    {
+      "activity" : "translate",
+      "start" : 57,
+      "length" : 10
+    },
+    {
+      "activity" : "generate1",
+      "start" : 58,
+      "length" : 8
+    },
+    {
+      "activity" : "generate2",
+      "start" : 66,
+      "length" : 447
+    }]
+  },
+  {
+    "name" : "/input/includes/menu.xml",
+    "size" : 3100,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 67,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "/fsh-generated/includes/fsh-link-references.md",
+    "size" : 726,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 57,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 67,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/intro-notes/StructureDefinition-mii-pr-symptom-condition-intro.md",
+    "size" : 11044,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 57,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 67,
+      "length" : 5
+    }]
+  },
+  {
+    "name" : "/input/intro-notes/StructureDefinition-mii-pr-symptom-observation-intro.md",
+    "size" : 9950,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 67,
+      "length" : 7
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/downloads.md",
+    "size" : 2967,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 67,
+      "length" : 6
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/translationinfo.md",
+    "size" : 1290,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 57,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 67,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/implementer-guidance.md",
+    "size" : 4051,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 57,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 67,
+      "length" : 3
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/logical-models.md",
+    "size" : 2452,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 67,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/uml-diagrams.md",
+    "size" : 1037,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 57,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 67,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/ImplementationGuide-mii-ig-symptom.md",
+    "size" : 3348,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 67,
+      "length" : 3
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/index.md",
+    "size" : 7678,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 57,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 67,
+      "length" : 5
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/guidance.md",
+    "size" : 3616,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 67,
+      "length" : 3
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/capability-statements.md",
+    "size" : 1978,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 57,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 67,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/examples.md",
+    "size" : 1536,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 67,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/security-and-privacy.md",
+    "size" : 2760,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 57,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 67,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/profiles.md",
+    "size" : 7588,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 67,
+      "length" : 3
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/changes.md",
+    "size" : 6202,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 57,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 67,
+      "length" : 3
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/version-history.md",
+    "size" : 4078,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 67,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "/input/intro-notes",
+    "size" : 0,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 57,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/images",
+    "size" : 0
+  },
+  {
+    "name" : "/input/images/Warning.jpg",
+    "size" : 20392,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 57,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 67,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/images/17_Abbildung_Symptome_de.jpg",
+    "size" : 67715,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 57,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 67,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/images/18_Abbildung_Symptome_en.jpg",
+    "size" : 66594,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 67,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/images/ig_bilder_UML.png",
+    "size" : 514296,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 57,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 67,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/temp/pages/_includes/artifacts.xml",
+    "size" : 216,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 67,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/temp/pages/_includes/fragment-artifacts-table.html",
+    "size" : 4240,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 67,
+      "length" : 1
+    }]
+  }]
+}
