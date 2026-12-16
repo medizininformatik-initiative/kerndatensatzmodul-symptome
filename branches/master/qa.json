@@ -7,8 +7,8 @@
   "status" : "active",
   "package-id" : "de.medizininformatikinitiative.kerndatensatz.symptom",
   "ig-ver" : "2027.0.0-ballot",
-  "date" : "Wed, 16 Dec, 2026 16:11:32 +0000",
-  "dateISO8601" : "2026-12-16T16:11:32+00:00",
+  "date" : "Wed, 16 Dec, 2026 16:23:38 +0000",
+  "dateISO8601" : "2026-12-16T16:23:38+00:00",
   "errs" : 10,
   "warnings" : 176,
   "hints" : 340,
@@ -17,5 +17,5 @@
   "suppressed-warnings" : 0,
   "version" : "4.0.1",
   "tool" : "6.0.0-snapshot1 (3)",
-  "maxMemory" : 2551460840
+  "maxMemory" : 2314976568
 }
