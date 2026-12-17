@@ -64,6 +64,7 @@ Für die konkrete Implementierung dieser Profile siehe den [Phenomics Exchange I
 <tr><td><code>Observation.component</code></td><td></td><td></td></tr>
 </tbody>
 </table>
+
 ### Mapping auf das Logical Model
 
 <table class="grid">
@@ -96,6 +97,7 @@ Für die konkrete Implementierung dieser Profile siehe den [Phenomics Exchange I
 <tr><td><code>Observation.component</code></td><td>mii-lm-symptom.Observation.Komponente</td><td>Komponente einer Observation mit mehreren Komponenten (z. B. Blutdruck) entsprechend des komplexen Typs (Observation.component) mit .code, .value, .dataAbsentReason, .interpretation, .referenceRange (alle wie oben beschrieben)</td></tr>
 </tbody>
 </table>
+
 ### Beispiele
 
 - Beispiel einer Symptom-Observation: [mii-exa-symptom-chestpain](Observation-mii-exa-symptom-chestpain.html)

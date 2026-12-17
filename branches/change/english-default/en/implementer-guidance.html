@@ -221,12 +221,12 @@
   <li class="dropdown">
     <!-- The parent and the first four entries link to the KDS-wide conformance
          rules of the Meta module (INTERIM: meta-wiki; see header note). -->
-    <a data-toggle="dropdown" href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance" class="dropdown-toggle">Conformance<b class="caret"> </b></a>
+    <a data-toggle="dropdown" href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance-English" class="dropdown-toggle">Conformance<b class="caret"> </b></a>
     <ul class="dropdown-menu">
-      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance">Conformance</a></li>
-      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance#anforderungsdokumentation">General Requirements</a></li>
-      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance#must-support-ms">Must Support</a></li>
-      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance#fehlende-daten">Handling Missing Data</a></li>
+      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance-English">Conformance</a></li>
+      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance-English#general-requirements">General Requirements</a></li>
+      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance-English#must-support-ms">Must Support</a></li>
+      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance-English#handling-missing-data">Handling Missing Data</a></li>
       <li><a href="security-and-privacy.html">Security and Privacy</a></li>
     </ul>
   </li>
@@ -340,8 +340,8 @@ and the status of patients — such as examination results, current and
 historical diseases, symptoms and possibly also disease predispositions —
 cannot be represented with the Diagnosis module or specific extension modules
 alone. The summarizing statements/designations about states originate from
-different sources such as observations, examinations and self- or
-third-party anamneses. Further sources can be observations and clinical
+different sources such as observations, examinations and histories given by
+patients or others. Further sources can be observations and clinical
 states derived algorithmically by means of NLP or mathematical models.
 Statements about observations and clinical states are currently needed in
 individual consortium use cases (e.g. the SMITH phenotyping pipeline) and the
@@ -352,11 +352,10 @@ projects.</p>
 expressed by patients or assigned by physicians. They are specified by a
 single code, e.g. from the findings hierarchy of SNOMED CT.</p>
 
-<p>Observations are observations that are usually collected by physicians in a
-diagnostic process or measured by sensors, and always consist of a code/value
-pair. The code specifies what is measured/observed (e.g. heart rate, skin
+<p>Observations are usually collected by physicians in a diagnostic process or
+measured by sensors, and always consist of a code/value pair. The code specifies what is measured/observed (e.g. heart rate, skin
 color, weight, temperature). The value specifies the measured value (e.g. 80,
-pale, 80.5 kg, 37.0 ˚C). It can take different scale levels and have
+pale, 80.5 kg, 37.0 ˚C). It can have different levels of measurement and
 corresponding units.</p>
 
 <p>The Symptom/phenotype module is always used when there is (as yet) no
@@ -387,7 +386,7 @@ specific application context whether and how the Symptom/clinical
 phenotype module can and should be used.</li>
     </ol>
   </li>
-  <li>Family relationships, which are important for family anamneses and the
+  <li>Family relationships, which are important for family histories and the
 description of hereditary diseases, are not represented in this module.</li>
 </ol>
 
@@ -533,7 +532,7 @@ should therefore be stated in <code class="language-plaintext highlighter-rouge"
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-17 15:34:00 +0000">
+  <span title="2026-12-17 15:38:00 +0000">
     2026-12-17
   </span>
 

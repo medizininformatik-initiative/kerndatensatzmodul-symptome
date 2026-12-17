@@ -47,6 +47,7 @@ Siehe dazu auch Diagnosesicherheit in den [FHIR Basisprofilen](https://ig.fhir.d
 <tr><td><code>Condition.evidence.detail</code></td><td></td><td></td></tr>
 </tbody>
 </table>
+
 ### Mapping auf das Logical Model
 
 <table class="grid">
@@ -83,6 +84,7 @@ Siehe dazu auch Diagnosesicherheit in den [FHIR Basisprofilen](https://ig.fhir.d
 <tr><td><code>Condition.encounter</code></td><td>mii-lm-symptom.Condition.Fall</td><td>Link auf Behandlungsfall</td></tr>
 </tbody>
 </table>
+
 ### Beispiele
 
 - Beispiel einer Condition-Ressource: [mii-exa-symptom-vitreoretinochoroidopathy](Condition-mii-exa-symptom-vitreoretinochoroidopathy.html)

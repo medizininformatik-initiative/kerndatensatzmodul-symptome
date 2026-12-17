@@ -17,7 +17,7 @@
 1. Clinical signs: abdominal tension, distended jugular veins
 1. Clinical scores: APGAR score, Glasgow Coma Score
 1. Personal characteristics: hair, eye and skin color
-1. (Social) anamnestic characteristics: tobacco use, family support, cognitive status
+1. (Social) history: tobacco use, family support, cognitive status
 1. Characteristics such as pregnancy status
 
 #### Composite measurements/observations
@@ -36,10 +36,10 @@ The reference structure of clinically related measurements can be represented by
 1. Traffic accident
 1. Risk of falls
 1. Former smoker
-1. Family risk of cardiovascular disease
+1. Familial risk of cardiovascular disease
 1. Increased burden of communicable diseases
 1. Risk of specific infections after a stay abroad
-1. Diagnoses: diabetes, tumor with localization (but would usually be represented in the corresponding KDS module)
+1. Diagnoses: diabetes, tumor with location (but would usually be represented in the corresponding KDS module)
 
 The distinction between findings (Condition) and measurements/observations (Observation) is often not exactly possible; in the borderline area a representation as Observation would often be preferred over the Condition. A determination can only be made for a concrete application context (in a specific implementation guide).
 
@@ -58,7 +58,7 @@ Findings can be related to the evidence / the reason (the observation/measuremen
 1. Shortness of breath (on exertion)
 1. Weakness, fatigue
 1. Pain (in the legs (after walking 50 m))
-1. Dejection
+1. Low mood
 1. Injury (to the hand (after a sports accident))
 1. Headache
 1. Nausea

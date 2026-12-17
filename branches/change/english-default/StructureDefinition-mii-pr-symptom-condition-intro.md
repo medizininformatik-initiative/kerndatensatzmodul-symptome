@@ -1,7 +1,7 @@
 Clinical states, problems, diagnoses or other events and situations.
 Conditions can be documented by health professionals as descriptions of
-diseases. Conditions can be expressed by patients themselves in the course of
-an anamnesis (symptom).
+diseases. Patients can also report conditions themselves during history
+taking (symptom).
 
 <div class="ig-highlight ig-highlight-orange">
 <h3>Abstract profile</h3>
@@ -57,6 +57,7 @@ and in the [MII Diagnosis module](https://medizininformatik-initiative.github.io
 <tr><td><code>Condition.evidence.detail</code></td><td></td><td></td></tr>
 </tbody>
 </table>
+
 ### Mapping to the Logical Model
 
 <table class="grid">
@@ -93,6 +94,7 @@ and in the [MII Diagnosis module](https://medizininformatik-initiative.github.io
 <tr><td><code>Condition.encounter</code></td><td>mii-lm-symptom.Condition.Fall</td><td>Link auf Behandlungsfall</td></tr>
 </tbody>
 </table>
+
 ### Examples
 
 - Example of a Condition resource: [mii-exa-symptom-vitreoretinochoroidopathy](Condition-mii-exa-symptom-vitreoretinochoroidopathy.html)

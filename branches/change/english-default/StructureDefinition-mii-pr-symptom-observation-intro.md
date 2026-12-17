@@ -1,6 +1,6 @@
 **Description**
 
-Measurements or assignments for a patient. Most observations are simple
+Measurements and simple assertions made about a patient. Most observations are simple
 entity/value pairs, but they can also have a complex hierarchical structure.
 
 This Observation can be used to capture both present and absent symptoms as
@@ -79,6 +79,7 @@ from it. Instances must always use a concrete sub-type.</p>
 <tr><td><code>Observation.component</code></td><td></td><td></td></tr>
 </tbody>
 </table>
+
 ### Mapping to the Logical Model
 
 <table class="grid">
@@ -111,6 +112,7 @@ from it. Instances must always use a concrete sub-type.</p>
 <tr><td><code>Observation.component</code></td><td>mii-lm-symptom.Observation.Komponente</td><td>Komponente einer Observation mit mehreren Komponenten (z. B. Blutdruck) entsprechend des komplexen Typs (Observation.component) mit .code, .value, .dataAbsentReason, .interpretation, .referenceRange (alle wie oben beschrieben)</td></tr>
 </tbody>
 </table>
+
 ### Examples
 
 - Example of a symptom Observation: [mii-exa-symptom-chestpain](Observation-mii-exa-symptom-chestpain.html)

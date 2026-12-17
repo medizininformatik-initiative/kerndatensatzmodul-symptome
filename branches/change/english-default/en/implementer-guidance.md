@@ -4,11 +4,11 @@
 
 ### Context in the overall project / relations to other modules
 
-The variety of summarizing clinical statements about findings, measurements and the status of patients — such as examination results, current and historical diseases, symptoms and possibly also disease predispositions — cannot be represented with the Diagnosis module or specific extension modules alone. The summarizing statements/designations about states originate from different sources such as observations, examinations and self- or third-party anamneses. Further sources can be observations and clinical states derived algorithmically by means of NLP or mathematical models. Statements about observations and clinical states are currently needed in individual consortium use cases (e.g. the SMITH phenotyping pipeline) and the overarching joint projects CORD_MI, POLAR_MI and COVID-19-associated projects.
+The variety of summarizing clinical statements about findings, measurements and the status of patients — such as examination results, current and historical diseases, symptoms and possibly also disease predispositions — cannot be represented with the Diagnosis module or specific extension modules alone. The summarizing statements/designations about states originate from different sources such as observations, examinations and histories given by patients or others. Further sources can be observations and clinical states derived algorithmically by means of NLP or mathematical models. Statements about observations and clinical states are currently needed in individual consortium use cases (e.g. the SMITH phenotyping pipeline) and the overarching joint projects CORD_MI, POLAR_MI and COVID-19-associated projects.
 
 Conditions are health statuses (such as symptoms of a disease or diagnoses) expressed by patients or assigned by physicians. They are specified by a single code, e.g. from the findings hierarchy of SNOMED CT.
 
-Observations are observations that are usually collected by physicians in a diagnostic process or measured by sensors, and always consist of a code/value pair. The code specifies what is measured/observed (e.g. heart rate, skin color, weight, temperature). The value specifies the measured value (e.g. 80, pale, 80.5 kg, 37.0 ˚C). It can take different scale levels and have corresponding units.
+Observations are usually collected by physicians in a diagnostic process or measured by sensors, and always consist of a code/value pair. The code specifies what is measured/observed (e.g. heart rate, skin color, weight, temperature). The value specifies the measured value (e.g. 80, pale, 80.5 kg, 37.0 ˚C). It can have different levels of measurement and corresponding units.
 
 The Symptom/phenotype module is always used when there is (as yet) no specific module for a Condition or Observation. The Symptom/phenotype module is to be understood as a template for module authors for modeling diagnoses, symptoms and observations, applied in superordinate modules so that consistency of Condition and Observation can be maintained across modules.
 
@@ -17,7 +17,7 @@ The Symptom/phenotype module is always used when there is (as yet) no specific m
 1. Where coded findings/observations exist in specific modules intended for them, entries in the Symptom/clinical phenotype module count as additional (supplementary) information.
 1. The Symptom/clinical phenotype module is generally subordinate to specific modules. It can serve to represent clinical information that is not specifically represented. It must always be examined in a specific application context whether and how the Symptom/clinical phenotype module can and should be used.
 
-1. Family relationships, which are important for family anamneses and the description of hereditary diseases, are not represented in this module.
+1. Family relationships, which are important for family histories and the description of hereditary diseases, are not represented in this module.
 
 #### Relationship to the Person module
 

@@ -2,7 +2,7 @@
 
 ## Resource Profile: MII_PR_Symptom_Condition ( Abstract ) 
 
-Clinical states, problems, diagnoses or other events and situations. Conditions can be documented by health professionals as descriptions of diseases. Conditions can be expressed by patients themselves in the course of an anamnesis (symptom).
+Clinical states, problems, diagnoses or other events and situations. Conditions can be documented by health professionals as descriptions of diseases. Patients can also report conditions themselves during history taking (symptom).
 
 ### Abstract profile
 
@@ -113,7 +113,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-symptom-co
   "version" : "2027.0.0",
   "name" : "MII_PR_Symptom_Condition",
   "status" : "active",
-  "date" : "2026-12-17T15:34:03+00:00",
+  "date" : "2026-12-17T15:38:47+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

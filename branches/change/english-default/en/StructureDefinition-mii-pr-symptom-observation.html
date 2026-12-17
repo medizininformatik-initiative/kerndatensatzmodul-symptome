@@ -222,12 +222,12 @@
   <li class="dropdown">
     <!-- The parent and the first four entries link to the KDS-wide conformance
          rules of the Meta module (INTERIM: meta-wiki; see header note). -->
-    <a data-toggle="dropdown" href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance" class="dropdown-toggle">Conformance<b class="caret"> </b></a>
+    <a data-toggle="dropdown" href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance-English" class="dropdown-toggle">Conformance<b class="caret"> </b></a>
     <ul class="dropdown-menu">
-      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance">Conformance</a></li>
-      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance#anforderungsdokumentation">General Requirements</a></li>
-      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance#must-support-ms">Must Support</a></li>
-      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance#fehlende-daten">Handling Missing Data</a></li>
+      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance-English">Conformance</a></li>
+      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance-English#general-requirements">General Requirements</a></li>
+      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance-English#must-support-ms">Must Support</a></li>
+      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance-English#handling-missing-data">Handling Missing Data</a></li>
       <li><a href="security-and-privacy.html">Security and Privacy</a></li>
     </ul>
   </li>
@@ -420,7 +420,7 @@ Abstract
   </table>
 
 <div data-fhir="generated">
-<p>Measurements or assignments for a patient. Most observations are simple entity/value pairs, but they can also have a complex hierarchical structure.</p>
+<p>Measurements and simple assertions made about a patient. Most observations are simple entity/value pairs, but they can also have a complex hierarchical structure.</p>
 
 </div>
 
@@ -434,7 +434,7 @@ Abstract
 
 <p><strong>Description</strong></p>
 
-<p>Measurements or assignments for a patient. Most observations are simple
+<p>Measurements and simple assertions made about a patient. Most observations are simple
 entity/value pairs, but they can also have a complex hierarchical structure.</p>
 
 <p>This Observation can be used to capture both present and absent symptoms as
@@ -522,6 +522,7 @@ from it. Instances must always use a concrete sub-type.</p>
 <tr><td><code>Observation.component</code></td><td></td><td></td></tr>
 </tbody>
 </table>
+
 <h3 id="mapping-to-the-logical-model">Mapping to the Logical Model</h3>
 
 <table class="grid">
@@ -554,6 +555,7 @@ from it. Instances must always use a concrete sub-type.</p>
 <tr><td><code>Observation.component</code></td><td>mii-lm-symptom.Observation.Komponente</td><td>Komponente einer Observation mit mehreren Komponenten (z. B. Blutdruck) entsprechend des komplexen Typs (Observation.component) mit .code, .value, .dataAbsentReason, .interpretation, .referenceRange (alle wie oben beschrieben)</td></tr>
 </tbody>
 </table>
+
 <h3 id="examples">Examples</h3>
 
 <ul>
@@ -4269,7 +4271,7 @@ Summary
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-17 15:34:00 +0000">
+  <span title="2026-12-17 15:38:00 +0000">
     2026-12-17
   </span>
 

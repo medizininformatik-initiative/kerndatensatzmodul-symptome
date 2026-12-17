@@ -168,7 +168,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sympt
   "version" : "2027.0.0",
   "name" : "MII_PR_Symptom_Observation",
   "status" : "active",
-  "date" : "2026-12-17T15:34:03+00:00",
+  "date" : "2026-12-17T15:38:47+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -186,7 +186,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sympt
       },
       {
         "url" : "content",
-        "valueString" : "Measurements or assignments for a patient. Most observations are simple entity/value pairs, but they can also have a complex hierarchical structure."
+        "valueString" : "Measurements and simple assertions made about a patient. Most observations are simple entity/value pairs, but they can also have a complex hierarchical structure."
       }],
       "url" : "http://hl7.org/fhir/StructureDefinition/translation"
     }]

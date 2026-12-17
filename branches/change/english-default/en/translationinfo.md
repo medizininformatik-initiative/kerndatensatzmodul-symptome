@@ -6,5 +6,5 @@ This guide is written in **English** (the default language); **German** is the t
 
 Translated pages live under `input/translations/de/pagecontent/` (same file name as the English page); the translated page titles are a `.po` file under `input/translations/de/`.
 
-> All narrative pages are available in both languages. The English pages were created by machine translation from the German ones. Please report differences as an [issue](https://github.com/medizininformatik-initiative/kerndatensatzmodul-symptome/issues).
+> All narrative pages are available in both languages. Where they differ, the English version applies. The English pages were machine-translated from German and reviewed with AI support. Please report errors as an [issue](https://github.com/medizininformatik-initiative/kerndatensatzmodul-symptome/issues).
 
