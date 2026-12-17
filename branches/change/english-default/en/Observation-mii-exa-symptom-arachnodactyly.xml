@@ -4,12 +4,12 @@
   <id value="mii-exa-symptom-arachnodactyly"/>
   <language value="en"/>
   <text>
-    <status value="generated"/><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><p class="res-header-id"><b>Generated Narrative: Observation mii-exa-symptom-arachnodactyly</b></p><a name="mii-exa-symptom-arachnodactyly"> </a><a name="hcmii-exa-symptom-arachnodactyly"> </a><p><b>status</b>: Final</p><p><b>code</b>: <span title="Codes:{http://github.com/phenopackets/core-ig/CodeSystem/hpo HP:0001166}">Arachnodactyly</span></p><p><b>subject</b>: <a href="Patient-example.html">Max Mustermann-Testpatient  (no stated gender), DoB: 1970-01-01</a></p><p><b>value</b>: <span title="Codes:{http://loinc.org LA9633-4}">Present</span></p></div>
+    <status value="generated"/><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><p class="res-header-id"><b>Generated Narrative: Observation mii-exa-symptom-arachnodactyly</b></p><a name="mii-exa-symptom-arachnodactyly"> </a><a name="hcmii-exa-symptom-arachnodactyly"> </a><p><b>status</b>: Final</p><p><b>code</b>: <span title="Codes:{http://human-phenotype-ontology.org HP:0001166}">Arachnodactyly</span></p><p><b>subject</b>: <a href="Patient-example.html">Max Mustermann-Testpatient  (no stated gender), DoB: 1970-01-01</a></p><p><b>value</b>: <span title="Codes:{http://loinc.org LA9633-4}">Present</span></p></div>
   </text>
   <status value="final"/>
   <code>
     <coding>
-      <system value="http://github.com/phenopackets/core-ig/CodeSystem/hpo"/>
+      <system value="http://human-phenotype-ontology.org"/>
       <code value="HP:0001166"/>
       <display value="Arachnodactyly"/>
     </coding>

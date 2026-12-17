@@ -58,5 +58,5 @@ Wird `performer` aus Datenschutzgründen nicht übermittelt, enthält das Elemen
 
 **Fragebögen:** Die Fragebögen selbst und die Antworten von Patient:innen, z. B. zu EQ-5D oder WHODAS, behandelt das [Modul PROMs](https://medizininformatik-initiative.github.io/kerndatensatzmodul-proms/2027.0.0-ballot/).
 
-**Version der ICF:** Das BfArM veröffentlicht die Ausgabe 2005. Andere Terminologieserver liefern unter derselben URL eine andere Ausgabe, z. B. 2017. Daher sollte die verwendete Ausgabe in `Coding.version` angegeben werden.
+**Version der ICF:** Das BfArM veröffentlicht die Ausgabe 2005. Andere Terminologieserver liefern unter derselben URL eine andere Ausgabe, z. B. 2017. Daher MUSS die verwendete Ausgabe in `Coding.version` angegeben werden (Invariante `mii-fa-2`).
 

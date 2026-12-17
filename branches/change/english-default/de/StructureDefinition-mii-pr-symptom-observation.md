@@ -168,7 +168,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sympt
   "version" : "2027.0.0",
   "name" : "MII_PR_Symptom_Observation",
   "status" : "active",
-  "date" : "2026-12-17T15:38:47+00:00",
+  "date" : "2026-12-17T16:26:21+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -286,6 +286,28 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sympt
       "id" : "Observation.code",
       "path" : "Observation.code",
       "mustSupport" : true
+    },
+    {
+      "id" : "Observation.code.coding",
+      "path" : "Observation.code.coding",
+      "slicing" : {
+        "discriminator" : [{
+          "type" : "pattern",
+          "path" : "$this"
+        }],
+        "rules" : "open"
+      }
+    },
+    {
+      "id" : "Observation.code.coding:hpo",
+      "path" : "Observation.code.coding",
+      "sliceName" : "hpo",
+      "short" : "Human Phenotype Ontology (HPO)",
+      "min" : 0,
+      "max" : "*",
+      "patternCoding" : {
+        "system" : "http://human-phenotype-ontology.org"
+      }
     },
     {
       "id" : "Observation.subject",

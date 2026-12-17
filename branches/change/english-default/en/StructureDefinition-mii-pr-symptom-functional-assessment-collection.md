@@ -34,7 +34,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-symptom-fu
   "name" : "MII_PR_Symptom_Functional_Assessment_Collection",
   "title" : "MII PR Symptom Functional Assessment Collection",
   "status" : "active",
-  "date" : "2026-12-17T15:38:47+00:00",
+  "date" : "2026-12-17T16:26:21+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -104,6 +104,13 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-symptom-fu
         "severity" : "warning",
         "human" : "Es SOLL mindestens eine ICF-Kategorie mit Angabe der ICF-Version angegeben werden.",
         "expression" : "category.coding.where(system = 'http://hl7.org/fhir/sid/icf' and version.exists()).exists()",
+        "source" : "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-collection"
+      },
+      {
+        "key" : "mii-fa-2",
+        "severity" : "error",
+        "human" : "Jede ICF-Kodierung in category MUSS die ICF-Version angeben.",
+        "expression" : "category.coding.where(system = 'http://hl7.org/fhir/sid/icf').all(version.exists())",
         "source" : "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-collection"
       }]
     },

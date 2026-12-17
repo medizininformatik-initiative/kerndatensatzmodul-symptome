@@ -49,7 +49,6 @@ Findings can be related to the evidence / the reason (the observation/measuremen
 
 1. Heart rate at 80/min within the normal range
 1. Body weight (80 kg) at body height (180 cm) within the normal range
-1. Heart rate
 
 #### Symptoms (reported by patients)
 

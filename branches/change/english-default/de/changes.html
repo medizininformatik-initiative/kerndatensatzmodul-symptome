@@ -310,7 +310,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <h3 id="release-notes">Release Notes</h3>
 
-<p><strong>Version 2027.0.0</strong> — 17.12.2026</p>
+<p><strong>Version 2027.0.0</strong> — 18.12.2026</p>
 
 <p>Finale Version, freigegeben am 08.12.2026.</p>
 
@@ -323,6 +323,19 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 BodyStructure EU Core eingeschränkt und erlaubt jede BodyStructure. Instanzen, die zur
 Ballot-Version konform sind, bleiben konform. Die Abhängigkeit <code class="language-plaintext highlighter-rouge">hl7.fhir.eu.base</code> entfällt
 (<a href="https://hl7germany.atlassian.net/browse/HDB-1074">HDB-1074</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Added</code>: <a href="StructureDefinition-mii-pr-symptom-observation.html">MII PR Symptom Observation</a>, <a href="StructureDefinition-mii-pr-symptom-condition.html">MII PR Symptom Condition</a> — optionale Slices auf <code class="language-plaintext highlighter-rouge">code.coding</code> dokumentieren die System-URLs gängiger
+Codesysteme: <code class="language-plaintext highlighter-rouge">sct</code>, <code class="language-plaintext highlighter-rouge">icd10-gm</code>, <code class="language-plaintext highlighter-rouge">alpha-id</code> und <code class="language-plaintext highlighter-rouge">orphanet</code> (benannt wie im Modul Diagnose), <code class="language-plaintext highlighter-rouge">hpo</code>
+und <code class="language-plaintext highlighter-rouge">meddra</code> im Condition-Profil, <code class="language-plaintext highlighter-rouge">hpo</code> im Observation-Profil. Sie enthalten keine Bindings,
+andere Codesysteme bleiben erlaubt (<a href="https://hl7germany.atlassian.net/browse/HDB-1082">HDB-1082</a>, <a href="https://hl7germany.atlassian.net/browse/HDB-1083">HDB-1083</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Added</code>: <a href="StructureDefinition-mii-pr-symptom-condition.html">MII PR Symptom Condition</a> — ein optionaler Slice <code class="language-plaintext highlighter-rouge">snomed-ct</code> auf <code class="language-plaintext highlighter-rouge">bodySite.coding</code>, benannt wie im Modul
+Diagnose, dokumentiert die System-URL. Er enthält kein Binding, andere Codesysteme bleiben
+erlaubt (<a href="https://hl7germany.atlassian.net/browse/HDB-1095">HDB-1095</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="StructureDefinition-mii-pr-symptom-condition.html">MII PR Symptom Condition</a> — <strong>breaking:</strong> eine ICD-10-GM- oder Alpha-ID-Kodierung in <code class="language-plaintext highlighter-rouge">Condition.code</code> muss
+<code class="language-plaintext highlighter-rouge">version</code> tragen (<code class="language-plaintext highlighter-rouge">0..1</code> → <code class="language-plaintext highlighter-rouge">1..1</code>, Must Support). Beide Codesysteme erscheinen jährlich, ein
+Code ohne Version ist daher mehrdeutig. ICD-10-GM- und Alpha-ID-Kodierungen ohne <code class="language-plaintext highlighter-rouge">version</code>
+werden ungültig. Das Modul Diagnose stellt dieselbe Anforderung (<a href="https://hl7germany.atlassian.net/browse/HDB-1082">HDB-1082</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Fixed</code>: Beispiel <a href="Observation-mii-exa-symptom-arachnodactyly.html">Arachnodactyly</a> — HPO ist mit der System-URL <code class="language-plaintext highlighter-rouge">http://human-phenotype-ontology.org</code>
+kodiert, wie in HL7 Terminology (<a href="https://hl7germany.atlassian.net/browse/HDB-1083">HDB-1083</a>).</li>
 </ul>
 
 <p>Weitere Änderungen:</p>
@@ -333,7 +346,8 @@ Standardsprache des Leitfadens, Deutsch die Übersetzung. Seiten ohne Sprachpfad
 englisch, die deutschen Seiten liegen unter <code class="language-plaintext highlighter-rouge">/de/</code>.</li>
   <li><code class="language-plaintext highlighter-rouge">Added</code>: <a href="StructureDefinition-mii-pr-symptom-functional-assessment-collection.html">MII PR Symptom Functional Assessment Collection</a>, <a href="StructureDefinition-mii-pr-symptom-functional-assessment-observation.html">MII PR Symptom Functional Assessment Observation</a> — zwei Profile für Assessments der Funktionsfähigkeit, klassifiziert mit
 der ICF. Sie sind von den entsprechenden Profilen des HL7 Symptoms IG 1.0.0 abgeleitet. Die
-Invariante <code class="language-plaintext highlighter-rouge">mii-fa-1</code> warnt, wenn keine ICF-Kategorie mit Version angegeben ist (<a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-symptome/issues/32">#32</a>).</li>
+Invariante <code class="language-plaintext highlighter-rouge">mii-fa-1</code> warnt, wenn keine ICF-Kategorie mit Version angegeben ist, und <code class="language-plaintext highlighter-rouge">mii-fa-2</code> verlangt <code class="language-plaintext highlighter-rouge">version</code>
+für jede ICF-Kodierung (<a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-symptome/issues/32">#32</a>).</li>
   <li><code class="language-plaintext highlighter-rouge">Added</code>: <a href="CapabilityStatement-mii-cps-symptom-capabilitystatement.html">MII CPS Symptom CapabilityStatement</a> — die beiden neuen Profile sind als unterstützte Profile (MAY) aufgenommen.</li>
   <li><code class="language-plaintext highlighter-rouge">Added</code>: <a href="implementer-guidance.html">Anleitung für Implementierende</a>, <a href="examples.html">Beispiele</a> —
 Abschnitt zu Funktionsfähigkeit und Behinderung (ICF) sowie Beispiele zu Barthel-Index und
@@ -409,7 +423,7 @@ FSH-Quelltext erhalten).</li>
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-17 15:38:00 +0000">
+  <span title="2026-12-17 16:26:00 +0000">
     2026-12-17
   </span>
 

@@ -153,7 +153,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sympt
   "version" : "2027.0.0",
   "name" : "MII_PR_Symptom_Condition",
   "status" : "active",
-  "date" : "2026-12-17T15:38:47+00:00",
+  "date" : "2026-12-17T16:26:21+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -274,6 +274,95 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sympt
       "mustSupport" : true
     },
     {
+      "id" : "Condition.code.coding",
+      "path" : "Condition.code.coding",
+      "slicing" : {
+        "discriminator" : [{
+          "type" : "pattern",
+          "path" : "$this"
+        }],
+        "rules" : "open"
+      }
+    },
+    {
+      "id" : "Condition.code.coding:sct",
+      "path" : "Condition.code.coding",
+      "sliceName" : "sct",
+      "short" : "SNOMED CT",
+      "min" : 0,
+      "max" : "*",
+      "patternCoding" : {
+        "system" : "http://snomed.info/sct"
+      }
+    },
+    {
+      "id" : "Condition.code.coding:icd10-gm",
+      "path" : "Condition.code.coding",
+      "sliceName" : "icd10-gm",
+      "short" : "ICD-10-GM",
+      "min" : 0,
+      "max" : "*",
+      "patternCoding" : {
+        "system" : "http://fhir.de/CodeSystem/bfarm/icd-10-gm"
+      }
+    },
+    {
+      "id" : "Condition.code.coding:icd10-gm.version",
+      "path" : "Condition.code.coding.version",
+      "min" : 1,
+      "mustSupport" : true
+    },
+    {
+      "id" : "Condition.code.coding:alpha-id",
+      "path" : "Condition.code.coding",
+      "sliceName" : "alpha-id",
+      "short" : "Alpha-ID",
+      "min" : 0,
+      "max" : "*",
+      "patternCoding" : {
+        "system" : "http://fhir.de/CodeSystem/bfarm/alpha-id"
+      }
+    },
+    {
+      "id" : "Condition.code.coding:alpha-id.version",
+      "path" : "Condition.code.coding.version",
+      "min" : 1,
+      "mustSupport" : true
+    },
+    {
+      "id" : "Condition.code.coding:orphanet",
+      "path" : "Condition.code.coding",
+      "sliceName" : "orphanet",
+      "short" : "Orphanet (ORPHAcode)",
+      "min" : 0,
+      "max" : "*",
+      "patternCoding" : {
+        "system" : "http://www.orpha.net"
+      }
+    },
+    {
+      "id" : "Condition.code.coding:hpo",
+      "path" : "Condition.code.coding",
+      "sliceName" : "hpo",
+      "short" : "Human Phenotype Ontology (HPO)",
+      "min" : 0,
+      "max" : "*",
+      "patternCoding" : {
+        "system" : "http://human-phenotype-ontology.org"
+      }
+    },
+    {
+      "id" : "Condition.code.coding:meddra",
+      "path" : "Condition.code.coding",
+      "sliceName" : "meddra",
+      "short" : "Medical Dictionary for Regulatory Activities (MedDRA)",
+      "min" : 0,
+      "max" : "*",
+      "patternCoding" : {
+        "system" : "https://www.meddra.org"
+      }
+    },
+    {
       "id" : "Condition.bodySite",
       "path" : "Condition.bodySite",
       "mustSupport" : true,
@@ -292,6 +381,28 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sympt
         "code" : "Extension",
         "profile" : ["http://hl7.org/fhir/StructureDefinition/bodySite"]
       }]
+    },
+    {
+      "id" : "Condition.bodySite.coding",
+      "path" : "Condition.bodySite.coding",
+      "slicing" : {
+        "discriminator" : [{
+          "type" : "pattern",
+          "path" : "$this"
+        }],
+        "rules" : "open"
+      }
+    },
+    {
+      "id" : "Condition.bodySite.coding:snomed-ct",
+      "path" : "Condition.bodySite.coding",
+      "sliceName" : "snomed-ct",
+      "short" : "SNOMED CT",
+      "min" : 0,
+      "max" : "*",
+      "patternCoding" : {
+        "system" : "http://snomed.info/sct"
+      }
     },
     {
       "id" : "Condition.subject",

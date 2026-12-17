@@ -9,8 +9,16 @@
     <h2>Unattributed Code Systems</h2>
     <ul>
       <li>
-        <a href="Observation-mii-exa-symptom-arachnodactyly.html">
-<code>http://github.com/phenopackets/core-ig/CodeSystem/hpo</code>        </a>
+        <a href="StructureDefinition-mii-pr-symptom-condition.html">
+<code>http://fhir.de/CodeSystem/bfarm/alpha-id</code>        </a>
+      </li>
+      <li>
+        <a href="StructureDefinition-mii-pr-symptom-condition.html">
+<code>http://fhir.de/CodeSystem/bfarm/icd-10-gm</code>        </a>
+      </li>
+      <li>
+        <a href="StructureDefinition-mii-pr-symptom-observation.html">
+<code>http://human-phenotype-ontology.org</code>        </a>
       </li>
       <li>
         <a href="Observation-mii-exa-symptom-chestpain.html">
@@ -23,6 +31,14 @@
       <li>
         <a href="index.html">
 <code>http://spdx.org/licenses/</code>        </a>
+      </li>
+      <li>
+        <a href="StructureDefinition-mii-pr-symptom-condition.html">
+<code>http://www.orpha.net</code>        </a>
+      </li>
+      <li>
+        <a href="StructureDefinition-mii-pr-symptom-condition.html">
+<code>https://www.meddra.org</code>        </a>
       </li>
       <li>
         <a href="StructureDefinition-mii-pr-symptom-observation.html">
@@ -395,7 +411,7 @@ Konformität<b class="caret"> </b>          </a>
           Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0 basiert auf           <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>
 .
           Erstellt 
-            <span title="2026-12-17 15:38:00 +0000">
+            <span title="2026-12-17 16:26:00 +0000">
     2026-12-17
   </span>
 
@@ -809,6 +825,117 @@ Ballot-Version konform sind, bleiben konform. Die Abhängigkeit           <code 
           <a href="de/changes.html">web</a>
         </td>
         <td>
+          <a href="https://hl7germany.atlassian.net/browse/HDB-1082">hl7germany.atlassian.net</a>
+        </td>
+        <td>
+          <code class="language-plaintext highlighter-rouge">Added</code>
+:           <a href="StructureDefinition-mii-pr-symptom-observation.html">MII PR Symptom Observation</a>
+,           <a href="StructureDefinition-mii-pr-symptom-condition.html">MII PR Symptom Condition</a>
+ — optionale Slices auf           <code class="language-plaintext highlighter-rouge">code.coding</code>
+ dokumentieren die System-URLs gängiger
+Codesysteme:           <code class="language-plaintext highlighter-rouge">sct</code>
+,           <code class="language-plaintext highlighter-rouge">icd10-gm</code>
+,           <code class="language-plaintext highlighter-rouge">alpha-id</code>
+ und           <code class="language-plaintext highlighter-rouge">orphanet</code>
+ (benannt wie im Modul Diagnose),           <code class="language-plaintext highlighter-rouge">hpo</code>
+
+und           <code class="language-plaintext highlighter-rouge">meddra</code>
+ im Condition-Profil,           <code class="language-plaintext highlighter-rouge">hpo</code>
+ im Observation-Profil. Sie enthalten keine Bindings,
+andere Codesysteme bleiben erlaubt (          <a href="https://hl7germany.atlassian.net/browse/HDB-1082">HDB-1082</a>
+,           <a href="https://hl7germany.atlassian.net/browse/HDB-1083">HDB-1083</a>
+).
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="de/changes.html">web</a>
+        </td>
+        <td>
+          <a href="https://hl7germany.atlassian.net/browse/HDB-1083">hl7germany.atlassian.net</a>
+        </td>
+        <td>
+          <code class="language-plaintext highlighter-rouge">Added</code>
+:           <a href="StructureDefinition-mii-pr-symptom-observation.html">MII PR Symptom Observation</a>
+,           <a href="StructureDefinition-mii-pr-symptom-condition.html">MII PR Symptom Condition</a>
+ — optionale Slices auf           <code class="language-plaintext highlighter-rouge">code.coding</code>
+ dokumentieren die System-URLs gängiger
+Codesysteme:           <code class="language-plaintext highlighter-rouge">sct</code>
+,           <code class="language-plaintext highlighter-rouge">icd10-gm</code>
+,           <code class="language-plaintext highlighter-rouge">alpha-id</code>
+ und           <code class="language-plaintext highlighter-rouge">orphanet</code>
+ (benannt wie im Modul Diagnose),           <code class="language-plaintext highlighter-rouge">hpo</code>
+
+und           <code class="language-plaintext highlighter-rouge">meddra</code>
+ im Condition-Profil,           <code class="language-plaintext highlighter-rouge">hpo</code>
+ im Observation-Profil. Sie enthalten keine Bindings,
+andere Codesysteme bleiben erlaubt (          <a href="https://hl7germany.atlassian.net/browse/HDB-1082">HDB-1082</a>
+,           <a href="https://hl7germany.atlassian.net/browse/HDB-1083">HDB-1083</a>
+).
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="de/changes.html">web</a>
+        </td>
+        <td>
+          <a href="https://hl7germany.atlassian.net/browse/HDB-1095">hl7germany.atlassian.net</a>
+        </td>
+        <td>
+          <code class="language-plaintext highlighter-rouge">Added</code>
+:           <a href="StructureDefinition-mii-pr-symptom-condition.html">MII PR Symptom Condition</a>
+ — ein optionaler Slice           <code class="language-plaintext highlighter-rouge">snomed-ct</code>
+ auf           <code class="language-plaintext highlighter-rouge">bodySite.coding</code>
+, benannt wie im Modul
+Diagnose, dokumentiert die System-URL. Er enthält kein Binding, andere Codesysteme bleiben
+erlaubt (          <a href="https://hl7germany.atlassian.net/browse/HDB-1095">HDB-1095</a>
+).
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="de/changes.html">web</a>
+        </td>
+        <td>
+          <a href="https://hl7germany.atlassian.net/browse/HDB-1082">hl7germany.atlassian.net</a>
+        </td>
+        <td>
+          <code class="language-plaintext highlighter-rouge">Changed</code>
+:           <a href="StructureDefinition-mii-pr-symptom-condition.html">MII PR Symptom Condition</a>
+ —           <strong>breaking:</strong>
+ eine ICD-10-GM- oder Alpha-ID-Kodierung in           <code class="language-plaintext highlighter-rouge">Condition.code</code>
+ muss
+          <code class="language-plaintext highlighter-rouge">version</code>
+ tragen (          <code class="language-plaintext highlighter-rouge">0..1</code>
+ →           <code class="language-plaintext highlighter-rouge">1..1</code>
+, Must Support). Beide Codesysteme erscheinen jährlich, ein
+Code ohne Version ist daher mehrdeutig. ICD-10-GM- und Alpha-ID-Kodierungen ohne           <code class="language-plaintext highlighter-rouge">version</code>
+
+werden ungültig. Das Modul Diagnose stellt dieselbe Anforderung (          <a href="https://hl7germany.atlassian.net/browse/HDB-1082">HDB-1082</a>
+).
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="de/changes.html">web</a>
+        </td>
+        <td>
+          <a href="https://hl7germany.atlassian.net/browse/HDB-1083">hl7germany.atlassian.net</a>
+        </td>
+        <td>
+          <code class="language-plaintext highlighter-rouge">Fixed</code>
+: Beispiel           <a href="Observation-mii-exa-symptom-arachnodactyly.html">Arachnodactyly</a>
+ — HPO ist mit der System-URL           <code class="language-plaintext highlighter-rouge">http://human-phenotype-ontology.org</code>
+
+kodiert, wie in HL7 Terminology (          <a href="https://hl7germany.atlassian.net/browse/HDB-1083">HDB-1083</a>
+).
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="de/changes.html">web</a>
+        </td>
+        <td>
           <a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-symptome/issues/32">github.com</a>
         </td>
         <td>
@@ -818,7 +945,10 @@ Ballot-Version konform sind, bleiben konform. Die Abhängigkeit           <code 
  — zwei Profile für Assessments der Funktionsfähigkeit, klassifiziert mit
 der ICF. Sie sind von den entsprechenden Profilen des HL7 Symptoms IG 1.0.0 abgeleitet. Die
 Invariante           <code class="language-plaintext highlighter-rouge">mii-fa-1</code>
- warnt, wenn keine ICF-Kategorie mit Version angegeben ist (          <a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-symptome/issues/32">#32</a>
+ warnt, wenn keine ICF-Kategorie mit Version angegeben ist, und           <code class="language-plaintext highlighter-rouge">mii-fa-2</code>
+ verlangt           <code class="language-plaintext highlighter-rouge">version</code>
+
+für jede ICF-Kodierung (          <a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-symptome/issues/32">#32</a>
 ).
         </td>
       </tr>
@@ -1354,7 +1484,7 @@ Conformance<b class="caret"> </b>          </a>
           Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0 based on           <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>
 .
           Generated 
-            <span title="2026-12-17 15:38:00 +0000">
+            <span title="2026-12-17 16:26:00 +0000">
     2026-12-17
   </span>
 
@@ -1748,6 +1878,117 @@ conformant. The dependency           <code class="language-plaintext highlighter
           <a href="en/changes.html">web</a>
         </td>
         <td>
+          <a href="https://hl7germany.atlassian.net/browse/HDB-1082">hl7germany.atlassian.net</a>
+        </td>
+        <td>
+          <code class="language-plaintext highlighter-rouge">Added</code>
+:           <a href="StructureDefinition-mii-pr-symptom-observation.html">MII PR Symptom Observation</a>
+,           <a href="StructureDefinition-mii-pr-symptom-condition.html">MII PR Symptom Condition</a>
+ — optional slices on           <code class="language-plaintext highlighter-rouge">code.coding</code>
+ document the system URLs of common code
+systems:           <code class="language-plaintext highlighter-rouge">sct</code>
+,           <code class="language-plaintext highlighter-rouge">icd10-gm</code>
+,           <code class="language-plaintext highlighter-rouge">alpha-id</code>
+ and           <code class="language-plaintext highlighter-rouge">orphanet</code>
+ (named as in the Diagnosis module),           <code class="language-plaintext highlighter-rouge">hpo</code>
+
+and           <code class="language-plaintext highlighter-rouge">meddra</code>
+ in the Condition profile,           <code class="language-plaintext highlighter-rouge">hpo</code>
+ in the Observation profile. They carry no bindings,
+and other code systems stay allowed (          <a href="https://hl7germany.atlassian.net/browse/HDB-1082">HDB-1082</a>
+,           <a href="https://hl7germany.atlassian.net/browse/HDB-1083">HDB-1083</a>
+).
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="en/changes.html">web</a>
+        </td>
+        <td>
+          <a href="https://hl7germany.atlassian.net/browse/HDB-1083">hl7germany.atlassian.net</a>
+        </td>
+        <td>
+          <code class="language-plaintext highlighter-rouge">Added</code>
+:           <a href="StructureDefinition-mii-pr-symptom-observation.html">MII PR Symptom Observation</a>
+,           <a href="StructureDefinition-mii-pr-symptom-condition.html">MII PR Symptom Condition</a>
+ — optional slices on           <code class="language-plaintext highlighter-rouge">code.coding</code>
+ document the system URLs of common code
+systems:           <code class="language-plaintext highlighter-rouge">sct</code>
+,           <code class="language-plaintext highlighter-rouge">icd10-gm</code>
+,           <code class="language-plaintext highlighter-rouge">alpha-id</code>
+ and           <code class="language-plaintext highlighter-rouge">orphanet</code>
+ (named as in the Diagnosis module),           <code class="language-plaintext highlighter-rouge">hpo</code>
+
+and           <code class="language-plaintext highlighter-rouge">meddra</code>
+ in the Condition profile,           <code class="language-plaintext highlighter-rouge">hpo</code>
+ in the Observation profile. They carry no bindings,
+and other code systems stay allowed (          <a href="https://hl7germany.atlassian.net/browse/HDB-1082">HDB-1082</a>
+,           <a href="https://hl7germany.atlassian.net/browse/HDB-1083">HDB-1083</a>
+).
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="en/changes.html">web</a>
+        </td>
+        <td>
+          <a href="https://hl7germany.atlassian.net/browse/HDB-1095">hl7germany.atlassian.net</a>
+        </td>
+        <td>
+          <code class="language-plaintext highlighter-rouge">Added</code>
+:           <a href="StructureDefinition-mii-pr-symptom-condition.html">MII PR Symptom Condition</a>
+ — an optional slice           <code class="language-plaintext highlighter-rouge">snomed-ct</code>
+ on           <code class="language-plaintext highlighter-rouge">bodySite.coding</code>
+, named as in the Diagnosis
+module, documents the system URL. It carries no binding, and other code systems stay
+allowed (          <a href="https://hl7germany.atlassian.net/browse/HDB-1095">HDB-1095</a>
+).
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="en/changes.html">web</a>
+        </td>
+        <td>
+          <a href="https://hl7germany.atlassian.net/browse/HDB-1082">hl7germany.atlassian.net</a>
+        </td>
+        <td>
+          <code class="language-plaintext highlighter-rouge">Changed</code>
+:           <a href="StructureDefinition-mii-pr-symptom-condition.html">MII PR Symptom Condition</a>
+ —           <strong>breaking:</strong>
+ an ICD-10-GM or Alpha-ID coding in           <code class="language-plaintext highlighter-rouge">Condition.code</code>
+ must carry
+          <code class="language-plaintext highlighter-rouge">version</code>
+ (          <code class="language-plaintext highlighter-rouge">0..1</code>
+ →           <code class="language-plaintext highlighter-rouge">1..1</code>
+, Must Support). Both code systems are published annually, so a code
+without a version is ambiguous. ICD-10-GM and Alpha-ID codings without           <code class="language-plaintext highlighter-rouge">version</code>
+ become
+invalid. The Diagnosis module has the same requirement (          <a href="https://hl7germany.atlassian.net/browse/HDB-1082">HDB-1082</a>
+).
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="en/changes.html">web</a>
+        </td>
+        <td>
+          <a href="https://hl7germany.atlassian.net/browse/HDB-1083">hl7germany.atlassian.net</a>
+        </td>
+        <td>
+          <code class="language-plaintext highlighter-rouge">Fixed</code>
+: example           <a href="Observation-mii-exa-symptom-arachnodactyly.html">Arachnodactyly</a>
+ — HPO is coded with the system URL           <code class="language-plaintext highlighter-rouge">http://human-phenotype-ontology.org</code>
+,
+as in HL7 Terminology (          <a href="https://hl7germany.atlassian.net/browse/HDB-1083">HDB-1083</a>
+).
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="en/changes.html">web</a>
+        </td>
+        <td>
           <a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-symptome/issues/32">github.com</a>
         </td>
         <td>
@@ -1757,7 +1998,10 @@ conformant. The dependency           <code class="language-plaintext highlighter
  — two profiles for functional assessments classified with the ICF. They are
 derived from the corresponding profiles of the HL7 Symptoms IG 1.0.0. The invariant           <code class="language-plaintext highlighter-rouge">mii-fa-1</code>
 
-warns when no ICF category with a version is given (          <a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-symptome/issues/32">#32</a>
+warns when no ICF category with a version is given, and           <code class="language-plaintext highlighter-rouge">mii-fa-2</code>
+ requires           <code class="language-plaintext highlighter-rouge">version</code>
+ on every
+ICF coding (          <a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-symptome/issues/32">#32</a>
 ).
         </td>
       </tr>

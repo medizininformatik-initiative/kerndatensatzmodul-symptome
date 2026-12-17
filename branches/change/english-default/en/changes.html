@@ -331,7 +331,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <h3 id="release-notes">Release notes</h3>
 
-<p><strong>Version 2027.0.0</strong> — 2026-12-17</p>
+<p><strong>Version 2027.0.0</strong> — 2026-12-18</p>
 
 <p>Final release, approved on 2026-12-08.</p>
 
@@ -343,6 +343,19 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="StructureDefinition-mii-pr-symptom-observation.html">MII PR Symptom Observation</a>, <a href="StructureDefinition-mii-pr-symptom-condition.html">MII PR Symptom Condition</a> — the <code class="language-plaintext highlighter-rouge">bodySite</code> extension is no longer restricted to the BodyStructure
 EU Core profile and allows any BodyStructure. Instances that conform to the ballot version stay
 conformant. The dependency <code class="language-plaintext highlighter-rouge">hl7.fhir.eu.base</code> is dropped (<a href="https://hl7germany.atlassian.net/browse/HDB-1074">HDB-1074</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Added</code>: <a href="StructureDefinition-mii-pr-symptom-observation.html">MII PR Symptom Observation</a>, <a href="StructureDefinition-mii-pr-symptom-condition.html">MII PR Symptom Condition</a> — optional slices on <code class="language-plaintext highlighter-rouge">code.coding</code> document the system URLs of common code
+systems: <code class="language-plaintext highlighter-rouge">sct</code>, <code class="language-plaintext highlighter-rouge">icd10-gm</code>, <code class="language-plaintext highlighter-rouge">alpha-id</code> and <code class="language-plaintext highlighter-rouge">orphanet</code> (named as in the Diagnosis module), <code class="language-plaintext highlighter-rouge">hpo</code>
+and <code class="language-plaintext highlighter-rouge">meddra</code> in the Condition profile, <code class="language-plaintext highlighter-rouge">hpo</code> in the Observation profile. They carry no bindings,
+and other code systems stay allowed (<a href="https://hl7germany.atlassian.net/browse/HDB-1082">HDB-1082</a>, <a href="https://hl7germany.atlassian.net/browse/HDB-1083">HDB-1083</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Added</code>: <a href="StructureDefinition-mii-pr-symptom-condition.html">MII PR Symptom Condition</a> — an optional slice <code class="language-plaintext highlighter-rouge">snomed-ct</code> on <code class="language-plaintext highlighter-rouge">bodySite.coding</code>, named as in the Diagnosis
+module, documents the system URL. It carries no binding, and other code systems stay
+allowed (<a href="https://hl7germany.atlassian.net/browse/HDB-1095">HDB-1095</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="StructureDefinition-mii-pr-symptom-condition.html">MII PR Symptom Condition</a> — <strong>breaking:</strong> an ICD-10-GM or Alpha-ID coding in <code class="language-plaintext highlighter-rouge">Condition.code</code> must carry
+<code class="language-plaintext highlighter-rouge">version</code> (<code class="language-plaintext highlighter-rouge">0..1</code> → <code class="language-plaintext highlighter-rouge">1..1</code>, Must Support). Both code systems are published annually, so a code
+without a version is ambiguous. ICD-10-GM and Alpha-ID codings without <code class="language-plaintext highlighter-rouge">version</code> become
+invalid. The Diagnosis module has the same requirement (<a href="https://hl7germany.atlassian.net/browse/HDB-1082">HDB-1082</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Fixed</code>: example <a href="Observation-mii-exa-symptom-arachnodactyly.html">Arachnodactyly</a> — HPO is coded with the system URL <code class="language-plaintext highlighter-rouge">http://human-phenotype-ontology.org</code>,
+as in HL7 Terminology (<a href="https://hl7germany.atlassian.net/browse/HDB-1083">HDB-1083</a>).</li>
 </ul>
 
 <p>Other changes:</p>
@@ -353,7 +366,8 @@ the guide, German the translation. Pages without a language path are in English;
 pages are under <code class="language-plaintext highlighter-rouge">/de/</code>.</li>
   <li><code class="language-plaintext highlighter-rouge">Added</code>: <a href="StructureDefinition-mii-pr-symptom-functional-assessment-collection.html">MII PR Symptom Functional Assessment Collection</a>, <a href="StructureDefinition-mii-pr-symptom-functional-assessment-observation.html">MII PR Symptom Functional Assessment Observation</a> — two profiles for functional assessments classified with the ICF. They are
 derived from the corresponding profiles of the HL7 Symptoms IG 1.0.0. The invariant <code class="language-plaintext highlighter-rouge">mii-fa-1</code>
-warns when no ICF category with a version is given (<a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-symptome/issues/32">#32</a>).</li>
+warns when no ICF category with a version is given, and <code class="language-plaintext highlighter-rouge">mii-fa-2</code> requires <code class="language-plaintext highlighter-rouge">version</code> on every
+ICF coding (<a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-symptome/issues/32">#32</a>).</li>
   <li><code class="language-plaintext highlighter-rouge">Added</code>: <a href="CapabilityStatement-mii-cps-symptom-capabilitystatement.html">MII CPS Symptom CapabilityStatement</a> — the two new profiles are listed as supported profiles (MAY).</li>
   <li><code class="language-plaintext highlighter-rouge">Added</code>: <a href="implementer-guidance.html">Guidance for Implementers</a>, <a href="examples.html">Examples</a> — a
 section on functioning and disability (ICF) and examples for the Barthel index and WHODAS 2.0
@@ -429,7 +443,7 @@ FSH sources).</li>
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-17 15:38:00 +0000">
+  <span title="2026-12-17 16:26:00 +0000">
     2026-12-17
   </span>
 

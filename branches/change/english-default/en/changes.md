@@ -4,18 +4,22 @@
 
 ### Release notes
 
-**Version 2027.0.0** — 2026-12-17
+**Version 2027.0.0** — 2026-12-18
 
 Final release, approved on 2026-12-08.
 
 Changes from the ballot reconciliation of 2027.0.0-ballot:
 
 * `Changed`: [MII PR Symptom Observation](StructureDefinition-mii-pr-symptom-observation.md), [MII PR Symptom Condition](StructureDefinition-mii-pr-symptom-condition.md) — the `bodySite` extension is no longer restricted to the BodyStructure EU Core profile and allows any BodyStructure. Instances that conform to the ballot version stay conformant. The dependency `hl7.fhir.eu.base` is dropped ([HDB-1074](https://hl7germany.atlassian.net/browse/HDB-1074)).
+* `Added`: [MII PR Symptom Observation](StructureDefinition-mii-pr-symptom-observation.md), [MII PR Symptom Condition](StructureDefinition-mii-pr-symptom-condition.md) — optional slices on `code.coding` document the system URLs of common code systems: `sct`, `icd10-gm`, `alpha-id` and `orphanet` (named as in the Diagnosis module), `hpo` and `meddra` in the Condition profile, `hpo` in the Observation profile. They carry no bindings, and other code systems stay allowed ([HDB-1082](https://hl7germany.atlassian.net/browse/HDB-1082), [HDB-1083](https://hl7germany.atlassian.net/browse/HDB-1083)).
+* `Added`: [MII PR Symptom Condition](StructureDefinition-mii-pr-symptom-condition.md) — an optional slice `snomed-ct` on `bodySite.coding`, named as in the Diagnosis module, documents the system URL. It carries no binding, and other code systems stay allowed ([HDB-1095](https://hl7germany.atlassian.net/browse/HDB-1095)).
+* `Changed`: [MII PR Symptom Condition](StructureDefinition-mii-pr-symptom-condition.md) — **breaking:** an ICD-10-GM or Alpha-ID coding in `Condition.code` must carry `version` (`0..1` → `1..1`, Must Support). Both code systems are published annually, so a code without a version is ambiguous. ICD-10-GM and Alpha-ID codings without `version` become invalid. The Diagnosis module has the same requirement ([HDB-1082](https://hl7germany.atlassian.net/browse/HDB-1082)).
+* `Fixed`: example [Arachnodactyly](Observation-mii-exa-symptom-arachnodactyly.md) — HPO is coded with the system URL `http://human-phenotype-ontology.org`, as in HL7 Terminology ([HDB-1083](https://hl7germany.atlassian.net/browse/HDB-1083)).
 
 Other changes:
 
 * `Changed`: [Translation Information](translationinfo.md) — English is now the default language of the guide, German the translation. Pages without a language path are in English; the German pages are under `/de/`.
-* `Added`: [MII PR Symptom Functional Assessment Collection](StructureDefinition-mii-pr-symptom-functional-assessment-collection.md), [MII PR Symptom Functional Assessment Observation](StructureDefinition-mii-pr-symptom-functional-assessment-observation.md) — two profiles for functional assessments classified with the ICF. They are derived from the corresponding profiles of the HL7 Symptoms IG 1.0.0. The invariant `mii-fa-1` warns when no ICF category with a version is given ([#32](https://github.com/medizininformatik-initiative/kerndatensatzmodul-symptome/issues/32)).
+* `Added`: [MII PR Symptom Functional Assessment Collection](StructureDefinition-mii-pr-symptom-functional-assessment-collection.md), [MII PR Symptom Functional Assessment Observation](StructureDefinition-mii-pr-symptom-functional-assessment-observation.md) — two profiles for functional assessments classified with the ICF. They are derived from the corresponding profiles of the HL7 Symptoms IG 1.0.0. The invariant `mii-fa-1` warns when no ICF category with a version is given, and `mii-fa-2` requires `version` on every ICF coding ([#32](https://github.com/medizininformatik-initiative/kerndatensatzmodul-symptome/issues/32)).
 * `Added`: [MII CPS Symptom CapabilityStatement](CapabilityStatement-mii-cps-symptom-capabilitystatement.md) — the two new profiles are listed as supported profiles (MAY).
 * `Added`: [Guidance for Implementers](implementer-guidance.md), [Examples](examples.md) — a section on functioning and disability (ICF) and examples for the Barthel index and WHODAS 2.0 ([#32](https://github.com/medizininformatik-initiative/kerndatensatzmodul-symptome/issues/32)).
 * `Changed`: [MII PR Symptom Observation](StructureDefinition-mii-pr-symptom-observation.md), [MII PR Symptom Condition](StructureDefinition-mii-pr-symptom-condition.md), [Profiles](profiles.md) — references to the HL7 Symptoms IG point to the published version STU 1 instead of the ballot version. The LOINC code `111551-8` (Symptom absent) is no longer described as preliminary.

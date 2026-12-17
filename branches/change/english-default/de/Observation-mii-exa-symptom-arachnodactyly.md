@@ -27,7 +27,7 @@
   "status" : "final",
   "code" : {
     "coding" : [{
-      "system" : "http://github.com/phenopackets/core-ig/CodeSystem/hpo",
+      "system" : "http://human-phenotype-ontology.org",
       "code" : "HP:0001166",
       "display" : "Arachnodactyly"
     }]

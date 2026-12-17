@@ -51,7 +51,6 @@ Befunde können auf die Evidenz / den Grund (die Beobachtung/Messung) bezogen we
 
 1. Herzfrequenz bei 80/min im Normbereich
 1. Körpergewicht (80 kg) bei Körpergröße (180 cm) im Normbereich
-1. Herzfrequenz
 
 #### Symptome (von Patient*innen berichtet)
 

@@ -56,5 +56,5 @@ If `performer` is not transmitted for privacy reasons, the element contains only
 
 **Questionnaires:** The questionnaires themselves and the answers given by patients, e.g. for EQ-5D or WHODAS, are covered by the [PROMs module](https://medizininformatik-initiative.github.io/kerndatensatzmodul-proms/2027.0.0-ballot/).
 
-**ICF edition:** BfArM publishes the 2005 edition. Other terminology servers provide a different edition under the same URL, e.g. 2017. The edition used should therefore be stated in `Coding.version`.
+**ICF edition:** BfArM publishes the 2005 edition. Other terminology servers provide a different edition under the same URL, e.g. 2017. The edition used SHALL therefore be stated in `Coding.version` (invariant `mii-fa-2`).
 

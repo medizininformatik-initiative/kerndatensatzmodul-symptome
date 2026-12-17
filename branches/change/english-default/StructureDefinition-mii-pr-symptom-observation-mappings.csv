@@ -20,6 +20,11 @@
 "Observation.status","Event.status","< 445584004 |Report by finality status|","OBX-11","FiveWs.status",""
 "Observation.category","","","","FiveWs.class",""
 "Observation.code","Event.code","< 363787002 |Observable entity| OR < 386053000 |Evaluation procedure|","OBX-3","FiveWs.what[x]","116680003 |Is a|"
+"Observation.code.id","","","","",""
+"Observation.code.extension","","","","",""
+"Observation.code.coding","","","C*E.1-8, C*E.10-22","",""
+"Observation.code.coding:hpo","","","C*E.1-8, C*E.10-22","",""
+"Observation.code.text","","","C*E.9. But note many systems use C*E.2 for this","",""
 "Observation.subject","Event.subject","","PID-3","FiveWs.subject[x]
 FiveWs.subject",""
 "Observation.focus","","","OBX-3","FiveWs.subject[x]
