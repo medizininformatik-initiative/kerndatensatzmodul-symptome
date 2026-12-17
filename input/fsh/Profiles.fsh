@@ -1,3 +1,16 @@
+// The slices only document system URLs. Every derived profile inherits them, so keep
+// them optional, the slicing open, and leave bindings to the derived profiles.
+// Exception: ICD-10-GM and Alpha-ID are published annually, so their version is mandatory.
+// Slice names and URLs of sct, icd10-gm, alpha-id and orphanet match the Diagnosis module.
+RuleSet: CodeCodingSlicing
+* code.coding ^slicing.discriminator.type = #pattern
+* code.coding ^slicing.discriminator.path = "$this"
+* code.coding ^slicing.rules = #open
+
+RuleSet: CodeCodingHPO
+* code.coding[hpo] ^short = "Human Phenotype Ontology (HPO)"
+* code.coding[hpo] ^patternCoding.system = $HPO
+
 Profile: MII_PR_Symptom_Observation
 Parent: Observation
 Id: mii-pr-symptom-observation
@@ -14,6 +27,9 @@ Description: "Messungen oder Zuweisungen zu einem Patienten. Die meisten Beobach
 * category MS
 * status MS
 * code MS
+* insert CodeCodingSlicing
+* code.coding contains hpo 0..*
+* insert CodeCodingHPO
 * subject MS
 //* subject only https://www.medizininformatik-initiative.de/fhir/core/StructureDefinition/MII-Reference
 * subject only Reference(Patient or Group)
@@ -65,9 +81,36 @@ Description: "Klinische Zustände, Probleme, Diagnosen oder andere Ereignisse un
 * category MS
 * severity MS
 * code MS
+* insert CodeCodingSlicing
+* code.coding contains
+    sct 0..* and
+    icd10-gm 0..* and
+    alpha-id 0..* and
+    orphanet 0..* and
+    hpo 0..* and
+    meddra 0..*
+* code.coding[sct] ^short = "SNOMED CT"
+* code.coding[sct] ^patternCoding.system = $SCT
+* code.coding[icd10-gm] ^short = "ICD-10-GM"
+* code.coding[icd10-gm] ^patternCoding.system = "http://fhir.de/CodeSystem/bfarm/icd-10-gm"
+* code.coding[icd10-gm].version 1.. MS
+* code.coding[alpha-id] ^short = "Alpha-ID"
+* code.coding[alpha-id] ^patternCoding.system = "http://fhir.de/CodeSystem/bfarm/alpha-id"
+* code.coding[alpha-id].version 1.. MS
+* code.coding[orphanet] ^short = "Orphanet (ORPHAcode)"
+* code.coding[orphanet] ^patternCoding.system = "http://www.orpha.net"
+* insert CodeCodingHPO
+* code.coding[meddra] ^short = "Medical Dictionary for Regulatory Activities (MedDRA)"
+* code.coding[meddra] ^patternCoding.system = $MEDDRA
 * bodySite MS
 * bodySite from $SNOMEDCTBodyStructures (preferred)
 * bodySite.extension contains $bodySite-reference named bodySite 0..1
+* bodySite.coding ^slicing.discriminator.type = #pattern
+* bodySite.coding ^slicing.discriminator.path = "$this"
+* bodySite.coding ^slicing.rules = #open
+* bodySite.coding contains snomed-ct 0..*
+* bodySite.coding[snomed-ct] ^short = "SNOMED CT"
+* bodySite.coding[snomed-ct] ^patternCoding.system = $SCT
 * subject MS
 * encounter MS
 * onset[x] MS

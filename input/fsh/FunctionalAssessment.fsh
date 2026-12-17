@@ -19,7 +19,7 @@ Alias: $symptoms-fa-observation = http://hl7.org/fhir/uv/symptoms/StructureDefin
 RuleSet: FunctionalAssessmentCommon
 * insert PR_CS_VS_Version
 * insert Publisher
-* obeys mii-fa-1
+* obeys mii-fa-1 and mii-fa-2
 * category[functionalDomain] MS
 * category[functionalDomain] ^short = "ICF-Kategorien, auf die sich das Assessment bezieht"
 * performer ^comment = "Wird performer aus Datenschutzgründen nicht übermittelt, enthält das Element nur die Extension data-absent-reason mit dem Wert masked."
@@ -47,3 +47,8 @@ Invariant: mii-fa-1
 Description: "Es SOLL mindestens eine ICF-Kategorie mit Angabe der ICF-Version angegeben werden."
 Severity: #warning
 Expression: "category.coding.where(system = 'http://hl7.org/fhir/sid/icf' and version.exists()).exists()"
+
+Invariant: mii-fa-2
+Description: "Jede ICF-Kodierung in category MUSS die ICF-Version angeben."
+Severity: #error
+Expression: "category.coding.where(system = 'http://hl7.org/fhir/sid/icf').all(version.exists())"

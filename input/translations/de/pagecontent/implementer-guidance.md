@@ -130,4 +130,5 @@ zu EQ-5D oder WHODAS, behandelt das
 
 **Version der ICF:** Das BfArM veröffentlicht die Ausgabe 2005. Andere
 Terminologieserver liefern unter derselben URL eine andere Ausgabe, z. B. 2017.
-Daher sollte die verwendete Ausgabe in `Coding.version` angegeben werden.
+Daher MUSS die verwendete Ausgabe in `Coding.version` angegeben werden
+(Invariante `mii-fa-2`).

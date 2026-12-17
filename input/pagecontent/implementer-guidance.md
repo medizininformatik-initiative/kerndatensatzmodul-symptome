@@ -124,4 +124,4 @@ patients, e.g. for EQ-5D or WHODAS, are covered by the
 
 **ICF edition:** BfArM publishes the 2005 edition. Other terminology servers
 provide a different edition under the same URL, e.g. 2017. The edition used
-should therefore be stated in `Coding.version`.
+SHALL therefore be stated in `Coding.version` (invariant `mii-fa-2`).

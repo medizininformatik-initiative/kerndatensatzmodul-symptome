@@ -14,6 +14,19 @@ Finale Version, freigegeben am 08.12.2026.
   BodyStructure EU Core eingeschränkt und erlaubt jede BodyStructure. Instanzen, die zur
   Ballot-Version konform sind, bleiben konform. Die Abhängigkeit `hl7.fhir.eu.base` entfällt
   ([HDB-1074](https://hl7germany.atlassian.net/browse/HDB-1074)).
+* `Added`: [MII PR Symptom Observation](StructureDefinition-mii-pr-symptom-observation.html), [MII PR Symptom Condition](StructureDefinition-mii-pr-symptom-condition.html) — optionale Slices auf `code.coding` dokumentieren die System-URLs gängiger
+  Codesysteme: `sct`, `icd10-gm`, `alpha-id` und `orphanet` (benannt wie im Modul Diagnose), `hpo`
+  und `meddra` im Condition-Profil, `hpo` im Observation-Profil. Sie enthalten keine Bindings,
+  andere Codesysteme bleiben erlaubt ([HDB-1082](https://hl7germany.atlassian.net/browse/HDB-1082), [HDB-1083](https://hl7germany.atlassian.net/browse/HDB-1083)).
+* `Added`: [MII PR Symptom Condition](StructureDefinition-mii-pr-symptom-condition.html) — ein optionaler Slice `snomed-ct` auf `bodySite.coding`, benannt wie im Modul
+  Diagnose, dokumentiert die System-URL. Er enthält kein Binding, andere Codesysteme bleiben
+  erlaubt ([HDB-1095](https://hl7germany.atlassian.net/browse/HDB-1095)).
+* `Changed`: [MII PR Symptom Condition](StructureDefinition-mii-pr-symptom-condition.html) — **breaking:** eine ICD-10-GM- oder Alpha-ID-Kodierung in `Condition.code` muss
+  `version` tragen (`0..1` → `1..1`, Must Support). Beide Codesysteme erscheinen jährlich, ein
+  Code ohne Version ist daher mehrdeutig. ICD-10-GM- und Alpha-ID-Kodierungen ohne `version`
+  werden ungültig. Das Modul Diagnose stellt dieselbe Anforderung ([HDB-1082](https://hl7germany.atlassian.net/browse/HDB-1082)).
+* `Fixed`: Beispiel [Arachnodactyly](Observation-mii-exa-symptom-arachnodactyly.html) — HPO ist mit der System-URL `http://human-phenotype-ontology.org`
+  kodiert, wie in HL7 Terminology ([HDB-1083](https://hl7germany.atlassian.net/browse/HDB-1083)).
 
 Weitere Änderungen:
 
@@ -22,7 +35,8 @@ Weitere Änderungen:
   englisch, die deutschen Seiten liegen unter `/de/`.
 * `Added`: [MII PR Symptom Functional Assessment Collection](StructureDefinition-mii-pr-symptom-functional-assessment-collection.html), [MII PR Symptom Functional Assessment Observation](StructureDefinition-mii-pr-symptom-functional-assessment-observation.html) — zwei Profile für Assessments der Funktionsfähigkeit, klassifiziert mit
   der ICF. Sie sind von den entsprechenden Profilen des HL7 Symptoms IG 1.0.0 abgeleitet. Die
-  Invariante `mii-fa-1` warnt, wenn keine ICF-Kategorie mit Version angegeben ist ([#32](https://github.com/medizininformatik-initiative/kerndatensatzmodul-symptome/issues/32)).
+  Invariante `mii-fa-1` warnt, wenn keine ICF-Kategorie mit Version angegeben ist, und `mii-fa-2` verlangt `version`
+  für jede ICF-Kodierung ([#32](https://github.com/medizininformatik-initiative/kerndatensatzmodul-symptome/issues/32)).
 * `Added`: [MII CPS Symptom CapabilityStatement](CapabilityStatement-mii-cps-symptom-capabilitystatement.html) — die beiden neuen Profile sind als unterstützte Profile (MAY) aufgenommen.
 * `Added`: [Anleitung für Implementierende](implementer-guidance.html), [Beispiele](examples.html) —
   Abschnitt zu Funktionsfähigkeit und Behinderung (ICF) sowie Beispiele zu Barthel-Index und
