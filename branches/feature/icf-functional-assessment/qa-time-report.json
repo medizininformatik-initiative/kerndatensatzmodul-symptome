@@ -1,0 +1,1384 @@
+{
+  "date" : "Thu, 17 Dec, 2026 14:53:28 +0000",
+  "doco" : "For each file: start is seconds after start activity occurred. Length = milliseconds activity took",
+  "files" : [{
+    "name" : "/fsh-generated/resources/ImplementationGuide-mii-ig-symptom.json",
+    "size" : 22662,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 24,
+      "length" : 141
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 25,
+      "length" : 7
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 25,
+      "length" : 194
+    },
+    {
+      "activity" : "validate",
+      "start" : 46,
+      "length" : 9895
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 28
+    },
+    {
+      "activity" : "generate1",
+      "start" : 101,
+      "length" : 62
+    },
+    {
+      "activity" : "generate2",
+      "start" : 104,
+      "length" : 161
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 131,
+      "length" : 3
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 141,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CapabilityStatement-mii-cps-symptom-capabilitystatement.json",
+    "size" : 28626,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 24,
+      "length" : 6
+    },
+    {
+      "activity" : "load",
+      "start" : 24,
+      "length" : 35
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 25,
+      "length" : 3
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 25,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 26,
+      "length" : 25
+    },
+    {
+      "activity" : "validate",
+      "start" : 45,
+      "length" : 788
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 14
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 25
+    },
+    {
+      "activity" : "generate2",
+      "start" : 104,
+      "length" : 101
+    },
+    {
+      "activity" : "makeDependencies",
+      "start" : 117,
+      "length" : 1
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 131,
+      "length" : 2
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 141,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Condition-mii-exa-symptom-vitreoretinochoroidopathy.json",
+    "size" : 899,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 24,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 26,
+      "length" : 6
+    },
+    {
+      "activity" : "validate",
+      "start" : 56,
+      "length" : 1153
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 7
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 4
+    },
+    {
+      "activity" : "generate2",
+      "start" : 104,
+      "length" : 15
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-mii-exa-symptom-arachnodactyly.json",
+    "size" : 516,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 24,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 26,
+      "length" : 6
+    },
+    {
+      "activity" : "validate",
+      "start" : 57,
+      "length" : 1101
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 104,
+      "length" : 36
+    },
+    {
+      "activity" : "generateExampleZip",
+      "start" : 131,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-mii-exa-symptom-barthel-index-bathing.json",
+    "size" : 1235,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 24,
+      "length" : 1
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 26,
+      "length" : 2312
+    },
+    {
+      "activity" : "validate",
+      "start" : 58,
+      "length" : 4417
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 4
+    },
+    {
+      "activity" : "generate2",
+      "start" : 104,
+      "length" : 14
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-mii-exa-symptom-barthel-index-bladder.json",
+    "size" : 1244,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 24,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 28,
+      "length" : 1135
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 56,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 63,
+      "length" : 2796
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 104,
+      "length" : 12
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-mii-exa-symptom-barthel-index-bowel.json",
+    "size" : 1240,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 24,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 29,
+      "length" : 1122
+    },
+    {
+      "activity" : "validate",
+      "start" : 65,
+      "length" : 2771
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 3
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 104,
+      "length" : 11
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-mii-exa-symptom-barthel-index-collection.json",
+    "size" : 2206,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 24,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 30,
+      "length" : 2229
+    },
+    {
+      "activity" : "validate",
+      "start" : 68,
+      "length" : 4413
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 4
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 4
+    },
+    {
+      "activity" : "generate2",
+      "start" : 104,
+      "length" : 16
+    },
+    {
+      "activity" : "generateExampleZip",
+      "start" : 131,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-mii-exa-symptom-barthel-index-dressing.json",
+    "size" : 1237,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 24,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 32,
+      "length" : 1100
+    },
+    {
+      "activity" : "validate",
+      "start" : 73,
+      "length" : 2776
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 4
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 4
+    },
+    {
+      "activity" : "generate2",
+      "start" : 104,
+      "length" : 11
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-mii-exa-symptom-barthel-index-feeding.json",
+    "size" : 1246,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 24,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 33,
+      "length" : 1098
+    },
+    {
+      "activity" : "validate",
+      "start" : 75,
+      "length" : 2795
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 3
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 104,
+      "length" : 12
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-mii-exa-symptom-barthel-index-grooming.json",
+    "size" : 1237,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 24,
+      "length" : 1
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 35,
+      "length" : 1109
+    },
+    {
+      "activity" : "validate",
+      "start" : 78,
+      "length" : 2809
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 4
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 104,
+      "length" : 12
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-mii-exa-symptom-barthel-index-mobility.json",
+    "size" : 1238,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 24,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 36,
+      "length" : 1099
+    },
+    {
+      "activity" : "validate",
+      "start" : 81,
+      "length" : 2766
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 4
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 104,
+      "length" : 11
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-mii-exa-symptom-barthel-index-stairs.json",
+    "size" : 1234,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 24,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 37,
+      "length" : 1135
+    },
+    {
+      "activity" : "validate",
+      "start" : 84,
+      "length" : 2780
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 3
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 104,
+      "length" : 12
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-mii-exa-symptom-barthel-index-toileting.json",
+    "size" : 1239,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 24,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 38,
+      "length" : 1102
+    },
+    {
+      "activity" : "validate",
+      "start" : 86,
+      "length" : 2784
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 4
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 104,
+      "length" : 10
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-mii-exa-symptom-barthel-index-total.json",
+    "size" : 1389,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 24,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 39,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 89,
+      "length" : 3560
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 3
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 104,
+      "length" : 11
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-mii-exa-symptom-barthel-index-transfer.json",
+    "size" : 1242,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 24,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 39,
+      "length" : 1100
+    },
+    {
+      "activity" : "validate",
+      "start" : 93,
+      "length" : 2764
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 4
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 4
+    },
+    {
+      "activity" : "generate2",
+      "start" : 104,
+      "length" : 11
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-mii-exa-symptom-chestpain.json",
+    "size" : 570,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 24,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 40,
+      "length" : 2214
+    },
+    {
+      "activity" : "validate",
+      "start" : 96,
+      "length" : 3298
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 3
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 104,
+      "length" : 9
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-mii-exa-symptom-whodas-collection.json",
+    "size" : 1269,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 24,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 42,
+      "length" : 3
+    },
+    {
+      "activity" : "validate",
+      "start" : 99,
+      "length" : 1097
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 4
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 104,
+      "length" : 10
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Observation-mii-exa-symptom-whodas-total.json",
+    "size" : 1302,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 24,
+      "length" : 2
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 42,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 100,
+      "length" : 1112
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 3
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 3
+    },
+    {
+      "activity" : "generate2",
+      "start" : 104,
+      "length" : 11
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Patient-example-patient.json",
+    "size" : 202,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 24,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 42,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 101,
+      "length" : 2
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 4
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 104,
+      "length" : 12
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Patient-example.json",
+    "size" : 190,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 24,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 42,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 101,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 3
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 2
+    },
+    {
+      "activity" : "generate2",
+      "start" : 104,
+      "length" : 6
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-lm-symptom.json",
+    "size" : 35467,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 24,
+      "length" : 15
+    },
+    {
+      "activity" : "load",
+      "start" : 24,
+      "length" : 21
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 24,
+      "length" : 45
+    },
+    {
+      "activity" : "loadInfo",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 42,
+      "length" : 366
+    },
+    {
+      "activity" : "validate",
+      "start" : 43,
+      "length" : 1700
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 56,
+      "length" : 1
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 56,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 107
+    },
+    {
+      "activity" : "generate2",
+      "start" : 104,
+      "length" : 1416
+    },
+    {
+      "activity" : "generate2",
+      "start" : 114,
+      "length" : 1608
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 131,
+      "length" : 12
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-pr-symptom-condition.json",
+    "size" : 6924,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 24,
+      "length" : 7
+    },
+    {
+      "activity" : "load",
+      "start" : 24,
+      "length" : 10
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 24,
+      "length" : 55
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 43,
+      "length" : 71
+    },
+    {
+      "activity" : "validate",
+      "start" : 45,
+      "length" : 232
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 56,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 82
+    },
+    {
+      "activity" : "generate2",
+      "start" : 106,
+      "length" : 2357
+    },
+    {
+      "activity" : "generate2",
+      "start" : 116,
+      "length" : 181
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 131,
+      "length" : 10
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 141,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-pr-symptom-functional-assessment-collection.json",
+    "size" : 2647,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 24,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 24,
+      "length" : 4
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 24,
+      "length" : 33
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 43,
+      "length" : 23
+    },
+    {
+      "activity" : "validate",
+      "start" : 45,
+      "length" : 161
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 56,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 65
+    },
+    {
+      "activity" : "generate2",
+      "start" : 108,
+      "length" : 3354
+    },
+    {
+      "activity" : "generate2",
+      "start" : 116,
+      "length" : 131
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 131,
+      "length" : 6
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 141,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-pr-symptom-functional-assessment-observation.json",
+    "size" : 2323,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 24,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 24,
+      "length" : 3
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 24,
+      "length" : 33
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 43,
+      "length" : 17
+    },
+    {
+      "activity" : "validate",
+      "start" : 45,
+      "length" : 124
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 62
+    },
+    {
+      "activity" : "generate2",
+      "start" : 112,
+      "length" : 811
+    },
+    {
+      "activity" : "generate2",
+      "start" : 116,
+      "length" : 85
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 131,
+      "length" : 6
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-mii-pr-symptom-observation.json",
+    "size" : 5515,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 24,
+      "length" : 5
+    },
+    {
+      "activity" : "load",
+      "start" : 24,
+      "length" : 7
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 24,
+      "length" : 37
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 43,
+      "length" : 41
+    },
+    {
+      "activity" : "validate",
+      "start" : 45,
+      "length" : 146
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 56,
+      "length" : 1
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 56,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 72
+    },
+    {
+      "activity" : "generate2",
+      "start" : 112,
+      "length" : 953
+    },
+    {
+      "activity" : "generate2",
+      "start" : 116,
+      "length" : 99
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 131,
+      "length" : 10
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 141,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "input/resources/Parameters-expansion-manifest.json",
+    "size" : 512,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 24,
+      "length" : 1
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 25,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 101,
+      "length" : 19
+    },
+    {
+      "activity" : "translate",
+      "start" : 101,
+      "length" : 3
+    },
+    {
+      "activity" : "generate1",
+      "start" : 102,
+      "length" : 6
+    },
+    {
+      "activity" : "generate2",
+      "start" : 113,
+      "length" : 615
+    }]
+  },
+  {
+    "name" : "/input/includes/menu.xml",
+    "size" : 3100,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 114,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/fsh-generated/includes/fsh-link-references.md",
+    "size" : 2302
+  },
+  {
+    "name" : "/input/intro-notes/StructureDefinition-mii-pr-symptom-functional-assessment-collection-intro.md",
+    "size" : 187,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 114,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/intro-notes/StructureDefinition-mii-pr-symptom-functional-assessment-observation-intro.md",
+    "size" : 214,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 101,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 114,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/intro-notes/StructureDefinition-mii-pr-symptom-condition-intro.md",
+    "size" : 11044,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 114,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "/input/intro-notes/StructureDefinition-mii-pr-symptom-observation-intro.md",
+    "size" : 9950,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 114,
+      "length" : 3
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/profiles.md",
+    "size" : 7968,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 114,
+      "length" : 3
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/version-history.md",
+    "size" : 4078,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 114,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/capability-statements.md",
+    "size" : 1978,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 101,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 114,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/implementer-guidance.md",
+    "size" : 8312,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 114,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/uml-diagrams.md",
+    "size" : 1037,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 114,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/downloads.md",
+    "size" : 2967,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 114,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/index.md",
+    "size" : 7678,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 114,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/ImplementationGuide-mii-ig-symptom.md",
+    "size" : 3348,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 56,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 114,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/guidance.md",
+    "size" : 3616,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 101,
+      "length" : 1
+    },
+    {
+      "activity" : "generate2",
+      "start" : 114,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/translationinfo.md",
+    "size" : 1290
+  },
+  {
+    "name" : "/input/pagecontent/changes.md",
+    "size" : 6202,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 114,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/logical-models.md",
+    "size" : 2452,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 114,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/security-and-privacy.md",
+    "size" : 2760
+  },
+  {
+    "name" : "/input/pagecontent/examples.md",
+    "size" : 2435,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 114,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/intro-notes",
+    "size" : 0,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 43,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/images",
+    "size" : 0,
+    "processes" : [{
+      "activity" : "validate",
+      "start" : 101,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/images/ig_bilder_UML.png",
+    "size" : 514296,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 114,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/images/Warning.jpg",
+    "size" : 20392,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 114,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/images/17_Abbildung_Symptome_de.jpg",
+    "size" : 67715
+  },
+  {
+    "name" : "/input/images/18_Abbildung_Symptome_en.jpg",
+    "size" : 66594
+  },
+  {
+    "name" : "/temp/pages/_includes/artifacts.xml",
+    "size" : 216,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 114,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/temp/pages/_includes/fragment-artifacts-table.html",
+    "size" : 4240
+  }]
+}
