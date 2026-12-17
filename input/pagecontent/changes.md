@@ -36,6 +36,14 @@ Changes from the ballot reconciliation of 2027.0.0-ballot:
   period in which the onset lay ([HDB-1081](https://hl7germany.atlassian.net/browse/HDB-1081)).
 * `Changed`: [MII PR Symptom Observation](StructureDefinition-mii-pr-symptom-observation.html), [MII PR Symptom Condition](StructureDefinition-mii-pr-symptom-condition.html) — Must Support added for `note` in both profiles, and for `bodySite` and
   `performer` in the Observation profile ([HDB-1091](https://hl7germany.atlassian.net/browse/HDB-1091)).
+* `Changed`: [MII PR Symptom Observation](StructureDefinition-mii-pr-symptom-observation.html) — Must Support added for `encounter`, as in the Condition profile
+  ([HDB-1086](https://hl7germany.atlassian.net/browse/HDB-1086)).
+* `Changed`: [MII PR Symptom Condition](StructureDefinition-mii-pr-symptom-condition.html), [MII LM Symptom](StructureDefinition-mii-lm-symptom.html) — **breaking for derived profiles:** the life-phase extension
+  `http://fhir.de/StructureDefinition/lebensphase` moved from `onsetPeriod.start` and
+  `onsetPeriod.end` to `onsetRange` and `abatementRange`, with the slice names
+  `Lebensphase-Beginn` and `Lebensphase-Ende`, as in the Diagnosis module. The German base profiles
+  recommend `Range`, because a life phase is relative to the date of birth. The logical model
+  mapping follows. Existing instances stay valid (see [HDB-1075](https://hl7germany.atlassian.net/browse/HDB-1075)).
 * `Changed`: [MII PR Symptom Condition](StructureDefinition-mii-pr-symptom-condition.html) — **breaking:** an ICD-10-GM or Alpha-ID coding in `Condition.code` must carry
   `version` (`0..1` → `1..1`, Must Support). Both code systems are published annually, so a code
   without a version is ambiguous. ICD-10-GM and Alpha-ID codings without `version` become

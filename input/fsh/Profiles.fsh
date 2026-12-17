@@ -33,6 +33,7 @@ Description: "Messungen oder Zuweisungen zu einem Patienten. Die meisten Beobach
 * subject MS
 //* subject only https://www.medizininformatik-initiative.de/fhir/core/StructureDefinition/MII-Reference
 * subject only Reference(Patient or Group)
+* encounter MS
 // Must Support applies to the listed data types only. The other types stay allowed.
 * effective[x] MS
 * effectiveDateTime MS
@@ -129,11 +130,16 @@ Description: "Klinische Zustände, Probleme, Diagnosen oder andere Ereignisse un
 * onsetDateTime MS
 * onsetAge MS
 * onsetPeriod MS
-* onsetPeriod.start.extension contains $lebensphase named lebensphase-von 0..1 MS
-* onsetPeriod.end.extension contains $lebensphase named lebensphase-bis 0..1 MS
+// Life phase on Range, with the slice names of the Diagnosis module (HDB-1075).
+* onsetRange MS
+* onsetRange.extension contains $lebensphase named Lebensphase-Beginn 0..1 MS
+* onsetRange.extension[Lebensphase-Beginn] ^short = "Lebensphase des Beginns"
 * abatement[x] MS
 * abatementDateTime MS
 * abatementPeriod MS
+* abatementRange MS
+* abatementRange.extension contains $lebensphase named Lebensphase-Ende 0..1 MS
+* abatementRange.extension[Lebensphase-Ende] ^short = "Lebensphase des Endes"
 * recordedDate MS
 * note MS
 * evidence MS

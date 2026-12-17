@@ -50,6 +50,7 @@ Für die konkrete Implementierung dieser Profile siehe den [Phenomics Exchange I
 <tr><td><code>Observation.category</code></td><td></td><td></td></tr>
 <tr><td><code>Observation.code</code></td><td></td><td></td></tr>
 <tr><td><code>Observation.subject</code></td><td></td><td></td></tr>
+<tr><td><code>Observation.encounter</code></td><td></td><td></td></tr>
 <tr><td><code>Observation.effective[x]</code></td><td></td><td></td></tr>
 <tr><td><code>Observation.effective[x]:effectiveDateTime</code></td><td></td><td></td></tr>
 <tr><td><code>Observation.effective[x]:effectivePeriod</code></td><td></td><td></td></tr>
