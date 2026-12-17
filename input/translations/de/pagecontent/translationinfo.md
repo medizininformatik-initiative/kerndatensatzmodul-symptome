@@ -9,7 +9,8 @@ Sie zwischen `/en/` und `/de/`.
 Dateiname wie die englische Seite); die übersetzten Seitentitel stehen in einer
 `.po`-Datei unter `input/translations/de/`.
 
-> Alle Textseiten liegen in beiden Sprachen vor. Die englischen Seiten wurden
-> maschinell aus den deutschen übersetzt. Bitte melden Sie Abweichungen als
+> Alle Textseiten liegen in beiden Sprachen vor. Bei Abweichungen gilt
+> die englische Fassung. Die englischen Seiten wurden maschinell aus dem Deutschen
+> übersetzt und KI-gestützt geprüft. Bitte melden Sie Fehler als
 > [Issue](https://github.com/medizininformatik-initiative/kerndatensatzmodul-symptome/issues).
 {: .ig-highlight .ig-highlight-blue}

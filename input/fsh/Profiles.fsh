@@ -3,7 +3,7 @@ Parent: Observation
 Id: mii-pr-symptom-observation
 Description: "Messungen oder Zuweisungen zu einem Patienten. Die meisten Beobachtungen sind einfache Entity/Value Paare, sie können aber auch komplex hierarchisch aufgebaut sein."
 * ^url = "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/finding-observation"
-* insert Translation(^description, en-US, Measurements or assignments for a patient. Most observations are simple entity/value pairs\, but they can also have a complex hierarchical structure.)
+* insert Translation(^description, en-US, Measurements and simple assertions made about a patient. Most observations are simple entity/value pairs\, but they can also have a complex hierarchical structure.)
 * insert PR_CS_VS_Version
 * insert Publisher
 * ^abstract = true

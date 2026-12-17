@@ -22,7 +22,7 @@
 7. Clinical signs: abdominal tension, distended jugular veins
 8. Clinical scores: APGAR score, Glasgow Coma Score
 9. Personal characteristics: hair, eye and skin color
-10. (Social) anamnestic characteristics: tobacco use, family support,
+10. (Social) history: tobacco use, family support,
     cognitive status
 11. Characteristics such as pregnancy status
 
@@ -47,10 +47,10 @@ in the Observation.
 3. Traffic accident
 4. Risk of falls
 5. Former smoker
-6. Family risk of cardiovascular disease
+6. Familial risk of cardiovascular disease
 7. Increased burden of communicable diseases
 8. Risk of specific infections after a stay abroad
-9. Diagnoses: diabetes, tumor with localization (but would usually be
+9. Diagnoses: diabetes, tumor with location (but would usually be
    represented in the corresponding KDS module)
 
 The distinction between findings (Condition) and measurements/observations
@@ -75,7 +75,7 @@ observation/measurement):
 3. Shortness of breath (on exertion)
 4. Weakness, fatigue
 5. Pain (in the legs (after walking 50 m))
-6. Dejection
+6. Low mood
 7. Injury (to the hand (after a sports accident))
 8. Headache
 9. Nausea

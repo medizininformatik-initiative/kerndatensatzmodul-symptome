@@ -7,8 +7,8 @@ and the status of patients — such as examination results, current and
 historical diseases, symptoms and possibly also disease predispositions —
 cannot be represented with the Diagnosis module or specific extension modules
 alone. The summarizing statements/designations about states originate from
-different sources such as observations, examinations and self- or
-third-party anamneses. Further sources can be observations and clinical
+different sources such as observations, examinations and histories given by
+patients or others. Further sources can be observations and clinical
 states derived algorithmically by means of NLP or mathematical models.
 Statements about observations and clinical states are currently needed in
 individual consortium use cases (e.g. the SMITH phenotyping pipeline) and the
@@ -19,11 +19,10 @@ Conditions are health statuses (such as symptoms of a disease or diagnoses)
 expressed by patients or assigned by physicians. They are specified by a
 single code, e.g. from the findings hierarchy of SNOMED CT.
 
-Observations are observations that are usually collected by physicians in a
-diagnostic process or measured by sensors, and always consist of a code/value
-pair. The code specifies what is measured/observed (e.g. heart rate, skin
+Observations are usually collected by physicians in a diagnostic process or
+measured by sensors, and always consist of a code/value pair. The code specifies what is measured/observed (e.g. heart rate, skin
 color, weight, temperature). The value specifies the measured value (e.g. 80,
-pale, 80.5 kg, 37.0 ˚C). It can take different scale levels and have
+pale, 80.5 kg, 37.0 ˚C). It can have different levels of measurement and
 corresponding units.
 
 The Symptom/phenotype module is always used when there is (as yet) no
@@ -50,7 +49,7 @@ consistency of Condition and Observation can be maintained across modules.
       is not specifically represented. It must always be examined in a
       specific application context whether and how the Symptom/clinical
       phenotype module can and should be used.
-4. Family relationships, which are important for family anamneses and the
+4. Family relationships, which are important for family histories and the
    description of hereditary diseases, are not represented in this module.
 
 #### Relationship to the Person module

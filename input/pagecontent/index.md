@@ -35,13 +35,13 @@ dispositions, since that distinction is difficult and ambivalent and
 therefore of little relevance in clinical medicine. The distinction between a
 state (Condition) and an observation (Observation), however, is of practical
 importance. Put simply, Observations characteristically represent
-measurements or questionings via attribute–value or question–answer pairs.
+measurements or interviews via attribute–value or question–answer pairs.
 Reference is made here to the descriptions of the FHIR resources Condition
 and Observation, to which the following also refers.
 
 (Disease) states can be clearly distinguished from the underlying
 observations: states are summarizing/assessing determinations (e.g. anemia)
-or anamnestic statements about underlying observations or measurements
+or statements from the patient's history about underlying observations or measurements
 (hemoglobin content with a value/quantity).
 
 ### Audience
@@ -66,7 +66,7 @@ implementing FHIR-based solutions.<br/>
 - **[Guidance](guidance.html)** — getting started and subject-matter notes.
 - **Conformance** — the KDS-wide conformance rules (requirement language,
   must-support, handling of missing data) are maintained centrally by the
-  [Meta module](https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance);
+  [Meta module](https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance-English);
   the module-specific aspects of
   [Security and Privacy](security-and-privacy.html) are part of this guide.
 - **[Profiles](profiles.html)** and the further

@@ -2,8 +2,8 @@
 
 ### CapabilityStatement
 
-To enable decentralized data analysis by means of the German Research Data
-Portal for Health of the Medical Informatics Initiative, the
+To enable decentralized data analysis by means of the German Portal for
+Medical Research Data (FDPG) of the Medical Informatics Initiative, the
 [capabilities interaction](https://www.hl7.org/fhir/R4/http.html#capabilities)
 MUST be supported, so that the FHIR server exposes a CapabilityStatement at
 ```[BASE_URL]/metadata```. Within this CapabilityStatement it MUST be stated
