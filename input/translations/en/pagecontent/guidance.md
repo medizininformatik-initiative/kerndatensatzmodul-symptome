@@ -1,9 +1,6 @@
 <!-- markdownlint-disable MD041 -->
-<!-- TODO:REVIEW — MACHINE TRANSLATION of input/pagecontent/guidance.md
-     (DE-first migration 2026-08-31). Review at Gate C before release. -->
 
-<!-- DERIVED:bridge source=none gate=B -->
-> **Written during migration - review before release.** This page describes
+> This page describes
 > scenarios for applying the Symptoms/clinical phenotype module. The
 > subject-matter relationships to other KDS modules are described in the
 > [Guidance for Implementers](implementer-guidance.html); the information

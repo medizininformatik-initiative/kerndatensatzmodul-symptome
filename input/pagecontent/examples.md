@@ -1,18 +1,11 @@
 <!-- markdownlint-disable MD041 -->
-<!-- Page curated during migration: the template's starter content linked the deleted
-     scaffold example (example-patient); replaced with this module's real examples
-     (source: input/fsh/Profiles.fsh instances; Studie-migration lesson). -->
 
-<!-- DERIVED:summary source=none gate=B -->
-> **Written during migration - review before release.** Dieses Modul enthält
+> Dieses Modul enthält
 > die folgenden Beispielinstanzen. Da die Profile MII PR Symptom Observation und MII PR
 > Symptom Condition als **abstrakt** markiert sind, sind die Beispiele dazu
 > Instanzen der FHIR-Basisressourcen Observation bzw. Condition (siehe den
 > Hinweis auf den Profil-Seiten).
 {: .ig-highlight .ig-highlight-blue}
-
-<!-- GENERATED from fsh-generated/resources (example instances; replaces the
-     scaffold's starter table which linked the deleted example-patient). -->
 
 | Beispiel | Typ | Beschreibung |
 |----------|-----|--------------|

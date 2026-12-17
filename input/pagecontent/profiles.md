@@ -1,8 +1,4 @@
 <!-- markdownlint-disable MD041 -->
-<!-- Migrated from the Simplifier guide mii-ig-modul-symptom-2024-de, page 
-     TechnischeImplementierung-1.x/FHIR-Profile-1.x/Index.page.md (family overview,
-     page-map branch 2) + Observation-Condition-Relationship.page.md (subsection of the
-     family overview). The source's Warning.jpg note table renders as an ig-highlight box. -->
 
 ### FHIR-Profile
 
@@ -11,25 +7,24 @@ internationalen Standards und Terminologien. Insbesondere sei hier die
 [International Patient Summary](http://hl7.org/fhir/uv/ips/history.html)
 hervorgehoben. Eine Anpassung an die allgemeinen Gegebenheiten des deutschen
 Gesundheitswesens erfolgt durch die Verwendung der
-[Deutschen Basisprofile](https://ig.fhir.de/basisprofile-de/1.4.0/Home.html)
+[Deutschen Basisprofile](https://ig.fhir.de/basisprofile-de/1.6.0/Home.html)
 von HL7 Deutschland.
 
 Alle Elemente des Kerndatensatzes, angepasst an die Details und Anforderungen
-für die Use Cases der Medizininformatik-Initative, werden nachfolgend in Form
+für die Use Cases der Medizininformatik-Initiative, werden nachfolgend in Form
 von FHIR StructureDefinitions beschrieben. Die Notwendigkeit der Anpassung der
 FHIR-Profile wird in textueller Form unterhalb der jeweiligen Profile
 erläutert.
 
 <div class="ig-highlight ig-highlight-orange">
-<h5>Verpflichtende / must-support Elemente</h5>
+<h4>Verpflichtende / must-support Elemente</h4>
 <p>Für verpflichtende oder als must-support markierte Elemente sei an dieser
 Stelle auf die entsprechenden
-<a href="https://build.fhir.org/ig/HL7/fhir-ips/design.html#must-support">Regeln der IPS</a>
+<a href="https://hl7.org/fhir/uv/ips/design.html#must-support">Regeln der IPS</a>
 verwiesen, die auch für diesen ImplementationGuide gelten.</p>
 </div>
 
-<!-- DERIVED:summary source=none gate=B -->
-> **Written during migration - review before release.** Die Profile dieses
+> Die Profile dieses
 > Moduls:
 > **[MII PR Symptom Observation](StructureDefinition-mii-pr-symptom-observation.html)**
 > — abstraktes Profil für Beobachtungen (Symptome, Messungen, Phänotypen) ·
@@ -44,7 +39,7 @@ verwiesen, die auch für diesen ImplementationGuide gelten.</p>
 ### Beziehung zwischen Observation und Condition
 
 **Hinweis**: Der Inhalt dieses Abschnitts basiert auf dem
-[HL7 FHIR Symptoms Implementation Guide](https://hl7.org/fhir/uv/symptoms/2026Jan/en/diagnosis.html).
+[HL7 FHIR Symptoms Implementation Guide](https://hl7.org/fhir/uv/symptoms/STU1/en/diagnosis.html).
 Die Entwicklung dieses Implementation Guides wird eng verfolgt und dient als
 Vorlage für diesen Leitfaden.
 

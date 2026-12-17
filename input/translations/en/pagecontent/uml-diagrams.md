@@ -1,6 +1,4 @@
 <!-- markdownlint-disable MD041 -->
-<!-- TODO:REVIEW — MACHINE TRANSLATION of input/pagecontent/uml-diagrams.md
-     (DE-first migration 2026-08-31). Review at Gate C before release. -->
 
 ### UML
 

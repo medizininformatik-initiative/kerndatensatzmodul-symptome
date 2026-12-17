@@ -11,7 +11,6 @@
      sushi-config.yaml). Die Links funktionieren nur in der veröffentlichten
      Ausgabe, nicht in einer lokalen Vorschau dieser Markdown-Datei. -->
 
-
 Diese Seite verlinkt die herunterladbaren Artefakte des Moduls
 **Symptom**.
 

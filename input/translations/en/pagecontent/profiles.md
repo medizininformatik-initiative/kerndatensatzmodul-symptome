@@ -1,6 +1,4 @@
 <!-- markdownlint-disable MD041 -->
-<!-- TODO:REVIEW — MACHINE TRANSLATION of input/pagecontent/profiles.md
-     (DE-first migration 2026-08-31). Review at Gate C before release. -->
 
 ### FHIR profiles
 
@@ -9,7 +7,7 @@ international standards and terminologies. The
 [International Patient Summary](http://hl7.org/fhir/uv/ips/history.html)
 deserves particular mention here. Adaptation to the general conditions of the
 German health care system is achieved by using the
-[German base profiles](https://ig.fhir.de/basisprofile-de/1.4.0/Home.html) of
+[German base profiles](https://ig.fhir.de/basisprofile-de/1.6.0/Home.html) of
 HL7 Germany.
 
 All elements of the core data set, adapted to the details and requirements of
@@ -18,15 +16,14 @@ the form of FHIR StructureDefinitions. The necessity of adapting the FHIR
 profiles is explained in textual form beneath the respective profiles.
 
 <div class="ig-highlight ig-highlight-orange">
-<h5>Mandatory / must-support elements</h5>
+<h4>Mandatory / must-support elements</h4>
 <p>For mandatory or must-support elements, reference is made to the
 corresponding
-<a href="https://build.fhir.org/ig/HL7/fhir-ips/design.html#must-support">IPS rules</a>,
+<a href="https://hl7.org/fhir/uv/ips/design.html#must-support">IPS rules</a>,
 which also apply to this implementation guide.</p>
 </div>
 
-<!-- DERIVED:summary source=none gate=B -->
-> **Written during migration - review before release.** This module's
+> This module's
 > profiles:
 > **[MII PR Symptom Observation](StructureDefinition-mii-pr-symptom-observation.html)**
 > — abstract profile for observations (symptoms, measurements, phenotypes) ·
@@ -41,7 +38,7 @@ which also apply to this implementation guide.</p>
 ### Relationship between Observation and Condition
 
 **Note**: The content of this section is based on the
-[HL7 FHIR Symptoms Implementation Guide](https://hl7.org/fhir/uv/symptoms/2026Jan/en/diagnosis.html).
+[HL7 FHIR Symptoms Implementation Guide](https://hl7.org/fhir/uv/symptoms/STU1/en/diagnosis.html).
 The development of that implementation guide is being followed closely and
 serves as a template for this guide.
 

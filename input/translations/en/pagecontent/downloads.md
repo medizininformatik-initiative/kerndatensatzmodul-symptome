@@ -11,7 +11,6 @@
      sushi-config.yaml would remove examples.xml.zip). The links resolve only in
      the published output, not in a local preview of this Markdown file. -->
 
-
 This page links the downloadable artifacts of the **Symptom** module.
 
 #### Package file

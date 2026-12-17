@@ -1,15 +1,10 @@
-<!-- markdownlint-disable MD041 -->
-<!-- TODO:REVIEW — MACHINE TRANSLATION of
-     input/intro-notes/StructureDefinition-mii-pr-symptom-condition-intro.md
-     (DE-first migration 2026-08-31). Review at Gate C before release. -->
-
 Clinical states, problems, diagnoses or other events and situations.
 Conditions can be documented by health professionals as descriptions of
 diseases. Conditions can be expressed by patients themselves in the course of
 an anamnesis (symptom).
 
 <div class="ig-highlight ig-highlight-orange">
-<h5>Abstract profile</h5>
+<h3>Abstract profile</h3>
 <p>This StructureDefinition is marked abstract and cannot be instantiated
 directly. It serves exclusively as the basis for concrete profiles deriving
 from it. Instances must always use a concrete sub-type.</p>
@@ -30,16 +25,10 @@ necessary to equivalently represent the four values of diagnostic certainty:
 - Z (status post) => clinicalStatus = "resolved", verificationStatus="confirmed"
 
 See also diagnostic certainty in the
-[FHIR base profiles](https://ig.fhir.de/basisprofile-de/1.5.4/ig-markdown-Ressourcen-DiagnosenCondition.html)
-and in the [MII Diagnosis module](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2026.0.0).
+[FHIR base profiles](https://ig.fhir.de/basisprofile-de/1.6.0/ig-markdown-Ressourcen-DiagnosenCondition.html)
+and in the [MII Diagnosis module](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0).
 
-<!-- The tables below are IDENTICAL to the German intro note: they are generated
-     from the FHIR resources, whose element texts (short/definition) are German —
-     the resources themselves are not translated. -->
-#### Must-support elements
-
-<!-- GENERATED from fsh-generated/resources/StructureDefinition-mii-pr-symptom-condition.json
-     (differential elements with mustSupport=true; source directive: Simplifier FQL). -->
+### Must-support elements
 
 <table class="grid">
 <thead><tr><th>Feldname</th><th>Kurzbeschreibung</th><th>Hinweise</th></tr></thead>
@@ -68,11 +57,7 @@ and in the [MII Diagnosis module](https://medizininformatik-initiative.github.io
 <tr><td><code>Condition.evidence.detail</code></td><td></td><td></td></tr>
 </tbody>
 </table>
-#### Mapping to the Logical Model
-
-<!-- GENERATED from fsh-generated/resources/StructureDefinition-mii-lm-symptom.json
-     (differential elements mii-lm-symptom.Condition.*; source directive: Simplifier FQL
-     against the legacy LM canonical). -->
+### Mapping to the Logical Model
 
 <table class="grid">
 <thead><tr><th>FHIR</th><th>Datensatz</th><th>Erklärung</th></tr></thead>
@@ -108,6 +93,6 @@ and in the [MII Diagnosis module](https://medizininformatik-initiative.github.io
 <tr><td><code>Condition.encounter</code></td><td>mii-lm-symptom.Condition.Fall</td><td>Link auf Behandlungsfall</td></tr>
 </tbody>
 </table>
-#### Examples
+### Examples
 
 - Example of a Condition resource: [mii-exa-symptom-vitreoretinochoroidopathy](Condition-mii-exa-symptom-vitreoretinochoroidopathy.html)

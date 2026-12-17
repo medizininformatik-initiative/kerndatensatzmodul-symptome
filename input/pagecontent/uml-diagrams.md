@@ -1,8 +1,4 @@
 <!-- markdownlint-disable MD041 -->
-<!-- Migrated from the Simplifier guide mii-ig-modul-symptom-2024-de, page 
-     AnwendungsflleInformationsmodell-1.x/UML-1.x.page.md (page-map branch 3, verbatim
-     transfer). The diagram is rendered from input/images/Symptome.puml;
-     its content matches the former image ig_bilder_UML.png. -->
 
 ### UML
 

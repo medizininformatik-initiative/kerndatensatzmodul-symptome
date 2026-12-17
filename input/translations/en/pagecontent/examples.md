@@ -1,17 +1,11 @@
 <!-- markdownlint-disable MD041 -->
-<!-- TODO:REVIEW — MACHINE TRANSLATION of input/pagecontent/examples.md
-     (DE-first migration 2026-08-31). Review at Gate C before release. -->
 
-<!-- DERIVED:summary source=none gate=B -->
-> **Written during migration - review before release.** This module contains
+> This module contains
 > the following example instances. Since the profiles MII PR Symptom Observation
 > and MII PR Symptom Condition are marked **abstract**, their examples are
 > instances of the FHIR base resources Observation and Condition (see the note
 > on the profile pages).
 {: .ig-highlight .ig-highlight-blue}
-
-<!-- GENERATED from fsh-generated/resources (example instances; replaces the
-     scaffold's starter table which linked the deleted example-patient). -->
 
 | Example | Type | Description |
 |----------|-----|--------------|

@@ -6,7 +6,6 @@
      Inhalt — behalten; Stufe 3 füllt Ihr Modul aus. Beide Sprachfassungen
      müssen dasselbe aussagen. -->
 
-
 Dieser Abschnitt richtet sich an Sicherheits- und Datenschutz-Fachleute.
 Allgemeine Anforderungen stehen in der FHIR-Kernspezifikation —
 [Security & Privacy Module](https://build.fhir.org/secpriv-module.html) und die

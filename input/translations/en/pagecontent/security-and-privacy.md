@@ -1,15 +1,4 @@
 <!-- markdownlint-disable MD041 -->
-<!-- English rendering of input/pagecontent/security-and-privacy.md.
-     Structured in the TF-KDS-agreed THREE stages: (1) the overarching data
-     protection concept, (2) DIMP in the data portal, (3) the
-     module-specific aspects. Stages 1 and 2 are static overarching content —
-     keep them; stage 3 is where your module writes. Stage 3's CONTENT is
-     optional: this module has no aspects of its own and adopts the default
-     text in the section (migration decision 5.4b, 2026-08-31; the scaffold's
-     illustrative Person example was removed per convention check M11).
-     German source: input/pagecontent/security-and-privacy.md —
-     both files must say the same thing. -->
-
 
 This section addresses security and privacy experts. General requirements are in
 the FHIR core specification —

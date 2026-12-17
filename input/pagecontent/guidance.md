@@ -1,10 +1,6 @@
 <!-- markdownlint-disable MD041 -->
-<!-- Migrated from the Simplifier guide mii-ig-modul-symptom-2024-de, page 
-     AnwendungsflleInformationsmodell-1.x/BeschreibungvonSzenarienfrdieAnwendungderModule-1.x.page.md
-     (page-map branch 3, verbatim transfer). -->
 
-<!-- DERIVED:bridge source=none gate=B -->
-> **Written during migration - review before release.** Diese Seite beschreibt
+> Diese Seite beschreibt
 > Szenarien für die Anwendung des Moduls Symptome/klinischer Phänotyp. Die
 > fachlichen Bezüge zu anderen KDS-Modulen beschreibt die
 > [Anleitung für Implementierende](implementer-guidance.html); das
@@ -71,7 +67,7 @@ werden:
 2. Körpergewicht (80 kg) bei Körpergröße (180 cm) im Normbereich
 3. Herzfrequenz
 
-#### Symptome (von Patientient*innen berichtet)
+#### Symptome (von Patient*innen berichtet)
 
 1. Husten
 2. Heiserkeit

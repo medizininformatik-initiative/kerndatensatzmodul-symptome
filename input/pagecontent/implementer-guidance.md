@@ -1,7 +1,4 @@
 <!-- markdownlint-disable MD041 -->
-<!-- Migrated from the Simplifier guide mii-ig-modul-symptom-2024-de, page 
-     KontextimGesamtprojektBezgezuanderenModulen-1.x.page.md (page-map branch 3, verbatim
-     transfer). The source page 'Referenzen' was intentionally blank and is retired. -->
 
 ### Kontext im Gesamtprojekt / Bezüge zu anderen Modulen
 
@@ -62,7 +59,7 @@ von Condition und Observation erhalten werden kann.
 
 Die Zuordnung von Symptomen/Phänotypen zu einem Patienten bzw. einer Patientin
 erfolgt über Referenzen vom Modul Symptome/klinischer Phänotyp zum MODUL
-[PERSON](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2026.0.0).
+[PERSON](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0).
 
 ### Funktionsfähigkeit und Behinderung (ICF)
 

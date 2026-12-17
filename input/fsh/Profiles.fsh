@@ -84,6 +84,7 @@ Description: "Klinische Zustände, Probleme, Diagnosen oder andere Ereignisse un
 Instance: mii-exa-symptom-vitreoretinochoroidopathy
 InstanceOf: Condition
 Usage: #example
+Description: "Condition Autosomal-dominante Vitreoretinochoroidopathie"
 * extension[0].url = $assertedDate
 * extension[=].valueDateTime = "2023-10-30"
 * clinicalStatus = http://terminology.hl7.org/CodeSystem/condition-clinical#active "Active"

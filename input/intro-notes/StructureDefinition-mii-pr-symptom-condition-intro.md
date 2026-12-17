@@ -1,13 +1,7 @@
-<!-- markdownlint-disable MD041 -->
-<!-- Migrated from the Simplifier guide mii-ig-modul-symptom-2024-de, page 
-     TechnischeImplementierung-1.x/FHIR-Profile-1.x/Condition-1.x.page.md (page-map
-     branch 1; verbatim transfer). Directive translation as for the Observation intro
-     (see that file's header comment). -->
-
 Klinische Zustände, Probleme, Diagnosen oder andere Ereignisse und Situationen. Conditions können als Beschreibung von Krankheiten von Health Professionals dokumentiert sein. Conditions können im Rahmen einer Anamnese vom Patienten selber geäußert werden (Symptom).
 
 <div class="ig-highlight ig-highlight-orange">
-<h5>Abstraktes Profil</h5>
+<h3>Abstraktes Profil</h3>
 <p>Diese StructureDefinition ist als abstrakt markiert und kann nicht direkt instanziiert werden. Sie dient ausschließlich als Grundlage für konkrete Profile, die von ihr ableiten. In Instanzen muss immer ein konkreter Sub-Typ verwendet werden.</p>
 </div>
 
@@ -22,12 +16,9 @@ Folgende Kombinationen aus `clinicalStatus` und `verificationStatus` sind notwen
 - V (Verdacht auf / zum Ausschluss von) => clinicalStatus = "active", verificationStatus="provisional" oder "differential"
 - Z (Zustand nach) => clinicalStatus = "resolved", verificationStatus="confirmed"
 
-Siehe dazu auch Diagnosesicherheit in den [FHIR Basisprofilen](https://ig.fhir.de/basisprofile-de/1.5.4/ig-markdown-Ressourcen-DiagnosenCondition.html) und im [MII Modul Diagnose](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2026.0.0).
+Siehe dazu auch Diagnosesicherheit in den [FHIR Basisprofilen](https://ig.fhir.de/basisprofile-de/1.6.0/ig-markdown-Ressourcen-DiagnosenCondition.html) und im [MII Modul Diagnose](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0).
 
-#### Must-Support-Elemente
-
-<!-- GENERATED from fsh-generated/resources/StructureDefinition-mii-pr-symptom-condition.json
-     (differential elements with mustSupport=true; source directive: Simplifier FQL). -->
+### Must-Support-Elemente
 
 <table class="grid">
 <thead><tr><th>Feldname</th><th>Kurzbeschreibung</th><th>Hinweise</th></tr></thead>
@@ -56,11 +47,7 @@ Siehe dazu auch Diagnosesicherheit in den [FHIR Basisprofilen](https://ig.fhir.d
 <tr><td><code>Condition.evidence.detail</code></td><td></td><td></td></tr>
 </tbody>
 </table>
-#### Mapping auf das Logical Model
-
-<!-- GENERATED from fsh-generated/resources/StructureDefinition-mii-lm-symptom.json
-     (differential elements mii-lm-symptom.Condition.*; source directive: Simplifier FQL
-     against the legacy LM canonical). -->
+### Mapping auf das Logical Model
 
 <table class="grid">
 <thead><tr><th>FHIR</th><th>Datensatz</th><th>Erklärung</th></tr></thead>
@@ -96,6 +83,6 @@ Siehe dazu auch Diagnosesicherheit in den [FHIR Basisprofilen](https://ig.fhir.d
 <tr><td><code>Condition.encounter</code></td><td>mii-lm-symptom.Condition.Fall</td><td>Link auf Behandlungsfall</td></tr>
 </tbody>
 </table>
-#### Beispiele
+### Beispiele
 
 - Beispiel einer Condition-Ressource: [mii-exa-symptom-vitreoretinochoroidopathy](Condition-mii-exa-symptom-vitreoretinochoroidopathy.html)

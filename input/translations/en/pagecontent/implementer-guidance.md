@@ -1,6 +1,4 @@
 <!-- markdownlint-disable MD041 -->
-<!-- TODO:REVIEW — MACHINE TRANSLATION of input/pagecontent/implementer-guidance.md
-     (DE-first migration 2026-08-31). Review at Gate C before release. -->
 
 ### Context in the overall project / relations to other modules
 
@@ -59,7 +57,7 @@ consistency of Condition and Observation can be maintained across modules.
 
 The assignment of symptoms/phenotypes to a patient is made via references
 from the Symptom/clinical phenotype module to the MODULE
-[PERSON](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2026.0.0).
+[PERSON](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0).
 
 ### Functioning and disability (ICF)
 
