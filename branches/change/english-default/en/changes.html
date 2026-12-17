@@ -366,6 +366,14 @@ end only to <code class="language-plaintext highlighter-rouge">abatement[x]</cod
 period in which the onset lay (<a href="https://hl7germany.atlassian.net/browse/HDB-1081">HDB-1081</a>).</li>
   <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="StructureDefinition-mii-pr-symptom-observation.html">MII PR Symptom Observation</a>, <a href="StructureDefinition-mii-pr-symptom-condition.html">MII PR Symptom Condition</a> — Must Support added for <code class="language-plaintext highlighter-rouge">note</code> in both profiles, and for <code class="language-plaintext highlighter-rouge">bodySite</code> and
 <code class="language-plaintext highlighter-rouge">performer</code> in the Observation profile (<a href="https://hl7germany.atlassian.net/browse/HDB-1091">HDB-1091</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="StructureDefinition-mii-pr-symptom-observation.html">MII PR Symptom Observation</a> — Must Support added for <code class="language-plaintext highlighter-rouge">encounter</code>, as in the Condition profile
+(<a href="https://hl7germany.atlassian.net/browse/HDB-1086">HDB-1086</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="StructureDefinition-mii-pr-symptom-condition.html">MII PR Symptom Condition</a>, <a href="StructureDefinition-mii-lm-symptom.html">MII LM Symptom</a> — <strong>breaking for derived profiles:</strong> the life-phase extension
+<code class="language-plaintext highlighter-rouge">http://fhir.de/StructureDefinition/lebensphase</code> moved from <code class="language-plaintext highlighter-rouge">onsetPeriod.start</code> and
+<code class="language-plaintext highlighter-rouge">onsetPeriod.end</code> to <code class="language-plaintext highlighter-rouge">onsetRange</code> and <code class="language-plaintext highlighter-rouge">abatementRange</code>, with the slice names
+<code class="language-plaintext highlighter-rouge">Lebensphase-Beginn</code> and <code class="language-plaintext highlighter-rouge">Lebensphase-Ende</code>, as in the Diagnosis module. The German base profiles
+recommend <code class="language-plaintext highlighter-rouge">Range</code>, because a life phase is relative to the date of birth. The logical model
+mapping follows. Existing instances stay valid (see <a href="https://hl7germany.atlassian.net/browse/HDB-1075">HDB-1075</a>).</li>
   <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="StructureDefinition-mii-pr-symptom-condition.html">MII PR Symptom Condition</a> — <strong>breaking:</strong> an ICD-10-GM or Alpha-ID coding in <code class="language-plaintext highlighter-rouge">Condition.code</code> must carry
 <code class="language-plaintext highlighter-rouge">version</code> (<code class="language-plaintext highlighter-rouge">0..1</code> → <code class="language-plaintext highlighter-rouge">1..1</code>, Must Support). Both code systems are published annually, so a code
 without a version is ambiguous. ICD-10-GM and Alpha-ID codings without <code class="language-plaintext highlighter-rouge">version</code> become
@@ -459,7 +467,7 @@ FSH sources).</li>
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-17 17:12:00 +0000">
+  <span title="2026-12-17 17:31:00 +0000">
     2026-12-17
   </span>
 

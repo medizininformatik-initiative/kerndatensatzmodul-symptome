@@ -411,7 +411,7 @@ Konformität<b class="caret"> </b>          </a>
           Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0 basiert auf           <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>
 .
           Erstellt 
-            <span title="2026-12-17 17:12:00 +0000">
+            <span title="2026-12-17 17:31:00 +0000">
     2026-12-17
   </span>
 
@@ -1022,6 +1022,51 @@ und           <code class="language-plaintext highlighter-rouge">performer</code
           <a href="de/changes.html">web</a>
         </td>
         <td>
+          <a href="https://hl7germany.atlassian.net/browse/HDB-1086">hl7germany.atlassian.net</a>
+        </td>
+        <td>
+          <code class="language-plaintext highlighter-rouge">Changed</code>
+:           <a href="StructureDefinition-mii-pr-symptom-observation.html">MII PR Symptom Observation</a>
+ — Must Support ergänzt für           <code class="language-plaintext highlighter-rouge">encounter</code>
+, wie im Condition-Profil
+(          <a href="https://hl7germany.atlassian.net/browse/HDB-1086">HDB-1086</a>
+).
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="de/changes.html">web</a>
+        </td>
+        <td>
+          <a href="https://hl7germany.atlassian.net/browse/HDB-1075">hl7germany.atlassian.net</a>
+        </td>
+        <td>
+          <code class="language-plaintext highlighter-rouge">Changed</code>
+:           <a href="StructureDefinition-mii-pr-symptom-condition.html">MII PR Symptom Condition</a>
+,           <a href="StructureDefinition-mii-lm-symptom.html">MII LM Symptom</a>
+ —           <strong>breaking für abgeleitete Profile:</strong>
+ die Extension Lebensphase
+          <code class="language-plaintext highlighter-rouge">http://fhir.de/StructureDefinition/lebensphase</code>
+ ist von           <code class="language-plaintext highlighter-rouge">onsetPeriod.start</code>
+ und
+          <code class="language-plaintext highlighter-rouge">onsetPeriod.end</code>
+ nach           <code class="language-plaintext highlighter-rouge">onsetRange</code>
+ und           <code class="language-plaintext highlighter-rouge">abatementRange</code>
+ verschoben, mit den Slice-Namen
+          <code class="language-plaintext highlighter-rouge">Lebensphase-Beginn</code>
+ und           <code class="language-plaintext highlighter-rouge">Lebensphase-Ende</code>
+, wie im Modul Diagnose. Die deutschen Basisprofile
+empfehlen           <code class="language-plaintext highlighter-rouge">Range</code>
+, da eine Lebensphase relativ zum Geburtsdatum zu verstehen ist. Das Mapping
+im Logical Model ist angepasst. Bestehende Instanzen bleiben gültig (siehe           <a href="https://hl7germany.atlassian.net/browse/HDB-1075">HDB-1075</a>
+).
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="de/changes.html">web</a>
+        </td>
+        <td>
           <a href="https://hl7germany.atlassian.net/browse/HDB-1082">hl7germany.atlassian.net</a>
         </td>
         <td>
@@ -1609,7 +1654,7 @@ Conformance<b class="caret"> </b>          </a>
           Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0 based on           <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>
 .
           Generated 
-            <span title="2026-12-17 17:12:00 +0000">
+            <span title="2026-12-17 17:31:00 +0000">
     2026-12-17
   </span>
 
@@ -2192,6 +2237,51 @@ period in which the onset lay (          <a href="https://hl7germany.atlassian.n
  and
           <code class="language-plaintext highlighter-rouge">performer</code>
  in the Observation profile (          <a href="https://hl7germany.atlassian.net/browse/HDB-1091">HDB-1091</a>
+).
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="en/changes.html">web</a>
+        </td>
+        <td>
+          <a href="https://hl7germany.atlassian.net/browse/HDB-1086">hl7germany.atlassian.net</a>
+        </td>
+        <td>
+          <code class="language-plaintext highlighter-rouge">Changed</code>
+:           <a href="StructureDefinition-mii-pr-symptom-observation.html">MII PR Symptom Observation</a>
+ — Must Support added for           <code class="language-plaintext highlighter-rouge">encounter</code>
+, as in the Condition profile
+(          <a href="https://hl7germany.atlassian.net/browse/HDB-1086">HDB-1086</a>
+).
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="en/changes.html">web</a>
+        </td>
+        <td>
+          <a href="https://hl7germany.atlassian.net/browse/HDB-1075">hl7germany.atlassian.net</a>
+        </td>
+        <td>
+          <code class="language-plaintext highlighter-rouge">Changed</code>
+:           <a href="StructureDefinition-mii-pr-symptom-condition.html">MII PR Symptom Condition</a>
+,           <a href="StructureDefinition-mii-lm-symptom.html">MII LM Symptom</a>
+ —           <strong>breaking for derived profiles:</strong>
+ the life-phase extension
+          <code class="language-plaintext highlighter-rouge">http://fhir.de/StructureDefinition/lebensphase</code>
+ moved from           <code class="language-plaintext highlighter-rouge">onsetPeriod.start</code>
+ and
+          <code class="language-plaintext highlighter-rouge">onsetPeriod.end</code>
+ to           <code class="language-plaintext highlighter-rouge">onsetRange</code>
+ and           <code class="language-plaintext highlighter-rouge">abatementRange</code>
+, with the slice names
+          <code class="language-plaintext highlighter-rouge">Lebensphase-Beginn</code>
+ and           <code class="language-plaintext highlighter-rouge">Lebensphase-Ende</code>
+, as in the Diagnosis module. The German base profiles
+recommend           <code class="language-plaintext highlighter-rouge">Range</code>
+, because a life phase is relative to the date of birth. The logical model
+mapping follows. Existing instances stay valid (see           <a href="https://hl7germany.atlassian.net/browse/HDB-1075">HDB-1075</a>
 ).
         </td>
       </tr>

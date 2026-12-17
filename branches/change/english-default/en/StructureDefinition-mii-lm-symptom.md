@@ -29,7 +29,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-symptom.cs
   "name" : "MII_LM_Symptom",
   "title" : "MII LM Symptom",
   "status" : "active",
-  "date" : "2026-12-17T17:12:16+00:00",
+  "date" : "2026-12-17T17:31:08+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -252,8 +252,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-symptom.cs
     {
       "id" : "mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Lebensphase",
       "path" : "mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Lebensphase",
-      "short" : "Zusätzlich zu einem Zeitraum ist die Angabe der Lebensphase, zu der eine Krankheit vorlag/vorliegt, möglich. Hiermit lässt sich beispielsweise angeben, dass eine Person eine Krankheit bereits als Säugling gehabt hat. Das entsprechende ValueSet ist derzeit noch in Arbeit.",
-      "definition" : "Zusätzlich zu einem Zeitraum ist die Angabe der Lebensphase, zu der eine Krankheit vorlag/vorliegt, möglich. Hiermit lässt sich beispielsweise angeben, dass eine Person eine Krankheit bereits als Säugling gehabt hat. Das entsprechende ValueSet ist derzeit noch in Arbeit.",
+      "short" : "Ist kein genauerer Zeitpunkt oder Zeitraum bekannt, kann stattdessen die Lebensphase angegeben werden, in der eine Krankheit begann oder endete. Hiermit lässt sich beispielsweise angeben, dass eine Person eine Krankheit bereits als Säugling gehabt hat.",
+      "definition" : "Ist kein genauerer Zeitpunkt oder Zeitraum bekannt, kann stattdessen die Lebensphase angegeben werden, in der eine Krankheit begann oder endete. Hiermit lässt sich beispielsweise angeben, dass eine Person eine Krankheit bereits als Säugling gehabt hat.",
       "min" : 0,
       "max" : "1",
       "type" : [{
@@ -261,11 +261,11 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-symptom.cs
       }],
       "mapping" : [{
         "identity" : "FHIR",
-        "map" : "Condition.onsetPeriod.start.extension.where(url='http://fhir.de/StructureDefinition/lebensphase')"
+        "map" : "Condition.onsetRange.extension.where(url='http://fhir.de/StructureDefinition/lebensphase')"
       },
       {
         "identity" : "FHIR",
-        "map" : "Condition.onsetPeriod.end.extension.where(url='http://fhir.de/StructureDefinition/lebensphase')"
+        "map" : "Condition.abatementRange.extension.where(url='http://fhir.de/StructureDefinition/lebensphase')"
       }]
     },
     {
@@ -280,7 +280,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-symptom.cs
       }],
       "mapping" : [{
         "identity" : "FHIR",
-        "map" : "Condition.onsetPeriod.start.extension.where(url='http://fhir.de/StructureDefinition/lebensphase').valueCodeableConcept"
+        "map" : "Condition.onsetRange.extension.where(url='http://fhir.de/StructureDefinition/lebensphase').valueCodeableConcept"
       }]
     },
     {
@@ -295,7 +295,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-symptom.cs
       }],
       "mapping" : [{
         "identity" : "FHIR",
-        "map" : "Condition.onsetPeriod.end.extension.where(url='http://fhir.de/StructureDefinition/lebensphase').valueCodeableConcept"
+        "map" : "Condition.abatementRange.extension.where(url='http://fhir.de/StructureDefinition/lebensphase').valueCodeableConcept"
       }]
     },
     {

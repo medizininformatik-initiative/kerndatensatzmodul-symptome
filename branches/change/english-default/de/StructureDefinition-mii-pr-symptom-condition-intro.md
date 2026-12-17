@@ -39,11 +39,13 @@ Siehe dazu auch Diagnosesicherheit in den [FHIR Basisprofilen](https://ig.fhir.d
 <tr><td><code>Condition.onset[x]:onsetDateTime</code></td><td></td><td></td></tr>
 <tr><td><code>Condition.onset[x]:onsetAge</code></td><td></td><td></td></tr>
 <tr><td><code>Condition.onset[x]:onsetPeriod</code></td><td></td><td></td></tr>
-<tr><td><code>Condition.onset[x]:onsetPeriod.start.extension:lebensphase-von</code></td><td></td><td></td></tr>
-<tr><td><code>Condition.onset[x]:onsetPeriod.end.extension:lebensphase-bis</code></td><td></td><td></td></tr>
+<tr><td><code>Condition.onset[x]:onsetRange</code></td><td></td><td></td></tr>
+<tr><td><code>Condition.onset[x]:onsetRange.extension:Lebensphase-Beginn</code></td><td></td><td></td></tr>
 <tr><td><code>Condition.abatement[x]</code></td><td></td><td></td></tr>
 <tr><td><code>Condition.abatement[x]:abatementDateTime</code></td><td></td><td></td></tr>
 <tr><td><code>Condition.abatement[x]:abatementPeriod</code></td><td></td><td></td></tr>
+<tr><td><code>Condition.abatement[x]:abatementRange</code></td><td></td><td></td></tr>
+<tr><td><code>Condition.abatement[x]:abatementRange.extension:Lebensphase-Ende</code></td><td></td><td></td></tr>
 <tr><td><code>Condition.recordedDate</code></td><td></td><td></td></tr>
 <tr><td><code>Condition.note</code></td><td></td><td></td></tr>
 <tr><td><code>Condition.stage</code></td><td></td><td></td></tr>
@@ -72,9 +74,9 @@ Siehe dazu auch Diagnosesicherheit in den [FHIR Basisprofilen](https://ig.fhir.d
 <tr><td><code>Condition.onset[x]</code>, <code>Condition.abatement[x]</code></td><td>mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Zeitraum</td><td>Klinisch relevanter Zeitraum als Zeitintervall mit von/am und bis.</td></tr>
 <tr><td><code>Condition.onset[x]</code></td><td>mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Zeitraum.start</td><td>Startzeitpunkt: Zeitpunkt des Beginns des Symptoms, der Erkrankung, der Diagnose, der Disposition, des Phänotyps</td></tr>
 <tr><td><code>Condition.abatement[x]</code></td><td>mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Zeitraum.end</td><td>Endzeitpunkt: Zeitpunkt des Verschwindens des Symptoms, der Erkrankung, der Diagnose, der Disposition, des Phänotyps</td></tr>
-<tr><td><code>Condition.onsetPeriod.start.extension.where(url='http://fhir.de/StructureDefinition/lebensphase')</code></td><td>mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Lebensphase</td><td>Zusätzlich zu einem Zeitraum ist die Angabe der Lebensphase, zu der eine Krankheit vorlag/vorliegt, möglich. Hiermit lässt sich beispielsweise angeben, dass eine Person eine Krankheit bereits als Säugling gehabt hat. Das entsprechende ValueSet ist derzeit noch in Arbeit.</td></tr>
-<tr><td><code>Condition.onsetPeriod.start.extension.where(url='http://fhir.de/StructureDefinition/lebensphase').valueCodeableConcept</code></td><td>mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Lebensphase.von</td><td>Lebensphase Start</td></tr>
-<tr><td><code>Condition.onsetPeriod.end.extension.where(url='http://fhir.de/StructureDefinition/lebensphase').valueCodeableConcept</code></td><td>mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Lebensphase.bis</td><td>Lebensphase Ende</td></tr>
+<tr><td><code>Condition.onsetRange.extension.where(url='http://fhir.de/StructureDefinition/lebensphase')</code>, <code>Condition.abatementRange.extension.where(url='http://fhir.de/StructureDefinition/lebensphase')</code></td><td>mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Lebensphase</td><td>Ist kein genauerer Zeitpunkt oder Zeitraum bekannt, kann stattdessen die Lebensphase angegeben werden, in der eine Krankheit begann oder endete. Hiermit lässt sich beispielsweise angeben, dass eine Person eine Krankheit bereits als Säugling gehabt hat.</td></tr>
+<tr><td><code>Condition.onsetRange.extension.where(url='http://fhir.de/StructureDefinition/lebensphase').valueCodeableConcept</code></td><td>mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Lebensphase.von</td><td>Lebensphase Start</td></tr>
+<tr><td><code>Condition.abatementRange.extension.where(url='http://fhir.de/StructureDefinition/lebensphase').valueCodeableConcept</code></td><td>mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Lebensphase.bis</td><td>Lebensphase Ende</td></tr>
 <tr><td><code>Conditon.extension.where(url='http://hl7.org/fhir/StructureDefinition/condition-assertedDate')</code></td><td>mii-lm-symptom.Condition.Beobachtungszeitpunkt</td><td>Zeitpunkt der Beobachtung/Feststellung des Symptoms, Erkrankung, Diagnose, Disposition.</td></tr>
 <tr><td><code>Condition.recordedDate</code></td><td>mii-lm-symptom.Condition.Dokumentationszeitpunkt</td><td>Zeitpunkt der Dokumentation das Symptoms, Erkrankung, Diagnose, Disposition</td></tr>
 <tr><td><code>Condition.clinicalStatus</code></td><td>mii-lm-symptom.Condition.Status</td><td>Status des Symptoms, Erkrankung, Diagnose, Disposition: "Aktiv", "Zustand nach", "in Remission", "beseitigt/geheilt"). Codesystem: http://terminology.hl7.org/CodeSystem/condition-clinical.</td></tr>

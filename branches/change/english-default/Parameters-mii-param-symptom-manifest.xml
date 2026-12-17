@@ -283,6 +283,10 @@
   </parameter>
   <parameter>
     <name value="default-canonical-version"/>
+    <valueCanonical value="http://hl7.org/fhir/StructureDefinition/SimpleQuantity|4.0.1"/>
+  </parameter>
+  <parameter>
+    <name value="default-canonical-version"/>
     <valueCanonical value="http://hl7.org/fhir/uv/symptoms/StructureDefinition/FunctionalAssessmentCollection|1.0.0"/>
   </parameter>
   <parameter>
@@ -292,10 +296,6 @@
   <parameter>
     <name value="default-canonical-version"/>
     <valueCanonical value="http://hl7.org/fhir/StructureDefinition/Patient|4.0.1"/>
-  </parameter>
-  <parameter>
-    <name value="default-canonical-version"/>
-    <valueCanonical value="http://hl7.org/fhir/StructureDefinition/SimpleQuantity|4.0.1"/>
   </parameter>
   <parameter>
     <name value="default-canonical-version"/>

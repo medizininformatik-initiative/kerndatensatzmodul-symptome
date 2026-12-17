@@ -41,11 +41,13 @@ See also diagnostic certainty in the [FHIR base profiles](https://ig.fhir.de/bas
 | `Condition.onset[x]:onsetDateTime` |  |  |
 | `Condition.onset[x]:onsetAge` |  |  |
 | `Condition.onset[x]:onsetPeriod` |  |  |
-| `Condition.onset[x]:onsetPeriod.start.extension:lebensphase-von` |  |  |
-| `Condition.onset[x]:onsetPeriod.end.extension:lebensphase-bis` |  |  |
+| `Condition.onset[x]:onsetRange` |  |  |
+| `Condition.onset[x]:onsetRange.extension:Lebensphase-Beginn` |  |  |
 | `Condition.abatement[x]` |  |  |
 | `Condition.abatement[x]:abatementDateTime` |  |  |
 | `Condition.abatement[x]:abatementPeriod` |  |  |
+| `Condition.abatement[x]:abatementRange` |  |  |
+| `Condition.abatement[x]:abatementRange.extension:Lebensphase-Ende` |  |  |
 | `Condition.recordedDate` |  |  |
 | `Condition.note` |  |  |
 | `Condition.stage` |  |  |
@@ -71,9 +73,9 @@ See also diagnostic certainty in the [FHIR base profiles](https://ig.fhir.de/bas
 | `Condition.onset[x]`,`Condition.abatement[x]` | mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Zeitraum | Klinisch relevanter Zeitraum als Zeitintervall mit von/am und bis. |
 | `Condition.onset[x]` | mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Zeitraum.start | Startzeitpunkt: Zeitpunkt des Beginns des Symptoms, der Erkrankung, der Diagnose, der Disposition, des Phänotyps |
 | `Condition.abatement[x]` | mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Zeitraum.end | Endzeitpunkt: Zeitpunkt des Verschwindens des Symptoms, der Erkrankung, der Diagnose, der Disposition, des Phänotyps |
-| `Condition.onsetPeriod.start.extension.where(url='http://fhir.de/StructureDefinition/lebensphase')` | mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Lebensphase | Zusätzlich zu einem Zeitraum ist die Angabe der Lebensphase, zu der eine Krankheit vorlag/vorliegt, möglich. Hiermit lässt sich beispielsweise angeben, dass eine Person eine Krankheit bereits als Säugling gehabt hat. Das entsprechende ValueSet ist derzeit noch in Arbeit. |
-| `Condition.onsetPeriod.start.extension.where(url='http://fhir.de/StructureDefinition/lebensphase').valueCodeableConcept` | mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Lebensphase.von | Lebensphase Start |
-| `Condition.onsetPeriod.end.extension.where(url='http://fhir.de/StructureDefinition/lebensphase').valueCodeableConcept` | mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Lebensphase.bis | Lebensphase Ende |
+| `Condition.onsetRange.extension.where(url='http://fhir.de/StructureDefinition/lebensphase')`,`Condition.abatementRange.extension.where(url='http://fhir.de/StructureDefinition/lebensphase')` | mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Lebensphase | Ist kein genauerer Zeitpunkt oder Zeitraum bekannt, kann stattdessen die Lebensphase angegeben werden, in der eine Krankheit begann oder endete. Hiermit lässt sich beispielsweise angeben, dass eine Person eine Krankheit bereits als Säugling gehabt hat. |
+| `Condition.onsetRange.extension.where(url='http://fhir.de/StructureDefinition/lebensphase').valueCodeableConcept` | mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Lebensphase.von | Lebensphase Start |
+| `Condition.abatementRange.extension.where(url='http://fhir.de/StructureDefinition/lebensphase').valueCodeableConcept` | mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Lebensphase.bis | Lebensphase Ende |
 | `Conditon.extension.where(url='http://hl7.org/fhir/StructureDefinition/condition-assertedDate')` | mii-lm-symptom.Condition.Beobachtungszeitpunkt | Zeitpunkt der Beobachtung/Feststellung des Symptoms, Erkrankung, Diagnose, Disposition. |
 | `Condition.recordedDate` | mii-lm-symptom.Condition.Dokumentationszeitpunkt | Zeitpunkt der Dokumentation das Symptoms, Erkrankung, Diagnose, Disposition |
 | `Condition.clinicalStatus` | mii-lm-symptom.Condition.Status | Status des Symptoms, Erkrankung, Diagnose, Disposition: "Aktiv", "Zustand nach", "in Remission", "beseitigt/geheilt"). Codesystem: http://terminology.hl7.org/CodeSystem/condition-clinical. |
@@ -121,7 +123,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-symptom-co
   "version" : "2027.0.0",
   "name" : "MII_PR_Symptom_Condition",
   "status" : "active",
-  "date" : "2026-12-17T17:12:16+00:00",
+  "date" : "2026-12-17T17:31:08+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -429,45 +431,21 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-symptom-co
       "mustSupport" : true
     },
     {
-      "id" : "Condition.onset[x]:onsetPeriod.start.extension",
-      "path" : "Condition.onset[x].start.extension",
-      "slicing" : {
-        "discriminator" : [{
-          "type" : "value",
-          "path" : "url"
-        }],
-        "ordered" : false,
-        "rules" : "open"
-      }
-    },
-    {
-      "id" : "Condition.onset[x]:onsetPeriod.start.extension:lebensphase-von",
-      "path" : "Condition.onset[x].start.extension",
-      "sliceName" : "lebensphase-von",
+      "id" : "Condition.onset[x]:onsetRange",
+      "path" : "Condition.onset[x]",
+      "sliceName" : "onsetRange",
       "min" : 0,
       "max" : "1",
       "type" : [{
-        "code" : "Extension",
-        "profile" : ["http://fhir.de/StructureDefinition/lebensphase"]
+        "code" : "Range"
       }],
       "mustSupport" : true
     },
     {
-      "id" : "Condition.onset[x]:onsetPeriod.end.extension",
-      "path" : "Condition.onset[x].end.extension",
-      "slicing" : {
-        "discriminator" : [{
-          "type" : "value",
-          "path" : "url"
-        }],
-        "ordered" : false,
-        "rules" : "open"
-      }
-    },
-    {
-      "id" : "Condition.onset[x]:onsetPeriod.end.extension:lebensphase-bis",
-      "path" : "Condition.onset[x].end.extension",
-      "sliceName" : "lebensphase-bis",
+      "id" : "Condition.onset[x]:onsetRange.extension:Lebensphase-Beginn",
+      "path" : "Condition.onset[x].extension",
+      "sliceName" : "Lebensphase-Beginn",
+      "short" : "Lebensphase des Beginns",
       "min" : 0,
       "max" : "1",
       "type" : [{
@@ -508,6 +486,30 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-symptom-co
       "max" : "1",
       "type" : [{
         "code" : "Period"
+      }],
+      "mustSupport" : true
+    },
+    {
+      "id" : "Condition.abatement[x]:abatementRange",
+      "path" : "Condition.abatement[x]",
+      "sliceName" : "abatementRange",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "Range"
+      }],
+      "mustSupport" : true
+    },
+    {
+      "id" : "Condition.abatement[x]:abatementRange.extension:Lebensphase-Ende",
+      "path" : "Condition.abatement[x].extension",
+      "sliceName" : "Lebensphase-Ende",
+      "short" : "Lebensphase des Endes",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "Extension",
+        "profile" : ["http://fhir.de/StructureDefinition/lebensphase"]
       }],
       "mustSupport" : true
     },

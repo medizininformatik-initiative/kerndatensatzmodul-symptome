@@ -53,6 +53,7 @@ This StructureDefinition is marked abstract and cannot be instantiated directly.
 | `Observation.category` |  |  |
 | `Observation.code` |  |  |
 | `Observation.subject` |  |  |
+| `Observation.encounter` |  |  |
 | `Observation.effective[x]` |  |  |
 | `Observation.effective[x]:effectiveDateTime` |  |  |
 | `Observation.effective[x]:effectivePeriod` |  |  |
@@ -139,7 +140,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-symptom-ob
   "version" : "2027.0.0",
   "name" : "MII_PR_Symptom_Observation",
   "status" : "active",
-  "date" : "2026-12-17T17:12:16+00:00",
+  "date" : "2026-12-17T17:31:08+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -288,6 +289,11 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-symptom-ob
         "targetProfile" : ["http://hl7.org/fhir/StructureDefinition/Patient",
         "http://hl7.org/fhir/StructureDefinition/Group"]
       }],
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.encounter",
+      "path" : "Observation.encounter",
       "mustSupport" : true
     },
     {

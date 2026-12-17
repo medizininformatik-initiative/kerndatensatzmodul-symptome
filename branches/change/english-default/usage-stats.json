@@ -28,8 +28,8 @@
   },
   "usage": {
     "http://fhir.de/StructureDefinition/lebensphase": [
-      "Condition.onset[x].end",
-      "Condition.onset[x].start"
+      "Condition.abatement[x]",
+      "Condition.onset[x]"
     ],
     "http://hl7.org/fhir/StructureDefinition/artifact-author": [
       "ImplementationGuide"
@@ -97,9 +97,6 @@
     ],
     "http://hl7.org/fhir/StructureDefinition/package-source": [
       "ImplementationGuide"
-    ],
-    "http://hl7.org/fhir/StructureDefinition/regex": [
-      "StructureDefinition.snapshot.element.type"
     ],
     "http://hl7.org/fhir/StructureDefinition/resource-approvalDate": [
       "ImplementationGuide"

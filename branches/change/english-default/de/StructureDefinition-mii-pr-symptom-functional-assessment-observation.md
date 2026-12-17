@@ -75,7 +75,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sympt
   "name" : "MII_PR_Symptom_Functional_Assessment_Observation",
   "title" : "MII PR Symptom Functional Assessment Observation",
   "status" : "active",
-  "date" : "2026-12-17T17:12:16+00:00",
+  "date" : "2026-12-17T17:31:08+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
