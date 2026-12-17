@@ -73,13 +73,17 @@ Observations representing symptoms and Conditions representing diagnoses.
 The primary mechanism for linking a Condition to supporting evidence is the
 `Condition.evidence.detail` element. This allows a Condition to reference one
 or more Observations (symptoms, test results or other findings) that
-contributed to the diagnostic conclusion.
+contributed to the diagnostic conclusion. This element is authoritative: if a
+symptom supports a diagnosis, the link SHALL be recorded here.
 
 ##### Observation extension: associatedSymptomOrCondition
 
-When documenting a symptom Observation, the `associatedSymptomOrCondition`
-extension can link that symptom to a known or suspected Condition to which it
-relates.
+The optional `associatedSymptomOrCondition` extension links a symptom to other
+symptoms that occur together with it, or to a known or suspected Condition to
+which it relates. It may also state the reverse of `Condition.evidence.detail`,
+but does not replace that link and SHALL NOT contradict it. The slice matches the
+[Symptom Observation](https://hl7.org/fhir/uv/symptoms/STU1/en/StructureDefinition-SymptomObservation.html)
+of the HL7 Symptoms IG.
 
 #### Conceptual model
 
@@ -121,14 +125,14 @@ Patient experience → Symptom (Observation) → Clinical interpretation → Dia
 |--------|---------|----------|
 | Clinical nature | Experienced or observed manifestation | Underlying cause or interpretation |
 | Primary FHIR resource | Observation | Condition |
-| Relationship element | Observation.extension:associatedSymptomOrCondition | Condition.evidence.detail |
+| Relationship element | Observation.extension:associatedSymptomOrCondition (optional) | Condition.evidence.detail |
 | Typical codes | SNOMED CT (e.g. chest pain), LOINC (e.g. nausea severity) | SNOMED CT, ICD-10 (e.g. pneumonia, migraine) |
-| Example relationship | A symptom supports one or more Conditions | A Condition references several supporting Observations |
+| Example relationship | A symptom occurs together with other symptoms or relates to a Condition | A Condition references several supporting Observations |
 
 #### Best practice
 
 Use `Condition.evidence.detail` to link Conditions to the Observations
 (symptoms) that support them. Optionally, use
-`Observation.extension:associatedSymptomOrCondition` to state the reverse
-relationship. Ensure consistent coding, provenance and temporal alignment to
+`Observation.extension:associatedSymptomOrCondition` in addition to state the
+reverse relationship. `evidence.detail` remains authoritative. Ensure consistent coding, provenance and temporal alignment to
 support computable reasoning and interoperability.

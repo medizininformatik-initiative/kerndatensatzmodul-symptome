@@ -20,6 +20,9 @@ Changes from the ballot reconciliation of 2027.0.0-ballot:
 * `Added`: [MII PR Symptom Condition](StructureDefinition-mii-pr-symptom-condition.html) — an optional slice `snomed-ct` on `bodySite.coding`, named as in the Diagnosis
   module, documents the system URL. It carries no binding, and other code systems stay
   allowed ([HDB-1095](https://hl7germany.atlassian.net/browse/HDB-1095)).
+* `Changed`: [Profiles](profiles.html) — `Condition.evidence.detail` is authoritative for stating that a
+  symptom supports a diagnosis. The optional extension `associatedSymptomOrCondition` may also
+  state the reverse, as in the HL7 Symptoms IG, but does not replace that link ([HDB-1094](https://hl7germany.atlassian.net/browse/HDB-1094)).
 * `Changed`: [MII PR Symptom Condition](StructureDefinition-mii-pr-symptom-condition.html) — **breaking:** an ICD-10-GM or Alpha-ID coding in `Condition.code` must carry
   `version` (`0..1` → `1..1`, Must Support). Both code systems are published annually, so a code
   without a version is ambiguous. ICD-10-GM and Alpha-ID codings without `version` become

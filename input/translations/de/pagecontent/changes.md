@@ -21,6 +21,9 @@ Finale Version, freigegeben am 08.12.2026.
 * `Added`: [MII PR Symptom Condition](StructureDefinition-mii-pr-symptom-condition.html) — ein optionaler Slice `snomed-ct` auf `bodySite.coding`, benannt wie im Modul
   Diagnose, dokumentiert die System-URL. Er enthält kein Binding, andere Codesysteme bleiben
   erlaubt ([HDB-1095](https://hl7germany.atlassian.net/browse/HDB-1095)).
+* `Changed`: [Profile](profiles.html) — `Condition.evidence.detail` ist führend für die Aussage, dass ein
+  Symptom eine Diagnose stützt. Die optionale Extension `associatedSymptomOrCondition` kann wie im
+  HL7 Symptoms IG auch die Umkehrung angeben, ersetzt diese Beziehung aber nicht ([HDB-1094](https://hl7germany.atlassian.net/browse/HDB-1094)).
 * `Changed`: [MII PR Symptom Condition](StructureDefinition-mii-pr-symptom-condition.html) — **breaking:** eine ICD-10-GM- oder Alpha-ID-Kodierung in `Condition.code` muss
   `version` tragen (`0..1` → `1..1`, Must Support). Beide Codesysteme erscheinen jährlich, ein
   Code ohne Version ist daher mehrdeutig. ICD-10-GM- und Alpha-ID-Kodierungen ohne `version`
