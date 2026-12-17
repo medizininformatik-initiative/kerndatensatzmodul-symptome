@@ -353,6 +353,12 @@ allowed (<a href="https://hl7germany.atlassian.net/browse/HDB-1095">HDB-1095</a>
   <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="profiles.html">Profiles</a> — <code class="language-plaintext highlighter-rouge">Condition.evidence.detail</code> is authoritative for stating that a
 symptom supports a diagnosis. The optional extension <code class="language-plaintext highlighter-rouge">associatedSymptomOrCondition</code> may also
 state the reverse, as in the HL7 Symptoms IG, but does not replace that link (<a href="https://hl7germany.atlassian.net/browse/HDB-1094">HDB-1094</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="StructureDefinition-mii-pr-symptom-observation.html">MII PR Symptom Observation</a> — Must Support now names the data types: <code class="language-plaintext highlighter-rouge">dateTime</code> and <code class="language-plaintext highlighter-rouge">Period</code> for
+<code class="language-plaintext highlighter-rouge">effective[x]</code>; <code class="language-plaintext highlighter-rouge">Quantity</code>, <code class="language-plaintext highlighter-rouge">CodeableConcept</code>, <code class="language-plaintext highlighter-rouge">string</code>, <code class="language-plaintext highlighter-rouge">boolean</code>, <code class="language-plaintext highlighter-rouge">integer</code> and <code class="language-plaintext highlighter-rouge">Range</code> for
+<code class="language-plaintext highlighter-rouge">value[x]</code>. The other data types stay allowed (<a href="https://hl7germany.atlassian.net/browse/HDB-1087">HDB-1087</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="StructureDefinition-mii-lm-symptom.html">MII LM Symptom</a> — <code class="language-plaintext highlighter-rouge">Condition.Status</code> is optional (<code class="language-plaintext highlighter-rouge">1..1</code> → <code class="language-plaintext highlighter-rouge">0..1</code>), like <code class="language-plaintext highlighter-rouge">clinicalStatus</code> in the
+profile. <code class="language-plaintext highlighter-rouge">Condition.Status</code> and <code class="language-plaintext highlighter-rouge">Condition.Verifikationsstatus</code> name the HL7 code systems the
+profile requires (<a href="https://hl7germany.atlassian.net/browse/HDB-1092">HDB-1092</a>).</li>
   <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="StructureDefinition-mii-pr-symptom-condition.html">MII PR Symptom Condition</a> — <strong>breaking:</strong> an ICD-10-GM or Alpha-ID coding in <code class="language-plaintext highlighter-rouge">Condition.code</code> must carry
 <code class="language-plaintext highlighter-rouge">version</code> (<code class="language-plaintext highlighter-rouge">0..1</code> → <code class="language-plaintext highlighter-rouge">1..1</code>, Must Support). Both code systems are published annually, so a code
 without a version is ambiguous. ICD-10-GM and Alpha-ID codings without <code class="language-plaintext highlighter-rouge">version</code> become
@@ -446,7 +452,7 @@ FSH sources).</li>
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-17 16:54:00 +0000">
+  <span title="2026-12-17 17:03:00 +0000">
     2026-12-17
   </span>
 

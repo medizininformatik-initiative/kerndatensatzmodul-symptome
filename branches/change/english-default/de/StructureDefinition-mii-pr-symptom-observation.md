@@ -54,8 +54,16 @@ Diese StructureDefinition ist als abstrakt markiert und kann nicht direkt instan
 | `Observation.code` |  |  |
 | `Observation.subject` |  |  |
 | `Observation.effective[x]` |  |  |
+| `Observation.effective[x]:effectiveDateTime` |  |  |
+| `Observation.effective[x]:effectivePeriod` |  |  |
 | `Observation.issued` |  |  |
 | `Observation.value[x]` |  |  |
+| `Observation.value[x]:valueQuantity` |  |  |
+| `Observation.value[x]:valueCodeableConcept` |  |  |
+| `Observation.value[x]:valueString` |  |  |
+| `Observation.value[x]:valueBoolean` |  |  |
+| `Observation.value[x]:valueInteger` |  |  |
+| `Observation.value[x]:valueRange` |  |  |
 | `Observation.dataAbsentReason` |  |  |
 | `Observation.interpretation` |  |  |
 | `Observation.method` |  |  |
@@ -168,7 +176,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sympt
   "version" : "2027.0.0",
   "name" : "MII_PR_Symptom_Observation",
   "status" : "active",
-  "date" : "2026-12-17T16:54:13+00:00",
+  "date" : "2026-12-17T17:03:40+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -322,6 +330,36 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sympt
     {
       "id" : "Observation.effective[x]",
       "path" : "Observation.effective[x]",
+      "slicing" : {
+        "discriminator" : [{
+          "type" : "type",
+          "path" : "$this"
+        }],
+        "ordered" : false,
+        "rules" : "open"
+      },
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.effective[x]:effectiveDateTime",
+      "path" : "Observation.effective[x]",
+      "sliceName" : "effectiveDateTime",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "dateTime"
+      }],
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.effective[x]:effectivePeriod",
+      "path" : "Observation.effective[x]",
+      "sliceName" : "effectivePeriod",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "Period"
+      }],
       "mustSupport" : true
     },
     {
@@ -332,6 +370,80 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sympt
     {
       "id" : "Observation.value[x]",
       "path" : "Observation.value[x]",
+      "slicing" : {
+        "discriminator" : [{
+          "type" : "type",
+          "path" : "$this"
+        }],
+        "ordered" : false,
+        "rules" : "open"
+      },
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.value[x]:valueQuantity",
+      "path" : "Observation.value[x]",
+      "sliceName" : "valueQuantity",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "Quantity"
+      }],
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.value[x]:valueCodeableConcept",
+      "path" : "Observation.value[x]",
+      "sliceName" : "valueCodeableConcept",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "CodeableConcept"
+      }],
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.value[x]:valueString",
+      "path" : "Observation.value[x]",
+      "sliceName" : "valueString",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "string"
+      }],
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.value[x]:valueBoolean",
+      "path" : "Observation.value[x]",
+      "sliceName" : "valueBoolean",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "boolean"
+      }],
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.value[x]:valueInteger",
+      "path" : "Observation.value[x]",
+      "sliceName" : "valueInteger",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "integer"
+      }],
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.value[x]:valueRange",
+      "path" : "Observation.value[x]",
+      "sliceName" : "valueRange",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "Range"
+      }],
       "mustSupport" : true
     },
     {

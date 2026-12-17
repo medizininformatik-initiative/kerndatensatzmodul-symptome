@@ -438,6 +438,8 @@ Abstrakt
 <tr><td><code>Condition.category</code></td><td></td><td></td></tr>
 <tr><td><code>Condition.severity</code></td><td></td><td></td></tr>
 <tr><td><code>Condition.code</code></td><td></td><td></td></tr>
+<tr><td><code>Condition.code.coding:icd10-gm.version</code></td><td></td><td></td></tr>
+<tr><td><code>Condition.code.coding:alpha-id.version</code></td><td></td><td></td></tr>
 <tr><td><code>Condition.bodySite</code></td><td></td><td></td></tr>
 <tr><td><code>Condition.subject</code></td><td></td><td></td></tr>
 <tr><td><code>Condition.encounter</code></td><td></td><td></td></tr>
@@ -477,9 +479,9 @@ Abstrakt
 <tr><td><code>Condition.onsetPeriod.end.extension.where(url='http://fhir.de/StructureDefinition/lebensphase').valueCodeableConcept</code></td><td>mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Lebensphase.bis</td><td>Lebensphase Ende</td></tr>
 <tr><td><code>Conditon.extension.where(url='http://hl7.org/fhir/StructureDefinition/condition-assertedDate')</code></td><td>mii-lm-symptom.Condition.Beobachtungszeitpunkt</td><td>Zeitpunkt der Beobachtung/Feststellung des Symptoms, Erkrankung, Diagnose, Disposition.</td></tr>
 <tr><td><code>Condition.recordedDate</code></td><td>mii-lm-symptom.Condition.Dokumentationszeitpunkt</td><td>Zeitpunkt der Dokumentation das Symptoms, Erkrankung, Diagnose, Disposition</td></tr>
-<tr><td><code>Condition.clinicalStatus</code></td><td>mii-lm-symptom.Condition.Status</td><td>Status des Symptoms, Erkrankung, Diagnose, Disposition: "Aktiv", "Zustand nach", "in Remission", "beseitigt/geheilt"). Codiert z. B. mit ValueSet aus FHIR oder SNOMED CT.</td></tr>
+<tr><td><code>Condition.clinicalStatus</code></td><td>mii-lm-symptom.Condition.Status</td><td>Status des Symptoms, Erkrankung, Diagnose, Disposition: "Aktiv", "Zustand nach", "in Remission", "beseitigt/geheilt"). Codesystem: http://terminology.hl7.org/CodeSystem/condition-clinical.</td></tr>
 <tr><td><code>Condition.severity</code></td><td>mii-lm-symptom.Condition.Schweregrad</td><td>Schweregrad des Symptoms, Erkrankung, Diagnose, Disposition. Codesystem: SNOMED CT.</td></tr>
-<tr><td><code>Condition.verificationStatus</code></td><td>mii-lm-symptom.Condition.Verifikationsstatus</td><td>Empirische, epistemologische, algorithmische, diagnostische Gewissheit  des Symptoms, Erkrankung, Diagnose, Disposition. Codesystem: SNOMED CT.</td></tr>
+<tr><td><code>Condition.verificationStatus</code></td><td>mii-lm-symptom.Condition.Verifikationsstatus</td><td>Empirische, epistemologische, algorithmische, diagnostische Gewissheit  des Symptoms, Erkrankung, Diagnose, Disposition. Codesystem: http://terminology.hl7.org/CodeSystem/condition-ver-status.</td></tr>
 <tr><td><code>Condition.evidence</code></td><td>mii-lm-symptom.Condition.ZugrundeliegendeBeobachtungEvidenz</td><td>Die dem Symptom, Erkrankung, Diagnose, Disposition zugrundeliegend Beobachtung</td></tr>
 <tr><td><code>Condition.evidence.code.text</code></td><td>mii-lm-symptom.Condition.ZugrundeliegendeBeobachtungEvidenz.BeschreibungZugrundeliegendeBeobachtung</td><td>Natürlichsprachige Beschreibung einer dem Symptom zugrundeliegenden Beobachtung,  Symptoms, Erkrankung, Diagnose, Disposition</td></tr>
 <tr><td><code>Condition.evidence.code</code></td><td>mii-lm-symptom.Condition.ZugrundeliegendeBeobachtungEvidenz.CodeZugrundeliegendeBeobachtung</td><td>Code der zugrundeliegenden Beobachtung des  Symptoms, Erkrankung, Diagnose, Disposition: SNOMED CT, LOINC</td></tr>
@@ -4703,7 +4705,7 @@ Summary
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-17 16:54:00 +0000">
+  <span title="2026-12-17 17:03:00 +0000">
     2026-12-17
   </span>
 

@@ -411,7 +411,7 @@ Konformität<b class="caret"> </b>          </a>
           Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0 basiert auf           <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>
 .
           Erstellt 
-            <span title="2026-12-17 16:54:00 +0000">
+            <span title="2026-12-17 17:03:00 +0000">
     2026-12-17
   </span>
 
@@ -907,6 +907,54 @@ erlaubt (          <a href="https://hl7germany.atlassian.net/browse/HDB-1095">HD
 Symptom eine Diagnose stützt. Die optionale Extension           <code class="language-plaintext highlighter-rouge">associatedSymptomOrCondition</code>
  kann wie im
 HL7 Symptoms IG auch die Umkehrung angeben, ersetzt diese Beziehung aber nicht (          <a href="https://hl7germany.atlassian.net/browse/HDB-1094">HDB-1094</a>
+).
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="de/changes.html">web</a>
+        </td>
+        <td>
+          <a href="https://hl7germany.atlassian.net/browse/HDB-1087">hl7germany.atlassian.net</a>
+        </td>
+        <td>
+          <code class="language-plaintext highlighter-rouge">Changed</code>
+:           <a href="StructureDefinition-mii-pr-symptom-observation.html">MII PR Symptom Observation</a>
+ — Must Support benennt jetzt die Datentypen:           <code class="language-plaintext highlighter-rouge">dateTime</code>
+ und           <code class="language-plaintext highlighter-rouge">Period</code>
+ für
+          <code class="language-plaintext highlighter-rouge">effective[x]</code>
+;           <code class="language-plaintext highlighter-rouge">Quantity</code>
+,           <code class="language-plaintext highlighter-rouge">CodeableConcept</code>
+,           <code class="language-plaintext highlighter-rouge">string</code>
+,           <code class="language-plaintext highlighter-rouge">boolean</code>
+,           <code class="language-plaintext highlighter-rouge">integer</code>
+ und           <code class="language-plaintext highlighter-rouge">Range</code>
+ für
+          <code class="language-plaintext highlighter-rouge">value[x]</code>
+. Die übrigen Datentypen bleiben erlaubt (          <a href="https://hl7germany.atlassian.net/browse/HDB-1087">HDB-1087</a>
+).
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="de/changes.html">web</a>
+        </td>
+        <td>
+          <a href="https://hl7germany.atlassian.net/browse/HDB-1092">hl7germany.atlassian.net</a>
+        </td>
+        <td>
+          <code class="language-plaintext highlighter-rouge">Changed</code>
+:           <a href="StructureDefinition-mii-lm-symptom.html">MII LM Symptom</a>
+ —           <code class="language-plaintext highlighter-rouge">Condition.Status</code>
+ ist optional (          <code class="language-plaintext highlighter-rouge">1..1</code>
+ →           <code class="language-plaintext highlighter-rouge">0..1</code>
+), wie           <code class="language-plaintext highlighter-rouge">clinicalStatus</code>
+ im
+Profil.           <code class="language-plaintext highlighter-rouge">Condition.Status</code>
+ und           <code class="language-plaintext highlighter-rouge">Condition.Verifikationsstatus</code>
+ nennen die HL7-Codesysteme, die
+das Profil verlangt (          <a href="https://hl7germany.atlassian.net/browse/HDB-1092">HDB-1092</a>
 ).
         </td>
       </tr>
@@ -1502,7 +1550,7 @@ Conformance<b class="caret"> </b>          </a>
           Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0 based on           <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>
 .
           Generated 
-            <span title="2026-12-17 16:54:00 +0000">
+            <span title="2026-12-17 17:03:00 +0000">
     2026-12-17
   </span>
 
@@ -1978,6 +2026,54 @@ allowed (          <a href="https://hl7germany.atlassian.net/browse/HDB-1095">HD
 symptom supports a diagnosis. The optional extension           <code class="language-plaintext highlighter-rouge">associatedSymptomOrCondition</code>
  may also
 state the reverse, as in the HL7 Symptoms IG, but does not replace that link (          <a href="https://hl7germany.atlassian.net/browse/HDB-1094">HDB-1094</a>
+).
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="en/changes.html">web</a>
+        </td>
+        <td>
+          <a href="https://hl7germany.atlassian.net/browse/HDB-1087">hl7germany.atlassian.net</a>
+        </td>
+        <td>
+          <code class="language-plaintext highlighter-rouge">Changed</code>
+:           <a href="StructureDefinition-mii-pr-symptom-observation.html">MII PR Symptom Observation</a>
+ — Must Support now names the data types:           <code class="language-plaintext highlighter-rouge">dateTime</code>
+ and           <code class="language-plaintext highlighter-rouge">Period</code>
+ for
+          <code class="language-plaintext highlighter-rouge">effective[x]</code>
+;           <code class="language-plaintext highlighter-rouge">Quantity</code>
+,           <code class="language-plaintext highlighter-rouge">CodeableConcept</code>
+,           <code class="language-plaintext highlighter-rouge">string</code>
+,           <code class="language-plaintext highlighter-rouge">boolean</code>
+,           <code class="language-plaintext highlighter-rouge">integer</code>
+ and           <code class="language-plaintext highlighter-rouge">Range</code>
+ for
+          <code class="language-plaintext highlighter-rouge">value[x]</code>
+. The other data types stay allowed (          <a href="https://hl7germany.atlassian.net/browse/HDB-1087">HDB-1087</a>
+).
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="en/changes.html">web</a>
+        </td>
+        <td>
+          <a href="https://hl7germany.atlassian.net/browse/HDB-1092">hl7germany.atlassian.net</a>
+        </td>
+        <td>
+          <code class="language-plaintext highlighter-rouge">Changed</code>
+:           <a href="StructureDefinition-mii-lm-symptom.html">MII LM Symptom</a>
+ —           <code class="language-plaintext highlighter-rouge">Condition.Status</code>
+ is optional (          <code class="language-plaintext highlighter-rouge">1..1</code>
+ →           <code class="language-plaintext highlighter-rouge">0..1</code>
+), like           <code class="language-plaintext highlighter-rouge">clinicalStatus</code>
+ in the
+profile.           <code class="language-plaintext highlighter-rouge">Condition.Status</code>
+ and           <code class="language-plaintext highlighter-rouge">Condition.Verifikationsstatus</code>
+ name the HL7 code systems the
+profile requires (          <a href="https://hl7germany.atlassian.net/browse/HDB-1092">HDB-1092</a>
 ).
         </td>
       </tr>

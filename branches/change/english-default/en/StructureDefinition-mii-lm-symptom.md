@@ -29,7 +29,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-symptom.cs
   "name" : "MII_LM_Symptom",
   "title" : "MII LM Symptom",
   "status" : "active",
-  "date" : "2026-12-17T16:54:13+00:00",
+  "date" : "2026-12-17T17:03:40+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -339,9 +339,9 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-symptom.cs
     {
       "id" : "mii-lm-symptom.Condition.Status",
       "path" : "mii-lm-symptom.Condition.Status",
-      "short" : "Status des Symptoms, Erkrankung, Diagnose, Disposition: \"Aktiv\", \"Zustand nach\", \"in Remission\", \"beseitigt/geheilt\"). Codiert z. B. mit ValueSet aus FHIR oder SNOMED CT.",
-      "definition" : "Status des Symptoms, Erkrankung, Diagnose, Disposition: \"Aktiv\", \"Zustand nach\", \"in Remission\", \"beseitigt/geheilt\"). Codiert z. B. mit ValueSet aus FHIR oder SNOMED CT.",
-      "min" : 1,
+      "short" : "Status des Symptoms, Erkrankung, Diagnose, Disposition: \"Aktiv\", \"Zustand nach\", \"in Remission\", \"beseitigt/geheilt\"). Codesystem: http://terminology.hl7.org/CodeSystem/condition-clinical.",
+      "definition" : "Status des Symptoms, Erkrankung, Diagnose, Disposition: \"Aktiv\", \"Zustand nach\", \"in Remission\", \"beseitigt/geheilt\"). Codesystem: http://terminology.hl7.org/CodeSystem/condition-clinical.",
+      "min" : 0,
       "max" : "1",
       "type" : [{
         "code" : "CodeableConcept"
@@ -369,8 +369,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-symptom.cs
     {
       "id" : "mii-lm-symptom.Condition.Verifikationsstatus",
       "path" : "mii-lm-symptom.Condition.Verifikationsstatus",
-      "short" : "Empirische, epistemologische, algorithmische, diagnostische Gewissheit  des Symptoms, Erkrankung, Diagnose, Disposition. Codesystem: SNOMED CT.",
-      "definition" : "Empirische, epistemologische, algorithmische, diagnostische Gewissheit  des Symptoms, Erkrankung, Diagnose, Disposition. Codesystem: SNOMED CT.",
+      "short" : "Empirische, epistemologische, algorithmische, diagnostische Gewissheit  des Symptoms, Erkrankung, Diagnose, Disposition. Codesystem: http://terminology.hl7.org/CodeSystem/condition-ver-status.",
+      "definition" : "Empirische, epistemologische, algorithmische, diagnostische Gewissheit  des Symptoms, Erkrankung, Diagnose, Disposition. Codesystem: http://terminology.hl7.org/CodeSystem/condition-ver-status.",
       "min" : 0,
       "max" : "1",
       "type" : [{

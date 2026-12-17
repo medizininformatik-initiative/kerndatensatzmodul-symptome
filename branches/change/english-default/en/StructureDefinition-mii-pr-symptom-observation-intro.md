@@ -66,8 +66,16 @@ from it. Instances must always use a concrete sub-type.</p>
 <tr><td><code>Observation.code</code></td><td></td><td></td></tr>
 <tr><td><code>Observation.subject</code></td><td></td><td></td></tr>
 <tr><td><code>Observation.effective[x]</code></td><td></td><td></td></tr>
+<tr><td><code>Observation.effective[x]:effectiveDateTime</code></td><td></td><td></td></tr>
+<tr><td><code>Observation.effective[x]:effectivePeriod</code></td><td></td><td></td></tr>
 <tr><td><code>Observation.issued</code></td><td></td><td></td></tr>
 <tr><td><code>Observation.value[x]</code></td><td></td><td></td></tr>
+<tr><td><code>Observation.value[x]:valueQuantity</code></td><td></td><td></td></tr>
+<tr><td><code>Observation.value[x]:valueCodeableConcept</code></td><td></td><td></td></tr>
+<tr><td><code>Observation.value[x]:valueString</code></td><td></td><td></td></tr>
+<tr><td><code>Observation.value[x]:valueBoolean</code></td><td></td><td></td></tr>
+<tr><td><code>Observation.value[x]:valueInteger</code></td><td></td><td></td></tr>
+<tr><td><code>Observation.value[x]:valueRange</code></td><td></td><td></td></tr>
 <tr><td><code>Observation.dataAbsentReason</code></td><td></td><td></td></tr>
 <tr><td><code>Observation.interpretation</code></td><td></td><td></td></tr>
 <tr><td><code>Observation.method</code></td><td></td><td></td></tr>
