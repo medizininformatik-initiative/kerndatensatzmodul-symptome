@@ -1,55 +1,56 @@
 <!-- markdownlint-disable MD041 -->
-Diese ImplementationGuide-Ressource definiert die technischen Details dieser
-Publikation, einschließlich Abhängigkeiten und Veröffentlichungsparametern.
+This ImplementationGuide resource defines the technical details of this
+publication, including dependencies and publishing parameters.
 
 - [XML](../ImplementationGuide-mii-ig-symptom.xml)
 - [JSON](../ImplementationGuide-mii-ig-symptom.json)
 
-### Versionsübergreifende Analyse
+### Cross Version Analysis
 
 {% lang-fragment cross-version-analysis.xhtml %}
 
-### IG-Abhängigkeiten
+### IG Dependencies
 
-Dieser IG enthält die folgenden Abhängigkeiten von anderen IGs.
+This IG contains the following dependencies on other IGs.
 
 {% lang-fragment dependency-table.xhtml %}
 
-> **Woher die Versionen kommen.** Jedes Paket der Tabelle ist direkt in
+> **Where the versions come from.** Every package in the table is pinned
+> directly in
 > [`sushi-config.yaml`](https://github.com/medizininformatik-initiative/kerndatensatzmodul-symptome/blob/master/sushi-config.yaml)
-> (`dependencies:`) gepinnt — auch `hl7.terminology.r4` (THO) und
-> `hl7.fhir.uv.extensions.r4`, und diese beiden mit Bedacht: Die
-> [Automatik des IG Publishers](https://build.fhir.org/ig/FHIR/ig-guidance/versions.html#automatic-packages)
-> liest ausschließlich die **eigene** Abhängigkeitsliste dieses Leitfadens;
-> ohne direkten Pin würde jeder Build stillschweigend das jeweils aktuellste
-> THO-/Extensions-Release injizieren — eine allein im MII-Meta-Paket gepinnte
-> Version kann den Build nicht steuern (verifiziert im Publisher-Quellcode des
-> gepinnten Release). Eine wöchentliche Prüfung warnt, wenn diese beiden Pins
-> von den Vorgaben des gepinnten Meta-Pakets abweichen; die von einem
-> konkreten Build verwendeten Versionen stehen in dessen `qa-versions.json`.
+> (`dependencies:`) — including `hl7.terminology.r4` (THO) and
+> `hl7.fhir.uv.extensions.r4`, and those two deliberately so: the IG
+> Publisher's
+> [automatic-packages rule](https://build.fhir.org/ig/FHIR/ig-guidance/versions.html#automatic-packages)
+> consults only this guide's **own** dependency list, so without a direct pin
+> every build would silently inject the latest THO/extensions release — a
+> version pinned by the MII meta package alone cannot control the build
+> (verified in the publisher source at the pinned release). A weekly check
+> warns when these two pins drift from what the pinned meta package ships,
+> and the exact versions a concrete build used are recorded in its
+> `qa-versions.json` output.
 {: .ig-highlight .ig-highlight-grey}
 
-### Globale Profile
+### Global Profiles
 
-Dieser IG deklariert die folgenden globalen Profile — Profile, die für jede
-unter diesem Leitfaden ausgetauschte Instanz ihres Ressourcentyps gelten. Eine
-leere Tabelle bedeutet: Dieses Modul deklariert keine.
+This IG declares the following global profiles — profiles that apply to every
+instance of their resource type exchanged under this guide. An empty table
+means this module declares none.
 
 {% lang-fragment globals-table.xhtml %}
 
-### Urheberrechte
+### Copyrights
 
 {% lang-fragment ip-statements.xhtml %}
 
-### IG-Parametereinstellungen und Expansionsparameter
+### IG Parameter Settings and Expansion Parameters
 
-Expansionsparameter sind Query-Parameter, die an eine `ValueSet`-
-`$expand`-Operation übergeben werden können, um zu steuern, wie das ValueSet
-expandiert wird — also wie die vollständige Liste der Codes aus der
-ValueSet-Definition erzeugt wird. Die für diesen IG verwendeten
-[IG-Parameter](https://hl7.org/fhir/tools/en/CodeSystem-ig-parameters.html)
-sind in
+Expansion parameters are query parameters that can be passed to a `ValueSet`
+`$expand` operation to control how the ValueSet is expanded — that is, how the
+full list of codes is generated from the ValueSet definition. The
+[IG Parameters](https://hl7.org/fhir/tools/en/CodeSystem-ig-parameters.html)
+used for this IG are declared in
 [`sushi-config.yaml`](https://github.com/medizininformatik-initiative/kerndatensatzmodul-symptome/blob/master/sushi-config.yaml)
-(`parameters:`) deklariert. Die Expansionsparameter, einschließlich der verwendeten
-SNOMED-CT-Version, stehen in den
-[Manifest-Parametern](Parameters-mii-param-symptom-manifest.html).
+(`parameters:`). The expansion parameters, including the SNOMED CT
+version used, are listed in the
+[manifest parameters](Parameters-mii-param-symptom-manifest.html).

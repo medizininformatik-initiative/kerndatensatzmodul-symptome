@@ -33,7 +33,7 @@ list — not a glob, because this directory now holds unrelated helpers too.
 | --- | --- | --- |
 | `first-run-bootstrap.sh` | One-time setup of a created module: branches, protection, removal of template-only files. **Not synced:** it runs once, from the copy a new module starts with | a module author, once |
 | `convention-check.mjs` | Asserts the MII metadata contract (id/canonical/name/packageId, pinned versions) and that OPTIONAL (0..1) menu pages are decided before a release (M9, `docs/optional-pages.md`) | `convention-check.yml` |
-| `language-model-check.sh` | Fails the build when prose contradicts this module's German-default / English-translation language model (DE-first) | `convention-check.yml` |
+| `language-model-check.sh` | Fails the build when prose contradicts the English-default / German-translation language model | `convention-check.yml` |
 | `check-updates.mjs` | Reports drift between the pinned toolchain and what upstream released | `dependency-check.yml` |
 | `sushi-dependencies.mjs` | The one reader of `sushi-config.yaml`'s `dependencies:` block, in every form SUSHI accepts (short, long with `version` + `uri`, inline map). Not run on its own | imported by `convention-check.mjs`, `check-updates.mjs` and, through it, `meta-pin-drift.mjs` |
 | `build-local.sh` | Builds the IG locally with exactly the toolchain CI pins: reads `PUBLISHER_VERSION` / `PUBLISHER_SHA256` / `SUSHI_VERSION` from the module's `ig-publisher.yml`, from the reusable `ci_build.yml` at the ref that file calls, or from the local `ci_build.yml`; verifies the publisher's checksum; `--sushi-only`, `--tx <url>`, `--print-pins` | a module author, locally |

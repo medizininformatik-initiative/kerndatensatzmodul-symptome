@@ -1,133 +1,128 @@
 <!-- markdownlint-disable MD041 -->
 
-### Kontext im Gesamtprojekt / Bezüge zu anderen Modulen
+### Context in the overall project / relations to other modules
 
-Die Vielfalt zusammenfassender klinischer Angaben zu Befunden, Messungen und
-zum Status von Patienten, wie Untersuchungsergebnisse, aktuelle und historische
-Krankheiten, Symptome und ggf. auch Krankheitsveranlagungen, kann nicht allein
-mit dem Modul Diagnose oder spezifischen Erweiterungsmodulen repräsentiert
-werden. Die zusammenfassenden Angaben/Bezeichnungen zu Zuständen stammen aus
-unterschiedlichen Quellen wie Beobachtungen, Untersuchungen und Eigen- oder
-Fremd-Anamnesen. Weitere Quellen können mittels NLP oder mathematischer Modelle
-algorithmisch abgeleitete Beobachtungen und Klinische Zustände sein.
-Angaben zu Beobachtungen und klinischen Zuständen werden aktuell in einzelnen
-konsortialen Use Cases (z.B. SMITH Phänotypisierungspipeline) und den
-übergreifenden Verbundprojekten CORD_MI, POLAR_MI und COVID-19 assoziierten
-Projekten benötigt.
+The variety of summarizing clinical statements about findings, measurements
+and the status of patients — such as examination results, current and
+historical diseases, symptoms and possibly also disease predispositions —
+cannot be represented with the Diagnosis module or specific extension modules
+alone. The summarizing statements/designations about states originate from
+different sources such as observations, examinations and self- or
+third-party anamneses. Further sources can be observations and clinical
+states derived algorithmically by means of NLP or mathematical models.
+Statements about observations and clinical states are currently needed in
+individual consortium use cases (e.g. the SMITH phenotyping pipeline) and the
+overarching joint projects CORD_MI, POLAR_MI and COVID-19-associated
+projects.
 
-Conditions sind Gesundheitsstatus (wie Symptome einer Erkrankung oder
-Diagnosen), die von Patient:innen geäußert bzw. von Ärzt:innen zugeordnet
-werden. Sie werden durch einen einzelnen Code angegeben, z. B. aus der
-Findings-Hierarchie aus Snomed CT.
+Conditions are health statuses (such as symptoms of a disease or diagnoses)
+expressed by patients or assigned by physicians. They are specified by a
+single code, e.g. from the findings hierarchy of SNOMED CT.
 
-Observations sind Beobachtungen, die in der Regel von Ärzt:innen in einem
-diagnostischen Prozess erhoben werden oder auch durch Sensoren gemessen werden,
-und immer aus einem Code/Werte-Paar bestehen. Mit dem Code wird angegeben, was
-gemessen/beobachtet wird (z. B. Herzfrequenz, Hautfarbe, Gewicht, Temperatur).
-Der Wert gibt den Messwert an (z. B. 80, blass, 80,5 kg, 37,0 ˚C). Er kann
-unterschiedliche Skalenniveaus annehmen und entsprechende Einheiten besitzen.
+Observations are observations that are usually collected by physicians in a
+diagnostic process or measured by sensors, and always consist of a code/value
+pair. The code specifies what is measured/observed (e.g. heart rate, skin
+color, weight, temperature). The value specifies the measured value (e.g. 80,
+pale, 80.5 kg, 37.0 ˚C). It can take different scale levels and have
+corresponding units.
 
-Das Modul Symptom/Phänotyp wird immer dann genutzt, wenn es (noch) kein
-spezifisches Modul für eine Condition bzw. Observation gibt. Das Modul
-Symptom/Phänotyp soll dabei als ein Template für Modul-Autoren zur Modellierung
-von Diagnosen, Symptomen und Observations verstanden werden, das in
-übergeordneten Modulen Anwendung findet, damit über Module hinweg Konsistenz
-von Condition und Observation erhalten werden kann.
+The Symptom/phenotype module is always used when there is (as yet) no
+specific module for a Condition or Observation. The Symptom/phenotype module
+is to be understood as a template for module authors for modeling diagnoses,
+symptoms and observations, applied in superordinate modules so that
+consistency of Condition and Observation can be maintained across modules.
 
-1. Im Modul Symptom/klinischer Phänotyp können Diagnosen differenziert
-   abgebildet werden. Es muss daher parallel zu Einträgen im Modul Diagnosen
-   ausgewertet werden. Im Gegensatz zum Modul Diagnose wird im Modul
-   Symptom/Phänotyp kein Terminologiesystem für den Code vorgegeben, mit dem
-   Condition kodiert werden soll, um möglichst große Flexibilität zu erlauben.
-2. Das Modul Labor enthält Beobachtungen in Form von Laborbefunden und ist für
-   Laborwerte in der Regel zu bevorzugen. Sind Laborwerte für einen komplexen
-   Phänotyp auch über das Modul Symptom/klinischer Phänotyp abgebildet, muss es
-   parallel ausgewertet werden.
-3. Dort wo kodierte Befunde/Beobachtungen in dafür vorgesehen spezifischen
-   Modulen vorhanden sind, gelten Eintragungen im Modul Symptome/klinischer
-   Phänotyp als zusätzliche (ergänzende) Informationen.
-   1. Das Modul Symptome/klinischer Phänotyp ist gegenüber spezifischen Modulen
-      in der Regel nachgeordnet. Es kann dazu dienen, klinische Informationen,
-      die nicht spezifisch abgebildet sind, darzustellen. Es ist immer in einem
-      spezifischen Anwendungskontext zu prüfen, ob und wie das Modul
-      Symptome/klinischer Phänotyp genutzt werden kann und soll.
-4. Familienbeziehungen, die für Familienanamnesen und die Beschreibung von
-   erblichen Erkrankungen von Bedeutung sind, werden nicht in diesem Modul
-   abgebildet.
+1. Diagnoses can be represented in a differentiated way in the
+   Symptom/clinical phenotype module. It must therefore be evaluated in
+   parallel with entries in the Diagnosis module. In contrast to the
+   Diagnosis module, the Symptom/phenotype module does not prescribe a
+   terminology system for the code with which a Condition is to be coded, in
+   order to allow the greatest possible flexibility.
+2. The Laboratory module contains observations in the form of laboratory
+   findings and is generally to be preferred for laboratory values. If
+   laboratory values for a complex phenotype are also represented via the
+   Symptom/clinical phenotype module, it must be evaluated in parallel.
+3. Where coded findings/observations exist in specific modules intended for
+   them, entries in the Symptom/clinical phenotype module count as additional
+   (supplementary) information.
+   1. The Symptom/clinical phenotype module is generally subordinate to
+      specific modules. It can serve to represent clinical information that
+      is not specifically represented. It must always be examined in a
+      specific application context whether and how the Symptom/clinical
+      phenotype module can and should be used.
+4. Family relationships, which are important for family anamneses and the
+   description of hereditary diseases, are not represented in this module.
 
-#### Beziehung zum Modul Person
+#### Relationship to the Person module
 
-Die Zuordnung von Symptomen/Phänotypen zu einem Patienten bzw. einer Patientin
-erfolgt über Referenzen vom Modul Symptome/klinischer Phänotyp zum MODUL
+The assignment of symptoms/phenotypes to a patient is made via references
+from the Symptom/clinical phenotype module to the MODULE
 [PERSON](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0).
 
-### Funktionsfähigkeit und Behinderung (ICF)
+### Functioning and disability (ICF)
 
-Für Assessments der Funktionsfähigkeit leitet dieses Modul zwei Profile vom
-HL7 Symptoms IG (Version 1.0.0) ab. Konforme Instanzen sind damit auch konform
-zum Symptoms IG.
+For assessments of functioning, this module derives two profiles from the HL7
+Symptoms IG (version 1.0.0). Conformant instances therefore also conform to the
+Symptoms IG.
 
-| Profil | Abgeleitet von | Zweck |
-|--------|----------------|-------|
-| [Functional Assessment Collection](StructureDefinition-mii-pr-symptom-functional-assessment-collection.html) | [Symptoms IG](https://hl7.org/fhir/uv/symptoms/STU1/en/StructureDefinition-FunctionalAssessmentCollection.html) | gruppiert die Ergebnisse über `hasMember`, selbst ohne `value[x]` und `component` |
-| [Functional Assessment Observation](StructureDefinition-mii-pr-symptom-functional-assessment-observation.html) | [Symptoms IG](https://hl7.org/fhir/uv/symptoms/STU1/en/StructureDefinition-FunctionalAssessmentObservation.html) | enthält genau ein Ergebnis in `value[x]` |
+| Profile | Derived from | Purpose |
+|---------|--------------|---------|
+| [Functional Assessment Collection](StructureDefinition-mii-pr-symptom-functional-assessment-collection.html) | [Symptoms IG](https://hl7.org/fhir/uv/symptoms/STU1/en/StructureDefinition-FunctionalAssessmentCollection.html) | groups the results through `hasMember`, has no `value[x]` or `component` itself |
+| [Functional Assessment Observation](StructureDefinition-mii-pr-symptom-functional-assessment-observation.html) | [Symptoms IG](https://hl7.org/fhir/uv/symptoms/STU1/en/StructureDefinition-FunctionalAssessmentObservation.html) | holds exactly one result in `value[x]` |
 
-Das Muster stammt aus dem US-amerikanischen
-[PACIO Personal Functioning and Engagement IG](https://hl7.org/fhir/us/pacio-pfe/STU2/) (PFE, Version 2.0.0). Das
-Symptoms IG hat dessen Profile ohne die Bezüge zu US Core international
-nutzbar gemacht. Das PFE IG enthält ergänzende Hinweise und
-Beispiele.
+The pattern originates from the US
+[PACIO Personal Functioning and Engagement IG](https://hl7.org/fhir/us/pacio-pfe/STU2/) (PFE, version 2.0.0). The
+Symptoms IG made its profiles usable internationally by removing the references
+to US Core. The PFE IG offers additional guidance and
+examples.
 
-| Element | Inhalt |
-|---------|--------|
-| `category` | `survey` und die betroffenen ICF-Kategorien (`http://hl7.org/fhir/sid/icf`) |
-| `code` | das Instrument in der Collection, das einzelne Item oder der Gesamtwert in der Observation, z. B. mit LOINC |
-| `value[x]` | das Ergebnis, nur in der Functional Assessment Observation |
-| `derivedFrom` | die QuestionnaireResponse, falls vorhanden |
-| `performer` | die durchführende Person, im Symptoms IG verpflichtend (1..1) |
+| Element | Content |
+|---------|---------|
+| `category` | `survey` and the ICF categories concerned (`http://hl7.org/fhir/sid/icf`) |
+| `code` | the instrument in the Collection, the single item or total score in the Observation, e.g. with LOINC |
+| `value[x]` | the result, only in the Functional Assessment Observation |
+| `derivedFrom` | the QuestionnaireResponse, if there is one |
+| `performer` | the person who conducted the assessment, mandatory in the Symptoms IG (1..1) |
 
-Wird `performer` aus Datenschutzgründen nicht übermittelt, enthält das Element
-nur die Extension
+If `performer` is not transmitted for privacy reasons, the element contains only
+the extension
 [data-absent-reason](http://hl7.org/fhir/StructureDefinition/data-absent-reason)
-mit dem Wert `masked`. So bleibt die Instanz konform zum Symptoms IG.
+with the value `masked`. The instance then still conforms to the Symptoms IG.
 
-**Beispiel Barthel-Index:**
-[Gruppierung](Observation-mii-exa-symptom-barthel-index-collection.html) und
-[Gesamtwert](Observation-mii-exa-symptom-barthel-index-total.html), dazu die zehn
-Einzelfunktionen. Die LOINC-Codes entsprechen dem Überleitungsbogen der KBV, die
-ICF-Kategorien folgen der
-[Zuordnung des PFE IG](https://hl7.org/fhir/us/pacio-pfe/3.0.0-202609-ballot/ConceptMap-LOINCtoICFBarthel.html)
-(Ballot-Version 3.0.0). Abweichend davon steht für Treppensteigen `d4551`, da
-`d451` in der ICF 2005 nicht enthalten ist.
+**Barthel index example:**
+[grouping](Observation-mii-exa-symptom-barthel-index-collection.html) and
+[total score](Observation-mii-exa-symptom-barthel-index-total.html), plus the ten
+single functions. The LOINC codes match the KBV care transfer form
+(Überleitungsbogen), the ICF categories follow the
+[mapping of the PFE IG](https://hl7.org/fhir/us/pacio-pfe/3.0.0-202609-ballot/ConceptMap-LOINCtoICFBarthel.html)
+(ballot version 3.0.0). The exception is climbing stairs, coded as `d4551`,
+because ICF 2005 does not contain `d451`.
 
-**Beispiel WHODAS 2.0:**
-[Gruppierung](Observation-mii-exa-symptom-whodas-collection.html) und
-[Gesamtwert](Observation-mii-exa-symptom-whodas-total.html) der Version mit 12
-Items. Der europäische Basisdatensatz für seltene Erkrankungen
+**WHODAS 2.0 example:**
+[grouping](Observation-mii-exa-symptom-whodas-collection.html) and
+[total score](Observation-mii-exa-symptom-whodas-total.html) of the 12-item
+version. The European set of common data elements for rare diseases
 ([ERDRI-CDS](https://eu-rd-platform.jrc.ec.europa.eu/sites/default/files/CDS/EU_RD_Platform_CDS_Final.pdf),
-Element 8.1) sieht ein Behinderungsprofil oder einen Score nach ICF vor und
-verweist dafür auf den WHODAS.
+element 8.1) asks for a disability profile or score according to ICF and refers
+to WHODAS for this.
 
-**ICF-Beurteilungsmerkmale:** Die direkte Einstufung einer ICF-Kategorie mit
-Beurteilungsmerkmalen der WHO, z. B. `d450.32` für Leistung und
-Leistungsfähigkeit beim Gehen, wird derzeit nicht abgedeckt.
+**ICF qualifiers:** Rating an ICF category directly with WHO qualifiers, e.g.
+`d450.32` for performance and capacity in walking, is currently not covered.
 
-**Auswirkung eines Symptoms:** Beeinträchtigt ein Symptom die
-Funktionsfähigkeit, sieht die
-[Symptom Observation](https://hl7.org/fhir/uv/symptoms/STU1/en/StructureDefinition-SymptomObservation.html) des Symptoms IG dafür die
-Komponente `impact` vor. Ihr Code ist eine ICF-Kategorie; die Komponente kann
-auf eine Functional Assessment Collection verweisen.
+**Impact of a symptom:** If a symptom impairs functioning, the
+[Symptom Observation](https://hl7.org/fhir/uv/symptoms/STU1/en/StructureDefinition-SymptomObservation.html) of the Symptoms IG provides
+the component `impact`. Its code is an ICF category; the component can refer to
+a Functional Assessment Collection.
 
-**Behinderung als Befund:** Eine ärztlich festgestellte Behinderung oder
-Funktionsstörung ist eine Condition. Sie kann über `evidence.detail` auf das
-Assessment verweisen. Eine ICF-Kategorie allein eignet sich nicht als
-`Condition.code`, weil ICF-Kodes ohne Beurteilungsmerkmal keine Aussage über
-das Vorliegen eines Problems treffen.
+**Disability as a finding:** A disability or functional disorder established by
+a physician is a Condition. It can refer to the assessment through
+`evidence.detail`. An ICF category alone is not suitable as `Condition.code`,
+because ICF codes without a qualifier do not state whether a problem exists.
 
-**Fragebögen:** Die Fragebögen selbst und die Antworten von Patient:innen, z. B.
-zu EQ-5D oder WHODAS, behandelt das
-[Modul PROMs](https://medizininformatik-initiative.github.io/kerndatensatzmodul-proms/2027.0.0-ballot/).
+**Questionnaires:** The questionnaires themselves and the answers given by
+patients, e.g. for EQ-5D or WHODAS, are covered by the
+[PROMs module](https://medizininformatik-initiative.github.io/kerndatensatzmodul-proms/2027.0.0-ballot/).
 
-**Version der ICF:** Das BfArM veröffentlicht die Ausgabe 2005. Andere
-Terminologieserver liefern unter derselben URL eine andere Ausgabe, z. B. 2017.
-Daher sollte die verwendete Ausgabe in `Coding.version` angegeben werden.
+**ICF edition:** BfArM publishes the 2005 edition. Other terminology servers
+provide a different edition under the same URL, e.g. 2017. The edition used
+should therefore be stated in `Coding.version`.

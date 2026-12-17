@@ -1,5 +1,5 @@
 // The IG Publisher copies intro and notes files (input/intro-notes/, and the
-// English ones under input/translations/en/intro-notes/) into the output as .md
+// German ones under input/translations/de/intro-notes/) into the output as .md
 // files. IG Publisher 3.x flags a file whose content starts with '<' and whose
 // extension gives it no type (FILE_MAY_BE_HTML): a QA warning in a preview
 // build, but a hard stop in the -go-publish run. A leading HTML comment such
@@ -13,7 +13,7 @@ import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 
 const repository = fileURLToPath(new URL("../", import.meta.url));
-const directories = ["input/intro-notes", "input/translations/en/intro-notes"];
+const directories = ["input/intro-notes", "input/translations/de/intro-notes"];
 
 /** Every .md file in the intro-notes directories, relative to the repository. */
 export function introNoteFiles() {

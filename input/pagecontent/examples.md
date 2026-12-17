@@ -1,20 +1,20 @@
 <!-- markdownlint-disable MD041 -->
 
-> Dieses Modul enthält
-> die folgenden Beispielinstanzen. Da die Profile MII PR Symptom Observation und MII PR
-> Symptom Condition als **abstrakt** markiert sind, sind die Beispiele dazu
-> Instanzen der FHIR-Basisressourcen Observation bzw. Condition (siehe den
-> Hinweis auf den Profil-Seiten).
+> This module contains
+> the following example instances. Since the profiles MII PR Symptom Observation
+> and MII PR Symptom Condition are marked **abstract**, their examples are
+> instances of the FHIR base resources Observation and Condition (see the note
+> on the profile pages).
 {: .ig-highlight .ig-highlight-blue}
 
-| Beispiel | Typ | Beschreibung |
+| Example | Type | Description |
 |----------|-----|--------------|
-| [Beispiel Symptom-Observation (Brustschmerz)](Observation-mii-exa-symptom-chestpain.html) | Observation | Symptom-Observation mit LOINC-Code `75325-1` (Symptom) und SNOMED-CT-Wert |
-| [Beispiel Phänotyp-Observation (Arachnodaktylie)](Observation-mii-exa-symptom-arachnodactyly.html) | Observation | Phänotyp-Observation mit Vorhandensein/Abwesenheits-Angabe (LOINC LL1937-3) |
-| [Beispiel Condition (Vitreoretinochoroidopathie)](Condition-mii-exa-symptom-vitreoretinochoroidopathy.html) | Condition | Condition-Ressource für einen klinischen Zustand |
-| [Beispiel Funktionsassessment (Barthel-Index, Gruppierung)](Observation-mii-exa-symptom-barthel-index-collection.html) | Observation | Gruppierung nach dem Muster der Functional Assessment Collection des HL7 Symptoms IG, verweist auf Gesamtwert und zehn Einzelfunktionen |
-| [Beispiel Funktionsassessment (Barthel-Index, Gesamtwert)](Observation-mii-exa-symptom-barthel-index-total.html) | Observation | Gesamtwert nach dem Muster der Functional Assessment Observation, mit ICF-Kategorien |
-| [Beispiel Funktionsassessment (WHODAS 2.0, Gruppierung)](Observation-mii-exa-symptom-whodas-collection.html) | Observation | Gruppierung eines WHODAS 2.0 mit 12 Items, verweist auf den Gesamtwert |
-| [Beispiel Funktionsassessment (WHODAS 2.0, Gesamtwert)](Observation-mii-exa-symptom-whodas-total.html) | Observation | Gesamtwert als einfache Summe von 0 bis 48 |
+| [Example symptom Observation (chest pain)](Observation-mii-exa-symptom-chestpain.html) | Observation | Symptom Observation with LOINC code `75325-1` (Symptom) and a SNOMED CT value |
+| [Example phenotype Observation (arachnodactyly)](Observation-mii-exa-symptom-arachnodactyly.html) | Observation | Phenotype Observation with a presence/absence statement (LOINC LL1937-3) |
+| [Example Condition (vitreoretinochoroidopathy)](Condition-mii-exa-symptom-vitreoretinochoroidopathy.html) | Condition | Condition resource for a clinical state |
+| [Example functional assessment (Barthel index, grouping)](Observation-mii-exa-symptom-barthel-index-collection.html) | Observation | Grouping that follows the Functional Assessment Collection of the HL7 Symptoms IG, refers to the total score and ten single functions |
+| [Example functional assessment (Barthel index, total score)](Observation-mii-exa-symptom-barthel-index-total.html) | Observation | Total score that follows the Functional Assessment Observation, with ICF categories |
+| [Example functional assessment (WHODAS 2.0, grouping)](Observation-mii-exa-symptom-whodas-collection.html) | Observation | Grouping of a 12-item WHODAS 2.0, refers to the total score |
+| [Example functional assessment (WHODAS 2.0, total score)](Observation-mii-exa-symptom-whodas-total.html) | Observation | Total score as a simple sum from 0 to 48 |
 
-Jede Artefakt-Seite zeigt die Beispielinstanz in den Reitern *XML* und *JSON*.
+Each artifact page shows the example instance in its *XML* and *JSON* tabs.

@@ -1,71 +1,57 @@
 <!-- markdownlint-disable MD041 -->
-<!-- Deutsche Übersetzung der Standardsprachseite input/pagecontent/downloads.md
-     — beide Dateien müssen dasselbe aussagen. Quelle: kerndatensatz-basis
-     input/pagecontent/downloads.md (Branch main).
 
-     Die `../<datei>`-Links unten zeigen auf die Artefakte, die der IG-Publisher
-     NEBEN die gerenderten Seiten schreibt. Der Publisher trägt sie NICHT von
-     selbst in eine Fließtext-Seite ein — diese Seite IST die Download-Liste.
-     Halten Sie sie deshalb mit dem in Einklang, was der Build tatsächlich
-     erzeugt (z. B. entfiele examples.xml.zip bei `excludexml: true` in
-     sushi-config.yaml). Die Links funktionieren nur in der veröffentlichten
-     Ausgabe, nicht in einer lokalen Vorschau dieser Markdown-Datei. -->
+This page links the downloadable artifacts of the **Symptom** module.
 
-Diese Seite verlinkt die herunterladbaren Artefakte des Moduls
-**Symptom**.
+#### Package file
 
-#### Paketdatei
+The package file is an NPM-format FHIR package used by most FHIR tooling. It
+contains all value sets, profiles, extensions and the list of pages and URLs of
+this guide, as defined by this version. It **SHOULD** be the first choice
+whenever implementation artifacts are generated, because it carries all rules
+that make the profiles valid. Implementers still need to know the specification
+content and the applicable profiles to build a conformant implementation — see
+the FHIR documentation on
+[validating profiles and resources](http://hl7.org/fhir/R4/validation.html).
 
-Die Paketdatei ist ein FHIR-Paket im NPM-Format, wie es die meisten
-FHIR-Werkzeuge verwenden. Sie enthält alle ValueSets, Profile, Extensions sowie
-die Liste der Seiten und URLs dieses Leitfadens in dieser Version. Sie SOLLTE die
-erste Wahl sein, wann immer Implementierungsartefakte erzeugt werden, denn sie
-trägt alle Regeln, die die Profile gültig machen. Implementierende müssen
-darüber hinaus den Inhalt der Spezifikation und die einschlägigen Profile kennen,
-um eine konforme Umsetzung zu bauen — siehe die FHIR-Dokumentation zur
-[Validierung von Profilen und Ressourcen](http://hl7.org/fhir/R4/validation.html).
+* [Package (compressed folder)](../package.tgz){::download="true"}
 
-* [Paket (komprimierter Ordner)](../package.tgz){::download="true"}
+#### Downloadable copy of this guide
 
-#### Herunterladbare Kopie dieses Leitfadens
+A downloadable copy of the rendered guide, for hosting locally:
 
-Eine herunterladbare Fassung des gerenderten Leitfadens für den lokalen Betrieb:
+* [Downloadable copy (compressed folder)](../full-ig.zip)
 
-* [Herunterladbare Kopie (komprimierter Ordner)](../full-ig.zip)
+#### Examples
 
-#### Beispiele
+All examples of this guide:
 
-Alle Beispiele dieses Leitfadens:
+* [XML (compressed folder)](../examples.xml.zip)
+* [JSON (compressed folder)](../examples.json.zip)
 
-* [XML (komprimierter Ordner)](../examples.xml.zip)
-* [JSON (komprimierter Ordner)](../examples.json.zip)
+#### Consolidated CSV and Excel representations of the profiles
 
-#### Konsolidierte CSV- und Excel-Darstellungen der Profile
+The profile information of the whole guide in a single CSV or Excel file —
+useful for testers and analysts who want to review element properties across
+profiles in one table:
 
-Die Profilinformationen des gesamten Leitfadens in einer einzigen CSV- oder
-Excel-Datei — nützlich für Testende und Analysierende, die Element-Eigenschaften
-profilübergreifend in einer Tabelle sichten wollen:
-
-* [CSV (komprimierter Ordner)](../csvs.zip)
-* [Excel (komprimierter Ordner)](../excels.zip)
+* [CSV (compressed folder)](../csvs.zip)
+* [Excel (compressed folder)](../excels.zip)
 
 #### Schematrons
 
-* [Schematrons (komprimierter Ordner)](../schematrons.zip)
+* [Schematrons (compressed folder)](../schematrons.zip)
 
-#### ImplementationGuide-Ressource
+#### ImplementationGuide resource
 
-Die `ImplementationGuide`-Ressource trägt die technischen Details dieser
-Veröffentlichung einschließlich ihrer Abhängigkeiten und
-Veröffentlichungsparameter.
+The `ImplementationGuide` resource carries the technical details of this
+publication, including its dependencies and publication parameters.
 
-Die Seite [MII ImplementationGuide Ressource](ImplementationGuide-mii-ig-symptom.html)
-beschreibt diese Ressource mit Abhängigkeitstabelle, versionsübergreifender
-Analyse und Urheberrechtshinweisen.
+The page [MII ImplementationGuide Resource](ImplementationGuide-mii-ig-symptom.html)
+describes this resource with its dependency table, cross-version analysis and
+copyright notes.
 
-#### Versionshistorie
+#### Version history
 
-Frühere Versionen und die ausführliche Änderungshistorie stehen auf den Seiten
-[Versionierung](version-history.html) und
-[Änderungshistorie](changes.html).
+Earlier versions and the detailed change history are on the
+[Versioning](version-history.html) and [Changelog](changes.html) pages.
 

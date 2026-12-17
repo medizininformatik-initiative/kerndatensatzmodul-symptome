@@ -42,6 +42,7 @@ Usage: #definition
 * experimental = false
 * date = "2026-12-17"
 * description = "Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktionen die ein konformes System unterstützen muss, um das Modul Symptom/klinischer Phänotyp der Medizininformatik Initiative zu implementieren."
+* insert Translation(description, en-US, This CapabilityStatement describes all mandatory interactions a conformant system must support to implement the Symptom/clinical phenotype module of the Medical Informatics Initiative.)
 * jurisdiction = urn:iso:std:iso:3166#DE "Germany"
 * kind = #requirements
 * fhirVersion = #4.0.1

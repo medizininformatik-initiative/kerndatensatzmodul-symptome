@@ -1,63 +1,65 @@
 <!-- markdownlint-disable MD041 -->
 
-### Release Notes
+### Release notes
 
-**Version 2027.0.0** — 17.12.2026
+**Version 2027.0.0** — 2026-12-17
 
-Finale Version, freigegeben am 08.12.2026.
+Final release, approved on 2026-12-08.
 
-<!-- Ab 2027.0.0 beginnt jeder Eintrag mit einem Link auf das betroffene Artefakt. -->
+<!-- From 2027.0.0 on, every bullet starts with a link to the affected artifact(s). -->
 
-Änderungen aus der Ballot-Kommentierung zu 2027.0.0-ballot:
+Changes from the ballot reconciliation of 2027.0.0-ballot:
 
-* `Changed`: [MII PR Symptom Observation](StructureDefinition-mii-pr-symptom-observation.html), [MII PR Symptom Condition](StructureDefinition-mii-pr-symptom-condition.html) — die Extension `bodySite` ist nicht mehr auf das Profil
-  BodyStructure EU Core eingeschränkt und erlaubt jede BodyStructure. Instanzen, die zur
-  Ballot-Version konform sind, bleiben konform. Die Abhängigkeit `hl7.fhir.eu.base` entfällt
-  ([HDB-1074](https://hl7germany.atlassian.net/browse/HDB-1074)).
+* `Changed`: [MII PR Symptom Observation](StructureDefinition-mii-pr-symptom-observation.html), [MII PR Symptom Condition](StructureDefinition-mii-pr-symptom-condition.html) — the `bodySite` extension is no longer restricted to the BodyStructure
+  EU Core profile and allows any BodyStructure. Instances that conform to the ballot version stay
+  conformant. The dependency `hl7.fhir.eu.base` is dropped ([HDB-1074](https://hl7germany.atlassian.net/browse/HDB-1074)).
 
-Weitere Änderungen:
+Other changes:
 
-* `Added`: [MII PR Symptom Functional Assessment Collection](StructureDefinition-mii-pr-symptom-functional-assessment-collection.html), [MII PR Symptom Functional Assessment Observation](StructureDefinition-mii-pr-symptom-functional-assessment-observation.html) — zwei Profile für Assessments der Funktionsfähigkeit, klassifiziert mit
-  der ICF. Sie sind von den entsprechenden Profilen des HL7 Symptoms IG 1.0.0 abgeleitet. Die
-  Invariante `mii-fa-1` warnt, wenn keine ICF-Kategorie mit Version angegeben ist ([#32](https://github.com/medizininformatik-initiative/kerndatensatzmodul-symptome/issues/32)).
-* `Added`: [MII CPS Symptom CapabilityStatement](CapabilityStatement-mii-cps-symptom-capabilitystatement.html) — die beiden neuen Profile sind als unterstützte Profile (MAY) aufgenommen.
-* `Added`: [Anleitung für Implementierende](implementer-guidance.html), [Beispiele](examples.html) —
-  Abschnitt zu Funktionsfähigkeit und Behinderung (ICF) sowie Beispiele zu Barthel-Index und
-  WHODAS 2.0 ([#32](https://github.com/medizininformatik-initiative/kerndatensatzmodul-symptome/issues/32)).
-* `Changed`: [MII PR Symptom Observation](StructureDefinition-mii-pr-symptom-observation.html), [MII PR Symptom Condition](StructureDefinition-mii-pr-symptom-condition.html), [Profile](profiles.html) — Verweise auf das HL7 Symptoms IG zeigen auf
-  die veröffentlichte Version STU 1 statt auf die Ballot-Version. Der LOINC-Code `111551-8`
-  (Symptom absent) ist nicht mehr als vorläufig beschrieben.
-* `Changed`: [UML-Diagramme](uml-diagrams.html) — das Klassendiagramm wird jetzt aus der
-  PlantUML-Quelle `Symptome.puml` erzeugt. Der Inhalt ist unverändert.
-* `Changed`: [ImplementationGuide](ImplementationGuide-mii-ig-symptom.html) — Abhängigkeiten `de.medizininformatikinitiative.kerndatensatz.meta`
+* `Changed`: [Translation Information](translationinfo.html) — English is now the default language of
+  the guide, German the translation. Pages without a language path are in English; the German
+  pages are under `/de/`.
+* `Added`: [MII PR Symptom Functional Assessment Collection](StructureDefinition-mii-pr-symptom-functional-assessment-collection.html), [MII PR Symptom Functional Assessment Observation](StructureDefinition-mii-pr-symptom-functional-assessment-observation.html) — two profiles for functional assessments classified with the ICF. They are
+  derived from the corresponding profiles of the HL7 Symptoms IG 1.0.0. The invariant `mii-fa-1`
+  warns when no ICF category with a version is given ([#32](https://github.com/medizininformatik-initiative/kerndatensatzmodul-symptome/issues/32)).
+* `Added`: [MII CPS Symptom CapabilityStatement](CapabilityStatement-mii-cps-symptom-capabilitystatement.html) — the two new profiles are listed as supported profiles (MAY).
+* `Added`: [Guidance for Implementers](implementer-guidance.html), [Examples](examples.html) — a
+  section on functioning and disability (ICF) and examples for the Barthel index and WHODAS 2.0
+  ([#32](https://github.com/medizininformatik-initiative/kerndatensatzmodul-symptome/issues/32)).
+* `Changed`: [MII PR Symptom Observation](StructureDefinition-mii-pr-symptom-observation.html), [MII PR Symptom Condition](StructureDefinition-mii-pr-symptom-condition.html), [Profiles](profiles.html) — references to the HL7 Symptoms IG point to
+  the published version STU 1 instead of the ballot version. The LOINC code `111551-8`
+  (Symptom absent) is no longer described as preliminary.
+* `Changed`: [UML Diagrams](uml-diagrams.html) — the class diagram is now generated from the
+  PlantUML source `Symptome.puml`. Its content is unchanged.
+* `Changed`: [ImplementationGuide](ImplementationGuide-mii-ig-symptom.html) — dependencies `de.medizininformatikinitiative.kerndatensatz.meta`
   2027.0.0-ballot → 2027.0.0, `hl7.fhir.uv.crmi` 2.0.0 → 3.0.0-ballot, `hl7.terminology.r4`
-  7.3.0 → 7.5.0 und `hl7.fhir.uv.extensions.r4` 5.3.0 → 5.4.1, abgestimmt mit dem
-  MII-Metamodul. `hl7.fhir.uv.symptoms` 1.0.0 ist neu.
-* `Changed`: [Manifest-Parameter](Parameters-mii-param-symptom-manifest.html) —
-  SNOMED-CT-Expansionen verwenden die German Edition
-  `http://snomed.info/sct/11000274103/version/20261115` statt der International Edition vom
-  01.07.2025, wie es die [Terminology Version Policy](https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Terminology-Version-Policy) der MII für 2027 vorgibt.
+  7.3.0 → 7.5.0 and `hl7.fhir.uv.extensions.r4` 5.3.0 → 5.4.1, aligned with the MII meta module.
+  `hl7.fhir.uv.symptoms` 1.0.0 is new.
+* `Changed`: [Manifest parameters](Parameters-mii-param-symptom-manifest.html) — SNOMED CT
+  expansions use the German Edition `http://snomed.info/sct/11000274103/version/20261115` instead
+  of the International Edition of 2025-07-01, as the MII
+  [Terminology Version Policy](https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Terminology-Version-Policy) sets for 2027.
 
-**Version 2027.0.0-ballot** — 11.09.2026
+**Version 2027.0.0-ballot** — 2026-09-11
 
-Ballot-Release der Linie 2027. Der v2026-Zyklus endete beim ungetaggten Stand 2026.0.0-rc.1;
-seine Änderungen sind hier aufgeführt.
+Ballot release of the 2027 line. The v2026 cycle ended at the untagged state 2026.0.0-rc.1; its
+changes are listed here.
 
-* `Changed`: Der Implementierungsleitfaden wurde von Simplifier auf den HL7 IG Publisher und das
-  MII-KDS-Modul-Template migriert.
-* `Changed`: Abhängigkeiten für die Ballot-Linie 2027 angehoben: Meta-Modul 2026.0.0 →
-  2027.0.0-ballot, Deutsche Basisprofile 1.5.4 → 1.6.0, `hl7.fhir.eu.base` 0.1.0 → 2.0.0.
-* `Changed`: Kanonische URL des Moduls von `.../fhir/ext/modul-symptom` auf
-  `.../fhir/modul-symptom` umgestellt (v2026-Zyklus).
-* `Changed`: Die Profile `MII_PR_Symptom_Observation` und `MII_PR_Symptom_Condition` sind als
-  **abstrakt** markiert.
-* `Changed`: Deutsche Basisprofile von 1.4.0 auf 1.5.4 angehoben; `hl7.fhir.eu.base`
-  (EU-Core-BodyStructure) ergänzt.
-* `Added`: Beispiel `mii-exa-symptom-chestpain`.
-* `Removed`: Glasgow-Coma-Score-Profil samt ValueSets und Beispiel (auskommentiert im
-  FSH-Quelltext erhalten).
+* `Changed`: The implementation guide was migrated from Simplifier to the HL7 IG Publisher and the
+  MII KDS module template.
+* `Changed`: Dependencies raised for the 2027 ballot line: meta module 2026.0.0 → 2027.0.0-ballot,
+  German base profiles 1.5.4 → 1.6.0, `hl7.fhir.eu.base` 0.1.0 → 2.0.0.
+* `Changed`: Module canonical URL moved from `.../fhir/ext/modul-symptom` to
+  `.../fhir/modul-symptom` (v2026 cycle).
+* `Changed`: The profiles `MII_PR_Symptom_Observation` and `MII_PR_Symptom_Condition` are marked
+  **abstract**.
+* `Changed`: German base profiles raised from 1.4.0 to 1.5.4; `hl7.fhir.eu.base` (EU Core
+  BodyStructure) added.
+* `Added`: Example `mii-exa-symptom-chestpain`.
+* `Removed`: Glasgow Coma Score profile with its value sets and example (kept commented out in the
+  FSH sources).
 
-**Version 2024.0.0-ballot** — 17.11.2023
+**Version 2024.0.0-ballot** — 2023-11-17
 
-* `Added`: Ballot-Erstveröffentlichung des Moduls Symptom/klinischer Phänotyp (Simplifier-Paket
+* `Added`: Initial ballot publication of the Symptom/clinical phenotype module (Simplifier package
   `de.medizininformatikinitiative.kerndatensatz.symptom` 2024.0.0-ballot).

@@ -225,10 +225,10 @@ export function evaluate({ sushiConfig = null, igIni = null, packageJson = null,
       release
         ? "the demonstration page is still present on a release branch — remove all of: " +
           "input/pagecontent/rendering-artifacts.md, " +
-          "input/translations/en/pagecontent/rendering-artifacts.md, " +
+          "input/translations/de/pagecontent/rendering-artifacts.md, " +
           "the rendering-artifacts.md entry in sushi-config.yaml pages:, " +
           "the menu entry in input/includes/menu.xml and " +
-          "input/translations/en/includes/menu.xml, " +
+          "input/translations/de/includes/menu.xml, " +
           "the demo/ directory (its Liquid template), and the generator " +
           "scripts/gen-rendering-demo.py with its demo-en.md, demo-de.md and " +
           "rendering-demo-codes.json inputs"
@@ -261,7 +261,7 @@ export function evaluate({ sushiConfig = null, igIni = null, packageJson = null,
         release
           ? "optional pages still carry their OPTIONAL-PAGE marker on a release branch — decide each one: " +
             "KEEP it (delete the banner + marker comment in input/pagecontent/<page> AND " +
-            "input/translations/en/pagecontent/<page>) or REMOVE it (follow the per-entry procedure in " +
+            "input/translations/de/pagecontent/<page>) or REMOVE it (follow the per-entry procedure in " +
             "docs/optional-pages.md: delete both page files, the menu entry in both menu.xml files, " +
             "the sushi-config.yaml pages: entry and the page's unit in the IG-level .po catalogue)"
           : "optional pages awaiting a keep/remove decision — fine in development; decide each before a release (docs/optional-pages.md)");
@@ -299,7 +299,7 @@ export function evaluate({ sushiConfig = null, igIni = null, packageJson = null,
         release
           ? "pages still carry a scaffold ILLUSTRATIVE-EXAMPLE block on a release branch — delete the " +
             "example box and its marker comment in input/pagecontent/<page> AND " +
-            "input/translations/en/pagecontent/<page> (write the module's own content or adopt the " +
+            "input/translations/de/pagecontent/<page> (write the module's own content or adopt the " +
             "documented default text)"
           : "scaffold illustrative examples still present — fine in development; remove each before a release");
     } else if (asymmetric.length === 0) {
@@ -347,13 +347,11 @@ function readIfExists(path) {
 }
 
 /** Scan the two pagecontent trees for OPTIONAL-PAGE markers and pair the
- * languages per page name. Exported for the unit test.
- * This module is German-default (DE-first) with the English translation under
- * input/translations/en/ — the two trees are swapped against the template. */
+ * languages per page name. Exported for the unit test. */
 export function scanOptionalPages(root) {
   const dirs = {
-    de: join(root, "input", "pagecontent"),
-    en: join(root, "input", "translations", "en", "pagecontent"),
+    en: join(root, "input", "pagecontent"),
+    de: join(root, "input", "translations", "de", "pagecontent"),
   };
   const state = {}; // page name → { en, de }
   for (const [lang, dir] of Object.entries(dirs)) {
@@ -376,8 +374,8 @@ export function scanOptionalPages(root) {
 // Same shape as scanOptionalPages, for the ILLUSTRATIVE-EXAMPLE marker (M11).
 export function scanIllustrativeExamples(root) {
   const dirs = {
-    de: join(root, "input", "pagecontent"),
-    en: join(root, "input", "translations", "en", "pagecontent"),
+    en: join(root, "input", "pagecontent"),
+    de: join(root, "input", "translations", "de", "pagecontent"),
   };
   const state = {};
   for (const [lang, dir] of Object.entries(dirs)) {
@@ -402,10 +400,7 @@ export function scanIllustrativeExamples(root) {
 // Both shapes shipped once (security-and-privacy et al., fixed 2026-08-14).
 function scanDuplicateHeadings(root) {
   const norm = (s) => s.replace(/^[0-9.]+\s*/, "").trim().toLowerCase();
-  // page titles: DEFAULT language (German, DE-first) from sushi-config pages:,
-  // the ENGLISH translation from the IG-level .po under input/translations/en.
-  // (Variable names keep the template's en/de spelling; the ROLES are swapped —
-  // titlesEn = default-tree titles, titlesDe = translated-tree titles.)
+  // page titles: en from sushi-config pages:, de from the IG-level .po
   const titlesEn = {};
   const sushi = readIfExists(join(root, "sushi-config.yaml")) || "";
   let inPages = false, cur = null;
@@ -419,10 +414,10 @@ function scanDuplicateHeadings(root) {
   }
   const titlesDe = {};
   try {
-    const po = readdirSync(join(root, "input", "translations", "en"))
+    const po = readdirSync(join(root, "input", "translations", "de"))
       .find((f) => /^ImplementationGuide-.*\.po$/.test(f));
     if (po) {
-      const raw = readFileSync(join(root, "input", "translations", "en", po), "utf8");
+      const raw = readFileSync(join(root, "input", "translations", "de", po), "utf8");
       for (const m of raw.matchAll(/msgid "([^"]+)"\nmsgstr "([^"]+)"/g)) {
         for (const [page, en] of Object.entries(titlesEn)) if (en === m[1]) titlesDe[page] = m[2];
       }
@@ -430,9 +425,9 @@ function scanDuplicateHeadings(root) {
   } catch { /* no de catalogue: de pages checked for parent-duplicates only */ }
   const dirs = [
     ["input/pagecontent", titlesEn],
-    ["input/translations/en/pagecontent", titlesDe],
+    ["input/translations/de/pagecontent", titlesDe],
     ["input/intro-notes", null],
-    ["input/translations/en/intro-notes", null],
+    ["input/translations/de/intro-notes", null],
   ];
   const problems = [];
   for (const [dir, titles] of dirs) {

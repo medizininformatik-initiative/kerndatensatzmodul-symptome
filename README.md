@@ -9,8 +9,7 @@ der Medizininformatik-Initiative (MII).
 
 Der Leitfaden wird seit 2026-08-31 mit dem **HL7 IG Publisher** auf Basis des
 [MII-KDS-Modul-Templates](https://github.com/medizininformatik-initiative/mii-kds-module-template)
-gebaut — **deutschsprachig führend** (Deutsch ist die Standardsprache, Englisch
-die Übersetzung). Die frühere Simplifier-Projektstruktur ist in der
+gebaut, mit Englisch als Standardsprache und deutscher Übersetzung. Die frühere Simplifier-Projektstruktur ist in der
 Git-Historie erhalten.
 
 [![FHIR-Validierung](https://github.com/medizininformatik-initiative/kerndatensatzmodul-symptome/actions/workflows/validation.yml/badge.svg)](https://github.com/medizininformatik-initiative/kerndatensatzmodul-symptome/actions/workflows/validation.yml)
@@ -49,7 +48,7 @@ java -jar publisher.jar -ig ig.ini
 ```
 
 CI baut jeden Branch und veröffentlicht eine Vorschau unter
-`https://medizininformatik-initiative.github.io/kerndatensatzmodul-symptome/branches/<branch>/` (Deutsch unter `/`, Englisch unter `/en/`).
+`https://medizininformatik-initiative.github.io/kerndatensatzmodul-symptome/branches/<branch>/` (Englisch unter `/`, Deutsch unter `/de/`).
 
 Die generierten FHIR-Ressourcen (`fsh-generated/`) werden nicht auf `master`
 eingecheckt; `publish-fsh-generated.yml` legt sie bei jedem Push auf `master`
@@ -61,8 +60,8 @@ in den Branch [`fsh-generated`](../../tree/fsh-generated) ab.
 | --- | --- |
 | `sushi-config.yaml` | Metadaten des Moduls (Identität, Abhängigkeiten, Seitenbaum) |
 | `input/fsh/` | Profile, Logical Model, CapabilityStatement, Beispiele (FHIR Shorthand) |
-| `input/pagecontent/` | Die narrativen Seiten — **Deutsch, die Standardsprache** |
-| `input/translations/en/` | Englische Übersetzungen (Seiten, Menü, Seitentitel-`.po`) |
+| `input/pagecontent/` | Die narrativen Seiten auf **Englisch**, der Standardsprache |
+| `input/translations/de/` | Deutsche Übersetzungen (Seiten, Menü, Seitentitel-`.po`) |
 | `input/intro-notes/` | Einführungstexte, die auf den Artefakt-Seiten rendern |
 | `input/includes/menu.xml` | Navigationsmenü (eine Datei je Sprache) |
 | `qc/custom.rules.yaml`, `advisor.json` | Regeln/Toleranzen der MII-Validierung |

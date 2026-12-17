@@ -1,141 +1,134 @@
 <!-- markdownlint-disable MD041 -->
 
-### FHIR-Profile
+### FHIR profiles
 
-Die Arbeiten der Kerndatensatzspezifikationen basieren, wo möglich, auf
-internationalen Standards und Terminologien. Insbesondere sei hier die
+Wherever possible, the work on the core data set specifications is based on
+international standards and terminologies. The
 [International Patient Summary](http://hl7.org/fhir/uv/ips/history.html)
-hervorgehoben. Eine Anpassung an die allgemeinen Gegebenheiten des deutschen
-Gesundheitswesens erfolgt durch die Verwendung der
-[Deutschen Basisprofile](https://ig.fhir.de/basisprofile-de/1.6.0/Home.html)
-von HL7 Deutschland.
+deserves particular mention here. Adaptation to the general conditions of the
+German health care system is achieved by using the
+[German base profiles](https://ig.fhir.de/basisprofile-de/1.6.0/Home.html) of
+HL7 Germany.
 
-Alle Elemente des Kerndatensatzes, angepasst an die Details und Anforderungen
-für die Use Cases der Medizininformatik-Initiative, werden nachfolgend in Form
-von FHIR StructureDefinitions beschrieben. Die Notwendigkeit der Anpassung der
-FHIR-Profile wird in textueller Form unterhalb der jeweiligen Profile
-erläutert.
+All elements of the core data set, adapted to the details and requirements of
+the use cases of the Medical Informatics Initiative, are described below in
+the form of FHIR StructureDefinitions. The necessity of adapting the FHIR
+profiles is explained in textual form beneath the respective profiles.
 
 <div class="ig-highlight ig-highlight-orange">
-<h4>Verpflichtende / must-support Elemente</h4>
-<p>Für verpflichtende oder als must-support markierte Elemente sei an dieser
-Stelle auf die entsprechenden
-<a href="https://hl7.org/fhir/uv/ips/design.html#must-support">Regeln der IPS</a>
-verwiesen, die auch für diesen ImplementationGuide gelten.</p>
+<h4>Mandatory / must-support elements</h4>
+<p>For mandatory or must-support elements, reference is made to the
+corresponding
+<a href="https://hl7.org/fhir/uv/ips/design.html#must-support">IPS rules</a>,
+which also apply to this implementation guide.</p>
 </div>
 
-> Die Profile dieses
-> Moduls:
+> This module's
+> profiles:
 > **[MII PR Symptom Observation](StructureDefinition-mii-pr-symptom-observation.html)**
-> — abstraktes Profil für Beobachtungen (Symptome, Messungen, Phänotypen) ·
+> — abstract profile for observations (symptoms, measurements, phenotypes) ·
 > **[MII PR Symptom Condition](StructureDefinition-mii-pr-symptom-condition.html)**
-> — abstraktes Profil für klinische Zustände, Probleme und Diagnosen ·
+> — abstract profile for clinical states, problems and diagnoses ·
 > **[MII PR Symptom Functional Assessment Collection](StructureDefinition-mii-pr-symptom-functional-assessment-collection.html)**
-> — Gruppierung der Ergebnisse eines Funktionsassessments ·
+> — groups the results of a functional assessment ·
 > **[MII PR Symptom Functional Assessment Observation](StructureDefinition-mii-pr-symptom-functional-assessment-observation.html)**
-> — einzelnes Ergebnis eines Funktionsassessments.
+> — single result of a functional assessment.
 {: .ig-highlight .ig-highlight-blue}
 
-### Beziehung zwischen Observation und Condition
+### Relationship between Observation and Condition
 
-**Hinweis**: Der Inhalt dieses Abschnitts basiert auf dem
+**Note**: The content of this section is based on the
 [HL7 FHIR Symptoms Implementation Guide](https://hl7.org/fhir/uv/symptoms/STU1/en/diagnosis.html).
-Die Entwicklung dieses Implementation Guides wird eng verfolgt und dient als
-Vorlage für diesen Leitfaden.
+The development of that implementation guide is being followed closely and
+serves as a template for this guide.
 
-#### Beziehung zwischen Symptomen und Diagnosen
+#### Relationship between symptoms and diagnoses
 
-In der klinischen Dokumentation stellen Symptome den subjektiven Nachweis eines
-Gesundheitszustands dar, der typischerweise vom Patienten erlebt und berichtet
-wird (z.B. "Müdigkeit", "Brustschmerzen", "Übelkeit"). Diagnosen hingegen
-stellen die klinische Interpretation oder Bestimmung einer zugrunde liegenden
-Erkrankung dar, die ein oder mehrere Symptome oder Befunde erklärt (z.B.
-"Pneumonie", "Myokardinfarkt", "Anämie").
+In clinical documentation, symptoms represent the subjective evidence of a
+health condition, typically experienced and reported by the patient (e.g.
+"fatigue", "chest pain", "nausea"). Diagnoses, on the other hand, represent
+the clinical interpretation or determination of an underlying disease that
+explains one or more symptoms or findings (e.g. "pneumonia", "myocardial
+infarction", "anemia").
 
-Innerhalb von FHIR werden diese beiden Arten von Informationen durch
-unterschiedliche, aber sich ergänzende Ressourcen repräsentiert:
+Within FHIR, these two kinds of information are represented by different but
+complementary resources:
 
-| Klinisches Konzept | FHIR-Ressource | Terminologien | Beschreibung |
+| Clinical concept | FHIR resource | Terminologies | Description |
 |---------------------|----------------|---------------|--------------|
-| Symptom | Observation | SNOMED CT, LOINC | Erfasst das Vorhandensein, die Abwesenheit, den Schweregrad oder die Eigenschaften eines Symptoms, wie es vom Patienten berichtet oder von einem Kliniker beobachtet wird. |
-| Diagnose | Condition | SNOMED CT, ICD-10, ICD-11 | Repräsentiert die diagnostische Schlussfolgerung oder Krankheitsidentifikation des Klinikers, die ein oder mehrere Symptome und Befunde erklärt. |
+| Symptom | Observation | SNOMED CT, LOINC | Captures the presence, absence, severity or characteristics of a symptom as reported by the patient or observed by a clinician. |
+| Diagnosis | Condition | SNOMED CT, ICD-10, ICD-11 | Represents the clinician's diagnostic conclusion or disease identification that explains one or more symptoms and findings. |
 
-Beide Ressourcentypen können innerhalb einer Patientenakte koexistieren und
-sind häufig verknüpft, um klinisches Reasoning, Qualitätsmessung und
-Anwendungsfälle für klinische Entscheidungsunterstützung zu unterstützen.
+Both resource types can coexist within a patient record and are frequently
+linked to support clinical reasoning, quality measurement and clinical
+decision support use cases.
 
-#### Verknüpfung von Symptomen und Diagnosen in FHIR
+#### Linking symptoms and diagnoses in FHIR
 
-FHIR bietet mehrere Mechanismen zur Herstellung von Beziehungen zwischen
-Observations, die Symptome repräsentieren, und Conditions, die Diagnosen
-repräsentieren.
+FHIR offers several mechanisms for establishing relationships between
+Observations representing symptoms and Conditions representing diagnoses.
 
 ##### Condition.evidence.detail
 
-Der primäre Mechanismus zur Verknüpfung einer Condition mit unterstützenden
-Nachweisen ist das Element `Condition.evidence.detail`. Dies ermöglicht es
-einer Condition, auf eine oder mehrere Observations (Symptome, Testergebnisse
-oder andere Befunde) zu verweisen, die zur diagnostischen Schlussfolgerung
-beigetragen haben.
+The primary mechanism for linking a Condition to supporting evidence is the
+`Condition.evidence.detail` element. This allows a Condition to reference one
+or more Observations (symptoms, test results or other findings) that
+contributed to the diagnostic conclusion.
 
-##### Observation Extension: associatedSymptomOrCondition
+##### Observation extension: associatedSymptomOrCondition
 
-Bei der Dokumentation einer Symptom-Observation kann die Extension
-`associatedSymptomOrCondition` dieses Symptom mit einer bekannten oder
-vermuteten Condition verknüpfen, auf die es sich bezieht.
+When documenting a symptom Observation, the `associatedSymptomOrCondition`
+extension can link that symptom to a known or suspected Condition to which it
+relates.
 
-#### Konzeptionelles Modell
+#### Conceptual model
 
 ```
-Patientenerlebnis → Symptom (Observation) → Klinische Interpretation → Diagnose (Condition)
+Patient experience → Symptom (Observation) → Clinical interpretation → Diagnosis (Condition)
 ```
 
-- **Symptome (Observations)** liefern die evidenzbasierte Grundlage für das
-  diagnostische Reasoning.
-- **Diagnosen (Conditions)** repräsentieren die resultierende klinische
-  Interpretation und verweisen häufig auf die Observations, die sie
-  unterstützen.
+- **Symptoms (Observations)** provide the evidence-based foundation for
+  diagnostic reasoning.
+- **Diagnoses (Conditions)** represent the resulting clinical interpretation
+  and frequently reference the Observations that support them.
 
-#### Implementierungshinweise
+#### Implementation notes
 
-- **Nachvollziehbarkeit**: Verwenden Sie `Condition.evidence.detail`, um eine
-  nachvollziehbare, computergestützte Verknüpfung zwischen diagnostischen
-  Schlussfolgerungen und ihren unterstützenden Befunden aufrechtzuerhalten.
-- **Symptom-Clustering**: Mehrere Symptom-Observations können mittels
-  `Observation.hasMember` gruppiert werden, oder gemeinsam über einen
-  `Questionnaire`/`QuestionnaireResponse` oder ein Observation-Panel erfasst
-  werden.
-- **Zeitlicher Kontext**: Fügen Sie `effective[x]`-Elemente bei Observations
-  und Conditions hinzu, um Zeitpunkt und Reihenfolge korrekt widerzuspiegeln.
-- **Provenienz & Sicherheit**: Erfassen Sie die Provenienz (wer hat das Symptom
-  dokumentiert) und den Sicherheits-/Verifizierungsstatus der Condition (z.B.
-  `Condition.verificationStatus`), um zu verdeutlichen, ob eine Diagnose
-  vorläufig, bestätigt oder widerlegt ist.
-- **Terminologie-Ausrichtung**: Bevorzugen Sie SNOMED CT für klinische
-  Konzepte (Symptome und Conditions), um semantische Verknüpfungen zu
-  ermöglichen. Verwenden Sie LOINC für strukturierte Instrumente oder vom
-  Patienten berichtete Messungen, wo dies angemessen ist. Verwenden Sie
-  ICD-10/ICD-11 für Abrechnungs-/Klassifizierungszwecke, während klinische
-  Codes für die Interoperabilität erhalten bleiben.
-- **Multiplizität**: Eine einzelne Observation (Symptom) kann mehrere
-  Conditions bekräftigen; ebenso kann eine einzelne Condition durch mehrere
-  Observations gestützt werden.
+- **Traceability**: Use `Condition.evidence.detail` to maintain a traceable,
+  computable link between diagnostic conclusions and their supporting
+  findings.
+- **Symptom clustering**: Multiple symptom Observations can be grouped using
+  `Observation.hasMember`, or captured together via a
+  `Questionnaire`/`QuestionnaireResponse` or an Observation panel.
+- **Temporal context**: Add `effective[x]` elements to Observations and
+  Conditions to correctly reflect timing and sequence.
+- **Provenance & certainty**: Capture the provenance (who documented the
+  symptom) and the certainty/verification status of the Condition (e.g.
+  `Condition.verificationStatus`) to clarify whether a diagnosis is
+  provisional, confirmed or refuted.
+- **Terminology alignment**: Prefer SNOMED CT for clinical concepts (symptoms
+  and conditions) to enable semantic linking. Use LOINC for structured
+  instruments or patient-reported measurements where appropriate. Use
+  ICD-10/ICD-11 for billing/classification purposes while clinical codes are
+  retained for interoperability.
+- **Multiplicity**: A single Observation (symptom) can corroborate several
+  Conditions; likewise, a single Condition can be supported by several
+  Observations.
 
-#### Zusammenfassung
+#### Summary
 
-| Aspekt | Symptom | Diagnose |
+| Aspect | Symptom | Diagnosis |
 |--------|---------|----------|
-| Klinische Natur | Erlebte oder beobachtete Manifestation | Zugrunde liegende Ursache oder Interpretation |
-| Primäre FHIR-Ressource | Observation | Condition |
-| Beziehungselement | Observation.extension:associatedSymptomOrCondition | Condition.evidence.detail |
-| Typische Codes | SNOMED CT (z.B. Schmerz in der Brust), LOINC (z.B. Schweregrad der Übelkeit) | SNOMED CT, ICD-10 (z.B. Pneumonie, Migräne) |
-| Beispielhafte Beziehung | Symptom unterstützt eine oder mehrere Conditions | Condition verweist auf mehrere unterstützende Observations |
+| Clinical nature | Experienced or observed manifestation | Underlying cause or interpretation |
+| Primary FHIR resource | Observation | Condition |
+| Relationship element | Observation.extension:associatedSymptomOrCondition | Condition.evidence.detail |
+| Typical codes | SNOMED CT (e.g. chest pain), LOINC (e.g. nausea severity) | SNOMED CT, ICD-10 (e.g. pneumonia, migraine) |
+| Example relationship | A symptom supports one or more Conditions | A Condition references several supporting Observations |
 
-#### Best Practice
+#### Best practice
 
-Verwenden Sie `Condition.evidence.detail`, um Conditions mit den Observations
-(Symptomen) zu verknüpfen, die sie unterstützen. Optional kann
-`Observation.extension:associatedSymptomOrCondition` verwendet werden, um die
-umgekehrte Beziehung anzugeben. Stellen Sie eine konsistente Kodierung,
-Provenienz und zeitliche Ausrichtung sicher, um computergestütztes Reasoning
-und Interoperabilität zu unterstützen.
+Use `Condition.evidence.detail` to link Conditions to the Observations
+(symptoms) that support them. Optionally, use
+`Observation.extension:associatedSymptomOrCondition` to state the reverse
+relationship. Ensure consistent coding, provenance and temporal alignment to
+support computable reasoning and interoperability.

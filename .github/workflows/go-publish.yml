@@ -897,16 +897,16 @@ jobs:
           # duplicate root package.json).
           tar -xOzf source/output/package.tgz package/package.json \
             > "${RUNNER_TEMP}/built-package.json"
-          # Registry languages: German first (this module renders DE-first,
-          # i18n-default-lang: de), English second.
+          # Registry languages: English first (the IG's default rendering
+          # language, i18n-default-lang: en), German second.
           node automation/scripts/fix-ig-registry-entry.mjs \
             publication/ig-registry/fhir-ig-list.json \
             source/publication-request.json \
             "${RUNNER_TEMP}/built-package.json" \
             "${CANONICAL}" \
             "${PUBLICATION_BASE}/history.html" \
-            de \
-            en
+            en \
+            de
 
           {
             echo "### FHIR IG Registry handoff"

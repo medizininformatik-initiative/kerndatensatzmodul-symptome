@@ -1,15 +1,12 @@
 #!/usr/bin/env bash
-# language-model-check.sh — guard the GERMAN-default / English-translation model.
+# language-model-check.sh — guard the English-default / German-translation model.
 #
-# This module (DE-first since the 2026-08-31 migration to the IG Publisher)
-# renders in GERMAN by
-# default (sushi-config.yaml `i18n-default-lang: de`) with an ENGLISH translation
-# under `input/translations/en/` — the INVERSE of the template default, per the
-# MII meta-wiki Release-2027 note "IG Umbau — DE First" and the source guide
-# (German-only). The template's original script guarded the EN-default model;
-# its PATTERNS are INVERTED here (allowlisting every hit would be whack-a-mole —
-# execution lesson from the Studie migration; upstream template issue candidate:
-# parameterize the guarded language, module-template issue #9).
+# This IG renders in ENGLISH by default (sushi-config.yaml
+# `i18n-default-lang: en`) with a GERMAN translation under
+# `input/translations/de/` — the same model as kerndatensatz-basis. Prose that
+# calls German the default/leading/authoritative/source language contradicts the
+# shipped configuration, and it has crept back in more than once, so it fails
+# here instead of shipping to module authors.
 #
 #   scripts/language-model-check.sh        # scan the tracked text files
 #
@@ -18,47 +15,41 @@
 # Legitimate hits go in ALLOW below, one "<path>|<substring>" per entry — do NOT
 # weaken PATTERNS.
 #
-# Not scanned: input/translations/en/** (the English translation itself),
-# docs/** (template-inherited recipes that describe the TEMPLATE's en-default
-# model in general terms — kept verbatim; the module's own language model is
-# stated in README.md and sushi-config.yaml), and this file. Binary files are skipped by
-# `git grep -I`.
+# Not scanned: input/translations/de/** (the German translation itself),
+# ig-template/** (the vendored mirror — fix it in ig-template-mii-kds and
+# re-sync), and this file. Binary files are skipped by `git grep -I`.
 #
 # Bash 3.2 compatible.
 set -u
 cd "$(dirname "$0")/.." || exit 1
 
-# Phrases that assert the wrong language model for THIS module (English-default
-# vocabulary). Inverted from the template's curated EN-default set.
+# Phrases that assert the wrong language model. Curated, not fuzzy: every entry
+# below was an actual defect in this repo.
 #
 # Word boundaries are written as `[^A-Za-z]` / `(^|[^A-Za-z])` / `([^A-Za-z]|$)`,
 # NOT as `\b`: git's built-in regex engine is not the GNU one, and it silently
 # matches nothing for a `\b` pattern on some platforms — a guard that quietly
-# under-matches is worse than no guard.
+# under-matches is worse than no guard. The sibling ig-template-mii-kds script
+# writes them the same way.
 PATTERNS=(
-  'english[^.]{0,30}[^A-Za-z](default|leading|authoritative|binding)([^A-Za-z]|$)'
-  'english[^A-Za-z]{0,6}(is|stays|remains|as)?[^A-Za-z]{0,6}(the[^A-Za-z]{0,6})?(source|original)([^A-Za-z]|$)'
-  'english[^.]{0,25}[^A-Za-z]the (source|original)([^A-Za-z]|$)'
-  'falls back to english'
-  'leave it english'
-  'english-led([^A-Za-z]|$)'
-  'english starter page'
-  '(^|[^A-Za-z])en-default([^A-Za-z]|$)'
-  'back to de-default'
-  'englisch \(standardsprache\)'
-  'i18n-default-lang:[^A-Za-z]{0,4}en([^A-Za-z]|$)'
-  'input/translations/de([^A-Za-z]|$)'
+  'german[^.]{0,30}[^A-Za-z](default|leading|authoritative|binding)([^A-Za-z]|$)'
+  'german[^A-Za-z]{0,6}(is|stays|remains|as)?[^A-Za-z]{0,6}(the[^A-Za-z]{0,6})?(source|original)([^A-Za-z]|$)'
+  'german[^.]{0,25}[^A-Za-z]the (source|original)([^A-Za-z]|$)'
+  'falls back to german'
+  'leave it german'
+  'german-led([^A-Za-z]|$)'
+  'german starter page'
+  '(^|[^A-Za-z])de-default([^A-Za-z]|$)'
+  'back to en-default'
+  'deutsch \(standardsprache\)'
+  'i18n-lang:[^]]{0,20}[^A-Za-z]en([^A-Za-z]|$)'
+  'input/translations/en([^A-Za-z]|$)'
 )
 
 # Reviewed exceptions: "<path>|<substring of the offending line>", one per line.
-ALLOW='scripts/publication-url-consistency.template-test.mjs|is English-default
-scripts/publication-url-consistency.template-test.mjs|i18n-default-lang: en
-scripts/self-check-substitute.sh|input/translations/de/ImplementationGuide
-skills/wiki-consistency-check/references/check-matrix.md|i18n-default-lang'
-# Reasons: the .template-test.mjs runs ONLY on the template repo (endsWith guard)
-# and asserts the TEMPLATE's en-default; self-check-substitute documents the
-# template's rename mechanics; the check-matrix documents the template-wide
-# reading and explicitly defers to the module's own setting.
+# A module author writing their own prose can record a legitimate hit here
+# without blanking a whole file from the scan.
+ALLOW=''
 
 args=()
 for pattern in "${PATTERNS[@]}"; do
@@ -66,15 +57,15 @@ for pattern in "${PATTERNS[@]}"; do
 done
 
 hits="$(git grep -n -I -i -E "${args[@]}" -- . \
-  ':(exclude)input/translations/en' \
-  ':(exclude)docs' \
+  ':(exclude)input/translations/de' \
+  ':(exclude)ig-template' \
   ':(exclude)scripts/language-model-check.sh')"
 rc=$?
 
 # git grep exits 0 on a hit, 1 on no hit, and >1 on an error. The error case
 # must not be mistaken for a clean tree, so the status is handled explicitly.
 case "$rc" in
-  1) echo "language-model-check: no English-default residue found."; exit 0;;
+  1) echo "language-model-check: no German-default residue found."; exit 0;;
   0) ;;
   *) echo "ERROR: git grep failed (exit $rc)." >&2; exit "$rc";;
 esac
@@ -104,18 +95,19 @@ EOF
 if [ "$status" != 0 ]; then
   cat >&2 <<'MSG'
 
-English-default language residue found (see the lines above).
+German-default language residue found (see the lines above).
 
-This IG is GERMAN-default with an English translation (owner decision, DE-first):
-  - input/pagecontent/**            German  — the source
-  - input/translations/en/**        English — the translation, renders on /en/
-  - input/includes/menu.xml         German  — the source menu
-There is no input/translations/de/ in this module.
+This IG is English-default with a German translation:
+  - input/pagecontent/**            English — the source
+  - input/translations/de/**        German  — the translation, renders on /de/
+  - input/includes/menu.xml         English — the source menu
+There is no input/translations/en/, and kerndatensatz-basis is en-default too,
+so "deviates from basis" is never the right rewrite — delete such claims.
 
 If a hit is legitimate, add it to ALLOW in scripts/language-model-check.sh with a
 reason in the commit message. Do not widen the exclusions or relax PATTERNS.
 MSG
 else
-  echo "language-model-check: no English-default residue found."
+  echo "language-model-check: no German-default residue found."
 fi
 exit "$status"

@@ -1,34 +1,24 @@
-Clinical states, problems, diagnoses or other events and situations.
-Conditions can be documented by health professionals as descriptions of
-diseases. Conditions can be expressed by patients themselves in the course of
-an anamnesis (symptom).
+Klinische Zustände, Probleme, Diagnosen oder andere Ereignisse und Situationen. Conditions können als Beschreibung von Krankheiten von Health Professionals dokumentiert sein. Conditions können im Rahmen einer Anamnese vom Patienten selber geäußert werden (Symptom).
 
 <div class="ig-highlight ig-highlight-orange">
-<h3>Abstract profile</h3>
-<p>This StructureDefinition is marked abstract and cannot be instantiated
-directly. It serves exclusively as the basis for concrete profiles deriving
-from it. Instances must always use a concrete sub-type.</p>
+<h3>Abstraktes Profil</h3>
+<p>Diese StructureDefinition ist als abstrakt markiert und kann nicht direkt instanziiert werden. Sie dient ausschließlich als Grundlage für konkrete Profile, die von ihr ableiten. In Instanzen muss immer ein konkreter Sub-Typ verwendet werden.</p>
 </div>
 
-**Diagnostic certainty**
+**Diagnosesicherheit**
 
-The presence or absence of a clinical state or a diagnosis can be recorded
-via the elements `Condition.clinicalStatus` and
-`Condition.verificationStatus`.
+Das Vorhandensein oder die Abwesenheit eines klinischen Zustandes oder einer Diagnose kann über die Elemente `Condition.clinicalStatus` und `Condition.verificationStatus` festgehalten werden.
 
-The following combinations of `clinicalStatus` and `verificationStatus` are
-necessary to equivalently represent the four values of diagnostic certainty:
+Folgende Kombinationen aus `clinicalStatus` und `verificationStatus` sind notwendig, um die vier Ausprägungen für Diagnosesicherheit äquivalent abzubilden:
 
-- A (excluded) => clinicalStatus = empty, verificationStatus="refuted"
-- G (confirmed diagnosis) => clinicalStatus = "active", verificationStatus="confirmed"
-- V (suspected / to rule out) => clinicalStatus = "active", verificationStatus="provisional" or "differential"
-- Z (status post) => clinicalStatus = "resolved", verificationStatus="confirmed"
+- A (ausgeschlossen) => clinicalStatus = leer, verificationStatus="refuted"
+- G (gesicherte Diagnose) => clinicalStatus = "active", verificationStatus="confirmed"
+- V (Verdacht auf / zum Ausschluss von) => clinicalStatus = "active", verificationStatus="provisional" oder "differential"
+- Z (Zustand nach) => clinicalStatus = "resolved", verificationStatus="confirmed"
 
-See also diagnostic certainty in the
-[FHIR base profiles](https://ig.fhir.de/basisprofile-de/1.6.0/ig-markdown-Ressourcen-DiagnosenCondition.html)
-and in the [MII Diagnosis module](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0).
+Siehe dazu auch Diagnosesicherheit in den [FHIR Basisprofilen](https://ig.fhir.de/basisprofile-de/1.6.0/ig-markdown-Ressourcen-DiagnosenCondition.html) und im [MII Modul Diagnose](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0).
 
-### Must-support elements
+### Must-Support-Elemente
 
 <table class="grid">
 <thead><tr><th>Feldname</th><th>Kurzbeschreibung</th><th>Hinweise</th></tr></thead>
@@ -57,7 +47,7 @@ and in the [MII Diagnosis module](https://medizininformatik-initiative.github.io
 <tr><td><code>Condition.evidence.detail</code></td><td></td><td></td></tr>
 </tbody>
 </table>
-### Mapping to the Logical Model
+### Mapping auf das Logical Model
 
 <table class="grid">
 <thead><tr><th>FHIR</th><th>Datensatz</th><th>Erklärung</th></tr></thead>
@@ -93,6 +83,6 @@ and in the [MII Diagnosis module](https://medizininformatik-initiative.github.io
 <tr><td><code>Condition.encounter</code></td><td>mii-lm-symptom.Condition.Fall</td><td>Link auf Behandlungsfall</td></tr>
 </tbody>
 </table>
-### Examples
+### Beispiele
 
-- Example of a Condition resource: [mii-exa-symptom-vitreoretinochoroidopathy](Condition-mii-exa-symptom-vitreoretinochoroidopathy.html)
+- Beispiel einer Condition-Ressource: [mii-exa-symptom-vitreoretinochoroidopathy](Condition-mii-exa-symptom-vitreoretinochoroidopathy.html)

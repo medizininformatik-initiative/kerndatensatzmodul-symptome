@@ -1,157 +1,150 @@
 <!-- markdownlint-disable MD041 -->
 
-### Einleitung
+### Introduction
 
-Die vorliegende Spezifikation beschreibt die FHIR-Repräsentation des
-Kerndatensatz-Moduls 'Symptom/klinischer Phänotyp' der
-Medizininformatik-Initiative. Im Folgenden werden die Use Cases des Moduls, sowie
-die dazugehörigen FHIR-Profile und Terminologie-Ressourcen in ihrer
-verbindlichen Form beschrieben.
+This specification describes the FHIR representation of the core data set
+module "Symptom/clinical phenotype" of the Medical Informatics Initiative.
+The module's use cases and the corresponding FHIR profiles and terminology
+resources are described below in their binding form.
 
-| Veröffentlichung |               |
+| Publication |               |
 |------------------|---------------|
-| Datum            | 2026-12-17 |
-| Version          | 2027.0.0 (CalVer `JJJJ.n.n`) |
+| Date             | 2026-12-17 |
+| Version          | 2027.0.0 (CalVer `YYYY.n.n`) |
 | Status           | active        |
 | Realm            | DE            |
 
-### Beschreibung Modul
+### Module description
 
-![Übersicht Modul Symptome](17_Abbildung_Symptome_de.jpg){: style="max-width:100%"}
+![Overview of the Symptom module](18_Abbildung_Symptome_en.jpg)
 
-Das Erweiterungsmodul Symptome/klinischer Zustand ermöglicht Repräsentationen
-klinischer Zustände bzw. klinischer Beobachtungen, wie sie in der klinischen
-Dokumentation entweder als Symptome, klinische Probleme, Erkrankungen und
-Dispositionen oder als Befunde, Beobachtungen und Messungen angegeben sind.
-Dabei sollen diese zusammenfassend als Zustand (Condition) bzw. Beobachtung
-(Observation) repräsentiert werden. Zusammenhängende Darstellungen aus
-Beobachtungen und daraus abgeleiteten Interpretationen sind möglich und können
-hierarchisch zu komplexen Aggregaten (klinische Phänotypen) aufgebaut werden.
-Dieses Modul kann immer dann eingesetzt werden, wenn es keine spezifischen
-Repräsentationen in bereits vorhandenen dedizierten Modulen wie z. B. Diagnose
-oder Labor gibt oder wenn diese aus verschiedensten Gründen nicht anwendbar
-sind. Es ist jeweils im Kontext einer spezifischen Anwendung zu prüfen, ob
-dieses Erweiterungsmodul eingesetzt werden kann und soll. Innerhalb einer
-Condition erfolgt keine Unterscheidung zwischen Symptomen, Erkrankungen und
-Dispositionen, da sie schwierig und ambivalent ist und daher in der klinischen
-Medizin kaum eine Bedeutung hat. Die Unterscheidung zwischen Zustand
-(Condition) und Beobachtung (Observation) hingegen ist von praktischer
-Bedeutung. Charakteristisch für Observations ist, vereinfacht formuliert, die
-Repräsentation von Messungen oder Befragungen über Attribut-Wert- oder
-Frage-Antwort-Paare. Es sei an dieser Stelle auf die Beschreibung der FHIR
-Ressourcen Condition und Observation hingewiesen, auf die wir uns auch im
-Folgenden beziehen.
+The extension module Symptoms/clinical state enables representations of
+clinical states and clinical observations as they appear in clinical
+documentation — either as symptoms, clinical problems, diseases and
+dispositions, or as findings, observations and measurements. These are
+represented in summary form as a state (Condition) or an observation
+(Observation). Connected representations built from observations and the
+interpretations derived from them are possible and can be assembled
+hierarchically into complex aggregates (clinical phenotypes). This module can
+be used whenever no specific representation exists in already available
+dedicated modules such as Diagnosis or Laboratory, or when those are not
+applicable for various reasons. Whether this extension module can and should
+be used must be examined in the context of each specific application. Within
+a Condition, no distinction is made between symptoms, diseases and
+dispositions, since that distinction is difficult and ambivalent and
+therefore of little relevance in clinical medicine. The distinction between a
+state (Condition) and an observation (Observation), however, is of practical
+importance. Put simply, Observations characteristically represent
+measurements or questionings via attribute–value or question–answer pairs.
+Reference is made here to the descriptions of the FHIR resources Condition
+and Observation, to which the following also refers.
 
-(Krankheits-) Zustände können von den zugrundeliegenden Beobachtungen eindeutig
-abgegrenzt werden: Zustände sind zusammenfassende/beurteilende Feststellungen
-(z. B. Anämie) oder anamnestische Auskünfte über zugrundeliegende Beobachtungen
-oder Messungen (Hämoglobin-Gehalt mit einem Wert/Quantität).
+(Disease) states can be clearly distinguished from the underlying
+observations: states are summarizing/assessing determinations (e.g. anemia)
+or anamnestic statements about underlying observations or measurements
+(hemoglobin content with a value/quantity).
 
-### Zielgruppe
+### Audience
 
-Dieser Implementierungsleitfaden richtet sich an:
+This implementation guide is addressed to:
 
 <div class="ig-highlight ig-highlight-blue">
-<h4>Implementierende</h4>
-<p>Datenintegrationszentren (DIZ), Software-Entwickelnde und System-Architekt:innen, die FHIR-basierte Lösungen umsetzen.<br/>
-→ siehe <a href="profiles.html">Profile</a> und <a href="logical-models.html">Logische Modelle</a>.</p>
+<h4>Implementers</h4>
+<p>Data integration centers (DIC), software developers and system architects
+implementing FHIR-based solutions.<br/>
+→ see <a href="profiles.html">Profiles</a> and <a href="logical-models.html">Logical Models</a>.</p>
 </div>
 
 <div class="ig-highlight ig-highlight-green">
-<h4>Forschende</h4>
-<p>Wissenschaftler:innen, die KDS-Daten für die medizinische Forschung nutzen.<br/>
-→ siehe <a href="guidance.html">Anleitung</a>.</p>
+<h4>Researchers</h4>
+<p>Scientists using core-data-set data for medical research.<br/>
+→ see <a href="guidance.html">Guidance</a>.</p>
 </div>
 
-### Inhalt dieses Leitfadens
+### Contents of this guide
 
-- **[Anleitung](guidance.html)** — Einstieg und fachliche Hinweise.
-- **Konformität** — die KDS-weiten Konformitätsregeln (Anforderungssprache,
-  Must-Support, Umgang mit fehlenden Daten) pflegt zentral das
-  [Meta-Modul](https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance);
-  die modul-spezifischen Aspekte zu
-  [Sicherheit und Datenschutz](security-and-privacy.html) sind Teil dieses
-  Leitfadens.
-- **[Profile](profiles.html)** und die weiteren
-  **[Artefakt-Seiten](artifacts.html)** — die technischen Artefakte.
-- **[Beispiele](examples.html)** — Beispielinstanzen.
-- **[Abhängigkeiten](ImplementationGuide-mii-ig-symptom.html)** — die
-  ImplementationGuide-Ressource mit Abhängigkeitstabelle, versionsübergreifender
-  Analyse und Urheberrechtshinweisen.
+- **[Guidance](guidance.html)** — getting started and subject-matter notes.
+- **Conformance** — the KDS-wide conformance rules (requirement language,
+  must-support, handling of missing data) are maintained centrally by the
+  [Meta module](https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance);
+  the module-specific aspects of
+  [Security and Privacy](security-and-privacy.html) are part of this guide.
+- **[Profiles](profiles.html)** and the further
+  **[artifact pages](artifacts.html)** — the technical artifacts.
+- **[Examples](examples.html)** — example instances.
+- **[Dependencies](ImplementationGuide-mii-ig-symptom.html)** — the
+  ImplementationGuide resource with its dependency table, cross-version
+  analysis and copyright notes.
 
-### Verwandte Leitfäden
+### Related guides
 
-Dieses Modul ist Teil des MII-Kerndatensatzes; die weiteren KDS-Module und ihre
-Abhängigkeiten sind unter
-[medizininformatik-initiative.de](https://www.medizininformatik-initiative.de/)
-beschrieben.
+This module is part of the MII core data set; the other KDS modules and their
+dependencies are described at
+[medizininformatik-initiative.de](https://www.medizininformatik-initiative.de/).
 
-> Formale Abhängigkeiten
-> dieses Moduls (siehe `dependencies` in `sushi-config.yaml`): das
-> [Meta-Modul](https://github.com/medizininformatik-initiative/kerndatensatz-meta)
-> (`2027.0.0`) und die
-> [Deutschen Basisprofile](https://ig.fhir.de/basisprofile-de/1.6.0/Home.html)
-> (`1.6.0`). Die fachlichen
-> Bezüge zu den Modulen Diagnose, Labor und Person beschreibt die
-> [Anleitung für Implementierende](implementer-guidance.html).
+> Formal dependencies of
+> this module (see `dependencies` in `sushi-config.yaml`): the
+> [Meta module](https://github.com/medizininformatik-initiative/kerndatensatz-meta)
+> (`2027.0.0`) and the
+> [German base profiles](https://ig.fhir.de/basisprofile-de/1.6.0/Home.html)
+> (`1.6.0`). The subject-matter
+> relationships to the Diagnosis, Laboratory and Person modules are described
+> in the [Guidance for Implementers](implementer-guidance.html).
 {: .ig-highlight .ig-highlight-blue}
 
-Weitere FHIR-Implementierungsleitfäden finden Sie im offiziellen
-**[FHIR IG Registry](https://fhir.org/guides/registry/)** (Quelle:
+Further FHIR implementation guides can be found in the official
+**[FHIR IG Registry](https://fhir.org/guides/registry/)** (source:
 [`FHIR/ig-registry`](https://github.com/FHIR/ig-registry)).
 
-### Impressum
+### Imprint
 
-Dieser Leitfaden ist im Rahmen der Medizininformatik-Initiative erstellt worden
-und unterliegt per Governance-Prozess dem Abstimmungsverfahren des
-Interoperabilitätsforums und der Technischen Komitees von HL7 Deutschland e. V.
+This guide was created within the Medical Informatics Initiative and is
+subject, via its governance process, to the consultation procedure of the
+Interoperability Forum and the Technical Committees of HL7 Germany e. V.
 
-### Ansprechpartner
+### Contact
 
-- Martin Boeker, Klinikum rechts der Isar, Technische Universität München
+- Martin Boeker, Klinikum rechts der Isar, Technical University of Munich
 - Julian Saß, Berlin Institute of Health at Charité (BIH)
-- Karoline Buckow, TMF – Technologie- und Methodenplattform für die vernetzte
-  medizinische Forschung e. V.
+- Karoline Buckow, TMF – Technology and Methods Platform for Networked
+  Medical Research e. V.
 - Sylvia Thun, Berlin Institute of Health (BIH), Charité Universitätsmedizin
 
-Fragen zu der vorliegenden Publikation können unter
+Questions about this publication can be asked at
 [chat.fhir.org](https://chat.fhir.org/#narrow/stream/179307-german.2Fmi-initiative)
-im Stream `german/mi-initiative` gestellt werden.
+in the `german/mi-initiative` stream.
 
-Anmerkungen und Kritik werden in Form von *Issues* auf
-[GitHub](https://github.com/medizininformatik-initiative/kerndatensatzmodul-symptome/issues)
-stets gern entgegengenommen.
+Comments and criticism are always welcome as *issues* on
+[GitHub](https://github.com/medizininformatik-initiative/kerndatensatzmodul-symptome/issues).
 
-### Autoren (in alphabetischer Reihenfolge)
+### Authors (in alphabetical order)
 
-- Martin Boeker (Klinikum rechts der Isar, Technische Universität München)
-- Karoline Buckow (TMF – Technologie- und Methodenplattform für die vernetzte
-  medizinische Forschung e. V.)
+- Martin Boeker (Klinikum rechts der Isar, Technical University of Munich)
+- Karoline Buckow (TMF – Technology and Methods Platform for Networked
+  Medical Research e. V.)
 - Thomas Ganslandt (Friedrich-Alexander-Universität Erlangen-Nürnberg)
 - Julian Saß (Berlin Institute of Health at Charité (BIH))
 
-### Copyright-Hinweis, Nutzungshinweise
+### Copyright and terms of use
 
 Copyright © 2022+: TMF e. V., Charlottenstraße 42, 10117 Berlin
 
-Der Inhalt dieser Spezifikation ist öffentlich. Die Nachnutzungs- bzw.
-Veröffentlichungsansprüche sind nicht beschränkt. Dieses Werk ist lizenziert
-unter der
-[Creative Commons Namensnennung 4.0 International Lizenz (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.de).
+The content of this specification is public. Reuse and publication claims are
+not restricted. This work is licensed under the
+[Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
 
-Zu den Nutzungsrechten der zugrunde liegenden FHIR-Technologie siehe die
-FHIR-Basis-Spezifikation.
+For the usage rights of the underlying FHIR technology, see the FHIR base
+specification.
 
-Einige verwendete Codesysteme werden von anderen Organisationen herausgegeben
-und gepflegt. Es gilt das Copyright der dort jeweils aufgeführten Herausgeber
-(Publisher).
+Some of the code systems used are published and maintained by other
+organizations. The copyright of the publishers listed there applies.
 
 ### Disclaimer
 
-Der Inhalt dieses Dokuments ist öffentlich. Zu beachten ist, dass Teile dieses
-Dokuments auf FHIR Version R4 beruhen, für die das Copyright von
-HL7 International gilt.
+The content of this document is public. Note that parts of this document are
+based on FHIR version R4, for which the copyright of HL7 International
+applies.
 
-- Obwohl diese Publikation mit größter Sorgfalt erstellt wurde, können die
-  Autoren keinerlei Haftung für direkten oder indirekten Schaden übernehmen,
-  der durch den Inhalt dieser Spezifikation entstehen könnte.
+- Although this publication was prepared with the greatest care, the authors
+  cannot accept any liability for direct or indirect damage that might arise
+  from the content of this specification.
