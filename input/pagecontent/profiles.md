@@ -34,7 +34,11 @@ verwiesen, die auch für diesen ImplementationGuide gelten.</p>
 > **[MII PR Symptom Observation](StructureDefinition-mii-pr-symptom-observation.html)**
 > — abstraktes Profil für Beobachtungen (Symptome, Messungen, Phänotypen) ·
 > **[MII PR Symptom Condition](StructureDefinition-mii-pr-symptom-condition.html)**
-> — abstraktes Profil für klinische Zustände, Probleme und Diagnosen.
+> — abstraktes Profil für klinische Zustände, Probleme und Diagnosen ·
+> **[MII PR Symptom Functional Assessment Collection](StructureDefinition-mii-pr-symptom-functional-assessment-collection.html)**
+> — Gruppierung der Ergebnisse eines Funktionsassessments ·
+> **[MII PR Symptom Functional Assessment Observation](StructureDefinition-mii-pr-symptom-functional-assessment-observation.html)**
+> — einzelnes Ergebnis eines Funktionsassessments.
 {: .ig-highlight .ig-highlight-blue}
 
 ### Beziehung zwischen Observation und Condition
