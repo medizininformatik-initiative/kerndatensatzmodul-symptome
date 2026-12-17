@@ -427,13 +427,17 @@ Observations representing symptoms and Conditions representing diagnoses.</p>
 <p>The primary mechanism for linking a Condition to supporting evidence is the
 <code class="language-plaintext highlighter-rouge">Condition.evidence.detail</code> element. This allows a Condition to reference one
 or more Observations (symptoms, test results or other findings) that
-contributed to the diagnostic conclusion.</p>
+contributed to the diagnostic conclusion. This element is authoritative: if a
+symptom supports a diagnosis, the link SHALL be recorded here.</p>
 
 <h5 id="observation-extension-associatedsymptomorcondition">Observation extension: associatedSymptomOrCondition</h5>
 
-<p>When documenting a symptom Observation, the <code class="language-plaintext highlighter-rouge">associatedSymptomOrCondition</code>
-extension can link that symptom to a known or suspected Condition to which it
-relates.</p>
+<p>The optional <code class="language-plaintext highlighter-rouge">associatedSymptomOrCondition</code> extension links a symptom to other
+symptoms that occur together with it, or to a known or suspected Condition to
+which it relates. It may also state the reverse of <code class="language-plaintext highlighter-rouge">Condition.evidence.detail</code>,
+but does not replace that link and SHALL NOT contradict it. The slice matches the
+<a href="https://hl7.org/fhir/uv/symptoms/STU1/en/StructureDefinition-SymptomObservation.html">Symptom Observation</a>
+of the HL7 Symptoms IG.</p>
 
 <h4 id="conceptual-model">Conceptual model</h4>
 
@@ -495,7 +499,7 @@ Observations.</li>
     </tr>
     <tr>
       <td>Relationship element</td>
-      <td>Observation.extension:associatedSymptomOrCondition</td>
+      <td>Observation.extension:associatedSymptomOrCondition (optional)</td>
       <td>Condition.evidence.detail</td>
     </tr>
     <tr>
@@ -505,7 +509,7 @@ Observations.</li>
     </tr>
     <tr>
       <td>Example relationship</td>
-      <td>A symptom supports one or more Conditions</td>
+      <td>A symptom occurs together with other symptoms or relates to a Condition</td>
       <td>A Condition references several supporting Observations</td>
     </tr>
   </tbody>
@@ -515,8 +519,8 @@ Observations.</li>
 
 <p>Use <code class="language-plaintext highlighter-rouge">Condition.evidence.detail</code> to link Conditions to the Observations
 (symptoms) that support them. Optionally, use
-<code class="language-plaintext highlighter-rouge">Observation.extension:associatedSymptomOrCondition</code> to state the reverse
-relationship. Ensure consistent coding, provenance and temporal alignment to
+<code class="language-plaintext highlighter-rouge">Observation.extension:associatedSymptomOrCondition</code> in addition to state the
+reverse relationship. <code class="language-plaintext highlighter-rouge">evidence.detail</code> remains authoritative. Ensure consistent coding, provenance and temporal alignment to
 support computable reasoning and interoperability.</p>
 
 
@@ -547,7 +551,7 @@ support computable reasoning and interoperability.</p>
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-17 16:26:00 +0000">
+  <span title="2026-12-17 16:54:00 +0000">
     2026-12-17
   </span>
 

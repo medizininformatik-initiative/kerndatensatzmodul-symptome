@@ -330,6 +330,9 @@ andere Codesysteme bleiben erlaubt (<a href="https://hl7germany.atlassian.net/br
   <li><code class="language-plaintext highlighter-rouge">Added</code>: <a href="StructureDefinition-mii-pr-symptom-condition.html">MII PR Symptom Condition</a> — ein optionaler Slice <code class="language-plaintext highlighter-rouge">snomed-ct</code> auf <code class="language-plaintext highlighter-rouge">bodySite.coding</code>, benannt wie im Modul
 Diagnose, dokumentiert die System-URL. Er enthält kein Binding, andere Codesysteme bleiben
 erlaubt (<a href="https://hl7germany.atlassian.net/browse/HDB-1095">HDB-1095</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="profiles.html">Profile</a> — <code class="language-plaintext highlighter-rouge">Condition.evidence.detail</code> ist führend für die Aussage, dass ein
+Symptom eine Diagnose stützt. Die optionale Extension <code class="language-plaintext highlighter-rouge">associatedSymptomOrCondition</code> kann wie im
+HL7 Symptoms IG auch die Umkehrung angeben, ersetzt diese Beziehung aber nicht (<a href="https://hl7germany.atlassian.net/browse/HDB-1094">HDB-1094</a>).</li>
   <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="StructureDefinition-mii-pr-symptom-condition.html">MII PR Symptom Condition</a> — <strong>breaking:</strong> eine ICD-10-GM- oder Alpha-ID-Kodierung in <code class="language-plaintext highlighter-rouge">Condition.code</code> muss
 <code class="language-plaintext highlighter-rouge">version</code> tragen (<code class="language-plaintext highlighter-rouge">0..1</code> → <code class="language-plaintext highlighter-rouge">1..1</code>, Must Support). Beide Codesysteme erscheinen jährlich, ein
 Code ohne Version ist daher mehrdeutig. ICD-10-GM- und Alpha-ID-Kodierungen ohne <code class="language-plaintext highlighter-rouge">version</code>
@@ -423,7 +426,7 @@ FSH-Quelltext erhalten).</li>
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-17 16:26:00 +0000">
+  <span title="2026-12-17 16:54:00 +0000">
     2026-12-17
   </span>
 

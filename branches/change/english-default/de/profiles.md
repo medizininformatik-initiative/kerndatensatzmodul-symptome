@@ -39,11 +39,11 @@ FHIR bietet mehrere Mechanismen zur Herstellung von Beziehungen zwischen Observa
 
 ##### Condition.evidence.detail
 
-Der primäre Mechanismus zur Verknüpfung einer Condition mit unterstützenden Nachweisen ist das Element `Condition.evidence.detail`. Dies ermöglicht es einer Condition, auf eine oder mehrere Observations (Symptome, Testergebnisse oder andere Befunde) zu verweisen, die zur diagnostischen Schlussfolgerung beigetragen haben.
+Der primäre Mechanismus zur Verknüpfung einer Condition mit unterstützenden Nachweisen ist das Element `Condition.evidence.detail`. Dies ermöglicht es einer Condition, auf eine oder mehrere Observations (Symptome, Testergebnisse oder andere Befunde) zu verweisen, die zur diagnostischen Schlussfolgerung beigetragen haben. Dieses Element ist führend: Stützt ein Symptom eine Diagnose, MUSS die Beziehung hier abgebildet werden.
 
 ##### Observation Extension: associatedSymptomOrCondition
 
-Bei der Dokumentation einer Symptom-Observation kann die Extension `associatedSymptomOrCondition` dieses Symptom mit einer bekannten oder vermuteten Condition verknüpfen, auf die es sich bezieht.
+Die optionale Extension `associatedSymptomOrCondition` verknüpft ein Symptom mit anderen, gemeinsam auftretenden Symptomen oder mit einer bekannten oder vermuteten Condition, auf die es sich bezieht. Sie kann auch die Umkehrung von `Condition.evidence.detail` angeben, ersetzt diese Beziehung aber nicht und DARF ihr NICHT widersprechen. Der Slice entspricht der [Symptom Observation](https://hl7.org/fhir/uv/symptoms/STU1/en/StructureDefinition-SymptomObservation.html) des HL7 Symptoms IG.
 
 #### Konzeptionelles Modell
 
@@ -70,11 +70,11 @@ Patientenerlebnis → Symptom (Observation) → Klinische Interpretation → Dia
 | :--- | :--- | :--- |
 | Klinische Natur | Erlebte oder beobachtete Manifestation | Zugrunde liegende Ursache oder Interpretation |
 | Primäre FHIR-Ressource | Observation | Condition |
-| Beziehungselement | Observation.extension:associatedSymptomOrCondition | Condition.evidence.detail |
+| Beziehungselement | Observation.extension:associatedSymptomOrCondition (optional) | Condition.evidence.detail |
 | Typische Codes | SNOMED CT (z.B. Schmerz in der Brust), LOINC (z.B. Schweregrad der Übelkeit) | SNOMED CT, ICD-10 (z.B. Pneumonie, Migräne) |
-| Beispielhafte Beziehung | Symptom unterstützt eine oder mehrere Conditions | Condition verweist auf mehrere unterstützende Observations |
+| Beispielhafte Beziehung | Symptom tritt gemeinsam mit anderen Symptomen auf oder bezieht sich auf eine Condition | Condition verweist auf mehrere unterstützende Observations |
 
 #### Best Practice
 
-Verwenden Sie `Condition.evidence.detail`, um Conditions mit den Observations (Symptomen) zu verknüpfen, die sie unterstützen. Optional kann `Observation.extension:associatedSymptomOrCondition` verwendet werden, um die umgekehrte Beziehung anzugeben. Stellen Sie eine konsistente Kodierung, Provenienz und zeitliche Ausrichtung sicher, um computergestütztes Reasoning und Interoperabilität zu unterstützen.
+Verwenden Sie `Condition.evidence.detail`, um Conditions mit den Observations (Symptomen) zu verknüpfen, die sie unterstützen. Optional kann `Observation.extension:associatedSymptomOrCondition` zusätzlich die umgekehrte Beziehung angeben. Führend bleibt `evidence.detail`. Stellen Sie eine konsistente Kodierung, Provenienz und zeitliche Ausrichtung sicher, um computergestütztes Reasoning und Interoperabilität zu unterstützen.
 
