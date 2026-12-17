@@ -216,12 +216,6 @@
       "id": "de_basisprofil_r4"
     },
     {
-      "packageId": "hl7.fhir.eu.base",
-      "uri": "http://hl7.eu/fhir/base/ImplementationGuide/hl7.fhir.eu.base",
-      "version": "2.0.0",
-      "id": "hl7_fhir_eu_base"
-    },
-    {
       "packageId": "hl7.fhir.uv.crmi",
       "version": "3.0.0-ballot",
       "uri": "http://hl7.org/fhir/uv/crmi/ImplementationGuide/hl7.fhir.uv.crmi",
