@@ -265,12 +265,18 @@ function validateEntry(
     );
   } else {
     const edition = editions[0];
-    // The Publisher derives the edition name from the sequence and, for a
-    // ballot publication, appends " Ballot" (e.g. "2027 Ballot") — matching
-    // the free-form ballot edition names in the upstream registry.
+    // The Publisher names the edition by the bare sequence when the publication
+    // status is "release", "trial-use" or "update", and as "<sequence> <Status>"
+    // otherwise: a ballot or draft publishes as "2027 Draft", not "2027". The
+    // public FHIR IG registry carries many such editions ("STU 1 Ballot",
+    // "Releases Draft"). Comparing against the bare sequence alone rejected every
+    // ballot publication.
     const sequence = requiredString(request, "sequence", "Publication request");
-    const expectedEditionName =
-      request.status === "ballot" ? `${sequence} Ballot` : sequence;
+    const status = typeof request?.status === "string" ? request.status.trim() : "";
+    const bareStatuses = new Set(["", "release", "trial-use", "update"]);
+    const expectedEditionName = bareStatuses.has(status.toLowerCase())
+      ? sequence
+      : `${sequence} ${status.charAt(0).toUpperCase()}${status.slice(1)}`;
     assertEqual(edition.name, expectedEditionName, "edition.name", errors);
     assertEqual(edition.package, `${packageId}#${version}`, "edition.package", errors);
     assertEqual(
