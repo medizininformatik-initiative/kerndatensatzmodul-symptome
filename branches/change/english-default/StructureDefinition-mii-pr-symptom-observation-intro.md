@@ -69,6 +69,7 @@ from it. Instances must always use a concrete sub-type.</p>
 <tr><td><code>Observation.effective[x]:effectiveDateTime</code></td><td></td><td></td></tr>
 <tr><td><code>Observation.effective[x]:effectivePeriod</code></td><td></td><td></td></tr>
 <tr><td><code>Observation.issued</code></td><td></td><td></td></tr>
+<tr><td><code>Observation.performer</code></td><td></td><td></td></tr>
 <tr><td><code>Observation.value[x]</code></td><td></td><td></td></tr>
 <tr><td><code>Observation.value[x]:valueQuantity</code></td><td></td><td></td></tr>
 <tr><td><code>Observation.value[x]:valueCodeableConcept</code></td><td></td><td></td></tr>
@@ -78,6 +79,8 @@ from it. Instances must always use a concrete sub-type.</p>
 <tr><td><code>Observation.value[x]:valueRange</code></td><td></td><td></td></tr>
 <tr><td><code>Observation.dataAbsentReason</code></td><td></td><td></td></tr>
 <tr><td><code>Observation.interpretation</code></td><td></td><td></td></tr>
+<tr><td><code>Observation.note</code></td><td></td><td></td></tr>
+<tr><td><code>Observation.bodySite</code></td><td></td><td></td></tr>
 <tr><td><code>Observation.method</code></td><td></td><td></td></tr>
 <tr><td><code>Observation.specimen</code></td><td></td><td></td></tr>
 <tr><td><code>Observation.device</code></td><td></td><td></td></tr>

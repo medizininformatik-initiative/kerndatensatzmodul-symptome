@@ -46,10 +46,16 @@ and in the [MII Diagnosis module](https://medizininformatik-initiative.github.io
 <tr><td><code>Condition.subject</code></td><td></td><td></td></tr>
 <tr><td><code>Condition.encounter</code></td><td></td><td></td></tr>
 <tr><td><code>Condition.onset[x]</code></td><td></td><td></td></tr>
+<tr><td><code>Condition.onset[x]:onsetDateTime</code></td><td></td><td></td></tr>
+<tr><td><code>Condition.onset[x]:onsetAge</code></td><td></td><td></td></tr>
 <tr><td><code>Condition.onset[x]:onsetPeriod</code></td><td></td><td></td></tr>
 <tr><td><code>Condition.onset[x]:onsetPeriod.start.extension:lebensphase-von</code></td><td></td><td></td></tr>
 <tr><td><code>Condition.onset[x]:onsetPeriod.end.extension:lebensphase-bis</code></td><td></td><td></td></tr>
+<tr><td><code>Condition.abatement[x]</code></td><td></td><td></td></tr>
+<tr><td><code>Condition.abatement[x]:abatementDateTime</code></td><td></td><td></td></tr>
+<tr><td><code>Condition.abatement[x]:abatementPeriod</code></td><td></td><td></td></tr>
 <tr><td><code>Condition.recordedDate</code></td><td></td><td></td></tr>
+<tr><td><code>Condition.note</code></td><td></td><td></td></tr>
 <tr><td><code>Condition.stage</code></td><td></td><td></td></tr>
 <tr><td><code>Condition.stage.summary</code></td><td></td><td></td></tr>
 <tr><td><code>Condition.stage.assessment</code></td><td></td><td></td></tr>
@@ -72,10 +78,10 @@ and in the [MII Diagnosis module](https://medizininformatik-initiative.github.io
 <tr><td><code>Condition.code.text</code></td><td>mii-lm-symptom.Condition.Beschreibung</td><td>Natürlichsprachige Beschreibung für ein Symptom, eine Erkrankung, eine Diagnose oder eine Disposition.</td></tr>
 <tr><td><code>Condition.category</code></td><td>mii-lm-symptom.Condition.Kategorie</td><td>Kategorien der Condition (z.B. problem-list-item | encounter-diagnosis)</td></tr>
 <tr><td><code>Conditon.bodySite</code></td><td>mii-lm-symptom.Condition.Lokalisation</td><td>Lokalisation eines Symptoms etc. Körperstellen (Lokalisationen) werden SNOMED CT kodiert.</td></tr>
-<tr><td><code>Conditon.onset[x]</code></td><td>mii-lm-symptom.Condition.KlinischRelevanterZeitraum</td><td>Zeitspanne des Vorhandenseins des Symptoms, der Erkrankung, der Diagnose, der Disposition, des Phänotyps</td></tr>
-<tr><td><code>Conditon.onsetPeriod</code></td><td>mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Zeitraum</td><td>Klinisch relevanter Zeitraum als Zeitintervall mit von/am und bis.</td></tr>
-<tr><td><code>Conditon.onsetPeriod.start</code></td><td>mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Zeitraum.start</td><td>Startzeitpunkt: Zeitpunkt des Beginns des Symptoms, der Erkrankung, der Diagnose, der Disposition, des Phänotyps</td></tr>
-<tr><td><code>Conditon.onsetPeriod.end</code></td><td>mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Zeitraum.end</td><td>Endzeitpunkt: Zeitpunkt des Verschwindens des Symptoms, der Erkrankung, der Diagnose, der Disposition, des Phänotyps</td></tr>
+<tr><td><code>Condition.onset[x]</code>, <code>Condition.abatement[x]</code></td><td>mii-lm-symptom.Condition.KlinischRelevanterZeitraum</td><td>Zeitspanne des Vorhandenseins des Symptoms, der Erkrankung, der Diagnose, der Disposition, des Phänotyps</td></tr>
+<tr><td><code>Condition.onset[x]</code>, <code>Condition.abatement[x]</code></td><td>mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Zeitraum</td><td>Klinisch relevanter Zeitraum als Zeitintervall mit von/am und bis.</td></tr>
+<tr><td><code>Condition.onset[x]</code></td><td>mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Zeitraum.start</td><td>Startzeitpunkt: Zeitpunkt des Beginns des Symptoms, der Erkrankung, der Diagnose, der Disposition, des Phänotyps</td></tr>
+<tr><td><code>Condition.abatement[x]</code></td><td>mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Zeitraum.end</td><td>Endzeitpunkt: Zeitpunkt des Verschwindens des Symptoms, der Erkrankung, der Diagnose, der Disposition, des Phänotyps</td></tr>
 <tr><td><code>Condition.onsetPeriod.start.extension.where(url='http://fhir.de/StructureDefinition/lebensphase')</code></td><td>mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Lebensphase</td><td>Zusätzlich zu einem Zeitraum ist die Angabe der Lebensphase, zu der eine Krankheit vorlag/vorliegt, möglich. Hiermit lässt sich beispielsweise angeben, dass eine Person eine Krankheit bereits als Säugling gehabt hat. Das entsprechende ValueSet ist derzeit noch in Arbeit.</td></tr>
 <tr><td><code>Condition.onsetPeriod.start.extension.where(url='http://fhir.de/StructureDefinition/lebensphase').valueCodeableConcept</code></td><td>mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Lebensphase.von</td><td>Lebensphase Start</td></tr>
 <tr><td><code>Condition.onsetPeriod.end.extension.where(url='http://fhir.de/StructureDefinition/lebensphase').valueCodeableConcept</code></td><td>mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Lebensphase.bis</td><td>Lebensphase Ende</td></tr>

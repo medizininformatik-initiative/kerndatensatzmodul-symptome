@@ -411,7 +411,7 @@ Konformität<b class="caret"> </b>          </a>
           Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0 basiert auf           <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>
 .
           Erstellt 
-            <span title="2026-12-17 17:03:00 +0000">
+            <span title="2026-12-17 17:12:00 +0000">
     2026-12-17
   </span>
 
@@ -955,6 +955,65 @@ Profil.           <code class="language-plaintext highlighter-rouge">Condition.S
  und           <code class="language-plaintext highlighter-rouge">Condition.Verifikationsstatus</code>
  nennen die HL7-Codesysteme, die
 das Profil verlangt (          <a href="https://hl7germany.atlassian.net/browse/HDB-1092">HDB-1092</a>
+).
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="de/changes.html">web</a>
+        </td>
+        <td>
+          <a href="https://hl7germany.atlassian.net/browse/HDB-1081">hl7germany.atlassian.net</a>
+        </td>
+        <td>
+          <code class="language-plaintext highlighter-rouge">Changed</code>
+:           <a href="StructureDefinition-mii-pr-symptom-condition.html">MII PR Symptom Condition</a>
+ — Must Support ergänzt für           <code class="language-plaintext highlighter-rouge">onsetDateTime</code>
+,           <code class="language-plaintext highlighter-rouge">onsetAge</code>
+ sowie           <code class="language-plaintext highlighter-rouge">abatement[x]</code>
+ mit
+          <code class="language-plaintext highlighter-rouge">abatementDateTime</code>
+ und           <code class="language-plaintext highlighter-rouge">abatementPeriod</code>
+ (          <a href="https://hl7germany.atlassian.net/browse/HDB-1081">HDB-1081</a>
+).
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="de/changes.html">web</a>
+        </td>
+        <td>
+          <a href="https://hl7germany.atlassian.net/browse/HDB-1081">hl7germany.atlassian.net</a>
+        </td>
+        <td>
+          <code class="language-plaintext highlighter-rouge">Fixed</code>
+:           <a href="StructureDefinition-mii-lm-symptom.html">MII LM Symptom</a>
+ — der Beginn von           <code class="language-plaintext highlighter-rouge">KlinischRelevanterZeitraum.Zeitraum</code>
+ ist nur noch auf           <code class="language-plaintext highlighter-rouge">onset[x]</code>
+
+gemappt, das Ende nur noch auf           <code class="language-plaintext highlighter-rouge">abatement[x]</code>
+. Das Ende war auch auf           <code class="language-plaintext highlighter-rouge">onsetPeriod.end</code>
+ gemappt,
+also auf das Ende des Zeitraums, in dem der Beginn lag (          <a href="https://hl7germany.atlassian.net/browse/HDB-1081">HDB-1081</a>
+).
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="de/changes.html">web</a>
+        </td>
+        <td>
+          <a href="https://hl7germany.atlassian.net/browse/HDB-1091">hl7germany.atlassian.net</a>
+        </td>
+        <td>
+          <code class="language-plaintext highlighter-rouge">Changed</code>
+:           <a href="StructureDefinition-mii-pr-symptom-observation.html">MII PR Symptom Observation</a>
+,           <a href="StructureDefinition-mii-pr-symptom-condition.html">MII PR Symptom Condition</a>
+ — Must Support ergänzt für           <code class="language-plaintext highlighter-rouge">note</code>
+ in beiden Profilen sowie für           <code class="language-plaintext highlighter-rouge">bodySite</code>
+
+und           <code class="language-plaintext highlighter-rouge">performer</code>
+ im Observation-Profil (          <a href="https://hl7germany.atlassian.net/browse/HDB-1091">HDB-1091</a>
 ).
         </td>
       </tr>
@@ -1550,7 +1609,7 @@ Conformance<b class="caret"> </b>          </a>
           Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0 based on           <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>
 .
           Generated 
-            <span title="2026-12-17 17:03:00 +0000">
+            <span title="2026-12-17 17:12:00 +0000">
     2026-12-17
   </span>
 
@@ -2074,6 +2133,65 @@ profile.           <code class="language-plaintext highlighter-rouge">Condition.
  and           <code class="language-plaintext highlighter-rouge">Condition.Verifikationsstatus</code>
  name the HL7 code systems the
 profile requires (          <a href="https://hl7germany.atlassian.net/browse/HDB-1092">HDB-1092</a>
+).
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="en/changes.html">web</a>
+        </td>
+        <td>
+          <a href="https://hl7germany.atlassian.net/browse/HDB-1081">hl7germany.atlassian.net</a>
+        </td>
+        <td>
+          <code class="language-plaintext highlighter-rouge">Changed</code>
+:           <a href="StructureDefinition-mii-pr-symptom-condition.html">MII PR Symptom Condition</a>
+ — Must Support added for           <code class="language-plaintext highlighter-rouge">onsetDateTime</code>
+,           <code class="language-plaintext highlighter-rouge">onsetAge</code>
+, and           <code class="language-plaintext highlighter-rouge">abatement[x]</code>
+ with
+          <code class="language-plaintext highlighter-rouge">abatementDateTime</code>
+ and           <code class="language-plaintext highlighter-rouge">abatementPeriod</code>
+ (          <a href="https://hl7germany.atlassian.net/browse/HDB-1081">HDB-1081</a>
+).
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="en/changes.html">web</a>
+        </td>
+        <td>
+          <a href="https://hl7germany.atlassian.net/browse/HDB-1081">hl7germany.atlassian.net</a>
+        </td>
+        <td>
+          <code class="language-plaintext highlighter-rouge">Fixed</code>
+:           <a href="StructureDefinition-mii-lm-symptom.html">MII LM Symptom</a>
+ — the start of           <code class="language-plaintext highlighter-rouge">KlinischRelevanterZeitraum.Zeitraum</code>
+ maps only to           <code class="language-plaintext highlighter-rouge">onset[x]</code>
+ and the
+end only to           <code class="language-plaintext highlighter-rouge">abatement[x]</code>
+. The end was also mapped to           <code class="language-plaintext highlighter-rouge">onsetPeriod.end</code>
+, which is the end of the
+period in which the onset lay (          <a href="https://hl7germany.atlassian.net/browse/HDB-1081">HDB-1081</a>
+).
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="en/changes.html">web</a>
+        </td>
+        <td>
+          <a href="https://hl7germany.atlassian.net/browse/HDB-1091">hl7germany.atlassian.net</a>
+        </td>
+        <td>
+          <code class="language-plaintext highlighter-rouge">Changed</code>
+:           <a href="StructureDefinition-mii-pr-symptom-observation.html">MII PR Symptom Observation</a>
+,           <a href="StructureDefinition-mii-pr-symptom-condition.html">MII PR Symptom Condition</a>
+ — Must Support added for           <code class="language-plaintext highlighter-rouge">note</code>
+ in both profiles, and for           <code class="language-plaintext highlighter-rouge">bodySite</code>
+ and
+          <code class="language-plaintext highlighter-rouge">performer</code>
+ in the Observation profile (          <a href="https://hl7germany.atlassian.net/browse/HDB-1091">HDB-1091</a>
 ).
         </td>
       </tr>

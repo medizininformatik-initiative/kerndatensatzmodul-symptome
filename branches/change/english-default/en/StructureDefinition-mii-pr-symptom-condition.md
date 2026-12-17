@@ -38,10 +38,16 @@ See also diagnostic certainty in the [FHIR base profiles](https://ig.fhir.de/bas
 | `Condition.subject` |  |  |
 | `Condition.encounter` |  |  |
 | `Condition.onset[x]` |  |  |
+| `Condition.onset[x]:onsetDateTime` |  |  |
+| `Condition.onset[x]:onsetAge` |  |  |
 | `Condition.onset[x]:onsetPeriod` |  |  |
 | `Condition.onset[x]:onsetPeriod.start.extension:lebensphase-von` |  |  |
 | `Condition.onset[x]:onsetPeriod.end.extension:lebensphase-bis` |  |  |
+| `Condition.abatement[x]` |  |  |
+| `Condition.abatement[x]:abatementDateTime` |  |  |
+| `Condition.abatement[x]:abatementPeriod` |  |  |
 | `Condition.recordedDate` |  |  |
+| `Condition.note` |  |  |
 | `Condition.stage` |  |  |
 | `Condition.stage.summary` |  |  |
 | `Condition.stage.assessment` |  |  |
@@ -61,10 +67,10 @@ See also diagnostic certainty in the [FHIR base profiles](https://ig.fhir.de/bas
 | `Condition.code.text` | mii-lm-symptom.Condition.Beschreibung | Natürlichsprachige Beschreibung für ein Symptom, eine Erkrankung, eine Diagnose oder eine Disposition. |
 | `Condition.category` | mii-lm-symptom.Condition.Kategorie | Kategorien der Condition (z.B. problem-list-item | encounter-diagnosis) |
 | `Conditon.bodySite` | mii-lm-symptom.Condition.Lokalisation | Lokalisation eines Symptoms etc. Körperstellen (Lokalisationen) werden SNOMED CT kodiert. |
-| `Conditon.onset[x]` | mii-lm-symptom.Condition.KlinischRelevanterZeitraum | Zeitspanne des Vorhandenseins des Symptoms, der Erkrankung, der Diagnose, der Disposition, des Phänotyps |
-| `Conditon.onsetPeriod` | mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Zeitraum | Klinisch relevanter Zeitraum als Zeitintervall mit von/am und bis. |
-| `Conditon.onsetPeriod.start` | mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Zeitraum.start | Startzeitpunkt: Zeitpunkt des Beginns des Symptoms, der Erkrankung, der Diagnose, der Disposition, des Phänotyps |
-| `Conditon.onsetPeriod.end` | mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Zeitraum.end | Endzeitpunkt: Zeitpunkt des Verschwindens des Symptoms, der Erkrankung, der Diagnose, der Disposition, des Phänotyps |
+| `Condition.onset[x]`,`Condition.abatement[x]` | mii-lm-symptom.Condition.KlinischRelevanterZeitraum | Zeitspanne des Vorhandenseins des Symptoms, der Erkrankung, der Diagnose, der Disposition, des Phänotyps |
+| `Condition.onset[x]`,`Condition.abatement[x]` | mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Zeitraum | Klinisch relevanter Zeitraum als Zeitintervall mit von/am und bis. |
+| `Condition.onset[x]` | mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Zeitraum.start | Startzeitpunkt: Zeitpunkt des Beginns des Symptoms, der Erkrankung, der Diagnose, der Disposition, des Phänotyps |
+| `Condition.abatement[x]` | mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Zeitraum.end | Endzeitpunkt: Zeitpunkt des Verschwindens des Symptoms, der Erkrankung, der Diagnose, der Disposition, des Phänotyps |
 | `Condition.onsetPeriod.start.extension.where(url='http://fhir.de/StructureDefinition/lebensphase')` | mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Lebensphase | Zusätzlich zu einem Zeitraum ist die Angabe der Lebensphase, zu der eine Krankheit vorlag/vorliegt, möglich. Hiermit lässt sich beispielsweise angeben, dass eine Person eine Krankheit bereits als Säugling gehabt hat. Das entsprechende ValueSet ist derzeit noch in Arbeit. |
 | `Condition.onsetPeriod.start.extension.where(url='http://fhir.de/StructureDefinition/lebensphase').valueCodeableConcept` | mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Lebensphase.von | Lebensphase Start |
 | `Condition.onsetPeriod.end.extension.where(url='http://fhir.de/StructureDefinition/lebensphase').valueCodeableConcept` | mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Lebensphase.bis | Lebensphase Ende |
@@ -115,7 +121,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-symptom-co
   "version" : "2027.0.0",
   "name" : "MII_PR_Symptom_Condition",
   "status" : "active",
-  "date" : "2026-12-17T17:03:40+00:00",
+  "date" : "2026-12-17T17:12:16+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -390,6 +396,28 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-symptom-co
       "mustSupport" : true
     },
     {
+      "id" : "Condition.onset[x]:onsetDateTime",
+      "path" : "Condition.onset[x]",
+      "sliceName" : "onsetDateTime",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "dateTime"
+      }],
+      "mustSupport" : true
+    },
+    {
+      "id" : "Condition.onset[x]:onsetAge",
+      "path" : "Condition.onset[x]",
+      "sliceName" : "onsetAge",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "Age"
+      }],
+      "mustSupport" : true
+    },
+    {
       "id" : "Condition.onset[x]:onsetPeriod",
       "path" : "Condition.onset[x]",
       "sliceName" : "onsetPeriod",
@@ -449,6 +477,41 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-symptom-co
       "mustSupport" : true
     },
     {
+      "id" : "Condition.abatement[x]",
+      "path" : "Condition.abatement[x]",
+      "slicing" : {
+        "discriminator" : [{
+          "type" : "type",
+          "path" : "$this"
+        }],
+        "ordered" : false,
+        "rules" : "open"
+      },
+      "mustSupport" : true
+    },
+    {
+      "id" : "Condition.abatement[x]:abatementDateTime",
+      "path" : "Condition.abatement[x]",
+      "sliceName" : "abatementDateTime",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "dateTime"
+      }],
+      "mustSupport" : true
+    },
+    {
+      "id" : "Condition.abatement[x]:abatementPeriod",
+      "path" : "Condition.abatement[x]",
+      "sliceName" : "abatementPeriod",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "Period"
+      }],
+      "mustSupport" : true
+    },
+    {
       "id" : "Condition.recordedDate",
       "path" : "Condition.recordedDate",
       "mustSupport" : true
@@ -486,6 +549,11 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-symptom-co
     {
       "id" : "Condition.evidence.detail",
       "path" : "Condition.evidence.detail",
+      "mustSupport" : true
+    },
+    {
+      "id" : "Condition.note",
+      "path" : "Condition.note",
       "mustSupport" : true
     }]
   }

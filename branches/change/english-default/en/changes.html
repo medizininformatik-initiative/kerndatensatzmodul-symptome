@@ -359,6 +359,13 @@ state the reverse, as in the HL7 Symptoms IG, but does not replace that link (<a
   <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="StructureDefinition-mii-lm-symptom.html">MII LM Symptom</a> — <code class="language-plaintext highlighter-rouge">Condition.Status</code> is optional (<code class="language-plaintext highlighter-rouge">1..1</code> → <code class="language-plaintext highlighter-rouge">0..1</code>), like <code class="language-plaintext highlighter-rouge">clinicalStatus</code> in the
 profile. <code class="language-plaintext highlighter-rouge">Condition.Status</code> and <code class="language-plaintext highlighter-rouge">Condition.Verifikationsstatus</code> name the HL7 code systems the
 profile requires (<a href="https://hl7germany.atlassian.net/browse/HDB-1092">HDB-1092</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="StructureDefinition-mii-pr-symptom-condition.html">MII PR Symptom Condition</a> — Must Support added for <code class="language-plaintext highlighter-rouge">onsetDateTime</code>, <code class="language-plaintext highlighter-rouge">onsetAge</code>, and <code class="language-plaintext highlighter-rouge">abatement[x]</code> with
+<code class="language-plaintext highlighter-rouge">abatementDateTime</code> and <code class="language-plaintext highlighter-rouge">abatementPeriod</code> (<a href="https://hl7germany.atlassian.net/browse/HDB-1081">HDB-1081</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Fixed</code>: <a href="StructureDefinition-mii-lm-symptom.html">MII LM Symptom</a> — the start of <code class="language-plaintext highlighter-rouge">KlinischRelevanterZeitraum.Zeitraum</code> maps only to <code class="language-plaintext highlighter-rouge">onset[x]</code> and the
+end only to <code class="language-plaintext highlighter-rouge">abatement[x]</code>. The end was also mapped to <code class="language-plaintext highlighter-rouge">onsetPeriod.end</code>, which is the end of the
+period in which the onset lay (<a href="https://hl7germany.atlassian.net/browse/HDB-1081">HDB-1081</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="StructureDefinition-mii-pr-symptom-observation.html">MII PR Symptom Observation</a>, <a href="StructureDefinition-mii-pr-symptom-condition.html">MII PR Symptom Condition</a> — Must Support added for <code class="language-plaintext highlighter-rouge">note</code> in both profiles, and for <code class="language-plaintext highlighter-rouge">bodySite</code> and
+<code class="language-plaintext highlighter-rouge">performer</code> in the Observation profile (<a href="https://hl7germany.atlassian.net/browse/HDB-1091">HDB-1091</a>).</li>
   <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="StructureDefinition-mii-pr-symptom-condition.html">MII PR Symptom Condition</a> — <strong>breaking:</strong> an ICD-10-GM or Alpha-ID coding in <code class="language-plaintext highlighter-rouge">Condition.code</code> must carry
 <code class="language-plaintext highlighter-rouge">version</code> (<code class="language-plaintext highlighter-rouge">0..1</code> → <code class="language-plaintext highlighter-rouge">1..1</code>, Must Support). Both code systems are published annually, so a code
 without a version is ambiguous. ICD-10-GM and Alpha-ID codings without <code class="language-plaintext highlighter-rouge">version</code> become
@@ -452,7 +459,7 @@ FSH sources).</li>
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-17 17:03:00 +0000">
+  <span title="2026-12-17 17:12:00 +0000">
     2026-12-17
   </span>
 

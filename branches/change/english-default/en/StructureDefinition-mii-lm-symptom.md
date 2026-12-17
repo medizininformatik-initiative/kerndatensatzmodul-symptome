@@ -29,7 +29,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-symptom.cs
   "name" : "MII_LM_Symptom",
   "title" : "MII LM Symptom",
   "status" : "active",
-  "date" : "2026-12-17T17:03:40+00:00",
+  "date" : "2026-12-17T17:12:16+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -193,11 +193,11 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-symptom.cs
       }],
       "mapping" : [{
         "identity" : "FHIR",
-        "map" : "Conditon.onset[x]"
+        "map" : "Condition.onset[x]"
       },
       {
         "identity" : "FHIR",
-        "map" : "Conditon.abatement[x]"
+        "map" : "Condition.abatement[x]"
       }]
     },
     {
@@ -212,11 +212,11 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-symptom.cs
       }],
       "mapping" : [{
         "identity" : "FHIR",
-        "map" : "Conditon.onsetPeriod"
+        "map" : "Condition.onset[x]"
       },
       {
         "identity" : "FHIR",
-        "map" : "Conditon.abatementPeriod"
+        "map" : "Condition.abatement[x]"
       }]
     },
     {
@@ -231,11 +231,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-symptom.cs
       }],
       "mapping" : [{
         "identity" : "FHIR",
-        "map" : "Conditon.onsetPeriod.start"
-      },
-      {
-        "identity" : "FHIR",
-        "map" : "Conditon.abatementPeriod.start"
+        "map" : "Condition.onset[x]"
       }]
     },
     {
@@ -250,11 +246,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-symptom.cs
       }],
       "mapping" : [{
         "identity" : "FHIR",
-        "map" : "Conditon.onsetPeriod.end"
-      },
-      {
-        "identity" : "FHIR",
-        "map" : "Conditon.abatementPeriod.end"
+        "map" : "Condition.abatement[x]"
       }]
     },
     {

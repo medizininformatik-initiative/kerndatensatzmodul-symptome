@@ -57,6 +57,7 @@ Diese StructureDefinition ist als abstrakt markiert und kann nicht direkt instan
 | `Observation.effective[x]:effectiveDateTime` |  |  |
 | `Observation.effective[x]:effectivePeriod` |  |  |
 | `Observation.issued` |  |  |
+| `Observation.performer` |  |  |
 | `Observation.value[x]` |  |  |
 | `Observation.value[x]:valueQuantity` |  |  |
 | `Observation.value[x]:valueCodeableConcept` |  |  |
@@ -66,6 +67,8 @@ Diese StructureDefinition ist als abstrakt markiert und kann nicht direkt instan
 | `Observation.value[x]:valueRange` |  |  |
 | `Observation.dataAbsentReason` |  |  |
 | `Observation.interpretation` |  |  |
+| `Observation.note` |  |  |
+| `Observation.bodySite` |  |  |
 | `Observation.method` |  |  |
 | `Observation.specimen` |  |  |
 | `Observation.device` |  |  |
@@ -176,7 +179,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sympt
   "version" : "2027.0.0",
   "name" : "MII_PR_Symptom_Observation",
   "status" : "active",
-  "date" : "2026-12-17T17:03:40+00:00",
+  "date" : "2026-12-17T17:12:16+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -368,6 +371,11 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sympt
       "mustSupport" : true
     },
     {
+      "id" : "Observation.performer",
+      "path" : "Observation.performer",
+      "mustSupport" : true
+    },
+    {
       "id" : "Observation.value[x]",
       "path" : "Observation.value[x]",
       "slicing" : {
@@ -457,8 +465,14 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sympt
       "mustSupport" : true
     },
     {
+      "id" : "Observation.note",
+      "path" : "Observation.note",
+      "mustSupport" : true
+    },
+    {
       "id" : "Observation.bodySite",
       "path" : "Observation.bodySite",
+      "mustSupport" : true,
       "binding" : {
         "strength" : "preferred",
         "valueSet" : "http://hl7.org/fhir/ValueSet/body-site"

@@ -142,7 +142,7 @@
   <name value="MII_LM_Symptom"/>
   <title value="MII LM Symptom"/>
   <status value="active"/>
-  <date value="2026-12-17T17:03:40+00:00"/>
+  <date value="2026-12-17T17:12:16+00:00"/>
   <publisher value="Medizininformatik Initiative"/>
   <contact>
     <name value="Medizininformatik Initiative"/>
@@ -562,11 +562,11 @@
       </constraint>
       <mapping>
         <identity value="FHIR"/>
-        <map value="Conditon.onset[x]"/>
+        <map value="Condition.onset[x]"/>
       </mapping>
       <mapping>
         <identity value="FHIR"/>
-        <map value="Conditon.abatement[x]"/>
+        <map value="Condition.abatement[x]"/>
       </mapping>
     </element>
     <element id="mii-lm-symptom.Condition.KlinischRelevanterZeitraum.id">
@@ -716,11 +716,11 @@
       </constraint>
       <mapping>
         <identity value="FHIR"/>
-        <map value="Conditon.onsetPeriod"/>
+        <map value="Condition.onset[x]"/>
       </mapping>
       <mapping>
         <identity value="FHIR"/>
-        <map value="Conditon.abatementPeriod"/>
+        <map value="Condition.abatement[x]"/>
       </mapping>
     </element>
     <element id="mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Zeitraum.id">
@@ -824,11 +824,7 @@
       <isSummary value="true"/>
       <mapping>
         <identity value="FHIR"/>
-        <map value="Conditon.onsetPeriod.start"/>
-      </mapping>
-      <mapping>
-        <identity value="FHIR"/>
-        <map value="Conditon.abatementPeriod.start"/>
+        <map value="Condition.onset[x]"/>
       </mapping>
       <mapping>
         <identity value="v2"/>
@@ -868,11 +864,7 @@
       <isSummary value="true"/>
       <mapping>
         <identity value="FHIR"/>
-        <map value="Conditon.onsetPeriod.end"/>
-      </mapping>
-      <mapping>
-        <identity value="FHIR"/>
-        <map value="Conditon.abatementPeriod.end"/>
+        <map value="Condition.abatement[x]"/>
       </mapping>
       <mapping>
         <identity value="v2"/>
@@ -2479,11 +2471,11 @@
       </type>
       <mapping>
         <identity value="FHIR"/>
-        <map value="Conditon.onset[x]"/>
+        <map value="Condition.onset[x]"/>
       </mapping>
       <mapping>
         <identity value="FHIR"/>
-        <map value="Conditon.abatement[x]"/>
+        <map value="Condition.abatement[x]"/>
       </mapping>
     </element>
     <element id="mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Zeitraum">
@@ -2497,11 +2489,11 @@
       </type>
       <mapping>
         <identity value="FHIR"/>
-        <map value="Conditon.onsetPeriod"/>
+        <map value="Condition.onset[x]"/>
       </mapping>
       <mapping>
         <identity value="FHIR"/>
-        <map value="Conditon.abatementPeriod"/>
+        <map value="Condition.abatement[x]"/>
       </mapping>
     </element>
     <element id="mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Zeitraum.start">
@@ -2515,11 +2507,7 @@
       </type>
       <mapping>
         <identity value="FHIR"/>
-        <map value="Conditon.onsetPeriod.start"/>
-      </mapping>
-      <mapping>
-        <identity value="FHIR"/>
-        <map value="Conditon.abatementPeriod.start"/>
+        <map value="Condition.onset[x]"/>
       </mapping>
     </element>
     <element id="mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Zeitraum.end">
@@ -2533,11 +2521,7 @@
       </type>
       <mapping>
         <identity value="FHIR"/>
-        <map value="Conditon.onsetPeriod.end"/>
-      </mapping>
-      <mapping>
-        <identity value="FHIR"/>
-        <map value="Conditon.abatementPeriod.end"/>
+        <map value="Condition.abatement[x]"/>
       </mapping>
     </element>
     <element id="mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Lebensphase">
