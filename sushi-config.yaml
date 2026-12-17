@@ -126,6 +126,7 @@ dependencies:
   hl7.fhir.uv.crmi: 3.0.0-ballot
   hl7.terminology.r4: 7.5.0
   hl7.fhir.uv.extensions.r4: 5.4.1
+  hl7.fhir.uv.symptoms: 1.0.0
 
 # pages: titles are GERMAN — the DEFAULT language of this DE-first module (the
 # IG resource carries default-language titles; English comes from the IG-level
