@@ -89,9 +89,9 @@ dependencies are described at
 > Formal dependencies of
 > this module (see `dependencies` in `sushi-config.yaml`): the
 > [Meta module](https://github.com/medizininformatik-initiative/kerndatensatz-meta)
-> (`2027.0.0-ballot`), the
-> [German base profiles](https://ig.fhir.de/basisprofile-de/1.6.0/) (`1.6.0`)
-> and [HL7 Europe Base](http://hl7.eu/fhir/base/) (`2.0.0`). The subject-matter
+> (`2027.0.0`) and the
+> [German base profiles](https://ig.fhir.de/basisprofile-de/1.6.0/)
+> (`1.6.0`). The subject-matter
 > relationships to the Diagnosis, Laboratory and Person modules are described
 > in the [Guidance for Implementers](implementer-guidance.html).
 {: .ig-highlight .ig-highlight-blue}

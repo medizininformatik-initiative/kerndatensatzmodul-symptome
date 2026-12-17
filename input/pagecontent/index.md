@@ -92,9 +92,9 @@ beschrieben.
 > Formale Abhängigkeiten
 > dieses Moduls (siehe `dependencies` in `sushi-config.yaml`): das
 > [Meta-Modul](https://github.com/medizininformatik-initiative/kerndatensatz-meta)
-> (`2027.0.0-ballot`), die
-> [Deutschen Basisprofile](https://ig.fhir.de/basisprofile-de/1.6.0/) (`1.6.0`)
-> und [HL7 Europe Base](http://hl7.eu/fhir/base/) (`2.0.0`). Die fachlichen
+> (`2027.0.0`) und die
+> [Deutschen Basisprofile](https://ig.fhir.de/basisprofile-de/1.6.0/)
+> (`1.6.0`). Die fachlichen
 > Bezüge zu den Modulen Diagnose, Labor und Person beschreibt die
 > [Anleitung für Implementierende](implementer-guidance.html).
 {: .ig-highlight .ig-highlight-blue}
