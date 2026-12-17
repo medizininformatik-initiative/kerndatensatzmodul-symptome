@@ -33,9 +33,18 @@ Description: "Messungen oder Zuweisungen zu einem Patienten. Die meisten Beobach
 * subject MS
 //* subject only https://www.medizininformatik-initiative.de/fhir/core/StructureDefinition/MII-Reference
 * subject only Reference(Patient or Group)
+// Must Support applies to the listed data types only. The other types stay allowed.
 * effective[x] MS
+* effectiveDateTime MS
+* effectivePeriod MS
 * issued MS
 * value[x] MS
+* valueQuantity MS
+* valueCodeableConcept MS
+* valueString MS
+* valueBoolean MS
+* valueInteger MS
+* valueRange MS
 * dataAbsentReason MS
 * interpretation MS
 * bodySite from $SNOMEDCTBodyStructures (preferred)
