@@ -1,11 +1,4 @@
 <!-- markdownlint-disable MD041 -->
-<!-- Default-language (English) page. Ported from kerndatensatz-basis
-     input/pagecontent/version-history.md (branch main); the release process is
-     the MII meta wiki page "Module Release Workflow"
-     (https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Module-Release-Workflow).
-     German mirror: input/translations/de/pagecontent/version-history.md — both
-     files must say the same thing. -->
-
 
 #### Version scheme
 
@@ -13,7 +6,7 @@ The **Symptom** module follows the KDS calendar-versioning (CalVer)
 scheme in a SemVer-compatible numeric form:
 
 * format **`YYYY.MINOR.PATCH[-label]`** — the current version is
-  `2027.0.0-ballot`;
+  `2027.0.0`;
 * **`YYYY`** — the year in which the guide applies and is intended to be used;
   it takes the place of the major version;
 * **`MINOR`** — incremented for non-breaking additions and refinements;
@@ -70,9 +63,6 @@ the report into the build output — so it publishes with the site, with no
 extra deployment step. It is enabled by the `version-comparison` parameter — an official IG
 Publisher parameter from the
 [ig-parameters registry](https://build.fhir.org/ig/FHIR/fhir-tools-ig/CodeSystem-ig-parameters.html),
-passed through `sushi-config.yaml` (the commented block there explains the
-setup and its two prerequisites: a publication history at the canonical, and
-a loadable previous package). Absent, it defaults to `{last}`; the value
+passed through `sushi-config.yaml`. It needs a publication history and a
+loadable previous package. Absent, it defaults to `{last}`; the value
 `n/a` is the documented way to switch the comparison off.
-
-

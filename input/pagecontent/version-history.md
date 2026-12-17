@@ -1,11 +1,4 @@
 <!-- markdownlint-disable MD041 -->
-<!-- Deutsche Übersetzung der Standardsprachseite
-     input/pagecontent/version-history.md — beide Dateien müssen dasselbe
-     aussagen. Quelle: kerndatensatz-basis input/pagecontent/version-history.md
-     (Branch main); der Release-Prozess ist die Seite "Module Release Workflow"
-     des MII-Meta-Wikis
-     (https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Module-Release-Workflow). -->
-
 
 #### Versionsschema
 
@@ -13,7 +6,7 @@ Das Modul **Symptom** folgt dem KDS-Schema der Kalender-Versionierung
 (CalVer) in einer SemVer-kompatiblen numerischen Form:
 
 * Format **`JJJJ.MINOR.PATCH[-label]`** — die aktuelle Version ist
-  `2027.0.0-ballot`;
+  `2027.0.0`;
 * **`JJJJ`** — das Jahr, in dem der Leitfaden gilt und genutzt werden soll; es
   tritt an die Stelle der Major-Version;
 * **`MINOR`** — wird für nicht brechende Ergänzungen und Präzisierungen erhöht;
@@ -73,10 +66,6 @@ und rendert den Bericht in die Build-Ausgabe — er wird also mit der Website
 veröffentlicht, ohne zusätzlichen Deployment-Schritt. Aktiviert wird er über den Parameter `version-comparison` — einen
 offiziellen IG-Publisher-Parameter aus der
 [ig-parameters-Registry](https://build.fhir.org/ig/FHIR/fhir-tools-ig/CodeSystem-ig-parameters.html),
-durchgereicht über die `sushi-config.yaml` (der auskommentierte Block dort
-erklärt die Einrichtung und ihre beiden Voraussetzungen: eine
-Publikationshistorie an der kanonischen URL und ein ladbares
-Vorversions-Paket). Fehlt der Parameter, gilt der Standard `{last}`; der
+durchgereicht über die `sushi-config.yaml`. Voraussetzung sind eine
+Publikationshistorie und ein ladbares Vorversions-Paket. Fehlt der Parameter, gilt der Standard `{last}`; der
 Wert `n/a` ist der dokumentierte Weg, den Vergleich abzuschalten.
-
-

@@ -1,19 +1,17 @@
 <!-- markdownlint-disable MD041 -->
-<!-- Migrated from the Simplifier guide mii-ig-modul-symptom-2024-de, page Index.page.md
-     + BeschreibungModul-1.x.page.md (verbatim transfer, 2026-08-31). German is this module's DEFAULT language (DE-first). -->
 
 ### Einleitung
 
 Die vorliegende Spezifikation beschreibt die FHIR-Repräsentation des
 Kerndatensatz-Moduls 'Symptom/klinischer Phänotyp' der
-Medizinformatik-Initative. Im Folgenden werden die Use Cases des Moduls, sowie
-die dazuhegörigen FHIR-Profile und Terminologie-Ressourcen in ihrer
+Medizininformatik-Initiative. Im Folgenden werden die Use Cases des Moduls, sowie
+die dazugehörigen FHIR-Profile und Terminologie-Ressourcen in ihrer
 verbindlichen Form beschrieben.
 
 | Veröffentlichung |               |
 |------------------|---------------|
-| Datum            | 2026-08-31 |
-| Version          | 2027.0.0-ballot (CalVer `JJJJ.n.n`) |
+| Datum            | 2026-12-17 |
+| Version          | 2027.0.0 (CalVer `JJJJ.n.n`) |
 | Status           | active        |
 | Realm            | DE            |
 
@@ -54,13 +52,13 @@ oder Messungen (Hämoglobin-Gehalt mit einem Wert/Quantität).
 Dieser Implementierungsleitfaden richtet sich an:
 
 <div class="ig-highlight ig-highlight-blue">
-<h5>Implementierende</h5>
+<h4>Implementierende</h4>
 <p>Datenintegrationszentren (DIZ), Software-Entwickelnde und System-Architekt:innen, die FHIR-basierte Lösungen umsetzen.<br/>
 → siehe <a href="profiles.html">Profile</a> und <a href="logical-models.html">Logische Modelle</a>.</p>
 </div>
 
 <div class="ig-highlight ig-highlight-green">
-<h5>Forschende</h5>
+<h4>Forschende</h4>
 <p>Wissenschaftler:innen, die KDS-Daten für die medizinische Forschung nutzen.<br/>
 → siehe <a href="guidance.html">Anleitung</a>.</p>
 </div>
@@ -88,12 +86,11 @@ Abhängigkeiten sind unter
 [medizininformatik-initiative.de](https://www.medizininformatik-initiative.de/)
 beschrieben.
 
-<!-- DERIVED:bridge source=none gate=B -->
 > Formale Abhängigkeiten
 > dieses Moduls (siehe `dependencies` in `sushi-config.yaml`): das
 > [Meta-Modul](https://github.com/medizininformatik-initiative/kerndatensatz-meta)
 > (`2027.0.0`) und die
-> [Deutschen Basisprofile](https://ig.fhir.de/basisprofile-de/1.6.0/)
+> [Deutschen Basisprofile](https://ig.fhir.de/basisprofile-de/1.6.0/Home.html)
 > (`1.6.0`). Die fachlichen
 > Bezüge zu den Modulen Diagnose, Labor und Person beschreibt die
 > [Anleitung für Implementierende](implementer-guidance.html).
@@ -105,9 +102,9 @@ Weitere FHIR-Implementierungsleitfäden finden Sie im offiziellen
 
 ### Impressum
 
-Dieser Leitfaden ist im Rahmen der Medizininformatik-Initiative erstellt wurden
+Dieser Leitfaden ist im Rahmen der Medizininformatik-Initiative erstellt worden
 und unterliegt per Governance-Prozess dem Abstimmungsverfahren des
-Interoperabilitätsforums und der Technischen Komitees von HL7 Deutschland e. V..
+Interoperabilitätsforums und der Technischen Komitees von HL7 Deutschland e. V.
 
 ### Ansprechpartner
 

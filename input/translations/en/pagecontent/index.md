@@ -1,7 +1,4 @@
 <!-- markdownlint-disable MD041 -->
-<!-- TODO:REVIEW — MACHINE TRANSLATION of input/pagecontent/index.md (German is
-     this module's default language, DE-first migration 2026-08-31). Review at
-     Gate C before release. -->
 
 ### Introduction
 
@@ -12,8 +9,8 @@ resources are described below in their binding form.
 
 | Publication |               |
 |------------------|---------------|
-| Date             | 2026-08-31 |
-| Version          | 2027.0.0-ballot (CalVer `YYYY.n.n`) |
+| Date             | 2026-12-17 |
+| Version          | 2027.0.0 (CalVer `YYYY.n.n`) |
 | Status           | active        |
 | Realm            | DE            |
 
@@ -52,14 +49,14 @@ or anamnestic statements about underlying observations or measurements
 This implementation guide is addressed to:
 
 <div class="ig-highlight ig-highlight-blue">
-<h5>Implementers</h5>
+<h4>Implementers</h4>
 <p>Data integration centers (DIC), software developers and system architects
 implementing FHIR-based solutions.<br/>
 → see <a href="profiles.html">Profiles</a> and <a href="logical-models.html">Logical Models</a>.</p>
 </div>
 
 <div class="ig-highlight ig-highlight-green">
-<h5>Researchers</h5>
+<h4>Researchers</h4>
 <p>Scientists using core-data-set data for medical research.<br/>
 → see <a href="guidance.html">Guidance</a>.</p>
 </div>
@@ -85,12 +82,11 @@ This module is part of the MII core data set; the other KDS modules and their
 dependencies are described at
 [medizininformatik-initiative.de](https://www.medizininformatik-initiative.de/).
 
-<!-- DERIVED:bridge source=none gate=B -->
 > Formal dependencies of
 > this module (see `dependencies` in `sushi-config.yaml`): the
 > [Meta module](https://github.com/medizininformatik-initiative/kerndatensatz-meta)
 > (`2027.0.0`) and the
-> [German base profiles](https://ig.fhir.de/basisprofile-de/1.6.0/)
+> [German base profiles](https://ig.fhir.de/basisprofile-de/1.6.0/Home.html)
 > (`1.6.0`). The subject-matter
 > relationships to the Diagnosis, Laboratory and Person modules are described
 > in the [Guidance for Implementers](implementer-guidance.html).

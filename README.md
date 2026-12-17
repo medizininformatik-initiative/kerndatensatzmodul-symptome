@@ -23,6 +23,10 @@ Git-Historie erhalten.
 - **Aktuelle Veröffentlichung**: https://medizininformatik-initiative.github.io/kerndatensatzmodul-symptome/
 - **Entwicklungsstand (`master`)**: https://medizininformatik-initiative.github.io/kerndatensatzmodul-symptome/branches/master/
 
+### Release
+
+- **Release 2027.0.0**: https://medizininformatik-initiative.github.io/kerndatensatzmodul-symptome/2027.0.0/
+
 ### Ballot-Release
 
 - **Release 2027.0.0-ballot**: https://medizininformatik-initiative.github.io/kerndatensatzmodul-symptome/2027.0.0-ballot/

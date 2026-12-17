@@ -1,121 +1,63 @@
 <!-- markdownlint-disable MD041 -->
-<!-- Deutsche Übersetzung der Standardsprachseite input/pagecontent/changes.md
-     — beide Dateien müssen dasselbe aussagen. Struktur aus kerndatensatz-basis
-     input/pagecontent/changes.md (Branch main) — ein Abschnitt je Version,
-     neueste zuerst — und aus der MII-Release-Notes-Vorlage
-     (kerndatensatz-meta/implementation-guides/MedizininformatikInitiative-ImplementationGuide-Template/
-     MII-IG-Modul--Modul/Release-notes.page.md), die "Keep a Changelog" vorgibt.
 
-     Pflegeregel: Für jedes Release oben einen neuen Abschnitt
-     `#### Version <x>` ergänzen, in BEIDEN Sprachen, als Teil des
-     Release-Pull-Requests. Einen veröffentlichten Abschnitt danach nicht mehr
-     ändern. -->
+### Release Notes
 
-Diese Seite hält die Änderungen zwischen den veröffentlichten Versionen des
-Moduls **Symptom** fest, die neueste Version zuerst. Sie folgt
-[Keep a Changelog](https://keepachangelog.com/de/1.1.0/) und dem
-KDS-CalVer-Schema, das die Seite [Versionierung](version-history.html)
-beschreibt.
+**Version 2027.0.0** — 17.12.2026
 
-Jede Version erhält einen eigenen Abschnitt mit dem Release-Datum und den nach
-Kategorien gruppierten Änderungen:
+Finale Version, freigegeben am 08.12.2026.
 
-* **Hinzugefügt** — neue Profile, Extensions, ValueSets, Suchparameter, Seiten.
-* **Geändert** — geänderte Einschränkungen, Bindings, Hinweise oder
-  Dokumentation.
-* **Abgekündigt** — Artefakte, die noch existieren, aber nicht mehr genutzt
-  werden sollen.
-* **Entfernt** — zurückgezogene Artefakte.
-* **Behoben** — Korrekturen von Fehlern.
-* **Sicherheit** — Änderungen mit Auswirkung auf Sicherheit oder Datenschutz.
+<!-- Ab 2027.0.0 beginnt jeder Eintrag mit einem Link auf das betroffene Artefakt. -->
 
-Kategorien ohne Inhalt werden weggelassen. Geht eine Änderung auf ein Issue oder
-einen Pull-Request zurück, wird darauf verlinkt.
+Änderungen aus der Ballot-Kommentierung zu 2027.0.0-ballot:
 
-<div class="ig-highlight ig-highlight-red">
-<h5>Breaking Changes MÜSSEN berichtet und erläutert werden</h5>
-<p>Ein Versionsabschnitt mit einer Breaking Change ist erst vollständig, wenn
-er ausdrücklich und in diesem Changelog beantwortet:</p>
-<ul>
-<li><b>Was genau sich geändert hat</b> zwischen den beiden Versionen — das
-Artefakt, das Element, die alte und die neue Einschränkung (nicht nur
-„Profil X wurde überarbeitet“).</li>
-<li><b>Was das für bestehende Daten bedeutet:</b> Validieren Daten, die der
-Vorversion entsprachen, weiterhin gegen die neue Version? Falls nein: welche
-Ressourcen und Elemente sind betroffen, und wie zeigt sich der Fehler?</li>
-<li><b>Was Implementierende tun sollten:</b> die Empfehlung der Autorinnen
-und Autoren zur Migration bestehender Daten auf die neue Version —
-Transformationsschritte, Standardwerte, Umkodierungs-Hinweise — oder die
-ausdrückliche Aussage, dass kein Migrationspfad bereitgestellt wird, und
-warum.</li>
-</ul>
-<p><b>Was als Breaking Change zählt</b> — behandeln Sie eine Änderung als
-Breaking Change, wenn sie eines der Folgenden tut, auch wenn sie klein wirkt:
-eine Kardinalität verschärft (<code>0..*</code> → <code>1..1</code>), eine
-Binding-Stärke erhöht (example → required), Codes aus einem required-ValueSet
-entfernt, ein Element oder einen Slice entfernt oder umbenennt, einen Typ
-einengt, eine Invariante oder eine Must-Support-Pflicht hinzufügt oder eine
-kanonische URL ändert. Im Zweifel: als Breaking Change berichten.</p>
-<p><b>Breaking für wen:</b> benennen Sie beide Perspektiven — <i>gespeicherte
-Daten</i> (Instanzen, die gegen die alte Version valide sind) und
-<i>Implementierungen</i> (Clients und Server, die dagegen gebaut wurden; ein
-entfernter Suchparameter bricht Implementierungen, während jede gespeicherte
-Instanz valide bleibt).</p>
-<p><b>Die Versionsnummer warnt niemanden.</b> Das KDS-Kalender-Versionsschema
-(<code>JJJJ.n.n</code>) trägt kein Major-Signal wie SemVer — dieser
-Changelog-Abschnitt ist die <i>einzige</i> Warnung, die Lesende bekommen.</p>
-<p><b>Verlinken Sie das technische Delta.</b> Ab der zweiten formalen
-Publikation aktivieren Sie den Versionsvergleich des IG Publishers
-(<code>version-comparison</code> in <code>sushi-config.yaml</code> — siehe die
-Seite <a href="version-history.html">Versionierung</a> zur Einrichtung und
-ihren Voraussetzungen); er veröffentlicht einen maschinell erzeugten
-Vergleich unter <code>comparison-v&lt;Vorversion&gt;/index.html</code>.
-Verlinken Sie ihn aus dem Versionsabschnitt, damit die Erläuterung und der
-technische Diff nebeneinanderstehen.</p>
-<p>Kennzeichnen Sie solche Einträge deutlich (zum Beispiel mit dem Präfix
-<b>BREAKING:</b>), damit sie beim Überfliegen des Abschnitts nicht übersehen
-werden können.</p>
-</div>
+* `Changed`: [MII PR Symptom Observation](StructureDefinition-mii-pr-symptom-observation.html), [MII PR Symptom Condition](StructureDefinition-mii-pr-symptom-condition.html) — die Extension `bodySite` ist nicht mehr auf das Profil
+  BodyStructure EU Core eingeschränkt und erlaubt jede BodyStructure. Instanzen, die zur
+  Ballot-Version konform sind, bleiben konform. Die Abhängigkeit `hl7.fhir.eu.base` entfällt
+  ([HDB-1074](https://hl7germany.atlassian.net/browse/HDB-1074)).
 
----
+Weitere Änderungen:
 
-<!-- DERIVED:summary source=none gate=B -->
-> **Written during migration - review before release.** Die folgenden Einträge
-> wurden bei der Migration aus der Git- und Registry-Historie des Moduls
-> rekonstruiert (v2026-Zyklus Jan–Feb 2026, Ballot-Paket 2023-11-17).
-{: .ig-highlight .ig-highlight-blue}
+* `Added`: [MII PR Symptom Functional Assessment Collection](StructureDefinition-mii-pr-symptom-functional-assessment-collection.html), [MII PR Symptom Functional Assessment Observation](StructureDefinition-mii-pr-symptom-functional-assessment-observation.html) — zwei Profile für Assessments der Funktionsfähigkeit, klassifiziert mit
+  der ICF. Sie sind von den entsprechenden Profilen des HL7 Symptoms IG 1.0.0 abgeleitet. Die
+  Invariante `mii-fa-1` warnt, wenn keine ICF-Kategorie mit Version angegeben ist ([#32](https://github.com/medizininformatik-initiative/kerndatensatzmodul-symptome/issues/32)).
+* `Added`: [MII CPS Symptom CapabilityStatement](CapabilityStatement-mii-cps-symptom-capabilitystatement.html) — die beiden neuen Profile sind als unterstützte Profile (MAY) aufgenommen.
+* `Added`: [Anleitung für Implementierende](implementer-guidance.html), [Beispiele](examples.html) —
+  Abschnitt zu Funktionsfähigkeit und Behinderung (ICF) sowie Beispiele zu Barthel-Index und
+  WHODAS 2.0 ([#32](https://github.com/medizininformatik-initiative/kerndatensatzmodul-symptome/issues/32)).
+* `Changed`: [MII PR Symptom Observation](StructureDefinition-mii-pr-symptom-observation.html), [MII PR Symptom Condition](StructureDefinition-mii-pr-symptom-condition.html), [Profile](profiles.html) — Verweise auf das HL7 Symptoms IG zeigen auf
+  die veröffentlichte Version STU 1 statt auf die Ballot-Version. Der LOINC-Code `111551-8`
+  (Symptom absent) ist nicht mehr als vorläufig beschrieben.
+* `Changed`: [UML-Diagramme](uml-diagrams.html) — das Klassendiagramm wird jetzt aus der
+  PlantUML-Quelle `Symptome.puml` erzeugt. Der Inhalt ist unverändert.
+* `Changed`: [ImplementationGuide](ImplementationGuide-mii-ig-symptom.html) — Abhängigkeiten `de.medizininformatikinitiative.kerndatensatz.meta`
+  2027.0.0-ballot → 2027.0.0, `hl7.fhir.uv.crmi` 2.0.0 → 3.0.0-ballot, `hl7.terminology.r4`
+  7.3.0 → 7.5.0 und `hl7.fhir.uv.extensions.r4` 5.3.0 → 5.4.1, abgestimmt mit dem
+  MII-Metamodul. `hl7.fhir.uv.symptoms` 1.0.0 ist neu.
+* `Changed`: [Manifest-Parameter](Parameters-mii-param-symptom-manifest.html) —
+  SNOMED-CT-Expansionen verwenden die German Edition
+  `http://snomed.info/sct/11000274103/version/20261115` statt der International Edition vom
+  01.07.2025, wie es die [Terminology Version Policy](https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Terminology-Version-Policy) der MII für 2027 vorgibt.
 
-#### Version 2027.0.0-ballot
+**Version 2027.0.0-ballot** — 11.09.2026
 
-**Datum:** 2026-09-11 (Ballot-Release der Linie 2027. Der v2026-Zyklus endete beim ungetaggten Stand 2026.0.0-rc.1; seine Änderungen sind unten aufgeführt.)
+Ballot-Release der Linie 2027. Der v2026-Zyklus endete beim ungetaggten Stand 2026.0.0-rc.1;
+seine Änderungen sind hier aufgeführt.
 
-##### Geändert
-
-* **Migration des Implementierungsleitfadens von Simplifier auf den HL7 IG
-  Publisher** mit dem MII-KDS-Modul-Template (2026-08-31; Details im
-  Migrationsbericht des zugehörigen Pull Requests).
-* Abhängigkeiten für die Ballot-Linie 2027 angehoben: Meta-Modul
-  `2026.0.0` → `2027.0.0-ballot`, Deutsche Basisprofile `1.5.4` → `1.6.0`,
-  `hl7.fhir.eu.base` `0.1.0` → `2.0.0`.
-* Kanonische URL des Moduls von `.../fhir/ext/modul-symptom` auf
+* `Changed`: Der Implementierungsleitfaden wurde von Simplifier auf den HL7 IG Publisher und das
+  MII-KDS-Modul-Template migriert.
+* `Changed`: Abhängigkeiten für die Ballot-Linie 2027 angehoben: Meta-Modul 2026.0.0 →
+  2027.0.0-ballot, Deutsche Basisprofile 1.5.4 → 1.6.0, `hl7.fhir.eu.base` 0.1.0 → 2.0.0.
+* `Changed`: Kanonische URL des Moduls von `.../fhir/ext/modul-symptom` auf
   `.../fhir/modul-symptom` umgestellt (v2026-Zyklus).
-* Beide Profile (`MII_PR_Symptom_Observation`, `MII_PR_Symptom_Condition`) als
+* `Changed`: Die Profile `MII_PR_Symptom_Observation` und `MII_PR_Symptom_Condition` sind als
   **abstrakt** markiert.
-* Deutsche Basisprofile von 1.4.0 auf 1.5.4 angehoben; `hl7.fhir.eu.base`
+* `Changed`: Deutsche Basisprofile von 1.4.0 auf 1.5.4 angehoben; `hl7.fhir.eu.base`
   (EU-Core-BodyStructure) ergänzt.
-* Beispiel `mii-exa-symptom-chestpain` ergänzt.
-
-##### Entfernt
-
-* Glasgow-Coma-Score-Profil samt ValueSets und Beispiel (auskommentiert im
+* `Added`: Beispiel `mii-exa-symptom-chestpain`.
+* `Removed`: Glasgow-Coma-Score-Profil samt ValueSets und Beispiel (auskommentiert im
   FSH-Quelltext erhalten).
 
-#### Version 2024.0.0-ballot
+**Version 2024.0.0-ballot** — 17.11.2023
 
-**Datum:** 2023-11-17
-
-##### Hinzugefügt
-
-* Ballot-Erstveröffentlichung des Moduls **Symptom/klinischer Phänotyp**
-  (Simplifier-Paket `de.medizininformatikinitiative.kerndatensatz.symptom`
-  2024.0.0-ballot).
+* `Added`: Ballot-Erstveröffentlichung des Moduls Symptom/klinischer Phänotyp (Simplifier-Paket
+  `de.medizininformatikinitiative.kerndatensatz.symptom` 2024.0.0-ballot).
