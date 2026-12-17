@@ -12,7 +12,7 @@ Alle Elemente des Kerndatensatzes, angepasst an die Details und Anforderungen f�
 
 Für verpflichtende oder als must-support markierte Elemente sei an dieser Stelle auf die entsprechenden [Regeln der IPS](https://build.fhir.org/ig/HL7/fhir-ips/design.html#must-support) verwiesen, die auch für diesen ImplementationGuide gelten.
 
-> **Written during migration - review before release.** Die Profile dieses Moduls: **[MII PR Symptom Observation](StructureDefinition-mii-pr-symptom-observation.md)** — abstraktes Profil für Beobachtungen (Symptome, Messungen, Phänotypen) · **[MII PR Symptom Condition](StructureDefinition-mii-pr-symptom-condition.md)** — abstraktes Profil für klinische Zustände, Probleme und Diagnosen.
+> **Written during migration - review before release.** Die Profile dieses Moduls: **[MII PR Symptom Observation](StructureDefinition-mii-pr-symptom-observation.md)** — abstraktes Profil für Beobachtungen (Symptome, Messungen, Phänotypen) · **[MII PR Symptom Condition](StructureDefinition-mii-pr-symptom-condition.md)** — abstraktes Profil für klinische Zustände, Probleme und Diagnosen · **[MII PR Symptom Functional Assessment Collection](StructureDefinition-mii-pr-symptom-functional-assessment-collection.md)** — Gruppierung der Ergebnisse eines Funktionsassessments · **[MII PR Symptom Functional Assessment Observation](StructureDefinition-mii-pr-symptom-functional-assessment-observation.md)** — einzelnes Ergebnis eines Funktionsassessments.
 
 ### Beziehung zwischen Observation und Condition
 

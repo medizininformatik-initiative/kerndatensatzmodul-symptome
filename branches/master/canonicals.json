@@ -32,4 +32,18 @@
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-lm-symptom",
   "version" : "2027.0.0-ballot",
   "name" : "MII_LM_Symptom"
+},
+{
+  "id" : "mii-pr-symptom-functional-assessment-collection",
+  "type" : "StructureDefinition",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-collection",
+  "version" : "2027.0.0-ballot",
+  "name" : "MII_PR_Symptom_Functional_Assessment_Collection"
+},
+{
+  "id" : "mii-pr-symptom-functional-assessment-observation",
+  "type" : "StructureDefinition",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation",
+  "version" : "2027.0.0-ballot",
+  "name" : "MII_PR_Symptom_Functional_Assessment_Observation"
 }]

@@ -14,7 +14,7 @@ All elements of the core data set, adapted to the details and requirements of th
 
 For mandatory or must-support elements, reference is made to the corresponding [IPS rules](https://build.fhir.org/ig/HL7/fhir-ips/design.html#must-support), which also apply to this implementation guide.
 
-> **Written during migration - review before release.** This module's profiles: **[MII PR Symptom Observation](StructureDefinition-mii-pr-symptom-observation.md)** — abstract profile for observations (symptoms, measurements, phenotypes) · **[MII PR Symptom Condition](StructureDefinition-mii-pr-symptom-condition.md)** — abstract profile for clinical states, problems and diagnoses.
+> **Written during migration - review before release.** This module's profiles: **[MII PR Symptom Observation](StructureDefinition-mii-pr-symptom-observation.md)** — abstract profile for observations (symptoms, measurements, phenotypes) · **[MII PR Symptom Condition](StructureDefinition-mii-pr-symptom-condition.md)** — abstract profile for clinical states, problems and diagnoses · **[MII PR Symptom Functional Assessment Collection](StructureDefinition-mii-pr-symptom-functional-assessment-collection.md)** — groups the results of a functional assessment · **[MII PR Symptom Functional Assessment Observation](StructureDefinition-mii-pr-symptom-functional-assessment-observation.md)** — single result of a functional assessment.
 
 ### Relationship between Observation and Condition
 

@@ -23,3 +23,38 @@ Das Modul Symptom/Phänotyp wird immer dann genutzt, wenn es (noch) kein spezifi
 
 Die Zuordnung von Symptomen/Phänotypen zu einem Patienten bzw. einer Patientin erfolgt über Referenzen vom Modul Symptome/klinischer Phänotyp zum MODUL [PERSON](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2026.0.0).
 
+### Funktionsfähigkeit und Behinderung (ICF)
+
+Für Assessments der Funktionsfähigkeit leitet dieses Modul zwei Profile vom HL7 Symptoms IG (Version 1.0.0) ab. Konforme Instanzen sind damit auch konform zum Symptoms IG.
+
+| | | |
+| :--- | :--- | :--- |
+| [Functional Assessment Collection](StructureDefinition-mii-pr-symptom-functional-assessment-collection.md) | [Symptoms IG](https://hl7.org/fhir/uv/symptoms/STU1/en/StructureDefinition-FunctionalAssessmentCollection.html) | gruppiert die Ergebnisse über`hasMember`, selbst ohne`value[x]`und`component` |
+| [Functional Assessment Observation](StructureDefinition-mii-pr-symptom-functional-assessment-observation.md) | [Symptoms IG](https://hl7.org/fhir/uv/symptoms/STU1/en/StructureDefinition-FunctionalAssessmentObservation.html) | enthält genau ein Ergebnis in`value[x]` |
+
+Das Muster stammt aus dem US-amerikanischen [PACIO Personal Functioning and Engagement IG](https://hl7.org/fhir/us/pacio-pfe/STU2/) (PFE, Version 2.0.0). Das Symptoms IG hat dessen Profile ohne die Bezüge zu US Core international nutzbar gemacht. Das PFE IG enthält ergänzende Hinweise und Beispiele.
+
+| | |
+| :--- | :--- |
+| `category` | `survey`und die betroffenen ICF-Kategorien (`http://hl7.org/fhir/sid/icf`) |
+| `code` | das Instrument in der Collection, das einzelne Item oder der Gesamtwert in der Observation, z. B. mit LOINC |
+| `value[x]` | das Ergebnis, nur in der Functional Assessment Observation |
+| `derivedFrom` | die QuestionnaireResponse, falls vorhanden |
+| `performer` | die durchführende Person, im Symptoms IG verpflichtend (1..1) |
+
+Wird `performer` aus Datenschutzgründen nicht übermittelt, enthält das Element nur die Extension [data-absent-reason](http://hl7.org/fhir/StructureDefinition/data-absent-reason) mit dem Wert `masked`. So bleibt die Instanz konform zum Symptoms IG.
+
+**Beispiel Barthel-Index:** [Gruppierung](Observation-mii-exa-symptom-barthel-index-collection.md) und [Gesamtwert](Observation-mii-exa-symptom-barthel-index-total.md), dazu die zehn Einzelfunktionen. Die LOINC-Codes entsprechen dem Überleitungsbogen der KBV, die ICF-Kategorien folgen der [Zuordnung des PFE IG](https://hl7.org/fhir/us/pacio-pfe/3.0.0-202609-ballot/ConceptMap-LOINCtoICFBarthel.html) (Ballot-Version 3.0.0). Abweichend davon steht für Treppensteigen `d4551`, da `d451` in der ICF 2005 nicht enthalten ist.
+
+**Beispiel WHODAS 2.0:** [Gruppierung](Observation-mii-exa-symptom-whodas-collection.md) und [Gesamtwert](Observation-mii-exa-symptom-whodas-total.md) der Version mit 12 Items. Der europäische Basisdatensatz für seltene Erkrankungen ([ERDRI-CDS](https://eu-rd-platform.jrc.ec.europa.eu/sites/default/files/CDS/EU_RD_Platform_CDS_Final.pdf), Element 8.1) sieht ein Behinderungsprofil oder einen Score nach ICF vor und verweist dafür auf den WHODAS.
+
+**ICF-Beurteilungsmerkmale:** Die direkte Einstufung einer ICF-Kategorie mit Beurteilungsmerkmalen der WHO, z. B. `d450.32` für Leistung und Leistungsfähigkeit beim Gehen, wird derzeit nicht abgedeckt.
+
+**Auswirkung eines Symptoms:** Beeinträchtigt ein Symptom die Funktionsfähigkeit, sieht die [Symptom Observation](https://hl7.org/fhir/uv/symptoms/STU1/en/StructureDefinition-SymptomObservation.html) des Symptoms IG dafür die Komponente `impact` vor. Ihr Code ist eine ICF-Kategorie; die Komponente kann auf eine Functional Assessment Collection verweisen.
+
+**Behinderung als Befund:** Eine ärztlich festgestellte Behinderung oder Funktionsstörung ist eine Condition. Sie kann über `evidence.detail` auf das Assessment verweisen. Eine ICF-Kategorie allein eignet sich nicht als `Condition.code`, weil ICF-Kodes ohne Beurteilungsmerkmal keine Aussage über das Vorliegen eines Problems treffen.
+
+**Fragebögen:** Die Fragebögen selbst und die Antworten von Patient:innen, z. B. zu EQ-5D oder WHODAS, behandelt das [Modul PROMs](https://medizininformatik-initiative.github.io/kerndatensatzmodul-proms/2027.0.0-ballot/).
+
+**Version der ICF:** Das BfArM veröffentlicht die Ausgabe 2005. Andere Terminologieserver liefern unter derselben URL eine andere Ausgabe, z. B. 2017. Daher sollte die verwendete Ausgabe in `Coding.version` angegeben werden.
+

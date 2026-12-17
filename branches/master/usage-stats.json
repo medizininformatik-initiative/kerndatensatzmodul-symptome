@@ -15,6 +15,14 @@
       {
         "url": "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/finding-observation",
         "title": "MII_PR_Symptom_Observation"
+      },
+      {
+        "url": "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-collection",
+        "title": "MII PR Symptom Functional Assessment Collection"
+      },
+      {
+        "url": "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation",
+        "title": "MII PR Symptom Functional Assessment Observation"
       }
     ]
   },
@@ -68,6 +76,9 @@
     ],
     "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability": [
       "ImplementationGuide"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/data-absent-reason": [
+      "Observation.performer"
     ],
     "http://hl7.org/fhir/StructureDefinition/elementdefinition-bestpractice": [
       "StructureDefinition.snapshot.element.constraint"

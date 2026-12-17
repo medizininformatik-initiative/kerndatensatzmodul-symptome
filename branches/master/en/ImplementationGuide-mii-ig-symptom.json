@@ -188,12 +188,6 @@
     "version" : "1.6.0"
   },
   {
-    "id" : "hl7_fhir_eu_base",
-    "uri" : "http://hl7.eu/fhir/base/ImplementationGuide/hl7.fhir.eu.base",
-    "packageId" : "hl7.fhir.eu.base",
-    "version" : "2.0.0"
-  },
-  {
     "id" : "hl7_fhir_uv_crmi",
     "uri" : "http://hl7.org/fhir/uv/crmi/ImplementationGuide/hl7.fhir.uv.crmi",
     "packageId" : "hl7.fhir.uv.crmi",
@@ -210,6 +204,12 @@
     "uri" : "http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions",
     "packageId" : "hl7.fhir.uv.extensions.r4",
     "version" : "5.4.1"
+  },
+  {
+    "id" : "hl7_fhir_uv_symptoms",
+    "uri" : "http://hl7.org/fhir/uv/symptoms/ImplementationGuide/hl7.fhir.uv.symptoms",
+    "packageId" : "hl7.fhir.uv.symptoms",
+    "version" : "1.0.0"
   }],
   "definition" : {
     "extension" : [{
@@ -764,6 +764,174 @@
     "resource" : [{
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-symptom-barthel-index-dressing"
+      },
+      "name" : "Beispiel Funktionsassessment (Barthel-Index, An- und Auskleiden)",
+      "description" : "Einzelfunktion An- und Auskleiden eines Barthel-Index.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-symptom-barthel-index-transfer"
+      },
+      "name" : "Beispiel Funktionsassessment (Barthel-Index, Aufsetzen und Umsetzen)",
+      "description" : "Einzelfunktion Aufsetzen und Umsetzen eines Barthel-Index.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-symptom-barthel-index-mobility"
+      },
+      "name" : "Beispiel Funktionsassessment (Barthel-Index, Aufstehen und Gehen)",
+      "description" : "Einzelfunktion Aufstehen und Gehen eines Barthel-Index.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-symptom-barthel-index-bathing"
+      },
+      "name" : "Beispiel Funktionsassessment (Barthel-Index, Baden und Duschen)",
+      "description" : "Einzelfunktion Baden und Duschen eines Barthel-Index.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-symptom-barthel-index-feeding"
+      },
+      "name" : "Beispiel Funktionsassessment (Barthel-Index, Essen)",
+      "description" : "Einzelfunktion Essen eines Barthel-Index.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-symptom-barthel-index-total"
+      },
+      "name" : "Beispiel Funktionsassessment (Barthel-Index, Gesamtwert)",
+      "description" : "Gesamtwert eines Barthel-Index (Summe der zehn Einzelfunktionen) nach dem Muster der Functional Assessment Observation des HL7 Symptoms IG.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-symptom-barthel-index-collection"
+      },
+      "name" : "Beispiel Funktionsassessment (Barthel-Index, Gruppierung)",
+      "description" : "Gruppiert Gesamtwert und Einzelfunktionen eines Barthel-Index nach dem Muster der Functional Assessment Collection des HL7 Symptoms IG.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-collection"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-symptom-barthel-index-bladder"
+      },
+      "name" : "Beispiel Funktionsassessment (Barthel-Index, Harnkontinenz)",
+      "description" : "Einzelfunktion Harnkontinenz eines Barthel-Index.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-symptom-barthel-index-grooming"
+      },
+      "name" : "Beispiel Funktionsassessment (Barthel-Index, Sich waschen)",
+      "description" : "Einzelfunktion Sich waschen eines Barthel-Index.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-symptom-barthel-index-bowel"
+      },
+      "name" : "Beispiel Funktionsassessment (Barthel-Index, Stuhlkontinenz)",
+      "description" : "Einzelfunktion Stuhlkontinenz eines Barthel-Index.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-symptom-barthel-index-toileting"
+      },
+      "name" : "Beispiel Funktionsassessment (Barthel-Index, Toilettenbenutzung)",
+      "description" : "Einzelfunktion Toilettenbenutzung eines Barthel-Index.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-symptom-barthel-index-stairs"
+      },
+      "name" : "Beispiel Funktionsassessment (Barthel-Index, Treppensteigen)",
+      "description" : "Einzelfunktion Treppensteigen eines Barthel-Index.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-symptom-whodas-total"
+      },
+      "name" : "Beispiel Funktionsassessment (WHODAS 2.0, Gesamtwert)",
+      "description" : "Gesamtwert eines WHODAS 2.0 (12 Items, einfache Summe von 0 bis 48). Höhere Werte bedeuten eine stärkere Beeinträchtigung.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-symptom-whodas-collection"
+      },
+      "name" : "Beispiel Funktionsassessment (WHODAS 2.0, Gruppierung)",
+      "description" : "Gruppiert das Ergebnis eines WHODAS 2.0 (12 Items).",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-collection"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "Patient"
       }],
       "reference" : {
@@ -807,6 +975,30 @@
       },
       "name" : "MII LM Symptom",
       "description" : "Logische Repräsentation des Basismoduls Symptom/klinischer Phänotyp",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:resource"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/mii-pr-symptom-functional-assessment-collection"
+      },
+      "name" : "MII PR Symptom Functional Assessment Collection",
+      "description" : "Gruppiert die Ergebnisse eines Assessments der Funktionsfähigkeit. Abgeleitet von der Functional Assessment Collection des HL7 Symptoms IG.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:resource"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/mii-pr-symptom-functional-assessment-observation"
+      },
+      "name" : "MII PR Symptom Functional Assessment Observation",
+      "description" : "Einzelnes Ergebnis eines Assessments der Funktionsfähigkeit, z. B. ein Item oder ein Gesamtwert. Abgeleitet von der Functional Assessment Observation des HL7 Symptoms IG.",
       "exampleBoolean" : false
     },
     {

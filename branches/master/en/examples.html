@@ -341,9 +341,10 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <!-- DERIVED:summary source=none gate=B -->
 <blockquote class="ig-highlight ig-highlight-blue">
   <p><strong>Written during migration - review before release.</strong> This module contains
-the following example instances. Since this module's two profiles are marked
-<strong>abstract</strong>, the examples are instances of the FHIR base resources
-Observation and Condition (see the note on the profile pages).</p>
+the following example instances. Since the profiles MII PR Symptom Observation
+and MII PR Symptom Condition are marked <strong>abstract</strong>, their examples are
+instances of the FHIR base resources Observation and Condition (see the note
+on the profile pages).</p>
 </blockquote>
 
 <!-- GENERATED from fsh-generated/resources (example instances; replaces the
@@ -372,6 +373,26 @@ Observation and Condition (see the note on the profile pages).</p>
       <td><a href="Condition-mii-exa-symptom-vitreoretinochoroidopathy.html">Example Condition (vitreoretinochoroidopathy)</a></td>
       <td>Condition</td>
       <td>Condition resource for a clinical state</td>
+    </tr>
+    <tr>
+      <td><a href="Observation-mii-exa-symptom-barthel-index-collection.html">Example functional assessment (Barthel index, grouping)</a></td>
+      <td>Observation</td>
+      <td>Grouping that follows the Functional Assessment Collection of the HL7 Symptoms IG, refers to the total score and ten single functions</td>
+    </tr>
+    <tr>
+      <td><a href="Observation-mii-exa-symptom-barthel-index-total.html">Example functional assessment (Barthel index, total score)</a></td>
+      <td>Observation</td>
+      <td>Total score that follows the Functional Assessment Observation, with ICF categories</td>
+    </tr>
+    <tr>
+      <td><a href="Observation-mii-exa-symptom-whodas-collection.html">Example functional assessment (WHODAS 2.0, grouping)</a></td>
+      <td>Observation</td>
+      <td>Grouping of a 12-item WHODAS 2.0, refers to the total score</td>
+    </tr>
+    <tr>
+      <td><a href="Observation-mii-exa-symptom-whodas-total.html">Example functional assessment (WHODAS 2.0, total score)</a></td>
+      <td>Observation</td>
+      <td>Total score as a simple sum from 0 to 48</td>
     </tr>
   </tbody>
 </table>
@@ -405,7 +426,7 @@ Observation and Condition (see the note on the profile pages).</p>
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0-ballot based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-17 15:06:00 +0000">
+  <span title="2026-12-17 15:11:00 +0000">
     2026-12-17
   </span>
 

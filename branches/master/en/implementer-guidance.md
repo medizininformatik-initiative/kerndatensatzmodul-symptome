@@ -25,3 +25,38 @@ The Symptom/phenotype module is always used when there is (as yet) no specific m
 
 The assignment of symptoms/phenotypes to a patient is made via references from the Symptom/clinical phenotype module to the MODULE [PERSON](https://medizininformatik-initiative.github.io/kerndatensatz-basis/2026.0.0).
 
+### Functioning and disability (ICF)
+
+For assessments of functioning, this module derives two profiles from the HL7 Symptoms IG (version 1.0.0). Conformant instances therefore also conform to the Symptoms IG.
+
+| | | |
+| :--- | :--- | :--- |
+| [Functional Assessment Collection](StructureDefinition-mii-pr-symptom-functional-assessment-collection.md) | [Symptoms IG](https://hl7.org/fhir/uv/symptoms/STU1/en/StructureDefinition-FunctionalAssessmentCollection.html) | groups the results through`hasMember`, has no`value[x]`or`component`itself |
+| [Functional Assessment Observation](StructureDefinition-mii-pr-symptom-functional-assessment-observation.md) | [Symptoms IG](https://hl7.org/fhir/uv/symptoms/STU1/en/StructureDefinition-FunctionalAssessmentObservation.html) | holds exactly one result in`value[x]` |
+
+The pattern originates from the US [PACIO Personal Functioning and Engagement IG](https://hl7.org/fhir/us/pacio-pfe/STU2/) (PFE, version 2.0.0). The Symptoms IG made its profiles usable internationally by removing the references to US Core. The PFE IG offers additional guidance and examples.
+
+| | |
+| :--- | :--- |
+| `category` | `survey`and the ICF categories concerned (`http://hl7.org/fhir/sid/icf`) |
+| `code` | the instrument in the Collection, the single item or total score in the Observation, e.g. with LOINC |
+| `value[x]` | the result, only in the Functional Assessment Observation |
+| `derivedFrom` | the QuestionnaireResponse, if there is one |
+| `performer` | the person who conducted the assessment, mandatory in the Symptoms IG (1..1) |
+
+If `performer` is not transmitted for privacy reasons, the element contains only the extension [data-absent-reason](http://hl7.org/fhir/StructureDefinition/data-absent-reason) with the value `masked`. The instance then still conforms to the Symptoms IG.
+
+**Barthel index example:** [grouping](Observation-mii-exa-symptom-barthel-index-collection.md) and [total score](Observation-mii-exa-symptom-barthel-index-total.md), plus the ten single functions. The LOINC codes match the KBV care transfer form (Überleitungsbogen), the ICF categories follow the [mapping of the PFE IG](https://hl7.org/fhir/us/pacio-pfe/3.0.0-202609-ballot/ConceptMap-LOINCtoICFBarthel.html) (ballot version 3.0.0). The exception is climbing stairs, coded as `d4551`, because ICF 2005 does not contain `d451`.
+
+**WHODAS 2.0 example:** [grouping](Observation-mii-exa-symptom-whodas-collection.md) and [total score](Observation-mii-exa-symptom-whodas-total.md) of the 12-item version. The European set of common data elements for rare diseases ([ERDRI-CDS](https://eu-rd-platform.jrc.ec.europa.eu/sites/default/files/CDS/EU_RD_Platform_CDS_Final.pdf), element 8.1) asks for a disability profile or score according to ICF and refers to WHODAS for this.
+
+**ICF qualifiers:** Rating an ICF category directly with WHO qualifiers, e.g. `d450.32` for performance and capacity in walking, is currently not covered.
+
+**Impact of a symptom:** If a symptom impairs functioning, the [Symptom Observation](https://hl7.org/fhir/uv/symptoms/STU1/en/StructureDefinition-SymptomObservation.html) of the Symptoms IG provides the component `impact`. Its code is an ICF category; the component can refer to a Functional Assessment Collection.
+
+**Disability as a finding:** A disability or functional disorder established by a physician is a Condition. It can refer to the assessment through `evidence.detail`. An ICF category alone is not suitable as `Condition.code`, because ICF codes without a qualifier do not state whether a problem exists.
+
+**Questionnaires:** The questionnaires themselves and the answers given by patients, e.g. for EQ-5D or WHODAS, are covered by the [PROMs module](https://medizininformatik-initiative.github.io/kerndatensatzmodul-proms/2027.0.0-ballot/).
+
+**ICF edition:** BfArM publishes the 2005 edition. Other terminology servers provide a different edition under the same URL, e.g. 2017. The edition used should therefore be stated in `Coding.version`.
+

@@ -168,7 +168,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sympt
   "version" : "2027.0.0-ballot",
   "name" : "MII_PR_Symptom_Observation",
   "status" : "active",
-  "date" : "2026-12-17T15:06:18+00:00",
+  "date" : "2026-12-17T15:11:08+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -326,14 +326,6 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sympt
       "type" : [{
         "code" : "Extension",
         "profile" : ["http://hl7.org/fhir/StructureDefinition/bodySite"]
-      }]
-    },
-    {
-      "id" : "Observation.bodySite.extension:bodySite.value[x]",
-      "path" : "Observation.bodySite.extension.value[x]",
-      "type" : [{
-        "code" : "Reference",
-        "targetProfile" : ["http://hl7.eu/fhir/base/StructureDefinition/bodyStructure-eu-core"]
       }]
     },
     {

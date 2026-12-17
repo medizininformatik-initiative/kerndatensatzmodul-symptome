@@ -69,7 +69,13 @@ Der öffentliche `tx.fhir.org` führt die deutsche SNOMED-CT-Extension und ander
 
 FHIR-Instanz (JSON oder XML)
 
-Kanonische Profil-URL (optional)
+Profil dieses Leitfadens (optional)
+
+- keines: der Validator nutzt meta.profile der Instanz -
+MII PR Symptom Functional Assessment Collection (Observation)
+MII PR Symptom Functional Assessment Observation (Observation)
+
+Kanonische Profil-URL (optional - wird aus der Auswahl übernommen; eine andere kanonische URL, etwa aus einem abhängigen Paket, einfach einfügen)
 
 Validieren
 Dieses Live-Feld braucht JavaScript; ohne JavaScript nutzen Sie die Wege A bis E oben.

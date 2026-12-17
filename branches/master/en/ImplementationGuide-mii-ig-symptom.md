@@ -26,7 +26,6 @@ This IG contains the following dependencies on other IGs.
 
 
 
-
 > **Where the versions come from.** Every package in the table is pinned directly in [`sushi-config.yaml`](https://github.com/medizininformatik-initiative/kerndatensatzmodul-symptome/blob/main/sushi-config.yaml) (`dependencies:`) — including `hl7.terminology.r4` (THO) and `hl7.fhir.uv.extensions.r4`, and those two deliberately so: the IG Publisher's [automatic-packages rule](https://build.fhir.org/ig/FHIR/ig-guidance/versions.html#automatic-packages) consults only this guide's **own** dependency list, so without a direct pin every build would silently inject the latest THO/extensions release — a version pinned by the MII meta package alone cannot control the build (verified in the publisher source at the pinned release). A weekly check warns when these two pins drift from what the pinned meta package ships, and the exact versions a concrete build used are recorded in its `qa-versions.json` output.
 
 ### Global Profiles
@@ -39,25 +38,21 @@ This IG declares the following global profiles — profiles that apply to every 
 
 This publication includes IP covered under the following statements.
 
-* ISO maintains the copyright on the country codes, and controls its use carefully. For further details see the ISO 3166 web page: [https://www.iso.org/iso-3166-country-codes.html](https://www.iso.org/iso-3166-country-codes.html)
-
-* [ISO 3166-1 Codes for the representation of names of countries and their subdivisions — Part 1: Country code](http://terminology.hl7.org/6.3.0/CodeSystem-ISO3166Part1.html): [MII_CPS_Symptom_CapabilityStatement](CapabilityStatement-mii-cps-symptom-capabilitystatement.md), [MII_IG_Symptom](index.md), [MII_LM_Symptom](StructureDefinition-mii-lm-symptom.md), [MII_PR_Symptom_Condition](StructureDefinition-mii-pr-symptom-condition.md) and [MII_PR_Symptom_Observation](StructureDefinition-mii-pr-symptom-observation.md)
-
-
 * This material contains content from [LOINC](http://loinc.org). LOINC is copyright © 1995-2020, Regenstrief Institute, Inc. and the Logical Observation Identifiers Names and Codes (LOINC) Committee and is available at no cost under the [license](http://loinc.org/license). LOINC® is a registered United States trademark of Regenstrief Institute, Inc.
 
-* [LOINC](http://terminology.hl7.org/6.3.0/CodeSystem-v3-loinc.html): [Observation/mii-exa-symptom-arachnodactyly](Observation-mii-exa-symptom-arachnodactyly.md) and [Observation/mii-exa-symptom-chestpain](Observation-mii-exa-symptom-chestpain.md)
+* LOINC: [Observation/mii-exa-symptom-arachnodactyly](Observation-mii-exa-symptom-arachnodactyly.md), [Observation/mii-exa-symptom-barthel-index-bathing](Observation-mii-exa-symptom-barthel-index-bathing.md)... Show 12 more, [Observation/mii-exa-symptom-barthel-index-bladder](Observation-mii-exa-symptom-barthel-index-bladder.md), [Observation/mii-exa-symptom-barthel-index-bowel](Observation-mii-exa-symptom-barthel-index-bowel.md), [Observation/mii-exa-symptom-barthel-index-collection](Observation-mii-exa-symptom-barthel-index-collection.md), [Observation/mii-exa-symptom-barthel-index-dressing](Observation-mii-exa-symptom-barthel-index-dressing.md), [Observation/mii-exa-symptom-barthel-index-feeding](Observation-mii-exa-symptom-barthel-index-feeding.md), [Observation/mii-exa-symptom-barthel-index-grooming](Observation-mii-exa-symptom-barthel-index-grooming.md), [Observation/mii-exa-symptom-barthel-index-mobility](Observation-mii-exa-symptom-barthel-index-mobility.md), [Observation/mii-exa-symptom-barthel-index-stairs](Observation-mii-exa-symptom-barthel-index-stairs.md), [Observation/mii-exa-symptom-barthel-index-toileting](Observation-mii-exa-symptom-barthel-index-toileting.md), [Observation/mii-exa-symptom-barthel-index-total](Observation-mii-exa-symptom-barthel-index-total.md), [Observation/mii-exa-symptom-barthel-index-transfer](Observation-mii-exa-symptom-barthel-index-transfer.md) and [Observation/mii-exa-symptom-chestpain](Observation-mii-exa-symptom-chestpain.md)
 
 
 * This material contains content that is copyright of SNOMED International. Implementers of these specifications must have the appropriate SNOMED CT Affiliate license - for more information contact [https://www.snomed.org/get-snomed](https://www.snomed.org/get-snomed) or [info@snomed.org](mailto:info@snomed.org).
 
-* [SNOMED Clinical Terms&reg; (SNOMED CT&reg;)](http://hl7.org/fhir/R4/codesystem-snomedct.html): [Condition/mii-exa-symptom-vitreoretinochoroidopathy](Condition-mii-exa-symptom-vitreoretinochoroidopathy.md), [MII_PR_Symptom_Condition](StructureDefinition-mii-pr-symptom-condition.md), [MII_PR_Symptom_Observation](StructureDefinition-mii-pr-symptom-observation.md) and [Observation/mii-exa-symptom-chestpain](Observation-mii-exa-symptom-chestpain.md)
+* [SNOMED Clinical Terms&reg; (SNOMED CT&reg;)](http://hl7.org/fhir/R4/codesystem-snomedct.html): [Condition/mii-exa-symptom-vitreoretinochoroidopathy](Condition-mii-exa-symptom-vitreoretinochoroidopathy.md), [MII_PR_Symptom_Condition](StructureDefinition-mii-pr-symptom-condition.md)... Show 5 more, [MII_PR_Symptom_Observation](StructureDefinition-mii-pr-symptom-observation.md), [Observation/mii-exa-symptom-barthel-index-total](Observation-mii-exa-symptom-barthel-index-total.md), [Observation/mii-exa-symptom-chestpain](Observation-mii-exa-symptom-chestpain.md), [Observation/mii-exa-symptom-whodas-collection](Observation-mii-exa-symptom-whodas-collection.md) and [Observation/mii-exa-symptom-whodas-total](Observation-mii-exa-symptom-whodas-total.md)
 
 
 * This material derives from the HL7 Terminology (THO). THO is copyright ©1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: [https://terminology.hl7.org/license.html](https://terminology.hl7.org/license.html)
 
 * [Condition Clinical Status Codes](http://terminology.hl7.org/7.5.0/CodeSystem-condition-clinical.html): [Condition/mii-exa-symptom-vitreoretinochoroidopathy](Condition-mii-exa-symptom-vitreoretinochoroidopathy.md)
 * [ConditionVerificationStatus](http://terminology.hl7.org/7.5.0/CodeSystem-condition-ver-status.html): [Condition/mii-exa-symptom-vitreoretinochoroidopathy](Condition-mii-exa-symptom-vitreoretinochoroidopathy.md)
+* [Observation Category Codes](http://terminology.hl7.org/7.5.0/CodeSystem-observation-category.html): [MII_PR_Symptom_Functional_Assessment_Collection](StructureDefinition-mii-pr-symptom-functional-assessment-collection.md), [MII_PR_Symptom_Functional_Assessment_Observation](StructureDefinition-mii-pr-symptom-functional-assessment-observation.md)... Show 14 more, [Observation/mii-exa-symptom-barthel-index-bathing](Observation-mii-exa-symptom-barthel-index-bathing.md), [Observation/mii-exa-symptom-barthel-index-bladder](Observation-mii-exa-symptom-barthel-index-bladder.md), [Observation/mii-exa-symptom-barthel-index-bowel](Observation-mii-exa-symptom-barthel-index-bowel.md), [Observation/mii-exa-symptom-barthel-index-collection](Observation-mii-exa-symptom-barthel-index-collection.md), [Observation/mii-exa-symptom-barthel-index-dressing](Observation-mii-exa-symptom-barthel-index-dressing.md), [Observation/mii-exa-symptom-barthel-index-feeding](Observation-mii-exa-symptom-barthel-index-feeding.md), [Observation/mii-exa-symptom-barthel-index-grooming](Observation-mii-exa-symptom-barthel-index-grooming.md), [Observation/mii-exa-symptom-barthel-index-mobility](Observation-mii-exa-symptom-barthel-index-mobility.md), [Observation/mii-exa-symptom-barthel-index-stairs](Observation-mii-exa-symptom-barthel-index-stairs.md), [Observation/mii-exa-symptom-barthel-index-toileting](Observation-mii-exa-symptom-barthel-index-toileting.md), [Observation/mii-exa-symptom-barthel-index-total](Observation-mii-exa-symptom-barthel-index-total.md), [Observation/mii-exa-symptom-barthel-index-transfer](Observation-mii-exa-symptom-barthel-index-transfer.md), [Observation/mii-exa-symptom-whodas-collection](Observation-mii-exa-symptom-whodas-collection.md) and [Observation/mii-exa-symptom-whodas-total](Observation-mii-exa-symptom-whodas-total.md)
 
 
 ### IG Parameter Settings and Expansion Parameters
@@ -255,12 +250,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     "version" : "1.6.0"
   },
   {
-    "id" : "hl7_fhir_eu_base",
-    "uri" : "http://hl7.eu/fhir/base/ImplementationGuide/hl7.fhir.eu.base",
-    "packageId" : "hl7.fhir.eu.base",
-    "version" : "2.0.0"
-  },
-  {
     "id" : "hl7_fhir_uv_crmi",
     "uri" : "http://hl7.org/fhir/uv/crmi/ImplementationGuide/hl7.fhir.uv.crmi",
     "packageId" : "hl7.fhir.uv.crmi",
@@ -277,6 +266,12 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     "uri" : "http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions",
     "packageId" : "hl7.fhir.uv.extensions.r4",
     "version" : "5.4.1"
+  },
+  {
+    "id" : "hl7_fhir_uv_symptoms",
+    "uri" : "http://hl7.org/fhir/uv/symptoms/ImplementationGuide/hl7.fhir.uv.symptoms",
+    "packageId" : "hl7.fhir.uv.symptoms",
+    "version" : "1.0.0"
   }],
   "definition" : {
     "extension" : [{
@@ -831,6 +826,230 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     "resource" : [{
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-mii-exa-symptom-barthel-index-dressing.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-symptom-barthel-index-dressing"
+      },
+      "name" : "Beispiel Funktionsassessment (Barthel-Index, An- und Auskleiden)",
+      "description" : "Einzelfunktion An- und Auskleiden eines Barthel-Index.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-mii-exa-symptom-barthel-index-transfer.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-symptom-barthel-index-transfer"
+      },
+      "name" : "Beispiel Funktionsassessment (Barthel-Index, Aufsetzen und Umsetzen)",
+      "description" : "Einzelfunktion Aufsetzen und Umsetzen eines Barthel-Index.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-mii-exa-symptom-barthel-index-mobility.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-symptom-barthel-index-mobility"
+      },
+      "name" : "Beispiel Funktionsassessment (Barthel-Index, Aufstehen und Gehen)",
+      "description" : "Einzelfunktion Aufstehen und Gehen eines Barthel-Index.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-mii-exa-symptom-barthel-index-bathing.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-symptom-barthel-index-bathing"
+      },
+      "name" : "Beispiel Funktionsassessment (Barthel-Index, Baden und Duschen)",
+      "description" : "Einzelfunktion Baden und Duschen eines Barthel-Index.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-mii-exa-symptom-barthel-index-feeding.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-symptom-barthel-index-feeding"
+      },
+      "name" : "Beispiel Funktionsassessment (Barthel-Index, Essen)",
+      "description" : "Einzelfunktion Essen eines Barthel-Index.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-mii-exa-symptom-barthel-index-total.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-symptom-barthel-index-total"
+      },
+      "name" : "Beispiel Funktionsassessment (Barthel-Index, Gesamtwert)",
+      "description" : "Gesamtwert eines Barthel-Index (Summe der zehn Einzelfunktionen) nach dem Muster der Functional Assessment Observation des HL7 Symptoms IG.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-mii-exa-symptom-barthel-index-collection.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-symptom-barthel-index-collection"
+      },
+      "name" : "Beispiel Funktionsassessment (Barthel-Index, Gruppierung)",
+      "description" : "Gruppiert Gesamtwert und Einzelfunktionen eines Barthel-Index nach dem Muster der Functional Assessment Collection des HL7 Symptoms IG.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-collection"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-mii-exa-symptom-barthel-index-bladder.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-symptom-barthel-index-bladder"
+      },
+      "name" : "Beispiel Funktionsassessment (Barthel-Index, Harnkontinenz)",
+      "description" : "Einzelfunktion Harnkontinenz eines Barthel-Index.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-mii-exa-symptom-barthel-index-grooming.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-symptom-barthel-index-grooming"
+      },
+      "name" : "Beispiel Funktionsassessment (Barthel-Index, Sich waschen)",
+      "description" : "Einzelfunktion Sich waschen eines Barthel-Index.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-mii-exa-symptom-barthel-index-bowel.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-symptom-barthel-index-bowel"
+      },
+      "name" : "Beispiel Funktionsassessment (Barthel-Index, Stuhlkontinenz)",
+      "description" : "Einzelfunktion Stuhlkontinenz eines Barthel-Index.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-mii-exa-symptom-barthel-index-toileting.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-symptom-barthel-index-toileting"
+      },
+      "name" : "Beispiel Funktionsassessment (Barthel-Index, Toilettenbenutzung)",
+      "description" : "Einzelfunktion Toilettenbenutzung eines Barthel-Index.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-mii-exa-symptom-barthel-index-stairs.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-symptom-barthel-index-stairs"
+      },
+      "name" : "Beispiel Funktionsassessment (Barthel-Index, Treppensteigen)",
+      "description" : "Einzelfunktion Treppensteigen eines Barthel-Index.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-mii-exa-symptom-whodas-total.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-symptom-whodas-total"
+      },
+      "name" : "Beispiel Funktionsassessment (WHODAS 2.0, Gesamtwert)",
+      "description" : "Gesamtwert eines WHODAS 2.0 (12 Items, einfache Summe von 0 bis 48). Höhere Werte bedeuten eine stärkere Beeinträchtigung.",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-mii-exa-symptom-whodas-collection.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-symptom-whodas-collection"
+      },
+      "name" : "Beispiel Funktionsassessment (WHODAS 2.0, Gruppierung)",
+      "description" : "Gruppiert das Ergebnis eines WHODAS 2.0 (12 Items).",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-collection"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "Patient"
       },
       {
@@ -890,6 +1109,38 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       },
       "name" : "MII LM Symptom",
       "description" : "Logische Repräsentation des Basismoduls Symptom/klinischer Phänotyp",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:resource"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-mii-pr-symptom-functional-assessment-collection.html"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/mii-pr-symptom-functional-assessment-collection"
+      },
+      "name" : "MII PR Symptom Functional Assessment Collection",
+      "description" : "Gruppiert die Ergebnisse eines Assessments der Funktionsfähigkeit. Abgeleitet von der Functional Assessment Collection des HL7 Symptoms IG.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:resource"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-mii-pr-symptom-functional-assessment-observation.html"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/mii-pr-symptom-functional-assessment-observation"
+      },
+      "name" : "MII PR Symptom Functional Assessment Observation",
+      "description" : "Einzelnes Ergebnis eines Assessments der Funktionsfähigkeit, z. B. ein Item oder ein Gesamtwert. Abgeleitet von der Functional Assessment Observation des HL7 Symptoms IG.",
       "exampleBoolean" : false
     },
     {

@@ -3,20 +3,20 @@
 ## Pages
 
 * [Startseite](de/index.md)
-* [Beispiele](de/examples.md)
 * [Downloads](de/downloads.md)
-* [Anleitung für Implementierende](de/implementer-guidance.md)
-* [UML-Diagramme](de/uml-diagrams.md)
-* [Anleitung](de/guidance.md)
-* [CapabilityStatements](de/capability-statements.md)
-* [Sicherheit und Datenschutz](de/security-and-privacy.md)
-* [Hinweise zur Übersetzung](de/translationinfo.md)
-* [Profile](de/profiles.md)
-* [Artefaktübersicht](de/artifacts.md)
 * [Änderungshistorie](de/changes.md)
-* [](de/validate.md)
 * [Logische Modelle](de/logical-models.md)
+* [Anleitung für Implementierende](de/implementer-guidance.md)
 * [Versionierung](de/version-history.md)
+* [](de/validate.md)
+* [UML-Diagramme](de/uml-diagrams.md)
+* [Profile](de/profiles.md)
+* [Beispiele](de/examples.md)
+* [Anleitung](de/guidance.md)
+* [Sicherheit und Datenschutz](de/security-and-privacy.md)
+* [CapabilityStatements](de/capability-statements.md)
+* [Artefaktübersicht](de/artifacts.md)
+* [Hinweise zur Übersetzung](de/translationinfo.md)
 
 ## Resources
 
@@ -27,6 +27,8 @@
 ### Resource Profiles
 
 * [MII_PR_Symptom_Condition](de/StructureDefinition-mii-pr-symptom-condition.md)
+* [MII PR Symptom Functional Assessment Collection](de/StructureDefinition-mii-pr-symptom-functional-assessment-collection.md)
+* [MII PR Symptom Functional Assessment Observation](de/StructureDefinition-mii-pr-symptom-functional-assessment-observation.md)
 * [MII_PR_Symptom_Observation](de/StructureDefinition-mii-pr-symptom-observation.md)
 
 ### CapabilityStatements
@@ -45,6 +47,20 @@
 
 * [mii-exa-symptom-vitreoretinochoroidopathy (Condition)](de/Condition-mii-exa-symptom-vitreoretinochoroidopathy.md)
 * [mii-exa-symptom-arachnodactyly (Observation)](de/Observation-mii-exa-symptom-arachnodactyly.md)
+* [mii-exa-symptom-barthel-index-bathing (Observation)](de/Observation-mii-exa-symptom-barthel-index-bathing.md)
+* [mii-exa-symptom-barthel-index-bladder (Observation)](de/Observation-mii-exa-symptom-barthel-index-bladder.md)
+* [mii-exa-symptom-barthel-index-bowel (Observation)](de/Observation-mii-exa-symptom-barthel-index-bowel.md)
+* [mii-exa-symptom-barthel-index-collection (Observation)](de/Observation-mii-exa-symptom-barthel-index-collection.md)
+* [mii-exa-symptom-barthel-index-dressing (Observation)](de/Observation-mii-exa-symptom-barthel-index-dressing.md)
+* [mii-exa-symptom-barthel-index-feeding (Observation)](de/Observation-mii-exa-symptom-barthel-index-feeding.md)
+* [mii-exa-symptom-barthel-index-grooming (Observation)](de/Observation-mii-exa-symptom-barthel-index-grooming.md)
+* [mii-exa-symptom-barthel-index-mobility (Observation)](de/Observation-mii-exa-symptom-barthel-index-mobility.md)
+* [mii-exa-symptom-barthel-index-stairs (Observation)](de/Observation-mii-exa-symptom-barthel-index-stairs.md)
+* [mii-exa-symptom-barthel-index-toileting (Observation)](de/Observation-mii-exa-symptom-barthel-index-toileting.md)
+* [mii-exa-symptom-barthel-index-total (Observation)](de/Observation-mii-exa-symptom-barthel-index-total.md)
+* [mii-exa-symptom-barthel-index-transfer (Observation)](de/Observation-mii-exa-symptom-barthel-index-transfer.md)
 * [mii-exa-symptom-chestpain (Observation)](de/Observation-mii-exa-symptom-chestpain.md)
+* [mii-exa-symptom-whodas-collection (Observation)](de/Observation-mii-exa-symptom-whodas-collection.md)
+* [mii-exa-symptom-whodas-total (Observation)](de/Observation-mii-exa-symptom-whodas-total.md)
 * [example-patient (Patient)](de/Patient-example-patient.md)
 * [example (Patient)](de/Patient-example.md)
