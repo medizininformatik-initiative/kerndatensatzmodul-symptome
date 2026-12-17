@@ -66,7 +66,6 @@ observation/measurement):
 
 1. Heart rate at 80/min within the normal range
 2. Body weight (80 kg) at body height (180 cm) within the normal range
-3. Heart rate
 
 #### Symptoms (reported by patients)
 

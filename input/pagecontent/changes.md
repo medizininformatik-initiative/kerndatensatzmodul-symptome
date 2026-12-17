@@ -2,7 +2,7 @@
 
 ### Release notes
 
-**Version 2027.0.0** — 2026-12-17
+**Version 2027.0.0** — 2026-12-18
 
 Final release, approved on 2026-12-08.
 

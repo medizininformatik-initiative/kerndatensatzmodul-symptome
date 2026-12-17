@@ -11,7 +11,7 @@ fhirVersion: 4.0.1
 copyrightYear: 2022+
 releaseLabel: Release
 license: CC-BY-4.0
-date: "2026-12-17"
+date: "2026-12-18"
 jurisdiction: urn:iso:std:iso:3166#DE "Germany"
 publisher:
   name: Medizininformatik Initiative

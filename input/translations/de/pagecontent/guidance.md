@@ -65,7 +65,6 @@ werden:
 
 1. Herzfrequenz bei 80/min im Normbereich
 2. Körpergewicht (80 kg) bei Körpergröße (180 cm) im Normbereich
-3. Herzfrequenz
 
 #### Symptome (von Patient*innen berichtet)
 
