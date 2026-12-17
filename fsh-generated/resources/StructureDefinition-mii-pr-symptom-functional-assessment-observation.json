@@ -1,0 +1,60 @@
+{
+  "resourceType": "StructureDefinition",
+  "id": "mii-pr-symptom-functional-assessment-observation",
+  "url": "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation",
+  "version": "2027.0.0-ballot",
+  "name": "MII_PR_Symptom_Functional_Assessment_Observation",
+  "title": "MII PR Symptom Functional Assessment Observation",
+  "status": "active",
+  "publisher": "Medizininformatik Initiative",
+  "contact": [
+    {
+      "telecom": [
+        {
+          "system": "url",
+          "value": "https://www.medizininformatik-initiative.de"
+        }
+      ]
+    }
+  ],
+  "description": "Einzelnes Ergebnis eines Assessments der Funktionsfähigkeit, z. B. ein Item oder ein Gesamtwert. Abgeleitet von der Functional Assessment Observation des HL7 Symptoms IG.",
+  "fhirVersion": "4.0.1",
+  "kind": "resource",
+  "abstract": false,
+  "type": "Observation",
+  "baseDefinition": "http://hl7.org/fhir/uv/symptoms/StructureDefinition/FunctionalAssessmentObservation",
+  "derivation": "constraint",
+  "differential": {
+    "element": [
+      {
+        "id": "Observation",
+        "path": "Observation",
+        "constraint": [
+          {
+            "key": "mii-fa-1",
+            "severity": "warning",
+            "human": "Es SOLL mindestens eine ICF-Kategorie mit Angabe der ICF-Version angegeben werden.",
+            "expression": "category.coding.where(system = 'http://hl7.org/fhir/sid/icf' and version.exists()).exists()",
+            "source": "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation"
+          }
+        ]
+      },
+      {
+        "id": "Observation.category:functionalDomain",
+        "path": "Observation.category",
+        "sliceName": "functionalDomain",
+        "short": "ICF-Kategorien, auf die sich das Assessment bezieht"
+      },
+      {
+        "id": "Observation.code",
+        "path": "Observation.code",
+        "short": "Item oder Gesamtwert des Instruments"
+      },
+      {
+        "id": "Observation.performer",
+        "path": "Observation.performer",
+        "comment": "Wird performer aus Datenschutzgründen nicht übermittelt, enthält das Element nur die Extension data-absent-reason mit dem Wert masked."
+      }
+    ]
+  }
+}

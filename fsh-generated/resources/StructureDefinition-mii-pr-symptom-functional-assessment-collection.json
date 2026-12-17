@@ -1,0 +1,72 @@
+{
+  "resourceType": "StructureDefinition",
+  "id": "mii-pr-symptom-functional-assessment-collection",
+  "url": "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-collection",
+  "version": "2027.0.0-ballot",
+  "name": "MII_PR_Symptom_Functional_Assessment_Collection",
+  "title": "MII PR Symptom Functional Assessment Collection",
+  "status": "active",
+  "publisher": "Medizininformatik Initiative",
+  "contact": [
+    {
+      "telecom": [
+        {
+          "system": "url",
+          "value": "https://www.medizininformatik-initiative.de"
+        }
+      ]
+    }
+  ],
+  "description": "Gruppiert die Ergebnisse eines Assessments der Funktionsfähigkeit. Abgeleitet von der Functional Assessment Collection des HL7 Symptoms IG.",
+  "fhirVersion": "4.0.1",
+  "kind": "resource",
+  "abstract": false,
+  "type": "Observation",
+  "baseDefinition": "http://hl7.org/fhir/uv/symptoms/StructureDefinition/FunctionalAssessmentCollection",
+  "derivation": "constraint",
+  "differential": {
+    "element": [
+      {
+        "id": "Observation",
+        "path": "Observation",
+        "constraint": [
+          {
+            "key": "mii-fa-1",
+            "severity": "warning",
+            "human": "Es SOLL mindestens eine ICF-Kategorie mit Angabe der ICF-Version angegeben werden.",
+            "expression": "category.coding.where(system = 'http://hl7.org/fhir/sid/icf' and version.exists()).exists()",
+            "source": "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-collection"
+          }
+        ]
+      },
+      {
+        "id": "Observation.category:functionalDomain",
+        "path": "Observation.category",
+        "sliceName": "functionalDomain",
+        "short": "ICF-Kategorien, auf die sich das Assessment bezieht"
+      },
+      {
+        "id": "Observation.code",
+        "path": "Observation.code",
+        "short": "Verwendetes Instrument"
+      },
+      {
+        "id": "Observation.performer",
+        "path": "Observation.performer",
+        "comment": "Wird performer aus Datenschutzgründen nicht übermittelt, enthält das Element nur die Extension data-absent-reason mit dem Wert masked."
+      },
+      {
+        "id": "Observation.hasMember",
+        "path": "Observation.hasMember",
+        "type": [
+          {
+            "code": "Reference",
+            "targetProfile": [
+              "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
