@@ -3,20 +3,20 @@
 ## Pages
 
 * [Home](index.md)
-* [Logical Models](logical-models.md)
-* [Changelog](changes.md)
-* [Guidance for Implementers](implementer-guidance.md)
-* [Artifacts Summary](artifacts.md)
-* [Translation Information](translationinfo.md)
-* [Capability Statements](capability-statements.md)
-* [Guidance](guidance.md)
-* [Profiles](profiles.md)
-* [Versioning](version-history.md)
 * [Examples](examples.md)
-* [UML Diagrams](uml-diagrams.md)
-* [](validate.md)
 * [Downloads](downloads.md)
+* [Guidance for Implementers](implementer-guidance.md)
+* [UML Diagrams](uml-diagrams.md)
+* [Guidance](guidance.md)
+* [Capability Statements](capability-statements.md)
 * [Security and Privacy](security-and-privacy.md)
+* [Translation Information](translationinfo.md)
+* [Profiles](profiles.md)
+* [Artifacts Summary](artifacts.md)
+* [Changelog](changes.md)
+* [](validate.md)
+* [Logical Models](logical-models.md)
+* [Versioning](version-history.md)
 
 ## Resources
 
