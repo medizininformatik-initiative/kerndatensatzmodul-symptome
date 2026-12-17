@@ -14,4 +14,6 @@ cardinalities used are not to be regarded as binding. This is finally
 determined by the FHIR profiles. The assignment of the FHIR elements to the
 ART-DECOR specification is described in the comment field in ART-DECOR.
 
-![UML class diagram of the Symptoms module](ig_bilder_UML.png)
+![UML class diagram of the Symptoms module](Symptome.png)
+
+The diagram is rendered from the PlantUML source [Symptome.puml](Symptome.puml).
