@@ -30,6 +30,13 @@ Finale Version, freigegeben am 08.12.2026.
 * `Changed`: [MII LM Symptom](StructureDefinition-mii-lm-symptom.html) — `Condition.Status` ist optional (`1..1` → `0..1`), wie `clinicalStatus` im
   Profil. `Condition.Status` und `Condition.Verifikationsstatus` nennen die HL7-Codesysteme, die
   das Profil verlangt ([HDB-1092](https://hl7germany.atlassian.net/browse/HDB-1092)).
+* `Changed`: [MII PR Symptom Condition](StructureDefinition-mii-pr-symptom-condition.html) — Must Support ergänzt für `onsetDateTime`, `onsetAge` sowie `abatement[x]` mit
+  `abatementDateTime` und `abatementPeriod` ([HDB-1081](https://hl7germany.atlassian.net/browse/HDB-1081)).
+* `Fixed`: [MII LM Symptom](StructureDefinition-mii-lm-symptom.html) — der Beginn von `KlinischRelevanterZeitraum.Zeitraum` ist nur noch auf `onset[x]`
+  gemappt, das Ende nur noch auf `abatement[x]`. Das Ende war auch auf `onsetPeriod.end` gemappt,
+  also auf das Ende des Zeitraums, in dem der Beginn lag ([HDB-1081](https://hl7germany.atlassian.net/browse/HDB-1081)).
+* `Changed`: [MII PR Symptom Observation](StructureDefinition-mii-pr-symptom-observation.html), [MII PR Symptom Condition](StructureDefinition-mii-pr-symptom-condition.html) — Must Support ergänzt für `note` in beiden Profilen sowie für `bodySite`
+  und `performer` im Observation-Profil ([HDB-1091](https://hl7germany.atlassian.net/browse/HDB-1091)).
 * `Changed`: [MII PR Symptom Condition](StructureDefinition-mii-pr-symptom-condition.html) — **breaking:** eine ICD-10-GM- oder Alpha-ID-Kodierung in `Condition.code` muss
   `version` tragen (`0..1` → `1..1`, Must Support). Beide Codesysteme erscheinen jährlich, ein
   Code ohne Version ist daher mehrdeutig. ICD-10-GM- und Alpha-ID-Kodierungen ohne `version`

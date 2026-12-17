@@ -38,6 +38,7 @@ Description: "Messungen oder Zuweisungen zu einem Patienten. Die meisten Beobach
 * effectiveDateTime MS
 * effectivePeriod MS
 * issued MS
+* performer MS
 * value[x] MS
 * valueQuantity MS
 * valueCodeableConcept MS
@@ -47,6 +48,8 @@ Description: "Messungen oder Zuweisungen zu einem Patienten. Die meisten Beobach
 * valueRange MS
 * dataAbsentReason MS
 * interpretation MS
+* note MS
+* bodySite MS
 * bodySite from $SNOMEDCTBodyStructures (preferred)
 * bodySite.extension contains $bodySite-reference named bodySite 0..1
 * method MS
@@ -123,10 +126,16 @@ Description: "Klinische Zustände, Probleme, Diagnosen oder andere Ereignisse un
 * subject MS
 * encounter MS
 * onset[x] MS
+* onsetDateTime MS
+* onsetAge MS
 * onsetPeriod MS
 * onsetPeriod.start.extension contains $lebensphase named lebensphase-von 0..1 MS
 * onsetPeriod.end.extension contains $lebensphase named lebensphase-bis 0..1 MS
+* abatement[x] MS
+* abatementDateTime MS
+* abatementPeriod MS
 * recordedDate MS
+* note MS
 * evidence MS
 * evidence.code MS
 * evidence.detail MS
