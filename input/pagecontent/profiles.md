@@ -105,6 +105,35 @@ instead ([Condition, Boundaries and Relationships](https://hl7.org/fhir/R4/condi
 
 Who states the symptom does not determine the resource.
 
+#### Precoordinated and postcoordinated symptoms
+
+A precoordinated code combines several details, e.g. "chest pain" contains the
+symptom and the body site. For symptom Observations, this guide follows the
+Symptoms IG, which recommends **postcoordination** and provides a
+[table with further examples](https://hl7.org/fhir/uv/symptoms/STU1/en/index.html#from-pre-coordinated-to-post-coordinated-best-practices-for-symptom-data-exchange):
+
+- The symptom SHOULD be given in `valueCodeableConcept`, and details in their
+  own elements: the body site in `bodySite`, others such as the severity in
+  `component`.
+- If the symptom was originally documented with a precoordinated code or as
+  text, this original SHALL be kept
+  ([Symptoms Sending](https://hl7.org/fhir/uv/symptoms/STU1/en/exchange.html#symptoms-sending)):
+  as an additional `Coding` with `userSelected = true`, or in
+  `valueCodeableConcept.text`.
+
+Examples with SNOMED CT:
+
+| Precoordinated code | `valueCodeableConcept` | `bodySite` |
+|---------------------|------------------------|------------|
+| `29857009` Chest pain | `22253000` Pain | `51185008` Thoracic structure |
+| `25064002` Headache | `22253000` Pain | `69536005` Head structure |
+| `10601006` Pain in lower limb | `22253000` Pain | `61685007` Lower limb structure |
+
+The instance
+[mii-exa-symptom-chestpain](Observation-mii-exa-symptom-chestpain.html) shows the
+first row in full. [Finding and Analyzing Symptoms](symptom-search.html) compares it
+with the precoordinated variant and describes how to find both.
+
 #### Linking symptoms and diagnoses in FHIR
 
 FHIR offers several mechanisms for establishing relationships between

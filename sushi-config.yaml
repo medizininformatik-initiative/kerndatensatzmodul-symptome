@@ -125,6 +125,8 @@ pages:
     title: Guidance
     implementer-guidance.md:
       title: Guidance for Implementers
+    symptom-search.md:
+      title: Finding and Analyzing Symptoms
     uml-diagrams.md:
       title: UML Diagrams
   security-and-privacy.md:

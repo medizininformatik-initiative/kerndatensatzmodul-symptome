@@ -32,6 +32,13 @@ Changes from the ballot reconciliation of 2027.0.0-ballot:
 * `Added`: [Profiles](profiles.html#abstract-profiles), [CapabilityStatement](capability-statements.html) —
   explanation of why the two profiles are abstract and how conformance is declared. For symptoms, the
   profiles of the HL7 Symptoms IG should be used ([HDB-1079](https://hl7germany.atlassian.net/browse/HDB-1079)).
+* `Added`: [Profiles](profiles.html#precoordinated-and-postcoordinated-symptoms), example [mii-exa-symptom-chestpain](Observation-mii-exa-symptom-chestpain.html) —
+  postcoordination is recommended for symptom Observations, as in the HL7 Symptoms IG, and an
+  original precoordinated code is kept. The example now conforms to Symptom Observation of that guide
+  ([HDB-1028](https://hl7germany.atlassian.net/browse/HDB-1028)).
+* `Added`: [Finding and Analyzing Symptoms](symptom-search.html), example [mii-exa-symptom-chestpain-precoordinated](Observation-mii-exa-symptom-chestpain-precoordinated.html) —
+  how precoordinated and postcoordinated symptoms are found with the FHIR API and SNOMED CT
+  ([HDB-1028](https://hl7germany.atlassian.net/browse/HDB-1028)).
 * `Changed`: [Profiles](profiles.html) — `Condition.evidence.detail` is authoritative for stating that a
   symptom supports a diagnosis. The optional extension `associatedSymptomOrCondition` may also
   state the reverse, as in the HL7 Symptoms IG, but does not replace that link ([HDB-1094](https://hl7germany.atlassian.net/browse/HDB-1094)).

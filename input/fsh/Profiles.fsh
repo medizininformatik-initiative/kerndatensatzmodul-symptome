@@ -71,12 +71,38 @@ Description: "Observation Phänotyp Arachnodactyly"
 
 Instance: mii-exa-symptom-chestpain
 InstanceOf: Observation
-Description: "Observation Symptom Chest Pain"
+Description: "Symptom Brustschmerz, postkoordiniert nach dem HL7 Symptoms IG: Symptom in value, Körperstelle in bodySite, Schweregrad in component. Der ursprünglich dokumentierte präkoordinierte Code ist als zweites Coding mit userSelected angegeben."
+* meta.profile = "http://hl7.org/fhir/uv/symptoms/StructureDefinition/SymptomObservation"
 * status = #final "final"
-* subject = Reference(Patient/example)
+* category = http://hl7.org/fhir/uv/symptoms/CodeSystem/SymptomTemporary#symptom "Symptom"
 * code = $LOINC#75325-1 "Symptom"
-* valueCodeableConcept = $SCT#22253000
-* bodySite = $SCT#51185008
+* subject = Reference(Patient/example)
+* effectiveDateTime = "2026-11-30"
+// performer is mandatory in the Symptoms IG and withheld for privacy reasons.
+* performer.extension.url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
+* performer.extension.valueCode = #masked
+* valueCodeableConcept.coding[0] = $SCT#22253000 "Pain"
+* valueCodeableConcept.coding[1] = $SCT#29857009 "Chest pain"
+* valueCodeableConcept.coding[1].userSelected = true
+* bodySite = $SCT#51185008 "Thoracic structure"
+* component.code = $LOINC#64750-3 "Severity of symptoms"
+* component.valueCodeableConcept = $SCT#6736007 "Moderate severity"
+
+// Same statement as mii-exa-symptom-chestpain, as a source system may document it.
+Instance: mii-exa-symptom-chestpain-precoordinated
+InstanceOf: Observation
+Description: "Symptom Brustschmerz, präkoordiniert: Ein einziger SNOMED-CT-Code enthält Symptom und Körperstelle."
+* meta.profile = "http://hl7.org/fhir/uv/symptoms/StructureDefinition/SymptomObservation"
+* status = #final "final"
+* category = http://hl7.org/fhir/uv/symptoms/CodeSystem/SymptomTemporary#symptom "Symptom"
+* code = $LOINC#75325-1 "Symptom"
+* subject = Reference(Patient/example)
+* effectiveDateTime = "2026-11-30"
+* performer.extension.url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
+* performer.extension.valueCode = #masked
+* valueCodeableConcept = $SCT#29857009 "Chest pain"
+* component.code = $LOINC#64750-3 "Severity of symptoms"
+* component.valueCodeableConcept = $SCT#6736007 "Moderate severity"
 
 Profile: MII_PR_Symptom_Condition
 Parent: Condition
