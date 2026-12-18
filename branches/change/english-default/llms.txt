@@ -3,21 +3,21 @@
 ## Pages
 
 * [Home](en/index.md)
-* [Logical Models](en/logical-models.md)
+* [Downloads](en/downloads.md)
 * [Changelog](en/changes.md)
+* [Logical Models](en/logical-models.md)
 * [Guidance for Implementers](en/implementer-guidance.md)
+* [Versioning](en/version-history.md)
+* [](en/validate.md)
+* [UML Diagrams](en/uml-diagrams.md)
+* [Profiles](en/profiles.md)
+* [Examples](en/examples.md)
+* [Guidance](en/guidance.md)
+* [Finding and Analyzing Symptoms](en/symptom-search.md)
+* [Security and Privacy](en/security-and-privacy.md)
+* [Capability Statements](en/capability-statements.md)
 * [Artifacts Summary](en/artifacts.md)
 * [Translation Information](en/translationinfo.md)
-* [Capability Statements](en/capability-statements.md)
-* [Guidance](en/guidance.md)
-* [Profiles](en/profiles.md)
-* [Versioning](en/version-history.md)
-* [Examples](en/examples.md)
-* [UML Diagrams](en/uml-diagrams.md)
-* [](en/validate.md)
-* [Finding and Analyzing Symptoms](en/symptom-search.md)
-* [Downloads](en/downloads.md)
-* [Security and Privacy](en/security-and-privacy.md)
 
 ## Resources
 
@@ -27,10 +27,10 @@
 
 ### Resource Profiles
 
-* [MII_PR_Symptom_Condition](en/StructureDefinition-mii-pr-symptom-condition.md)
+* [MII PR Symptom Condition](en/StructureDefinition-mii-pr-symptom-condition.md)
 * [MII PR Symptom Functional Assessment Collection](en/StructureDefinition-mii-pr-symptom-functional-assessment-collection.md)
 * [MII PR Symptom Functional Assessment Observation](en/StructureDefinition-mii-pr-symptom-functional-assessment-observation.md)
-* [MII_PR_Symptom_Observation](en/StructureDefinition-mii-pr-symptom-observation.md)
+* [MII PR Symptom Observation](en/StructureDefinition-mii-pr-symptom-observation.md)
 
 ### CapabilityStatements
 
@@ -64,5 +64,5 @@
 * [mii-exa-symptom-chestpain (Observation)](en/Observation-mii-exa-symptom-chestpain.md)
 * [mii-exa-symptom-whodas-collection (Observation)](en/Observation-mii-exa-symptom-whodas-collection.md)
 * [mii-exa-symptom-whodas-total (Observation)](en/Observation-mii-exa-symptom-whodas-total.md)
-* [example-patient (Patient)](en/Patient-example-patient.md)
-* [example (Patient)](en/Patient-example.md)
+* [mii-exa-symptom-patient-1 (Patient)](en/Patient-mii-exa-symptom-patient-1.md)
+* [mii-exa-symptom-patient-2 (Patient)](en/Patient-mii-exa-symptom-patient-2.md)

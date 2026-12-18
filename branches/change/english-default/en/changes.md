@@ -8,6 +8,18 @@
 
 Final release, approved on 2026-12-08.
 
+Breaking changes compared with 2024.0.0-ballot. They were introduced with 2027.0.0-ballot, whose changelog does not mark them as breaking or omits them ([HDB-1096](https://hl7germany.atlassian.net/browse/HDB-1096)).
+
+* `Changed`: [MII PR Symptom Observation](StructureDefinition-mii-pr-symptom-observation.md), [MII PR Symptom Condition](StructureDefinition-mii-pr-symptom-condition.md), [MII CPS Symptom CapabilityStatement](CapabilityStatement-mii-cps-symptom-capabilitystatement.md) — **breaking:** the canonical URLs changed from `https://www.medizininformatik-initiative.de/fhir/ext/modul-symptom/…` to `https://www.medizininformatik-initiative.de/fhir/modul-symptom/…`. The last part of each URL is unchanged, for example `StructureDefinition/finding-condition`. **Migration:** replace the old URLs wherever they are used, for example in `baseDefinition`, `meta.profile`, `CapabilityStatement.instantiates` and searches with `_profile`. The clinical content of the data does not change.
+* `Changed`: [MII PR Symptom Observation](StructureDefinition-mii-pr-symptom-observation.md), [MII PR Symptom Condition](StructureDefinition-mii-pr-symptom-condition.md) — **breaking:** both profiles are abstract. Instances can no longer be validated directly against them. **Migration:** remove the two profiles from `meta.profile` and declare a concrete profile instead, for example one from the HL7 Symptoms IG or a profile derived from them, see [Abstract profiles](profiles.md#abstract-profiles).
+* `Changed`: [MII LM Symptom](StructureDefinition-mii-lm-symptom.md) — **breaking:** the canonical URL changed from `https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/LogicalModel/Symptom` to `https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-lm-symptom`. Four elements were renamed: `vonAm` and `bis` in `Condition.KlinischRelevanterZeitraum.Zeitraum`, and `Startzeitpunkt` and `Endzeitpunkt` in `Observation.Zeitspanne`, are now `start` and `end`. **Migration:** adapt mappings that refer to the logical model. FHIR data is not affected.
+
+Further changes since 2024.0.0-ballot:
+
+* `Removed`: Glasgow Coma Score profile with its three value sets. All four had the status `draft` and were never active. Existing data stays valid as FHIR Observations.
+* `Added`: [MII PR Symptom Observation](StructureDefinition-mii-pr-symptom-observation.md) — optional extension `associatedSymptomOrCondition`.
+* `Changed`: [MII PR Symptom Observation](StructureDefinition-mii-pr-symptom-observation.md) — `subject` no longer requires the data type profile `MII-Reference`.
+
 Changes from the ballot reconciliation of 2027.0.0-ballot:
 
 * `Changed`: [MII PR Symptom Observation](StructureDefinition-mii-pr-symptom-observation.md), [MII PR Symptom Condition](StructureDefinition-mii-pr-symptom-condition.md) — the `bodySite` extension is no longer restricted to the BodyStructure EU Core profile and allows any BodyStructure. Instances that conform to the ballot version stay conformant. The dependency `hl7.fhir.eu.base` is dropped ([HDB-1074](https://hl7germany.atlassian.net/browse/HDB-1074)).
@@ -29,6 +41,8 @@ Changes from the ballot reconciliation of 2027.0.0-ballot:
 * `Changed`: [MII PR Symptom Condition](StructureDefinition-mii-pr-symptom-condition.md), [MII LM Symptom](StructureDefinition-mii-lm-symptom.md) — **breaking for derived profiles:** the life-phase extension `http://fhir.de/StructureDefinition/lebensphase` moved from `onsetPeriod.start` and `onsetPeriod.end` to `onsetRange` and `abatementRange`, with the slice names `Lebensphase-Beginn` and `Lebensphase-Ende`, as in the Diagnosis module. The German base profiles recommend `Range`, because a life phase is relative to the date of birth. The logical model mapping follows. Existing instances stay valid (see [HDB-1075](https://hl7germany.atlassian.net/browse/HDB-1075)).
 * `Changed`: [MII PR Symptom Condition](StructureDefinition-mii-pr-symptom-condition.md) — **breaking:** an ICD-10-GM or Alpha-ID coding in `Condition.code` must carry `version` (`0..1` → `1..1`, Must Support). Both code systems are published annually, so a code without a version is ambiguous. ICD-10-GM and Alpha-ID codings without `version` become invalid. The Diagnosis module has the same requirement ([HDB-1082](https://hl7germany.atlassian.net/browse/HDB-1082)).
 * `Fixed`: example [Arachnodactyly](Observation-mii-exa-symptom-arachnodactyly.md) — HPO is coded with the system URL `http://human-phenotype-ontology.org`, as in HL7 Terminology ([HDB-1083](https://hl7germany.atlassian.net/browse/HDB-1083)).
+* `Fixed`: [MII LM Symptom](StructureDefinition-mii-lm-symptom.md), [MII PR Symptom Observation](StructureDefinition-mii-pr-symptom-observation.md), [MII PR Symptom Condition](StructureDefinition-mii-pr-symptom-condition.md) — typing errors in mapping paths and descriptions corrected, for example `Conditon.bodySite`. Both profiles now have a `title`, and the logical model is described as an extension module ([HDB-1097](https://hl7germany.atlassian.net/browse/HDB-1097)).
+* `Changed`: [Examples](examples.md) — the arachnodactyly Observation now has a category, a date and a performer, and the vitreoretinochoroidopathy Condition has a `recordedDate`. The example patients are renamed to `mii-exa-symptom-patient-1` and `mii-exa-symptom-patient-2` ([HDB-1088](https://hl7germany.atlassian.net/browse/HDB-1088)).
 
 Other changes:
 

@@ -1,14 +1,14 @@
 MII_IG_Symptom : Validation Results
 =========================================
 
-err = 0, warn = 202, info = 599, broken links = 0
+err = 0, warn = 199, info = 599, broken links = 0
 $--
 Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz.symptom#$-- (canonical = https://www.medizininformatik-initiative.de/fhir/modul-symptom)
  Build Errors : 0 / 4 / 0
  /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/CapabilityStatement-mii-cps-symptom-capabilitystatement : 0 / 1 / 63
  /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/Condition-mii-exa-symptom-vitreoretinochoroidopathy : 0 / 0 / 1
  /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/ImplementationGuide-mii-ig-symptom : 0 / 5 / 62
- /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/Observation-mii-exa-symptom-arachnodactyly : 0 / 2 / 2
+ /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/Observation-mii-exa-symptom-arachnodactyly : 0 / 1 / 2
  /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/Observation-mii-exa-symptom-barthel-index-bathing : 0 / 3 / 3
  /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/Observation-mii-exa-symptom-barthel-index-bladder : 0 / 3 / 3
  /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/Observation-mii-exa-symptom-barthel-index-bowel : 0 / 3 / 3
@@ -25,9 +25,9 @@ Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz
  /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/Observation-mii-exa-symptom-chestpain-precoordinated : 0 / 1 / 7
  /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/Observation-mii-exa-symptom-whodas-collection : 0 / 1 / 2
  /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/Observation-mii-exa-symptom-whodas-total : 0 / 2 / 3
- /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/Patient-example : 0 / 0 / 1
- /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/Patient-example-patient : 0 / 0 / 1
- /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/StructureDefinition-mii-lm-symptom : 0 / 137 / 46
+ /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/Patient-mii-exa-symptom-patient-1 : 0 / 0 / 1
+ /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/Patient-mii-exa-symptom-patient-2 : 0 / 0 / 1
+ /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/StructureDefinition-mii-lm-symptom : 0 / 135 / 46
  /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/StructureDefinition-mii-pr-symptom-condition : 0 / 6 / 133
  /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/StructureDefinition-mii-pr-symptom-functional-assessment-collection : 0 / 1 / 77
  /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/StructureDefinition-mii-pr-symptom-functional-assessment-observation : 0 / 1 / 75
@@ -115,20 +115,20 @@ INFORMATION: Resource: The resource CapabilityStatement/mii-cps-symptom-capabili
 INFORMATION: ImplementationGuide.meta.profile[0]: Pinned the version of http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareableimplementationguide to 3.0.0-ballot
 INFORMATION: ImplementationGuide.meta.profile[1]: Pinned the version of http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishableimplementationguide to 3.0.0-ballot
 INFORMATION: ImplementationGuide.meta.profile[2]: Pinned the version of http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-implementationguide to 3.0.0-ballot
-INFORMATION: ImplementationGuide.definition.resource[0].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation to 2027.0.0
 INFORMATION: ImplementationGuide.definition.resource[1].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation to 2027.0.0
 INFORMATION: ImplementationGuide.definition.resource[2].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation to 2027.0.0
 INFORMATION: ImplementationGuide.definition.resource[3].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation to 2027.0.0
 INFORMATION: ImplementationGuide.definition.resource[4].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation to 2027.0.0
 INFORMATION: ImplementationGuide.definition.resource[5].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[6].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-collection to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[7].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[6].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[7].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-collection to 2027.0.0
 INFORMATION: ImplementationGuide.definition.resource[8].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation to 2027.0.0
 INFORMATION: ImplementationGuide.definition.resource[9].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation to 2027.0.0
 INFORMATION: ImplementationGuide.definition.resource[10].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation to 2027.0.0
 INFORMATION: ImplementationGuide.definition.resource[11].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation to 2027.0.0
 INFORMATION: ImplementationGuide.definition.resource[12].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[13].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-collection to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[13].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[14].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-collection to 2027.0.0
 INFORMATION: ImplementationGuide/mii-ig-symptom: ImplementationGuide.language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
 INFORMATION: ImplementationGuide/mii-ig-symptom: ImplementationGuide.language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
 WARNING: ImplementationGuide/mii-ig-symptom: ImplementationGuide.extension[0].value.ofType(CodeableConcept).coding[0].system: A definition for CodeSystem 'http://spdx.org/licenses/' could not be found, so the code cannot be validated
@@ -179,8 +179,7 @@ INFORMATION: Resource: The resource ImplementationGuide/mii-ig-symptom could use
 
 == fsh-generated/resources/Observation-mii-exa-symptom-arachnodactyly.json ==
 INFORMATION: Observation/mii-exa-symptom-arachnodactyly: Observation.code: Reference to draft CodeSystem http://human-phenotype-ontology.org|20260623
-WARNING: Observation/mii-exa-symptom-arachnodactyly: Observation: Best Practice Recommendation: In general, all observations should have a performer
-WARNING: Observation/mii-exa-symptom-arachnodactyly: Observation: Best Practice Recommendation: In general, all observations should have an effective[x] ()
+WARNING: Observation/mii-exa-symptom-arachnodactyly: Observation.performer[0]: A Reference without an actual reference or identifier should have a display
 
 
 == fsh-generated/resources/Observation-mii-exa-symptom-barthel-index-bathing.json ==
@@ -309,10 +308,10 @@ INFORMATION: Observation/mii-exa-symptom-whodas-total: Observation.value.ofType(
 WARNING: Observation/mii-exa-symptom-whodas-total: Observation.value.ofType(Quantity).code: Unknown Code '1' in the CodeSystem 'http://unitsofmeasure.org' version '' - note that the code system is labeled as a fragment, so the code may be valid in some other fragment
 
 
-== fsh-generated/resources/Patient-example.json ==
+== fsh-generated/resources/Patient-mii-exa-symptom-patient-1.json ==
 
 
-== fsh-generated/resources/Patient-example-patient.json ==
+== fsh-generated/resources/Patient-mii-exa-symptom-patient-2.json ==
 
 
 == fsh-generated/resources/StructureDefinition-mii-lm-symptom.json ==
@@ -382,7 +381,6 @@ WARNING: StructureDefinition/mii-lm-symptom: StructureDefinition.snapshot.elemen
 WARNING: StructureDefinition/mii-lm-symptom: StructureDefinition.snapshot.element[18]: Constraint failed: eld-20: 'Element names should be simple alphanumerics with a max of 64 characters, or code generation tools may be broken (path.matches('[A-Za-z][A-Za-z0-9]*(\\.[a-z][A-Za-z0-9]*(\\[x])?)*'))' at mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Zeitraum.id
 WARNING: StructureDefinition/mii-lm-symptom: StructureDefinition.snapshot.element[19]: Constraint failed: eld-20: 'Element names should be simple alphanumerics with a max of 64 characters, or code generation tools may be broken (path.matches('[A-Za-z][A-Za-z0-9]*(\\.[a-z][A-Za-z0-9]*(\\[x])?)*'))' at mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Zeitraum.extension
 WARNING: StructureDefinition/mii-lm-symptom: StructureDefinition.snapshot.element[20]: Constraint failed: eld-20: 'Element names should be simple alphanumerics with a max of 64 characters, or code generation tools may be broken (path.matches('[A-Za-z][A-Za-z0-9]*(\\.[a-z][A-Za-z0-9]*(\\[x])?)*'))' at mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Zeitraum.start
-WARNING: StructureDefinition/mii-lm-symptom: StructureDefinition.snapshot.element[21].short: value should not start or finish with whitespace ' Endzeitpunkt: Zeitpunkt des Verschwindens des Symptoms, der Erkrankung, der Diagnose, der Disposition, des Phänotyps'
 WARNING: StructureDefinition/mii-lm-symptom: StructureDefinition.snapshot.element[21]: Constraint failed: eld-20: 'Element names should be simple alphanumerics with a max of 64 characters, or code generation tools may be broken (path.matches('[A-Za-z][A-Za-z0-9]*(\\.[a-z][A-Za-z0-9]*(\\[x])?)*'))' at mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Zeitraum.end
 WARNING: StructureDefinition/mii-lm-symptom: StructureDefinition.snapshot.element[22]: Constraint failed: eld-20: 'Element names should be simple alphanumerics with a max of 64 characters, or code generation tools may be broken (path.matches('[A-Za-z][A-Za-z0-9]*(\\.[a-z][A-Za-z0-9]*(\\[x])?)*'))' at mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Lebensphase
 WARNING: StructureDefinition/mii-lm-symptom: StructureDefinition.snapshot.element[23]: Constraint failed: eld-20: 'Element names should be simple alphanumerics with a max of 64 characters, or code generation tools may be broken (path.matches('[A-Za-z][A-Za-z0-9]*(\\.[a-z][A-Za-z0-9]*(\\[x])?)*'))' at mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Lebensphase.id
@@ -452,7 +450,6 @@ WARNING: StructureDefinition/mii-lm-symptom: StructureDefinition.differential.el
 WARNING: StructureDefinition/mii-lm-symptom: StructureDefinition.differential.element[8]: Constraint failed: eld-20: 'Element names should be simple alphanumerics with a max of 64 characters, or code generation tools may be broken (path.matches('[A-Za-z][A-Za-z0-9]*(\\.[a-z][A-Za-z0-9]*(\\[x])?)*'))' at mii-lm-symptom.Condition.KlinischRelevanterZeitraum
 WARNING: StructureDefinition/mii-lm-symptom: StructureDefinition.differential.element[9]: Constraint failed: eld-20: 'Element names should be simple alphanumerics with a max of 64 characters, or code generation tools may be broken (path.matches('[A-Za-z][A-Za-z0-9]*(\\.[a-z][A-Za-z0-9]*(\\[x])?)*'))' at mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Zeitraum
 WARNING: StructureDefinition/mii-lm-symptom: StructureDefinition.differential.element[10]: Constraint failed: eld-20: 'Element names should be simple alphanumerics with a max of 64 characters, or code generation tools may be broken (path.matches('[A-Za-z][A-Za-z0-9]*(\\.[a-z][A-Za-z0-9]*(\\[x])?)*'))' at mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Zeitraum.start
-WARNING: StructureDefinition/mii-lm-symptom: StructureDefinition.differential.element[11].short: value should not start or finish with whitespace ' Endzeitpunkt: Zeitpunkt des Verschwindens des Symptoms, der Erkrankung, der Diagnose, der Disposition, des Phänotyps'
 WARNING: StructureDefinition/mii-lm-symptom: StructureDefinition.differential.element[11]: Constraint failed: eld-20: 'Element names should be simple alphanumerics with a max of 64 characters, or code generation tools may be broken (path.matches('[A-Za-z][A-Za-z0-9]*(\\.[a-z][A-Za-z0-9]*(\\[x])?)*'))' at mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Zeitraum.end
 WARNING: StructureDefinition/mii-lm-symptom: StructureDefinition.differential.element[12]: Constraint failed: eld-20: 'Element names should be simple alphanumerics with a max of 64 characters, or code generation tools may be broken (path.matches('[A-Za-z][A-Za-z0-9]*(\\.[a-z][A-Za-z0-9]*(\\[x])?)*'))' at mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Lebensphase
 WARNING: StructureDefinition/mii-lm-symptom: StructureDefinition.differential.element[13]: Constraint failed: eld-20: 'Element names should be simple alphanumerics with a max of 64 characters, or code generation tools may be broken (path.matches('[A-Za-z][A-Za-z0-9]*(\\.[a-z][A-Za-z0-9]*(\\[x])?)*'))' at mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Lebensphase.von

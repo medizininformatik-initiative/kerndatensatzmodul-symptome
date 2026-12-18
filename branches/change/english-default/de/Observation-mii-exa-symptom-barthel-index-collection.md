@@ -16,7 +16,7 @@ Profil: [MII PR Symptom Functional Assessment Collection](StructureDefinition-mi
 
 **code**: Barthel index panel
 
-**subject**: [Max Mustermann-Testpatient (no stated gender), DoB: 1970-01-01](Patient-example.md)
+**subject**: [Max Mustermann-Testpatient (no stated gender), DoB: 1970-01-01](Patient-mii-exa-symptom-patient-1.md)
 
 **effective**: 2026-03-10 10:00:00+0100
 
@@ -76,7 +76,7 @@ Profil: [MII PR Symptom Functional Assessment Collection](StructureDefinition-mi
     }]
   },
   "subject" : {
-    "reference" : "Patient/example"
+    "reference" : "Patient/mii-exa-symptom-patient-1"
   },
   "effectiveDateTime" : "2026-03-10T10:00:00+01:00",
   "performer" : [{

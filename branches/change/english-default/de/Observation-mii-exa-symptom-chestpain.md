@@ -1,6 +1,6 @@
-# mii-exa-symptom-chestpain - MII IG Symptom v2027.0.0
+# Beispiel Symptom-Observation (Brustschmerz) - MII IG Symptom v2027.0.0
 
-## Beispiel Observation: mii-exa-symptom-chestpain
+## Beispiel Observation: Beispiel Symptom-Observation (Brustschmerz)
 
 -------
 
@@ -16,7 +16,7 @@ Profil: [Symptom Observation](http://hl7.org/fhir/uv/symptoms/STU1/StructureDefi
 
 **code**: Symptom
 
-**subject**: [Max Mustermann-Testpatient (no stated gender), DoB: 1970-01-01](Patient-example.md)
+**subject**: [Max Mustermann-Testpatient (no stated gender), DoB: 1970-01-01](Patient-mii-exa-symptom-patient-1.md)
 
 **effective**: 2026-11-30
 
@@ -60,7 +60,7 @@ Profil: [Symptom Observation](http://hl7.org/fhir/uv/symptoms/STU1/StructureDefi
     }]
   },
   "subject" : {
-    "reference" : "Patient/example"
+    "reference" : "Patient/mii-exa-symptom-patient-1"
   },
   "effectiveDateTime" : "2026-11-30",
   "performer" : [{

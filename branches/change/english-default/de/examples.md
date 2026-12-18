@@ -10,7 +10,7 @@ Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfade
 | :--- | :--- | :--- |
 | [Beispiel Symptom-Observation (Brustschmerz)](Observation-mii-exa-symptom-chestpain.md) | Observation | Postkoordiniertes Symptom, konform zur Symptom Observation des HL7 Symptoms IG, mit Körperstelle, Schweregrad und ursprünglichem präkoordinierten Code |
 | [Beispiel Symptom-Observation (Brustschmerz, präkoordiniert)](Observation-mii-exa-symptom-chestpain-precoordinated.md) | Observation | Dasselbe Symptom mit einem einzigen präkoordinierten SNOMED-CT-Code |
-| [Beispiel Phänotyp-Observation (Arachnodaktylie)](Observation-mii-exa-symptom-arachnodactyly.md) | Observation | Phänotyp-Observation mit Vorhandensein/Abwesenheits-Angabe (LOINC LL1937-3) |
+| [Beispiel Phänotyp-Observation (Arachnodaktylie)](Observation-mii-exa-symptom-arachnodactyly.md) | Observation | Phänotyp-Observation mit Vorhandensein/Abwesenheits-Angabe (LOINC`LA9633-4`„Present“ aus der Antwortliste LL1937-3) |
 | [Beispiel Condition (Vitreoretinochoroidopathie)](Condition-mii-exa-symptom-vitreoretinochoroidopathy.md) | Condition | Condition-Ressource für einen klinischen Zustand |
 | [Beispiel Funktionsassessment (Barthel-Index, Gruppierung)](Observation-mii-exa-symptom-barthel-index-collection.md) | Observation | Gruppierung nach dem Muster der Functional Assessment Collection des HL7 Symptoms IG, verweist auf Gesamtwert und zehn Einzelfunktionen |
 | [Beispiel Funktionsassessment (Barthel-Index, Gesamtwert)](Observation-mii-exa-symptom-barthel-index-total.md) | Observation | Gesamtwert nach dem Muster der Functional Assessment Observation, mit ICF-Kategorien |

@@ -16,7 +16,7 @@ Profile: [MII PR Symptom Functional Assessment Collection](StructureDefinition-m
 
 **code**: WHODAS (World Health Organization Disability Assessment Schedule) 2.0 12-item short version
 
-**subject**: [Max Mustermann-Testpatient (no stated gender), DoB: 1970-01-01](Patient-example.md)
+**subject**: [Max Mustermann-Testpatient (no stated gender), DoB: 1970-01-01](Patient-mii-exa-symptom-patient-1.md)
 
 **effective**: 2026-03-10 10:00:00+0100
 
@@ -57,7 +57,7 @@ Profile: [MII PR Symptom Functional Assessment Collection](StructureDefinition-m
     }]
   },
   "subject" : {
-    "reference" : "Patient/example"
+    "reference" : "Patient/mii-exa-symptom-patient-1"
   },
   "effectiveDateTime" : "2026-03-10T10:00:00+01:00",
   "performer" : [{

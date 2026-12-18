@@ -1,6 +1,6 @@
-# mii-exa-symptom-vitreoretinochoroidopathy - MII IG Symptom v2027.0.0
+# Beispiel Condition (Vitreoretinochoroidopathie) - MII IG Symptom v2027.0.0
 
-## Beispiel Condition: mii-exa-symptom-vitreoretinochoroidopathy
+## Beispiel Condition: Beispiel Condition (Vitreoretinochoroidopathie)
 
 -------
 
@@ -16,7 +16,9 @@
 
 **code**: Autosomal dominant vitreoretinochoroidopathy
 
-**subject**: [Erika Musterfrau-Testpatientin (no stated gender), DoB: 1970-01-01](Patient-example-patient.md)
+**subject**: [Erika Musterfrau-Testpatientin (no stated gender), DoB: 1970-01-01](Patient-mii-exa-symptom-patient-2.md)
+
+**recordedDate**: 2023-10-30
 
 
 
@@ -52,8 +54,9 @@
     }]
   },
   "subject" : {
-    "reference" : "Patient/example-patient"
-  }
+    "reference" : "Patient/mii-exa-symptom-patient-2"
+  },
+  "recordedDate" : "2023-10-30"
 }
 
 ```

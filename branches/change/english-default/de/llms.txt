@@ -3,21 +3,21 @@
 ## Pages
 
 * [Startseite](index.md)
-* [Logische Modelle](logical-models.md)
+* [Downloads](downloads.md)
 * [Änderungshistorie](changes.md)
+* [Logische Modelle](logical-models.md)
 * [Anleitung für Implementierende](implementer-guidance.md)
+* [Versionierung](version-history.md)
+* [](validate.md)
+* [UML-Diagramme](uml-diagrams.md)
+* [Profile](profiles.md)
+* [Beispiele](examples.md)
+* [Anleitung](guidance.md)
+* [Symptome finden und auswerten](symptom-search.md)
+* [Sicherheit und Datenschutz](security-and-privacy.md)
+* [CapabilityStatements](capability-statements.md)
 * [Artefaktübersicht](artifacts.md)
 * [Hinweise zur Übersetzung](translationinfo.md)
-* [CapabilityStatements](capability-statements.md)
-* [Anleitung](guidance.md)
-* [Profile](profiles.md)
-* [Versionierung](version-history.md)
-* [Beispiele](examples.md)
-* [UML-Diagramme](uml-diagrams.md)
-* [](validate.md)
-* [Symptome finden und auswerten](symptom-search.md)
-* [Downloads](downloads.md)
-* [Sicherheit und Datenschutz](security-and-privacy.md)
 
 ## Resources
 
@@ -27,10 +27,10 @@
 
 ### Resource Profiles
 
-* [MII_PR_Symptom_Condition](StructureDefinition-mii-pr-symptom-condition.md)
+* [MII PR Symptom Condition](StructureDefinition-mii-pr-symptom-condition.md)
 * [MII PR Symptom Functional Assessment Collection](StructureDefinition-mii-pr-symptom-functional-assessment-collection.md)
 * [MII PR Symptom Functional Assessment Observation](StructureDefinition-mii-pr-symptom-functional-assessment-observation.md)
-* [MII_PR_Symptom_Observation](StructureDefinition-mii-pr-symptom-observation.md)
+* [MII PR Symptom Observation](StructureDefinition-mii-pr-symptom-observation.md)
 
 ### CapabilityStatements
 
@@ -64,5 +64,5 @@
 * [mii-exa-symptom-chestpain (Observation)](Observation-mii-exa-symptom-chestpain.md)
 * [mii-exa-symptom-whodas-collection (Observation)](Observation-mii-exa-symptom-whodas-collection.md)
 * [mii-exa-symptom-whodas-total (Observation)](Observation-mii-exa-symptom-whodas-total.md)
-* [example-patient (Patient)](Patient-example-patient.md)
-* [example (Patient)](Patient-example.md)
+* [mii-exa-symptom-patient-1 (Patient)](Patient-mii-exa-symptom-patient-1.md)
+* [mii-exa-symptom-patient-2 (Patient)](Patient-mii-exa-symptom-patient-2.md)

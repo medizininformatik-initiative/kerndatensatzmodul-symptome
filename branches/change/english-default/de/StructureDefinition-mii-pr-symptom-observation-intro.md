@@ -95,7 +95,7 @@ Für die konkrete Implementierung dieser Profile siehe den [Phenomics Exchange I
 <tr><td><code>Observation.issued</code></td><td>mii-lm-symptom.Observation.Dokumentationsdatum</td><td>Zeitpunkt der Dokumentation der Observation.</td></tr>
 <tr><td><code>Observation.value[x]</code></td><td>mii-lm-symptom.Observation.Wert[x]</td><td>Wert der Observation</td></tr>
 <tr><td><code>Observation.referenceRange</code></td><td>mii-lm-symptom.Observation.ReferenzIntervall</td><td>Referenz-Intervall entsprechend des eingebetteten komplexen Typs (Observation.referenceRange)</td></tr>
-<tr><td><code>Observation.dataAbesentReason</code></td><td>mii-lm-symptom.Observation.GrundNichtVorhandenerDaten</td><td>Grund für nicht vorhandene Daten der Observation</td></tr>
+<tr><td><code>Observation.dataAbsentReason</code></td><td>mii-lm-symptom.Observation.GrundNichtVorhandenerDaten</td><td>Grund für nicht vorhandene Daten der Observation</td></tr>
 <tr><td><code>Observation.interpretation</code></td><td>mii-lm-symptom.Observation.Interpretation</td><td>Interpretation einer Observation</td></tr>
 <tr><td><code>Observation.note</code></td><td>mii-lm-symptom.Observation.Kommentar</td><td>Natürlichsprachiger Kommentar zur Observation.</td></tr>
 <tr><td><code>Observation.bodySite</code></td><td>mii-lm-symptom.Observation.Lokalisation</td><td>Lokalisation der Observation als SNOMED CT Body Structure codiert.</td></tr>
@@ -105,7 +105,7 @@ Für die konkrete Implementierung dieser Profile siehe den [Phenomics Exchange I
 <tr><td><code>Observation.device</code></td><td>mii-lm-symptom.Observation.Messgeraet</td><td>Referenz auf das verwendete Mess-/Untersuchungsgerät</td></tr>
 <tr><td><code>Observation.method</code></td><td>mii-lm-symptom.Observation.Methode</td><td>Methode der Untersuchung</td></tr>
 <tr><td><code>Observation.hasMember</code></td><td>mii-lm-symptom.Observation.BezugZuHatTeil</td><td>Bezug zu Ressourcen, die zu dieser Observation gehören (Observation, QuestionnaireResponse, MolecularSequence)</td></tr>
-<tr><td><code>Observation.derivedFrom</code></td><td>mii-lm-symptom.Observation.BezugVonIstTeilVon</td><td>Referenz auf Messunger/Beobachtungen, aus denen diese Observation hervorgeht.</td></tr>
+<tr><td><code>Observation.derivedFrom</code></td><td>mii-lm-symptom.Observation.BezugVonIstTeilVon</td><td>Referenz auf Messungen/Beobachtungen, aus denen diese Observation abgeleitet ist.</td></tr>
 <tr><td><code>Observation.component</code></td><td>mii-lm-symptom.Observation.Komponente</td><td>Komponente einer Observation mit mehreren Komponenten (z. B. Blutdruck) entsprechend des komplexen Typs (Observation.component) mit .code, .value, .dataAbsentReason, .interpretation, .referenceRange (alle wie oben beschrieben)</td></tr>
 </tbody>
 </table>

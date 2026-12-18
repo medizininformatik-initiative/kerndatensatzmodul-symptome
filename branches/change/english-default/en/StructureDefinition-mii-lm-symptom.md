@@ -29,7 +29,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-symptom.cs
   "name" : "MII_LM_Symptom",
   "title" : "MII LM Symptom",
   "status" : "active",
-  "date" : "2026-12-18T09:26:54+00:00",
+  "date" : "2026-12-18T09:51:17+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -38,7 +38,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-symptom.cs
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Logische Repräsentation des Basismoduls Symptom/klinischer Phänotyp",
+  "description" : "Logische Repräsentation des Erweiterungsmoduls Symptom/klinischer Phänotyp",
   "_description" : {
     "extension" : [{
       "extension" : [{
@@ -47,7 +47,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-symptom.cs
       },
       {
         "url" : "content",
-        "valueString" : "Logical representation of the Symptom/clinical phenotype module"
+        "valueString" : "Logical representation of the Symptom/clinical phenotype extension module"
       }],
       "url" : "http://hl7.org/fhir/StructureDefinition/translation"
     }]
@@ -74,7 +74,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-symptom.cs
       "id" : "mii-lm-symptom",
       "path" : "mii-lm-symptom",
       "short" : "MII LM Symptom",
-      "definition" : "Logische Repräsentation des Basismoduls Symptom/klinischer Phänotyp"
+      "definition" : "Logische Repräsentation des Erweiterungsmoduls Symptom/klinischer Phänotyp"
     },
     {
       "id" : "mii-lm-symptom.Condition",
@@ -178,7 +178,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-symptom.cs
       }],
       "mapping" : [{
         "identity" : "FHIR",
-        "map" : "Conditon.bodySite"
+        "map" : "Condition.bodySite"
       }]
     },
     {
@@ -237,8 +237,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-symptom.cs
     {
       "id" : "mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Zeitraum.end",
       "path" : "mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Zeitraum.end",
-      "short" : " Endzeitpunkt: Zeitpunkt des Verschwindens des Symptoms, der Erkrankung, der Diagnose, der Disposition, des Phänotyps",
-      "definition" : " Endzeitpunkt: Zeitpunkt des Verschwindens des Symptoms, der Erkrankung, der Diagnose, der Disposition, des Phänotyps",
+      "short" : "Endzeitpunkt: Zeitpunkt des Verschwindens des Symptoms, der Erkrankung, der Diagnose, der Disposition, des Phänotyps",
+      "definition" : "Endzeitpunkt: Zeitpunkt des Verschwindens des Symptoms, der Erkrankung, der Diagnose, der Disposition, des Phänotyps",
       "min" : 0,
       "max" : "1",
       "type" : [{
@@ -310,14 +310,14 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-symptom.cs
       }],
       "mapping" : [{
         "identity" : "FHIR",
-        "map" : "Conditon.extension.where(url='http://hl7.org/fhir/StructureDefinition/condition-assertedDate')"
+        "map" : "Condition.extension.where(url='http://hl7.org/fhir/StructureDefinition/condition-assertedDate')"
       }]
     },
     {
       "id" : "mii-lm-symptom.Condition.Dokumentationszeitpunkt",
       "path" : "mii-lm-symptom.Condition.Dokumentationszeitpunkt",
-      "short" : "Zeitpunkt der Dokumentation das Symptoms, Erkrankung, Diagnose, Disposition",
-      "definition" : "Zeitpunkt der Dokumentation das Symptoms, Erkrankung, Diagnose, Disposition",
+      "short" : "Zeitpunkt der Dokumentation des Symptoms, Erkrankung, Diagnose, Disposition",
+      "definition" : "Zeitpunkt der Dokumentation des Symptoms, Erkrankung, Diagnose, Disposition",
       "min" : 0,
       "max" : "1",
       "type" : [{
@@ -361,8 +361,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-symptom.cs
     {
       "id" : "mii-lm-symptom.Condition.Verifikationsstatus",
       "path" : "mii-lm-symptom.Condition.Verifikationsstatus",
-      "short" : "Empirische, epistemologische, algorithmische, diagnostische Gewissheit  des Symptoms, Erkrankung, Diagnose, Disposition. Codesystem: http://terminology.hl7.org/CodeSystem/condition-ver-status.",
-      "definition" : "Empirische, epistemologische, algorithmische, diagnostische Gewissheit  des Symptoms, Erkrankung, Diagnose, Disposition. Codesystem: http://terminology.hl7.org/CodeSystem/condition-ver-status.",
+      "short" : "Empirische, epistemologische, algorithmische, diagnostische Gewissheit des Symptoms, Erkrankung, Diagnose, Disposition. Codesystem: http://terminology.hl7.org/CodeSystem/condition-ver-status.",
+      "definition" : "Empirische, epistemologische, algorithmische, diagnostische Gewissheit des Symptoms, Erkrankung, Diagnose, Disposition. Codesystem: http://terminology.hl7.org/CodeSystem/condition-ver-status.",
       "min" : 0,
       "max" : "1",
       "type" : [{
@@ -376,8 +376,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-symptom.cs
     {
       "id" : "mii-lm-symptom.Condition.ZugrundeliegendeBeobachtungEvidenz",
       "path" : "mii-lm-symptom.Condition.ZugrundeliegendeBeobachtungEvidenz",
-      "short" : "Die dem Symptom, Erkrankung, Diagnose, Disposition zugrundeliegend Beobachtung",
-      "definition" : "Die dem Symptom, Erkrankung, Diagnose, Disposition zugrundeliegend Beobachtung",
+      "short" : "Die dem Symptom, Erkrankung, Diagnose, Disposition zugrundeliegende Beobachtung",
+      "definition" : "Die dem Symptom, Erkrankung, Diagnose, Disposition zugrundeliegende Beobachtung",
       "min" : 0,
       "max" : "*",
       "type" : [{
@@ -391,8 +391,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-symptom.cs
     {
       "id" : "mii-lm-symptom.Condition.ZugrundeliegendeBeobachtungEvidenz.BeschreibungZugrundeliegendeBeobachtung",
       "path" : "mii-lm-symptom.Condition.ZugrundeliegendeBeobachtungEvidenz.BeschreibungZugrundeliegendeBeobachtung",
-      "short" : "Natürlichsprachige Beschreibung einer dem Symptom zugrundeliegenden Beobachtung,  Symptoms, Erkrankung, Diagnose, Disposition",
-      "definition" : "Natürlichsprachige Beschreibung einer dem Symptom zugrundeliegenden Beobachtung,  Symptoms, Erkrankung, Diagnose, Disposition",
+      "short" : "Natürlichsprachige Beschreibung einer dem Symptom zugrundeliegenden Beobachtung, Symptoms, Erkrankung, Diagnose, Disposition",
+      "definition" : "Natürlichsprachige Beschreibung einer dem Symptom zugrundeliegenden Beobachtung, Symptoms, Erkrankung, Diagnose, Disposition",
       "min" : 0,
       "max" : "1",
       "type" : [{
@@ -406,8 +406,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-symptom.cs
     {
       "id" : "mii-lm-symptom.Condition.ZugrundeliegendeBeobachtungEvidenz.CodeZugrundeliegendeBeobachtung",
       "path" : "mii-lm-symptom.Condition.ZugrundeliegendeBeobachtungEvidenz.CodeZugrundeliegendeBeobachtung",
-      "short" : "Code der zugrundeliegenden Beobachtung des  Symptoms, Erkrankung, Diagnose, Disposition: SNOMED CT, LOINC",
-      "definition" : "Code der zugrundeliegenden Beobachtung des  Symptoms, Erkrankung, Diagnose, Disposition: SNOMED CT, LOINC",
+      "short" : "Code der zugrundeliegenden Beobachtung des Symptoms, Erkrankung, Diagnose, Disposition: SNOMED CT, LOINC",
+      "definition" : "Code der zugrundeliegenden Beobachtung des Symptoms, Erkrankung, Diagnose, Disposition: SNOMED CT, LOINC",
       "min" : 0,
       "max" : "*",
       "type" : [{
@@ -421,8 +421,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-symptom.cs
     {
       "id" : "mii-lm-symptom.Condition.ZugrundeliegendeBeobachtungEvidenz.LinkAufZugrundeliegendeBeobachtung",
       "path" : "mii-lm-symptom.Condition.ZugrundeliegendeBeobachtungEvidenz.LinkAufZugrundeliegendeBeobachtung",
-      "short" : "Link auf die dem Symptom zugrundeliegenden Beobachtung für das  Symptoms, Erkrankung, Diagnose, Disposition",
-      "definition" : "Link auf die dem Symptom zugrundeliegenden Beobachtung für das  Symptoms, Erkrankung, Diagnose, Disposition",
+      "short" : "Link auf die dem Symptom zugrundeliegende Beobachtung für das Symptom, Erkrankung, Diagnose, Disposition",
+      "definition" : "Link auf die dem Symptom zugrundeliegende Beobachtung für das Symptom, Erkrankung, Diagnose, Disposition",
       "min" : 0,
       "max" : "*",
       "type" : [{
@@ -764,7 +764,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-symptom.cs
       }],
       "mapping" : [{
         "identity" : "FHIR",
-        "map" : "Observation.dataAbesentReason"
+        "map" : "Observation.dataAbsentReason"
       }]
     },
     {
@@ -905,8 +905,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-symptom.cs
     {
       "id" : "mii-lm-symptom.Observation.BezugVonIstTeilVon",
       "path" : "mii-lm-symptom.Observation.BezugVonIstTeilVon",
-      "short" : "Referenz auf Messunger/Beobachtungen, aus denen diese Observation hervorgeht.",
-      "definition" : "Referenz auf Messunger/Beobachtungen, aus denen diese Observation hervorgeht.",
+      "short" : "Referenz auf Messungen/Beobachtungen, aus denen diese Observation abgeleitet ist.",
+      "definition" : "Referenz auf Messungen/Beobachtungen, aus denen diese Observation abgeleitet ist.",
       "min" : 0,
       "max" : "*",
       "type" : [{

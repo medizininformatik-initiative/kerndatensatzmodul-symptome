@@ -1,6 +1,6 @@
-# mii-exa-symptom-chestpain-precoordinated - MII IG Symptom v2027.0.0
+# Beispiel Symptom-Observation (Brustschmerz, präkoordiniert) - MII IG Symptom v2027.0.0
 
-## Example Observation: mii-exa-symptom-chestpain-precoordinated
+## Example Observation: Beispiel Symptom-Observation (Brustschmerz, präkoordiniert)
 
 -------
 
@@ -16,7 +16,7 @@ Profile: [Symptom Observation](http://hl7.org/fhir/uv/symptoms/STU1/StructureDef
 
 **code**: Symptom
 
-**subject**: [Max Mustermann-Testpatient (no stated gender), DoB: 1970-01-01](Patient-example.md)
+**subject**: [Max Mustermann-Testpatient (no stated gender), DoB: 1970-01-01](Patient-mii-exa-symptom-patient-1.md)
 
 **effective**: 2026-11-30
 
@@ -58,7 +58,7 @@ Profile: [Symptom Observation](http://hl7.org/fhir/uv/symptoms/STU1/StructureDef
     }]
   },
   "subject" : {
-    "reference" : "Patient/example"
+    "reference" : "Patient/mii-exa-symptom-patient-1"
   },
   "effectiveDateTime" : "2026-11-30",
   "performer" : [{

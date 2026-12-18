@@ -8,8 +8,9 @@
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/finding-condition",
   "version" : "2027.0.0",
   "name" : "MII_PR_Symptom_Condition",
+  "title" : "MII PR Symptom Condition",
   "status" : "active",
-  "date" : "2026-12-18T09:26:54+00:00",
+  "date" : "2026-12-18T09:51:17+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

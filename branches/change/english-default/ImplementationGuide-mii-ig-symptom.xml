@@ -589,6 +589,17 @@
     </extension>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Condition"/>
+      </extension>
+      <reference>
+        <reference value="Condition/mii-exa-symptom-vitreoretinochoroidopathy"/>
+      </reference>
+      <name value="Beispiel Condition (Vitreoretinochoroidopathie)"/>
+      <description value="Condition Autosomal-dominante Vitreoretinochoroidopathie"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
         <valueString value="Observation"/>
       </extension>
       <reference>
@@ -743,10 +754,43 @@
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-symptom-arachnodactyly"/>
+      </reference>
+      <name value="Beispiel Phänotyp-Observation (Arachnodaktylie)"/>
+      <description value="Phänotyp Arachnodaktylie, kodiert mit HPO. Der Wert gibt an, dass das Merkmal vorhanden ist."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-symptom-chestpain"/>
+      </reference>
+      <name value="Beispiel Symptom-Observation (Brustschmerz)"/>
+      <description value="Symptom Brustschmerz, postkoordiniert nach dem HL7 Symptoms IG: Symptom in value, Körperstelle in bodySite, Schweregrad in component. Der ursprünglich dokumentierte präkoordinierte Code ist als zweites Coding mit userSelected angegeben."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-symptom-chestpain-precoordinated"/>
+      </reference>
+      <name value="Beispiel Symptom-Observation (Brustschmerz, präkoordiniert)"/>
+      <description value="Symptom Brustschmerz, präkoordiniert: Ein einziger SNOMED-CT-Code enthält Symptom und Körperstelle."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
         <valueString value="Patient"/>
       </extension>
       <reference>
-        <reference value="Patient/example"/>
+        <reference value="Patient/mii-exa-symptom-patient-1"/>
       </reference>
       <name value="Beispiel-Patient (synthetisch)"/>
       <description value="Synthetischer Minimal-Patient, auf den die Beispiel-Observations dieses Moduls verweisen. Kein realer Patientenbezug."/>
@@ -757,7 +801,7 @@
         <valueString value="Patient"/>
       </extension>
       <reference>
-        <reference value="Patient/example-patient"/>
+        <reference value="Patient/mii-exa-symptom-patient-2"/>
       </reference>
       <name value="Beispiel-Patientin (synthetisch)"/>
       <description value="Synthetische Minimal-Patientin, auf die das Beispiel der Condition dieses Moduls verweist. Kein realer Patientenbezug."/>
@@ -782,7 +826,18 @@
         <reference value="StructureDefinition/mii-lm-symptom"/>
       </reference>
       <name value="MII LM Symptom"/>
-      <description value="Logische Repräsentation des Basismoduls Symptom/klinischer Phänotyp"/>
+      <description value="Logische Repräsentation des Erweiterungsmoduls Symptom/klinischer Phänotyp"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource:abstract"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/mii-pr-symptom-condition"/>
+      </reference>
+      <name value="MII PR Symptom Condition"/>
+      <description value="Klinische Zustände, Probleme, Diagnosen oder andere Ereignisse und Situationen. Conditions können als Beschreibung von Krankheiten von Health Professionals dokumentiert sein. Ein Symptom wird nur dann als Condition abgebildet, wenn es längerfristig behandelt oder beobachtet wird oder für eine noch nicht gestellte Diagnose steht, sonst als Observation."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -809,47 +864,14 @@
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="Observation"/>
+        <valueString value="StructureDefinition:resource:abstract"/>
       </extension>
       <reference>
-        <reference value="Observation/mii-exa-symptom-arachnodactyly"/>
+        <reference value="StructureDefinition/mii-pr-symptom-observation"/>
       </reference>
-      <name value="mii-exa-symptom-arachnodactyly"/>
-      <description value="Observation Phänotyp Arachnodactyly"/>
-      <exampleBoolean value="true"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="Observation"/>
-      </extension>
-      <reference>
-        <reference value="Observation/mii-exa-symptom-chestpain"/>
-      </reference>
-      <name value="mii-exa-symptom-chestpain"/>
-      <description value="Symptom Brustschmerz, postkoordiniert nach dem HL7 Symptoms IG: Symptom in value, Körperstelle in bodySite, Schweregrad in component. Der ursprünglich dokumentierte präkoordinierte Code ist als zweites Coding mit userSelected angegeben."/>
-      <exampleBoolean value="true"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="Observation"/>
-      </extension>
-      <reference>
-        <reference value="Observation/mii-exa-symptom-chestpain-precoordinated"/>
-      </reference>
-      <name value="mii-exa-symptom-chestpain-precoordinated"/>
-      <description value="Symptom Brustschmerz, präkoordiniert: Ein einziger SNOMED-CT-Code enthält Symptom und Körperstelle."/>
-      <exampleBoolean value="true"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="Condition"/>
-      </extension>
-      <reference>
-        <reference value="Condition/mii-exa-symptom-vitreoretinochoroidopathy"/>
-      </reference>
-      <name value="mii-exa-symptom-vitreoretinochoroidopathy"/>
-      <description value="Condition Autosomal-dominante Vitreoretinochoroidopathie"/>
-      <exampleBoolean value="true"/>
+      <name value="MII PR Symptom Observation"/>
+      <description value="Messungen oder Zuweisungen zu einem Patienten. Die meisten Beobachtungen sind einfache Entity/Value Paare, sie können aber auch komplex hierarchisch aufgebaut sein."/>
+      <exampleBoolean value="false"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -859,28 +881,6 @@
         <reference value="Parameters/mii-param-symptom-manifest"/>
       </reference>
       <name value="mii-param-symptom-manifest"/>
-      <exampleBoolean value="false"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="StructureDefinition:resource:abstract"/>
-      </extension>
-      <reference>
-        <reference value="StructureDefinition/mii-pr-symptom-condition"/>
-      </reference>
-      <name value="MII_PR_Symptom_Condition"/>
-      <description value="Klinische Zustände, Probleme, Diagnosen oder andere Ereignisse und Situationen. Conditions können als Beschreibung von Krankheiten von Health Professionals dokumentiert sein. Ein Symptom wird nur dann als Condition abgebildet, wenn es längerfristig behandelt oder beobachtet wird oder für eine noch nicht gestellte Diagnose steht, sonst als Observation."/>
-      <exampleBoolean value="false"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="StructureDefinition:resource:abstract"/>
-      </extension>
-      <reference>
-        <reference value="StructureDefinition/mii-pr-symptom-observation"/>
-      </reference>
-      <name value="MII_PR_Symptom_Observation"/>
-      <description value="Messungen oder Zuweisungen zu einem Patienten. Die meisten Beobachtungen sind einfache Entity/Value Paare, sie können aber auch komplex hierarchisch aufgebaut sein."/>
       <exampleBoolean value="false"/>
     </resource>
     <page>

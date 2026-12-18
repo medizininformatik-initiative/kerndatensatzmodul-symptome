@@ -67,7 +67,7 @@ Berichtete Symptome werden in der Regel als Observation abgebildet, siehe [Sympt
 1. Übelkeit
 1. Erbrechen
 1. Schwindel
-1. Bewußtlosigkeit
+1. Bewusstlosigkeit
 
 #### Gruppen/Komplexe von Symptomen/klinischen Zeichen
 

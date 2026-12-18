@@ -1,6 +1,6 @@
-# MII_PR_Symptom_Observation - MII IG Symptom v2027.0.0
+# MII PR Symptom Observation - MII IG Symptom v2027.0.0
 
-## Ressourcenprofil: MII_PR_Symptom_Observation ( Abstrakt ) 
+## Ressourcenprofil: MII PR Symptom Observation ( Abstrakt ) 
 
 **Beschreibung**
 
@@ -95,7 +95,7 @@ Diese StructureDefinition ist als abstrakt markiert und kann nicht direkt instan
 | `Observation.issued` | mii-lm-symptom.Observation.Dokumentationsdatum | Zeitpunkt der Dokumentation der Observation. |
 | `Observation.value[x]` | mii-lm-symptom.Observation.Wert[x] | Wert der Observation |
 | `Observation.referenceRange` | mii-lm-symptom.Observation.ReferenzIntervall | Referenz-Intervall entsprechend des eingebetteten komplexen Typs (Observation.referenceRange) |
-| `Observation.dataAbesentReason` | mii-lm-symptom.Observation.GrundNichtVorhandenerDaten | Grund für nicht vorhandene Daten der Observation |
+| `Observation.dataAbsentReason` | mii-lm-symptom.Observation.GrundNichtVorhandenerDaten | Grund für nicht vorhandene Daten der Observation |
 | `Observation.interpretation` | mii-lm-symptom.Observation.Interpretation | Interpretation einer Observation |
 | `Observation.note` | mii-lm-symptom.Observation.Kommentar | Natürlichsprachiger Kommentar zur Observation. |
 | `Observation.bodySite` | mii-lm-symptom.Observation.Lokalisation | Lokalisation der Observation als SNOMED CT Body Structure codiert. |
@@ -105,7 +105,7 @@ Diese StructureDefinition ist als abstrakt markiert und kann nicht direkt instan
 | `Observation.device` | mii-lm-symptom.Observation.Messgeraet | Referenz auf das verwendete Mess-/Untersuchungsgerät |
 | `Observation.method` | mii-lm-symptom.Observation.Methode | Methode der Untersuchung |
 | `Observation.hasMember` | mii-lm-symptom.Observation.BezugZuHatTeil | Bezug zu Ressourcen, die zu dieser Observation gehören (Observation, QuestionnaireResponse, MolecularSequence) |
-| `Observation.derivedFrom` | mii-lm-symptom.Observation.BezugVonIstTeilVon | Referenz auf Messunger/Beobachtungen, aus denen diese Observation hervorgeht. |
+| `Observation.derivedFrom` | mii-lm-symptom.Observation.BezugVonIstTeilVon | Referenz auf Messungen/Beobachtungen, aus denen diese Observation abgeleitet ist. |
 | `Observation.component` | mii-lm-symptom.Observation.Komponente | Komponente einer Observation mit mehreren Komponenten (z. B. Blutdruck) entsprechend des komplexen Typs (Observation.component) mit .code, .value, .dataAbsentReason, .interpretation, .referenceRange (alle wie oben beschrieben) |
 
 ### Beispiele
@@ -179,8 +179,9 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sympt
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/finding-observation",
   "version" : "2027.0.0",
   "name" : "MII_PR_Symptom_Observation",
+  "title" : "MII PR Symptom Observation",
   "status" : "active",
-  "date" : "2026-12-18T09:26:54+00:00",
+  "date" : "2026-12-18T09:51:17+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

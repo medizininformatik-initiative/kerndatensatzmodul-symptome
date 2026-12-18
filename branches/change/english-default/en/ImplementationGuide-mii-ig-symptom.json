@@ -764,6 +764,18 @@
     "resource" : [{
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Condition"
+      }],
+      "reference" : {
+        "reference" : "Condition/mii-exa-symptom-vitreoretinochoroidopathy"
+      },
+      "name" : "Beispiel Condition (Vitreoretinochoroidopathie)",
+      "description" : "Condition Autosomal-dominante Vitreoretinochoroidopathie",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "Observation"
       }],
       "reference" : {
@@ -932,10 +944,46 @@
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-symptom-arachnodactyly"
+      },
+      "name" : "Beispiel Phänotyp-Observation (Arachnodaktylie)",
+      "description" : "Phänotyp Arachnodaktylie, kodiert mit HPO. Der Wert gibt an, dass das Merkmal vorhanden ist.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-symptom-chestpain"
+      },
+      "name" : "Beispiel Symptom-Observation (Brustschmerz)",
+      "description" : "Symptom Brustschmerz, postkoordiniert nach dem HL7 Symptoms IG: Symptom in value, Körperstelle in bodySite, Schweregrad in component. Der ursprünglich dokumentierte präkoordinierte Code ist als zweites Coding mit userSelected angegeben.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-symptom-chestpain-precoordinated"
+      },
+      "name" : "Beispiel Symptom-Observation (Brustschmerz, präkoordiniert)",
+      "description" : "Symptom Brustschmerz, präkoordiniert: Ein einziger SNOMED-CT-Code enthält Symptom und Körperstelle.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "Patient"
       }],
       "reference" : {
-        "reference" : "Patient/example"
+        "reference" : "Patient/mii-exa-symptom-patient-1"
       },
       "name" : "Beispiel-Patient (synthetisch)",
       "description" : "Synthetischer Minimal-Patient, auf den die Beispiel-Observations dieses Moduls verweisen. Kein realer Patientenbezug.",
@@ -947,7 +995,7 @@
         "valueString" : "Patient"
       }],
       "reference" : {
-        "reference" : "Patient/example-patient"
+        "reference" : "Patient/mii-exa-symptom-patient-2"
       },
       "name" : "Beispiel-Patientin (synthetisch)",
       "description" : "Synthetische Minimal-Patientin, auf die das Beispiel der Condition dieses Moduls verweist. Kein realer Patientenbezug.",
@@ -974,7 +1022,19 @@
         "reference" : "StructureDefinition/mii-lm-symptom"
       },
       "name" : "MII LM Symptom",
-      "description" : "Logische Repräsentation des Basismoduls Symptom/klinischer Phänotyp",
+      "description" : "Logische Repräsentation des Erweiterungsmoduls Symptom/klinischer Phänotyp",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:resource:abstract"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/mii-pr-symptom-condition"
+      },
+      "name" : "MII PR Symptom Condition",
+      "description" : "Klinische Zustände, Probleme, Diagnosen oder andere Ereignisse und Situationen. Conditions können als Beschreibung von Krankheiten von Health Professionals dokumentiert sein. Ein Symptom wird nur dann als Condition abgebildet, wenn es längerfristig behandelt oder beobachtet wird oder für eine noch nicht gestellte Diagnose steht, sonst als Observation.",
       "exampleBoolean" : false
     },
     {
@@ -1004,50 +1064,14 @@
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Observation"
+        "valueString" : "StructureDefinition:resource:abstract"
       }],
       "reference" : {
-        "reference" : "Observation/mii-exa-symptom-arachnodactyly"
+        "reference" : "StructureDefinition/mii-pr-symptom-observation"
       },
-      "name" : "mii-exa-symptom-arachnodactyly",
-      "description" : "Observation Phänotyp Arachnodactyly",
-      "exampleBoolean" : true
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Observation"
-      }],
-      "reference" : {
-        "reference" : "Observation/mii-exa-symptom-chestpain"
-      },
-      "name" : "mii-exa-symptom-chestpain",
-      "description" : "Symptom Brustschmerz, postkoordiniert nach dem HL7 Symptoms IG: Symptom in value, Körperstelle in bodySite, Schweregrad in component. Der ursprünglich dokumentierte präkoordinierte Code ist als zweites Coding mit userSelected angegeben.",
-      "exampleBoolean" : true
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Observation"
-      }],
-      "reference" : {
-        "reference" : "Observation/mii-exa-symptom-chestpain-precoordinated"
-      },
-      "name" : "mii-exa-symptom-chestpain-precoordinated",
-      "description" : "Symptom Brustschmerz, präkoordiniert: Ein einziger SNOMED-CT-Code enthält Symptom und Körperstelle.",
-      "exampleBoolean" : true
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Condition"
-      }],
-      "reference" : {
-        "reference" : "Condition/mii-exa-symptom-vitreoretinochoroidopathy"
-      },
-      "name" : "mii-exa-symptom-vitreoretinochoroidopathy",
-      "description" : "Condition Autosomal-dominante Vitreoretinochoroidopathie",
-      "exampleBoolean" : true
+      "name" : "MII PR Symptom Observation",
+      "description" : "Messungen oder Zuweisungen zu einem Patienten. Die meisten Beobachtungen sind einfache Entity/Value Paare, sie können aber auch komplex hierarchisch aufgebaut sein.",
+      "exampleBoolean" : false
     },
     {
       "extension" : [{
@@ -1058,30 +1082,6 @@
         "reference" : "Parameters/mii-param-symptom-manifest"
       },
       "name" : "mii-param-symptom-manifest",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:resource:abstract"
-      }],
-      "reference" : {
-        "reference" : "StructureDefinition/mii-pr-symptom-condition"
-      },
-      "name" : "MII_PR_Symptom_Condition",
-      "description" : "Klinische Zustände, Probleme, Diagnosen oder andere Ereignisse und Situationen. Conditions können als Beschreibung von Krankheiten von Health Professionals dokumentiert sein. Ein Symptom wird nur dann als Condition abgebildet, wenn es längerfristig behandelt oder beobachtet wird oder für eine noch nicht gestellte Diagnose steht, sonst als Observation.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:resource:abstract"
-      }],
-      "reference" : {
-        "reference" : "StructureDefinition/mii-pr-symptom-observation"
-      },
-      "name" : "MII_PR_Symptom_Observation",
-      "description" : "Messungen oder Zuweisungen zu einem Patienten. Die meisten Beobachtungen sind einfache Entity/Value Paare, sie können aber auch komplex hierarchisch aufgebaut sein.",
       "exampleBoolean" : false
     }],
     "page" : {

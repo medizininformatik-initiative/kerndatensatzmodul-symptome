@@ -8,13 +8,13 @@
     "Condition": [
       {
         "url": "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/finding-condition",
-        "title": "MII_PR_Symptom_Condition"
+        "title": "MII PR Symptom Condition"
       }
     ],
     "Observation": [
       {
         "url": "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/finding-observation",
-        "title": "MII_PR_Symptom_Observation"
+        "title": "MII PR Symptom Observation"
       },
       {
         "url": "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-collection",

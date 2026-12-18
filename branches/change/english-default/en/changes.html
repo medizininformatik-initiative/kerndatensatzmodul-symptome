@@ -338,6 +338,38 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <!-- From 2027.0.0 on, every bullet starts with a link to the affected artifact(s). -->
 
+<p>Breaking changes compared with 2024.0.0-ballot. They were introduced with 2027.0.0-ballot, whose
+changelog does not mark them as breaking or omits them (<a href="https://hl7germany.atlassian.net/browse/HDB-1096">HDB-1096</a>).</p>
+
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="StructureDefinition-mii-pr-symptom-observation.html">MII PR Symptom Observation</a>, <a href="StructureDefinition-mii-pr-symptom-condition.html">MII PR Symptom Condition</a>, <a href="CapabilityStatement-mii-cps-symptom-capabilitystatement.html">MII CPS Symptom CapabilityStatement</a> — <strong>breaking:</strong> the canonical URLs changed from
+<code class="language-plaintext highlighter-rouge">https://www.medizininformatik-initiative.de/fhir/ext/modul-symptom/…</code> to
+<code class="language-plaintext highlighter-rouge">https://www.medizininformatik-initiative.de/fhir/modul-symptom/…</code>. The last part of each URL is
+unchanged, for example <code class="language-plaintext highlighter-rouge">StructureDefinition/finding-condition</code>. <em>Migration:</em> replace the old URLs
+wherever they are used, for example in <code class="language-plaintext highlighter-rouge">baseDefinition</code>, <code class="language-plaintext highlighter-rouge">meta.profile</code>,
+<code class="language-plaintext highlighter-rouge">CapabilityStatement.instantiates</code> and searches with <code class="language-plaintext highlighter-rouge">_profile</code>. The clinical content of the data
+does not change.</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="StructureDefinition-mii-pr-symptom-observation.html">MII PR Symptom Observation</a>, <a href="StructureDefinition-mii-pr-symptom-condition.html">MII PR Symptom Condition</a> — <strong>breaking:</strong> both profiles are abstract. Instances can no longer be
+validated directly against them. <em>Migration:</em> remove the two profiles from <code class="language-plaintext highlighter-rouge">meta.profile</code> and
+declare a concrete profile instead, for example one from the HL7 Symptoms IG or a profile derived
+from them, see <a href="profiles.html#abstract-profiles">Abstract profiles</a>.</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="StructureDefinition-mii-lm-symptom.html">MII LM Symptom</a> — <strong>breaking:</strong> the canonical URL changed from
+<code class="language-plaintext highlighter-rouge">https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/LogicalModel/Symptom</code>
+to <code class="language-plaintext highlighter-rouge">https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-lm-symptom</code>.
+Four elements were renamed: <code class="language-plaintext highlighter-rouge">vonAm</code> and <code class="language-plaintext highlighter-rouge">bis</code> in <code class="language-plaintext highlighter-rouge">Condition.KlinischRelevanterZeitraum.Zeitraum</code>,
+and <code class="language-plaintext highlighter-rouge">Startzeitpunkt</code> and <code class="language-plaintext highlighter-rouge">Endzeitpunkt</code> in <code class="language-plaintext highlighter-rouge">Observation.Zeitspanne</code>, are now <code class="language-plaintext highlighter-rouge">start</code> and <code class="language-plaintext highlighter-rouge">end</code>.
+<em>Migration:</em> adapt mappings that refer to the logical model. FHIR data is not affected.</li>
+</ul>
+
+<p>Further changes since 2024.0.0-ballot:</p>
+
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">Removed</code>: Glasgow Coma Score profile with its three value sets. All four had the status <code class="language-plaintext highlighter-rouge">draft</code>
+and were never active. Existing data stays valid as FHIR Observations.</li>
+  <li><code class="language-plaintext highlighter-rouge">Added</code>: <a href="StructureDefinition-mii-pr-symptom-observation.html">MII PR Symptom Observation</a> — optional extension <code class="language-plaintext highlighter-rouge">associatedSymptomOrCondition</code>.</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="StructureDefinition-mii-pr-symptom-observation.html">MII PR Symptom Observation</a> — <code class="language-plaintext highlighter-rouge">subject</code> no longer requires the data type profile <code class="language-plaintext highlighter-rouge">MII-Reference</code>.</li>
+</ul>
+
 <p>Changes from the ballot reconciliation of 2027.0.0-ballot:</p>
 
 <ul>
@@ -404,6 +436,11 @@ without a version is ambiguous. ICD-10-GM and Alpha-ID codings without <code cla
 invalid. The Diagnosis module has the same requirement (<a href="https://hl7germany.atlassian.net/browse/HDB-1082">HDB-1082</a>).</li>
   <li><code class="language-plaintext highlighter-rouge">Fixed</code>: example <a href="Observation-mii-exa-symptom-arachnodactyly.html">Arachnodactyly</a> — HPO is coded with the system URL <code class="language-plaintext highlighter-rouge">http://human-phenotype-ontology.org</code>,
 as in HL7 Terminology (<a href="https://hl7germany.atlassian.net/browse/HDB-1083">HDB-1083</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Fixed</code>: <a href="StructureDefinition-mii-lm-symptom.html">MII LM Symptom</a>, <a href="StructureDefinition-mii-pr-symptom-observation.html">MII PR Symptom Observation</a>, <a href="StructureDefinition-mii-pr-symptom-condition.html">MII PR Symptom Condition</a> — typing errors in mapping paths and descriptions corrected, for example
+<code class="language-plaintext highlighter-rouge">Conditon.bodySite</code>. Both profiles now have a <code class="language-plaintext highlighter-rouge">title</code>, and the logical model is described as an extension module (<a href="https://hl7germany.atlassian.net/browse/HDB-1097">HDB-1097</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="examples.html">Examples</a> — the arachnodactyly Observation now has a category, a date and a performer, and the
+vitreoretinochoroidopathy Condition has a <code class="language-plaintext highlighter-rouge">recordedDate</code>. The example patients are renamed to
+<code class="language-plaintext highlighter-rouge">mii-exa-symptom-patient-1</code> and <code class="language-plaintext highlighter-rouge">mii-exa-symptom-patient-2</code> (<a href="https://hl7germany.atlassian.net/browse/HDB-1088">HDB-1088</a>).</li>
 </ul>
 
 <p>Other changes:</p>
@@ -491,7 +528,7 @@ FSH sources).</li>
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-18 09:26:00 +0000">
+  <span title="2026-12-18 09:51:00 +0000">
     2026-12-18
   </span>
 
