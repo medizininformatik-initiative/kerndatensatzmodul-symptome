@@ -14,6 +14,7 @@ RuleSet: CodeCodingHPO
 Profile: MII_PR_Symptom_Observation
 Parent: Observation
 Id: mii-pr-symptom-observation
+Title: "MII PR Symptom Observation"
 Description: "Messungen oder Zuweisungen zu einem Patienten. Die meisten Beobachtungen sind einfache Entity/Value Paare, sie können aber auch komplex hierarchisch aufgebaut sein."
 * ^url = "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/finding-observation"
 * insert Translation(^description, en-US, Measurements and simple assertions made about a patient. Most observations are simple entity/value pairs\, but they can also have a complex hierarchical structure.)
@@ -63,20 +64,28 @@ Description: "Messungen oder Zuweisungen zu einem Patienten. Die meisten Beobach
 
 Instance: mii-exa-symptom-arachnodactyly
 InstanceOf: Observation
-Description: "Observation Phänotyp Arachnodactyly"
+Usage: #example
+Title: "Beispiel Phänotyp-Observation (Arachnodaktylie)"
+Description: "Phänotyp Arachnodaktylie, kodiert mit HPO. Der Wert gibt an, dass das Merkmal vorhanden ist."
 * status = #final "final"
-* subject = Reference(Patient/example)
+* category = http://terminology.hl7.org/CodeSystem/observation-category#exam "Exam"
+* effectiveDateTime = "2026-11-30"
+* performer.extension.url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
+* performer.extension.valueCode = #masked
+* subject = Reference(Patient/mii-exa-symptom-patient-1)
 * code = $HPO#HP:0001166 "Arachnodactyly"
 * valueCodeableConcept = $LOINC#LA9633-4 "Present"
 
 Instance: mii-exa-symptom-chestpain
 InstanceOf: Observation
+Usage: #example
+Title: "Beispiel Symptom-Observation (Brustschmerz)"
 Description: "Symptom Brustschmerz, postkoordiniert nach dem HL7 Symptoms IG: Symptom in value, Körperstelle in bodySite, Schweregrad in component. Der ursprünglich dokumentierte präkoordinierte Code ist als zweites Coding mit userSelected angegeben."
 * meta.profile = "http://hl7.org/fhir/uv/symptoms/StructureDefinition/SymptomObservation"
 * status = #final "final"
 * category = http://hl7.org/fhir/uv/symptoms/CodeSystem/SymptomTemporary#symptom "Symptom"
 * code = $LOINC#75325-1 "Symptom"
-* subject = Reference(Patient/example)
+* subject = Reference(Patient/mii-exa-symptom-patient-1)
 * effectiveDateTime = "2026-11-30"
 // performer is mandatory in the Symptoms IG and withheld for privacy reasons.
 * performer.extension.url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
@@ -91,12 +100,14 @@ Description: "Symptom Brustschmerz, postkoordiniert nach dem HL7 Symptoms IG: Sy
 // Same statement as mii-exa-symptom-chestpain, as a source system may document it.
 Instance: mii-exa-symptom-chestpain-precoordinated
 InstanceOf: Observation
+Usage: #example
+Title: "Beispiel Symptom-Observation (Brustschmerz, präkoordiniert)"
 Description: "Symptom Brustschmerz, präkoordiniert: Ein einziger SNOMED-CT-Code enthält Symptom und Körperstelle."
 * meta.profile = "http://hl7.org/fhir/uv/symptoms/StructureDefinition/SymptomObservation"
 * status = #final "final"
 * category = http://hl7.org/fhir/uv/symptoms/CodeSystem/SymptomTemporary#symptom "Symptom"
 * code = $LOINC#75325-1 "Symptom"
-* subject = Reference(Patient/example)
+* subject = Reference(Patient/mii-exa-symptom-patient-1)
 * effectiveDateTime = "2026-11-30"
 * performer.extension.url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
 * performer.extension.valueCode = #masked
@@ -107,6 +118,7 @@ Description: "Symptom Brustschmerz, präkoordiniert: Ein einziger SNOMED-CT-Code
 Profile: MII_PR_Symptom_Condition
 Parent: Condition
 Id: mii-pr-symptom-condition
+Title: "MII PR Symptom Condition"
 Description: "Klinische Zustände, Probleme, Diagnosen oder andere Ereignisse und Situationen. Conditions können als Beschreibung von Krankheiten von Health Professionals dokumentiert sein. Ein Symptom wird nur dann als Condition abgebildet, wenn es längerfristig behandelt oder beobachtet wird oder für eine noch nicht gestellte Diagnose steht, sonst als Observation."
 * ^url = "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/finding-condition"
 * insert Translation(^description, en-US, Clinical states\, problems\, diagnoses or other events and situations. Conditions can be documented by health professionals as descriptions of diseases. A symptom is represented as a Condition only if it requires long-term management or tracking or stands in for a diagnosis that is not yet determined\, otherwise as an Observation.)
@@ -179,10 +191,12 @@ Description: "Klinische Zustände, Probleme, Diagnosen oder andere Ereignisse un
 Instance: mii-exa-symptom-vitreoretinochoroidopathy
 InstanceOf: Condition
 Usage: #example
+Title: "Beispiel Condition (Vitreoretinochoroidopathie)"
 Description: "Condition Autosomal-dominante Vitreoretinochoroidopathie"
 * extension[0].url = $assertedDate
 * extension[=].valueDateTime = "2023-10-30"
 * clinicalStatus = http://terminology.hl7.org/CodeSystem/condition-clinical#active "Active"
 * verificationStatus = http://terminology.hl7.org/CodeSystem/condition-ver-status#confirmed "Confirmed"
 * code = $SCT#711162004 "Autosomal dominant vitreoretinochoroidopathy"
-* subject = Reference(Patient/example-patient)
+* subject = Reference(Patient/mii-exa-symptom-patient-2)
+* recordedDate = "2023-10-30"

@@ -24,7 +24,7 @@
 RuleSet: FunctionalAssessmentContext
 * status = #final
 * category[survey] = $ObsCat#survey
-* subject = Reference(Patient/example)
+* subject = Reference(Patient/mii-exa-symptom-patient-1)
 * effectiveDateTime = "2026-03-10T10:00:00+01:00"
 * performer.extension.url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
 * performer.extension.valueCode = #masked

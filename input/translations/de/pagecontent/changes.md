@@ -8,6 +8,35 @@ Finale Version, freigegeben am 08.12.2026.
 
 <!-- Ab 2027.0.0 beginnt jeder Eintrag mit einem Link auf das betroffene Artefakt. -->
 
+Breaking Changes gegenüber 2024.0.0-ballot. Sie wurden mit 2027.0.0-ballot eingeführt, dort aber
+nicht als Breaking Change gekennzeichnet oder nicht aufgeführt ([HDB-1096](https://hl7germany.atlassian.net/browse/HDB-1096)).
+
+* `Changed`: [MII PR Symptom Observation](StructureDefinition-mii-pr-symptom-observation.html), [MII PR Symptom Condition](StructureDefinition-mii-pr-symptom-condition.html), [MII CPS Symptom CapabilityStatement](CapabilityStatement-mii-cps-symptom-capabilitystatement.html) — **breaking:** Die kanonischen URLs wurden von
+  `https://www.medizininformatik-initiative.de/fhir/ext/modul-symptom/…` auf
+  `https://www.medizininformatik-initiative.de/fhir/modul-symptom/…` umgestellt. Der letzte Teil der
+  URLs ist unverändert, z. B. `StructureDefinition/finding-condition`. *Migration:* Die alten URLs
+  überall ersetzen, wo sie verwendet werden, z. B. in `baseDefinition`, `meta.profile`,
+  `CapabilityStatement.instantiates` und bei Suchen mit `_profile`. Der klinische Inhalt der Daten
+  ändert sich nicht.
+* `Changed`: [MII PR Symptom Observation](StructureDefinition-mii-pr-symptom-observation.html), [MII PR Symptom Condition](StructureDefinition-mii-pr-symptom-condition.html) — **breaking:** Beide Profile sind abstrakt. Instanzen können nicht mehr direkt
+  gegen sie validiert werden. *Migration:* Die beiden Profile aus `meta.profile` entfernen und
+  stattdessen ein konkretes Profil angeben, z. B. eines aus dem HL7 Symptoms IG oder ein davon
+  abgeleitetes Profil, siehe [Abstrakte Profile](profiles.html#abstrakte-profile).
+* `Changed`: [MII LM Symptom](StructureDefinition-mii-lm-symptom.html) — **breaking:** Die kanonische URL wurde von
+  `https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/LogicalModel/Symptom`
+  auf `https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-lm-symptom`
+  umgestellt. Vier Elemente wurden umbenannt: `vonAm` und `bis` in
+  `Condition.KlinischRelevanterZeitraum.Zeitraum` sowie `Startzeitpunkt` und `Endzeitpunkt` in
+  `Observation.Zeitspanne` heißen jetzt `start` und `end`. *Migration:* Mappings anpassen, die auf das
+  logische Modell verweisen. FHIR-Daten sind nicht betroffen.
+
+Weitere Änderungen seit 2024.0.0-ballot:
+
+* `Removed`: Glasgow-Coma-Score-Profil mit seinen drei ValueSets. Alle vier hatten den Status `draft`
+  und waren nie aktiv. Bestehende Daten bleiben als FHIR-Observations gültig.
+* `Added`: [MII PR Symptom Observation](StructureDefinition-mii-pr-symptom-observation.html) — optionale Extension `associatedSymptomOrCondition`.
+* `Changed`: [MII PR Symptom Observation](StructureDefinition-mii-pr-symptom-observation.html) — `subject` verlangt nicht mehr das Datentyp-Profil `MII-Reference`.
+
 Änderungen aus der Ballot-Kommentierung zu 2027.0.0-ballot:
 
 * `Changed`: [MII PR Symptom Observation](StructureDefinition-mii-pr-symptom-observation.html), [MII PR Symptom Condition](StructureDefinition-mii-pr-symptom-condition.html) — die Extension `bodySite` ist nicht mehr auf das Profil
@@ -75,6 +104,11 @@ Finale Version, freigegeben am 08.12.2026.
   werden ungültig. Das Modul Diagnose stellt dieselbe Anforderung ([HDB-1082](https://hl7germany.atlassian.net/browse/HDB-1082)).
 * `Fixed`: Beispiel [Arachnodactyly](Observation-mii-exa-symptom-arachnodactyly.html) — HPO ist mit der System-URL `http://human-phenotype-ontology.org`
   kodiert, wie in HL7 Terminology ([HDB-1083](https://hl7germany.atlassian.net/browse/HDB-1083)).
+* `Fixed`: [MII LM Symptom](StructureDefinition-mii-lm-symptom.html), [MII PR Symptom Observation](StructureDefinition-mii-pr-symptom-observation.html), [MII PR Symptom Condition](StructureDefinition-mii-pr-symptom-condition.html) — Tippfehler in Mapping-Pfaden und Beschreibungen korrigiert, z. B.
+  `Conditon.bodySite`. Beide Profile haben jetzt einen `title`, und das logische Modell ist als Erweiterungsmodul beschrieben ([HDB-1097](https://hl7germany.atlassian.net/browse/HDB-1097)).
+* `Changed`: [Beispiele](examples.html) — die Observation zur Arachnodaktylie hat jetzt Kategorie, Datum und Performer, die
+  Condition zur Vitreoretinochoroidopathie ein `recordedDate`. Die Beispiel-Patienten heißen jetzt
+  `mii-exa-symptom-patient-1` und `mii-exa-symptom-patient-2` ([HDB-1088](https://hl7germany.atlassian.net/browse/HDB-1088)).
 
 Weitere Änderungen:
 

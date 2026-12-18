@@ -1,11 +1,6 @@
-// Added during the 2026-08-31 migration to the IG Publisher: the three
-// examples reference Patient/example and Patient/example-patient, which never
-// existed in the package (the pre-migration QA baseline carried the same three
-// unresolved-reference errors). These two minimal SYNTHETIC patients carry the
-// exact referenced ids so the examples resolve. Obviously artificial test
-// data only.
+// Minimal synthetic patients that the example Observations and Conditions refer to.
 
-Instance: example
+Instance: mii-exa-symptom-patient-1
 InstanceOf: Patient
 Usage: #example
 Title: "Beispiel-Patient (synthetisch)"
@@ -14,7 +9,7 @@ Description: "Synthetischer Minimal-Patient, auf den die Beispiel-Observations d
 * name.given = "Max"
 * birthDate = "1970-01-01"
 
-Instance: example-patient
+Instance: mii-exa-symptom-patient-2
 InstanceOf: Patient
 Usage: #example
 Title: "Beispiel-Patientin (synthetisch)"

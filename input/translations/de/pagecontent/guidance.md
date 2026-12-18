@@ -82,7 +82,7 @@ Berichtete Symptome werden in der Regel als Observation abgebildet, siehe
 9. Übelkeit
 10. Erbrechen
 11. Schwindel
-12. Bewußtlosigkeit
+12. Bewusstlosigkeit
 
 #### Gruppen/Komplexe von Symptomen/klinischen Zeichen
 
