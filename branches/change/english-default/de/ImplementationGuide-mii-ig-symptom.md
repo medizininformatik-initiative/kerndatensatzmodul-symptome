@@ -40,12 +40,12 @@ This publication includes IP covered under the following statements.
 
 * This material contains content from [LOINC](http://loinc.org). LOINC is copyright © 1995-2020, Regenstrief Institute, Inc. and the Logical Observation Identifiers Names and Codes (LOINC) Committee and is available at no cost under the [license](http://loinc.org/license). LOINC® is a registered United States trademark of Regenstrief Institute, Inc.
 
-* LOINC: [Observation/mii-exa-symptom-arachnodactyly](Observation-mii-exa-symptom-arachnodactyly.md), [Observation/mii-exa-symptom-barthel-index-bathing](Observation-mii-exa-symptom-barthel-index-bathing.md)... Show 12 more, [Observation/mii-exa-symptom-barthel-index-bladder](Observation-mii-exa-symptom-barthel-index-bladder.md), [Observation/mii-exa-symptom-barthel-index-bowel](Observation-mii-exa-symptom-barthel-index-bowel.md), [Observation/mii-exa-symptom-barthel-index-collection](Observation-mii-exa-symptom-barthel-index-collection.md), [Observation/mii-exa-symptom-barthel-index-dressing](Observation-mii-exa-symptom-barthel-index-dressing.md), [Observation/mii-exa-symptom-barthel-index-feeding](Observation-mii-exa-symptom-barthel-index-feeding.md), [Observation/mii-exa-symptom-barthel-index-grooming](Observation-mii-exa-symptom-barthel-index-grooming.md), [Observation/mii-exa-symptom-barthel-index-mobility](Observation-mii-exa-symptom-barthel-index-mobility.md), [Observation/mii-exa-symptom-barthel-index-stairs](Observation-mii-exa-symptom-barthel-index-stairs.md), [Observation/mii-exa-symptom-barthel-index-toileting](Observation-mii-exa-symptom-barthel-index-toileting.md), [Observation/mii-exa-symptom-barthel-index-total](Observation-mii-exa-symptom-barthel-index-total.md), [Observation/mii-exa-symptom-barthel-index-transfer](Observation-mii-exa-symptom-barthel-index-transfer.md) and [Observation/mii-exa-symptom-chestpain](Observation-mii-exa-symptom-chestpain.md)
+* LOINC: [Observation/mii-exa-symptom-arachnodactyly](Observation-mii-exa-symptom-arachnodactyly.md), [Observation/mii-exa-symptom-barthel-index-bathing](Observation-mii-exa-symptom-barthel-index-bathing.md)... Show 13 more, [Observation/mii-exa-symptom-barthel-index-bladder](Observation-mii-exa-symptom-barthel-index-bladder.md), [Observation/mii-exa-symptom-barthel-index-bowel](Observation-mii-exa-symptom-barthel-index-bowel.md), [Observation/mii-exa-symptom-barthel-index-collection](Observation-mii-exa-symptom-barthel-index-collection.md), [Observation/mii-exa-symptom-barthel-index-dressing](Observation-mii-exa-symptom-barthel-index-dressing.md), [Observation/mii-exa-symptom-barthel-index-feeding](Observation-mii-exa-symptom-barthel-index-feeding.md), [Observation/mii-exa-symptom-barthel-index-grooming](Observation-mii-exa-symptom-barthel-index-grooming.md), [Observation/mii-exa-symptom-barthel-index-mobility](Observation-mii-exa-symptom-barthel-index-mobility.md), [Observation/mii-exa-symptom-barthel-index-stairs](Observation-mii-exa-symptom-barthel-index-stairs.md), [Observation/mii-exa-symptom-barthel-index-toileting](Observation-mii-exa-symptom-barthel-index-toileting.md), [Observation/mii-exa-symptom-barthel-index-total](Observation-mii-exa-symptom-barthel-index-total.md), [Observation/mii-exa-symptom-barthel-index-transfer](Observation-mii-exa-symptom-barthel-index-transfer.md), [Observation/mii-exa-symptom-chestpain](Observation-mii-exa-symptom-chestpain.md) and [Observation/mii-exa-symptom-chestpain-precoordinated](Observation-mii-exa-symptom-chestpain-precoordinated.md)
 
 
 * This material contains content that is copyright of SNOMED International. Implementers of these specifications must have the appropriate SNOMED CT Affiliate license - for more information contact [https://www.snomed.org/get-snomed](https://www.snomed.org/get-snomed) or [info@snomed.org](mailto:info@snomed.org).
 
-* [SNOMED Clinical Terms&reg; (SNOMED CT&reg;)](http://hl7.org/fhir/R4/codesystem-snomedct.html): [Condition/mii-exa-symptom-vitreoretinochoroidopathy](Condition-mii-exa-symptom-vitreoretinochoroidopathy.md), [MII_PR_Symptom_Condition](StructureDefinition-mii-pr-symptom-condition.md)... Show 5 more, [MII_PR_Symptom_Observation](StructureDefinition-mii-pr-symptom-observation.md), [Observation/mii-exa-symptom-barthel-index-total](Observation-mii-exa-symptom-barthel-index-total.md), [Observation/mii-exa-symptom-chestpain](Observation-mii-exa-symptom-chestpain.md), [Observation/mii-exa-symptom-whodas-collection](Observation-mii-exa-symptom-whodas-collection.md) and [Observation/mii-exa-symptom-whodas-total](Observation-mii-exa-symptom-whodas-total.md)
+* [SNOMED Clinical Terms&reg; (SNOMED CT&reg;)](http://hl7.org/fhir/R4/codesystem-snomedct.html): [Condition/mii-exa-symptom-vitreoretinochoroidopathy](Condition-mii-exa-symptom-vitreoretinochoroidopathy.md), [MII_PR_Symptom_Condition](StructureDefinition-mii-pr-symptom-condition.md)... Show 6 more, [MII_PR_Symptom_Observation](StructureDefinition-mii-pr-symptom-observation.md), [Observation/mii-exa-symptom-barthel-index-total](Observation-mii-exa-symptom-barthel-index-total.md), [Observation/mii-exa-symptom-chestpain](Observation-mii-exa-symptom-chestpain.md), [Observation/mii-exa-symptom-chestpain-precoordinated](Observation-mii-exa-symptom-chestpain-precoordinated.md), [Observation/mii-exa-symptom-whodas-collection](Observation-mii-exa-symptom-whodas-collection.md) and [Observation/mii-exa-symptom-whodas-total](Observation-mii-exa-symptom-whodas-total.md)
 
 
 * This material derives from the HL7 Terminology (THO). THO is copyright ©1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: [https://terminology.hl7.org/license.html](https://terminology.hl7.org/license.html)
@@ -1172,7 +1172,23 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "Observation/mii-exa-symptom-chestpain"
       },
       "name" : "mii-exa-symptom-chestpain",
-      "description" : "Observation Symptom Chest Pain",
+      "description" : "Symptom Brustschmerz, postkoordiniert nach dem HL7 Symptoms IG: Symptom in value, Körperstelle in bodySite, Schweregrad in component. Der ursprünglich dokumentierte präkoordinierte Code ist als zweites Coding mit userSelected angegeben.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-mii-exa-symptom-chestpain-precoordinated.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-symptom-chestpain-precoordinated"
+      },
+      "name" : "mii-exa-symptom-chestpain-precoordinated",
+      "description" : "Symptom Brustschmerz, präkoordiniert: Ein einziger SNOMED-CT-Code enthält Symptom und Körperstelle.",
       "exampleBoolean" : true
     },
     {
@@ -1302,6 +1318,24 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
               {
                 "url" : "content",
                 "valueString" : "Anleitung für Implementierende"
+              }],
+              "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+            }]
+          },
+          "generation" : "markdown"
+        },
+        {
+          "nameUrl" : "symptom-search.html",
+          "title" : "Finding and Analyzing Symptoms",
+          "_title" : {
+            "extension" : [{
+              "extension" : [{
+                "url" : "lang",
+                "valueCode" : "de"
+              },
+              {
+                "url" : "content",
+                "valueString" : "Symptome finden und auswerten"
               }],
               "url" : "http://hl7.org/fhir/StructureDefinition/translation"
             }]

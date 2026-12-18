@@ -57,6 +57,23 @@ Wie im Symptoms IG SOLL ein Symptom als **Observation** abgebildet werden, unabh
 
 Wer das Symptom angibt, entscheidet nicht über die Ressource.
 
+#### Präkoordinierte und postkoordinierte Symptome
+
+Ein präkoordinierter Code fasst mehrere Angaben zusammen, z. B. enthält „Brustschmerz“ das Symptom und die Körperstelle. Für Symptom-Observations folgt dieser Leitfaden dem Symptoms IG, das die **Postkoordination** empfiehlt und eine [Tabelle mit weiteren Beispielen](https://hl7.org/fhir/uv/symptoms/STU1/en/index.html#from-pre-coordinated-to-post-coordinated-best-practices-for-symptom-data-exchange) enthält:
+
+* Das Symptom SOLL in `valueCodeableConcept` stehen, Einzelheiten in eigenen Elementen: die Körperstelle in `bodySite`, weitere wie der Schweregrad in `component`.
+* Wurde das Symptom ursprünglich mit einem präkoordinierten Code oder als Text dokumentiert, MUSS diese Angabe erhalten bleiben ([Symptoms Sending](https://hl7.org/fhir/uv/symptoms/STU1/en/exchange.html#symptoms-sending)): als zusätzliches `Coding` mit `userSelected = true` oder in `valueCodeableConcept.text`.
+
+Beispiele mit SNOMED CT:
+
+| | | |
+| :--- | :--- | :--- |
+| `29857009`Chest pain | `22253000`Pain | `51185008`Thoracic structure |
+| `25064002`Headache | `22253000`Pain | `69536005`Head structure |
+| `10601006`Pain in lower limb | `22253000`Pain | `61685007`Lower limb structure |
+
+Die Instanz [mii-exa-symptom-chestpain](Observation-mii-exa-symptom-chestpain.md) zeigt die erste Zeile vollständig. Die Seite [Symptome finden und auswerten](symptom-search.md) vergleicht sie mit der präkoordinierten Variante und beschreibt, wie sich beide finden lassen.
+
 #### Verknüpfung von Symptomen und Diagnosen in FHIR
 
 FHIR bietet mehrere Mechanismen zur Herstellung von Beziehungen zwischen Observations, die Symptome repräsentieren, und Conditions, die Diagnosen repräsentieren.

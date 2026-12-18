@@ -825,7 +825,18 @@
         <reference value="Observation/mii-exa-symptom-chestpain"/>
       </reference>
       <name value="mii-exa-symptom-chestpain"/>
-      <description value="Observation Symptom Chest Pain"/>
+      <description value="Symptom Brustschmerz, postkoordiniert nach dem HL7 Symptoms IG: Symptom in value, Körperstelle in bodySite, Schweregrad in component. Der ursprünglich dokumentierte präkoordinierte Code ist als zweites Coding mit userSelected angegeben."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-symptom-chestpain-precoordinated"/>
+      </reference>
+      <name value="mii-exa-symptom-chestpain-precoordinated"/>
+      <description value="Symptom Brustschmerz, präkoordiniert: Ein einziger SNOMED-CT-Code enthält Symptom und Körperstelle."/>
       <exampleBoolean value="true"/>
     </resource>
     <resource>
@@ -887,6 +898,11 @@
         <page>
           <nameUrl value="implementer-guidance.html"/>
           <title value="Guidance for Implementers"/>
+          <generation value="markdown"/>
+        </page>
+        <page>
+          <nameUrl value="symptom-search.html"/>
+          <title value="Finding and Analyzing Symptoms"/>
           <generation value="markdown"/>
         </page>
         <page>

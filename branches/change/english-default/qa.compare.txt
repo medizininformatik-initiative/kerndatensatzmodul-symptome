@@ -1,7 +1,7 @@
 MII_IG_Symptom : Validation Results
 =========================================
 
-err = 0, warn = 202, info = 586, broken links = 0
+err = 0, warn = 202, info = 598, broken links = 0
 $--
 Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz.symptom#$-- (canonical = https://www.medizininformatik-initiative.de/fhir/modul-symptom)
  Build Errors : 0 / 4 / 0
@@ -21,7 +21,8 @@ Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz
  /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/Observation-mii-exa-symptom-barthel-index-toileting : 0 / 3 / 3
  /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/Observation-mii-exa-symptom-barthel-index-total : 0 / 2 / 3
  /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/Observation-mii-exa-symptom-barthel-index-transfer : 0 / 3 / 3
- /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/Observation-mii-exa-symptom-chestpain : 0 / 2 / 1
+ /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/Observation-mii-exa-symptom-chestpain : 0 / 1 / 7
+ /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/Observation-mii-exa-symptom-chestpain-precoordinated : 0 / 1 / 7
  /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/Observation-mii-exa-symptom-whodas-collection : 0 / 1 / 2
  /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/Observation-mii-exa-symptom-whodas-total : 0 / 2 / 3
  /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/Patient-example : 0 / 0 / 1
@@ -276,8 +277,23 @@ WARNING: Observation/mii-exa-symptom-barthel-index-transfer: Observation.value.o
 
 
 == fsh-generated/resources/Observation-mii-exa-symptom-chestpain.json ==
-WARNING: Observation/mii-exa-symptom-chestpain: Observation: Best Practice Recommendation: In general, all observations should have a performer
-WARNING: Observation/mii-exa-symptom-chestpain: Observation: Best Practice Recommendation: In general, all observations should have an effective[x] ()
+INFORMATION: Observation/mii-exa-symptom-chestpain: Observation.category[0]: None of the codings provided are in the value set 'Observation Category Codes' (http://hl7.org/fhir/ValueSet/observation-category|4.0.1), and a coding is recommended to come from this value set (codes = http://hl7.org/fhir/uv/symptoms/CodeSystem/SymptomTemporary#symptom)
+WARNING: Observation/mii-exa-symptom-chestpain: Observation.performer[0]: A Reference without an actual reference or identifier should have a display
+INFORMATION: Observation/mii-exa-symptom-chestpain: Observation.value.ofType(CodeableConcept): Reference to trial-use ValueSet http://hl7.org/fhir/uv/symptoms/ValueSet/CommonSymptomCodes|1.0.0
+INFORMATION: Observation/mii-exa-symptom-chestpain: Observation.value.ofType(CodeableConcept): Reference to draft ValueSet http://hl7.org/fhir/ValueSet/clinical-findings|4.0.1
+INFORMATION: Observation/mii-exa-symptom-chestpain: Observation.bodySite: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/body-site|4.0.1
+INFORMATION: Observation/mii-exa-symptom-chestpain: Observation.component[0].value.ofType(CodeableConcept): Reference to trial-use ValueSet http://hl7.org/fhir/uv/symptoms/ValueSet/SeverityCodes|1.0.0
+INFORMATION: Observation/mii-exa-symptom-chestpain: Observation.component[0].value.ofType(CodeableConcept): None of the codings provided are in the value set 'LOINC Answer Codes for LL1156-0' (http://loinc.org/vs/LL1156-0) specified in an additional binding, and a coding is recommended to come from this value set (codes = http://snomed.info/sct#6736007)
+
+
+== fsh-generated/resources/Observation-mii-exa-symptom-chestpain-precoordinated.json ==
+INFORMATION: Observation/mii-exa-symptom-chestpain-precoordinated: Observation.category[0]: None of the codings provided are in the value set 'Observation Category Codes' (http://hl7.org/fhir/ValueSet/observation-category|4.0.1), and a coding is recommended to come from this value set (codes = http://hl7.org/fhir/uv/symptoms/CodeSystem/SymptomTemporary#symptom)
+WARNING: Observation/mii-exa-symptom-chestpain-precoordinated: Observation.performer[0]: A Reference without an actual reference or identifier should have a display
+INFORMATION: Observation/mii-exa-symptom-chestpain-precoordinated: Observation.value.ofType(CodeableConcept): Reference to trial-use ValueSet http://hl7.org/fhir/uv/symptoms/ValueSet/CommonSymptomCodes|1.0.0
+INFORMATION: Observation/mii-exa-symptom-chestpain-precoordinated: Observation.value.ofType(CodeableConcept): None of the codings provided are in the value set 'Common Set of Symptom Codes' (http://hl7.org/fhir/uv/symptoms/ValueSet/CommonSymptomCodes|1.0.0), and a coding is recommended to come from this value set (codes = http://snomed.info/sct#29857009)
+INFORMATION: Observation/mii-exa-symptom-chestpain-precoordinated: Observation.value.ofType(CodeableConcept): Reference to draft ValueSet http://hl7.org/fhir/ValueSet/clinical-findings|4.0.1
+INFORMATION: Observation/mii-exa-symptom-chestpain-precoordinated: Observation.component[0].value.ofType(CodeableConcept): Reference to trial-use ValueSet http://hl7.org/fhir/uv/symptoms/ValueSet/SeverityCodes|1.0.0
+INFORMATION: Observation/mii-exa-symptom-chestpain-precoordinated: Observation.component[0].value.ofType(CodeableConcept): None of the codings provided are in the value set 'LOINC Answer Codes for LL1156-0' (http://loinc.org/vs/LL1156-0) specified in an additional binding, and a coding is recommended to come from this value set (codes = http://snomed.info/sct#6736007)
 
 
 == fsh-generated/resources/Observation-mii-exa-symptom-whodas-collection.json ==

@@ -8,7 +8,8 @@ Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfade
 
 | | | |
 | :--- | :--- | :--- |
-| [Beispiel Symptom-Observation (Brustschmerz)](Observation-mii-exa-symptom-chestpain.md) | Observation | Symptom-Observation mit LOINC-Code`75325-1`(Symptom) und SNOMED-CT-Wert |
+| [Beispiel Symptom-Observation (Brustschmerz)](Observation-mii-exa-symptom-chestpain.md) | Observation | Postkoordiniertes Symptom, konform zur Symptom Observation des HL7 Symptoms IG, mit Körperstelle, Schweregrad und ursprünglichem präkoordinierten Code |
+| [Beispiel Symptom-Observation (Brustschmerz, präkoordiniert)](Observation-mii-exa-symptom-chestpain-precoordinated.md) | Observation | Dasselbe Symptom mit einem einzigen präkoordinierten SNOMED-CT-Code |
 | [Beispiel Phänotyp-Observation (Arachnodaktylie)](Observation-mii-exa-symptom-arachnodactyly.md) | Observation | Phänotyp-Observation mit Vorhandensein/Abwesenheits-Angabe (LOINC LL1937-3) |
 | [Beispiel Condition (Vitreoretinochoroidopathie)](Condition-mii-exa-symptom-vitreoretinochoroidopathy.md) | Condition | Condition-Ressource für einen klinischen Zustand |
 | [Beispiel Funktionsassessment (Barthel-Index, Gruppierung)](Observation-mii-exa-symptom-barthel-index-collection.md) | Observation | Gruppierung nach dem Muster der Functional Assessment Collection des HL7 Symptoms IG, verweist auf Gesamtwert und zehn Einzelfunktionen |

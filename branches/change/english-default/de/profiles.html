@@ -185,6 +185,7 @@
     <ul class="dropdown-menu">
       <li><a href="guidance.html">Anleitung</a></li>
       <li><a href="implementer-guidance.html">Anleitung für Implementierende</a></li>
+      <li><a href="symptom-search.html">Symptome finden und auswerten</a></li>
       <!-- Nur-Link-Eintrag: die Seite "Logische Modelle" (Begründung im Quell-Menü) -->
       <li><a href="logical-models.html">Datensätze und Beschreibungen</a></li>
       <li><a href="uml-diagrams.html">UML-Diagramme</a></li>
@@ -471,6 +472,60 @@ used as a proxy for a diagnosis or problem that is not yet determined.</p>
 
 <p>Wer das Symptom angibt, entscheidet nicht über die Ressource.</p>
 
+<h4 id="präkoordinierte-und-postkoordinierte-symptome">Präkoordinierte und postkoordinierte Symptome</h4>
+
+<p>Ein präkoordinierter Code fasst mehrere Angaben zusammen, z. B. enthält
+„Brustschmerz“ das Symptom und die Körperstelle. Für Symptom-Observations folgt
+dieser Leitfaden dem Symptoms IG, das die <strong>Postkoordination</strong> empfiehlt und eine
+<a href="https://hl7.org/fhir/uv/symptoms/STU1/en/index.html#from-pre-coordinated-to-post-coordinated-best-practices-for-symptom-data-exchange">Tabelle mit weiteren Beispielen</a>
+enthält:</p>
+
+<ul>
+  <li>Das Symptom SOLL in <code class="language-plaintext highlighter-rouge">valueCodeableConcept</code> stehen, Einzelheiten in eigenen
+Elementen: die Körperstelle in <code class="language-plaintext highlighter-rouge">bodySite</code>, weitere wie der Schweregrad in
+<code class="language-plaintext highlighter-rouge">component</code>.</li>
+  <li>Wurde das Symptom ursprünglich mit einem präkoordinierten Code oder als Text
+dokumentiert, MUSS diese Angabe erhalten bleiben
+(<a href="https://hl7.org/fhir/uv/symptoms/STU1/en/exchange.html#symptoms-sending">Symptoms Sending</a>):
+als zusätzliches <code class="language-plaintext highlighter-rouge">Coding</code> mit <code class="language-plaintext highlighter-rouge">userSelected = true</code> oder in
+<code class="language-plaintext highlighter-rouge">valueCodeableConcept.text</code>.</li>
+</ul>
+
+<p>Beispiele mit SNOMED CT:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Präkoordinierter Code</th>
+      <th><code class="language-plaintext highlighter-rouge">valueCodeableConcept</code></th>
+      <th><code class="language-plaintext highlighter-rouge">bodySite</code></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">29857009</code> Chest pain</td>
+      <td><code class="language-plaintext highlighter-rouge">22253000</code> Pain</td>
+      <td><code class="language-plaintext highlighter-rouge">51185008</code> Thoracic structure</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">25064002</code> Headache</td>
+      <td><code class="language-plaintext highlighter-rouge">22253000</code> Pain</td>
+      <td><code class="language-plaintext highlighter-rouge">69536005</code> Head structure</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">10601006</code> Pain in lower limb</td>
+      <td><code class="language-plaintext highlighter-rouge">22253000</code> Pain</td>
+      <td><code class="language-plaintext highlighter-rouge">61685007</code> Lower limb structure</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Die Instanz
+<a href="Observation-mii-exa-symptom-chestpain.html">mii-exa-symptom-chestpain</a> zeigt die
+erste Zeile vollständig. Die Seite
+<a href="symptom-search.html">Symptome finden und auswerten</a> vergleicht sie mit der
+präkoordinierten Variante und beschreibt, wie sich beide finden lassen.</p>
+
 <h4 id="verknüpfung-von-symptomen-und-diagnosen-in-fhir">Verknüpfung von Symptomen und Diagnosen in FHIR</h4>
 
 <p>FHIR bietet mehrere Mechanismen zur Herstellung von Beziehungen zwischen
@@ -612,7 +667,7 @@ und Interoperabilität zu unterstützen.</p>
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-18 08:44:00 +0000">
+  <span title="2026-12-18 09:16:00 +0000">
     2026-12-18
   </span>
 

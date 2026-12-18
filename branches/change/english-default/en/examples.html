@@ -213,6 +213,7 @@
     <ul class="dropdown-menu">
       <li><a href="guidance.html">Guidance</a></li>
       <li><a href="implementer-guidance.html">Guidance for Implementers</a></li>
+      <li><a href="symptom-search.html">Finding and Analyzing Symptoms</a></li>
       <!-- link-only entry: Logical-Models section of the Artifacts Summary (see header note) -->
       <li><a href="logical-models.html">Datasets and Descriptions</a></li>
       <li><a href="uml-diagrams.html">UML Diagrams</a></li>
@@ -349,7 +350,12 @@ on the profile pages).</p>
     <tr>
       <td><a href="Observation-mii-exa-symptom-chestpain.html">Example symptom Observation (chest pain)</a></td>
       <td>Observation</td>
-      <td>Symptom Observation with LOINC code <code class="language-plaintext highlighter-rouge">75325-1</code> (Symptom) and a SNOMED CT value</td>
+      <td>Postcoordinated symptom that conforms to Symptom Observation of the HL7 Symptoms IG, with body site, severity and the original precoordinated code</td>
+    </tr>
+    <tr>
+      <td><a href="Observation-mii-exa-symptom-chestpain-precoordinated.html">Example symptom Observation (chest pain, precoordinated)</a></td>
+      <td>Observation</td>
+      <td>The same symptom with a single precoordinated SNOMED CT code</td>
     </tr>
     <tr>
       <td><a href="Observation-mii-exa-symptom-arachnodactyly.html">Example phenotype Observation (arachnodactyly)</a></td>
@@ -414,7 +420,7 @@ on the profile pages).</p>
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-18 08:44:00 +0000">
+  <span title="2026-12-18 09:16:00 +0000">
     2026-12-18
   </span>
 

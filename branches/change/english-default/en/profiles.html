@@ -213,6 +213,7 @@
     <ul class="dropdown-menu">
       <li><a href="guidance.html">Guidance</a></li>
       <li><a href="implementer-guidance.html">Guidance for Implementers</a></li>
+      <li><a href="symptom-search.html">Finding and Analyzing Symptoms</a></li>
       <!-- link-only entry: Logical-Models section of the Artifacts Summary (see header note) -->
       <li><a href="logical-models.html">Datasets and Descriptions</a></li>
       <li><a href="uml-diagrams.html">UML Diagrams</a></li>
@@ -489,6 +490,58 @@ used as a proxy for a diagnosis or problem that is not yet determined.</p>
 
 <p>Who states the symptom does not determine the resource.</p>
 
+<h4 id="precoordinated-and-postcoordinated-symptoms">Precoordinated and postcoordinated symptoms</h4>
+
+<p>A precoordinated code combines several details, e.g. "chest pain" contains the
+symptom and the body site. For symptom Observations, this guide follows the
+Symptoms IG, which recommends <strong>postcoordination</strong> and provides a
+<a href="https://hl7.org/fhir/uv/symptoms/STU1/en/index.html#from-pre-coordinated-to-post-coordinated-best-practices-for-symptom-data-exchange">table with further examples</a>:</p>
+
+<ul>
+  <li>The symptom SHOULD be given in <code class="language-plaintext highlighter-rouge">valueCodeableConcept</code>, and details in their
+own elements: the body site in <code class="language-plaintext highlighter-rouge">bodySite</code>, others such as the severity in
+<code class="language-plaintext highlighter-rouge">component</code>.</li>
+  <li>If the symptom was originally documented with a precoordinated code or as
+text, this original SHALL be kept
+(<a href="https://hl7.org/fhir/uv/symptoms/STU1/en/exchange.html#symptoms-sending">Symptoms Sending</a>):
+as an additional <code class="language-plaintext highlighter-rouge">Coding</code> with <code class="language-plaintext highlighter-rouge">userSelected = true</code>, or in
+<code class="language-plaintext highlighter-rouge">valueCodeableConcept.text</code>.</li>
+</ul>
+
+<p>Examples with SNOMED CT:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Precoordinated code</th>
+      <th><code class="language-plaintext highlighter-rouge">valueCodeableConcept</code></th>
+      <th><code class="language-plaintext highlighter-rouge">bodySite</code></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">29857009</code> Chest pain</td>
+      <td><code class="language-plaintext highlighter-rouge">22253000</code> Pain</td>
+      <td><code class="language-plaintext highlighter-rouge">51185008</code> Thoracic structure</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">25064002</code> Headache</td>
+      <td><code class="language-plaintext highlighter-rouge">22253000</code> Pain</td>
+      <td><code class="language-plaintext highlighter-rouge">69536005</code> Head structure</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">10601006</code> Pain in lower limb</td>
+      <td><code class="language-plaintext highlighter-rouge">22253000</code> Pain</td>
+      <td><code class="language-plaintext highlighter-rouge">61685007</code> Lower limb structure</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>The instance
+<a href="Observation-mii-exa-symptom-chestpain.html">mii-exa-symptom-chestpain</a> shows the
+first row in full. <a href="symptom-search.html">Finding and Analyzing Symptoms</a> compares it
+with the precoordinated variant and describes how to find both.</p>
+
 <h4 id="linking-symptoms-and-diagnoses-in-fhir">Linking symptoms and diagnoses in FHIR</h4>
 
 <p>FHIR offers several mechanisms for establishing relationships between
@@ -623,7 +676,7 @@ support computable reasoning and interoperability.</p>
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-18 08:44:00 +0000">
+  <span title="2026-12-18 09:16:00 +0000">
     2026-12-18
   </span>
 
