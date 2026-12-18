@@ -3,10 +3,11 @@
 <!DOCTYPE HTML>
 
 
+
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
-  <head>
+  <head><meta http-equiv="Content-Security-Policy" content="script-src &#39;self&#39; https://*.googletagmanager.com https://hl7.org/fhir/history-cm.js https://hl7.org/fhir/assets-hist/js/jquery.js https://hl7.org/fhir/plain-lang.js; object-src &#39;none&#39;; base-uri &#39;none&#39;"/>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Guidance - MII IG Symptom v2027.0.0-ballot</title>
+    <title>Guidance - MII IG Symptom v2027.0.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -20,9 +21,9 @@
     <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
     <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
   	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
     <link href="assets/css/project.css" rel="stylesheet"/>
-  	<link href="assets/css/cqf.css" rel="stylesheet" />
-    <!-- Branding override for the fhir2.base.template CSS placeholder
+  	<!-- Branding override for the fhir2.base.template CSS placeholder
      (base ships includes/fragment-css.html as a single comment; it is included
      in <head> AFTER all base stylesheets, so the linked files win the
      cascade).
@@ -47,6 +48,7 @@
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -62,10 +64,11 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
-	  <script src="assets/js/prism.js"></script>
-    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
     <style type="text/css">h2{--heading-prefix:"2"}
     h3,h4,h5,h6{--heading-prefix:"2.0"}</style>
@@ -138,10 +141,10 @@
 <script src="assets/js/back-to-top.js" defer></script>
 
 
-        <div id="ig-status">
+        <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG Symptom</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot - 
+            <span style="display:inline-block;">2027.0.0 - Release
 
 
 
@@ -154,7 +157,7 @@
       </div> <!-- /container -->
     </div>  <!-- /segment-header -->
 
-    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
       <div id="stripe"> </div>
       <div class="container">  <!-- container -->
         <!-- HEADER CONTENT -->
@@ -210,6 +213,7 @@
     <ul class="dropdown-menu">
       <li><a href="guidance.html">Guidance</a></li>
       <li><a href="implementer-guidance.html">Guidance for Implementers</a></li>
+      <li><a href="symptom-search.html">Finding and Analyzing Symptoms</a></li>
       <!-- link-only entry: Logical-Models section of the Artifacts Summary (see header note) -->
       <li><a href="logical-models.html">Datasets and Descriptions</a></li>
       <li><a href="uml-diagrams.html">UML Diagrams</a></li>
@@ -218,12 +222,12 @@
   <li class="dropdown">
     <!-- The parent and the first four entries link to the KDS-wide conformance
          rules of the Meta module (INTERIM: meta-wiki; see header note). -->
-    <a data-toggle="dropdown" href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance" class="dropdown-toggle">Conformance<b class="caret"> </b></a>
+    <a data-toggle="dropdown" href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance-English" class="dropdown-toggle">Conformance<b class="caret"> </b></a>
     <ul class="dropdown-menu">
-      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance">Conformance</a></li>
-      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance#anforderungsdokumentation">General Requirements</a></li>
-      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance#must-support-ms">Must Support</a></li>
-      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance#fehlende-daten">Handling Missing Data</a></li>
+      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance-English">Conformance</a></li>
+      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance-English#general-requirements">General Requirements</a></li>
+      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance-English#must-support-ms">Must Support</a></li>
+      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance-English#handling-missing-data">Handling Missing Data</a></li>
       <li><a href="security-and-privacy.html">Security and Privacy</a></li>
     </ul>
   </li>
@@ -257,9 +261,10 @@
 
 
 
+
 <div style="float: var(--ig-right);padding: 8px 0px;" id="language">
   <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag en" src="assets/images/lang-en.png"/>English</div>
+    <div><img class="flag" alt="flag English" src="assets/images/lang-en.png"/>English</div>
   </div>
   <div style="float: var(--ig-right); margin: 2px 0px; padding: 1px 0;color: var(--btn-text-color);font-size:12px">Language:</div>
  	<div id="flaglist" class="flaglist" style="display: none;position: absolute;right: 0;z-index: 100;background-image: url(assets/images/icon_arrow_up.png);background-position: 133px 3px;">
@@ -272,6 +277,7 @@
 
 
 
+
           </div>  <!-- /.container -->
         </nav>  <!-- /.navbar -->
       <!-- /HEADER CONTENT -->
@@ -279,7 +285,7 @@
     </div>  <!-- /segment-navbar -->
     <!--status-bar-->
 
-    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
           <li><a href='toc.html'><b>Table of Contents</b></a></li><li><b>Guidance</b></li>
@@ -302,7 +308,7 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">This page is part of the MII Implementation Guide Symptom (v2027.0.0-ballot: 2027 Ballot 1) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version.  For a full list of available versions, see the <a data-no-external="true" href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-symptome/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">This page is part of the MII Implementation Guide Symptom (v2027.0.0: Release) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version.  For a full list of available versions, see the <a data-no-external="true" href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-symptome/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Guidance</h2>
   
 
@@ -317,29 +323,25 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
 
+
     <p><!-- white space is critical inside of capture --></p>
-<div>
-<!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
+<div class="markdown-toc">
+<ul id="markdown-toc">
+  <li><a href="#description-of-scenarios-for-applying-the-modules" id="markdown-toc-description-of-scenarios-for-applying-the-modules">Description of scenarios for applying the modules</a></li>
+  <li><a href="#patient-journey" id="markdown-toc-patient-journey">Patient journey</a></li>
+</ul>
+
 </div>
-
-<p style="border:var(--translation-box-border);background-color:var(--translation-background-color);padding: 5px 5px 5px 5px;">
-
-This page includes translations from the original source language in which the guide was authored.  Information on these translations and instructions on how to provide feedback on the translations can be found [here](translationinfo.html).
-
-</p>
-
 <!-- markdownlint-disable MD041 -->
-<!-- TODO:REVIEW — MACHINE TRANSLATION of input/pagecontent/guidance.md
-     (DE-first migration 2026-08-31). Review at Gate C before release. -->
 
-<!-- DERIVED:bridge source=none gate=B -->
 <blockquote class="ig-highlight ig-highlight-blue">
-  <p><strong>Written during migration - review before release.</strong> This page describes
+  <p>This page describes
 scenarios for applying the Symptoms/clinical phenotype module. The
 subject-matter relationships to other KDS modules are described in the
 <a href="implementer-guidance.html">Guidance for Implementers</a>; the information
 model on the pages <a href="logical-models.html">Logical Models</a> and
-<a href="uml-diagrams.html">UML Diagrams</a>.</p>
+<a href="uml-diagrams.html">UML Diagrams</a>.
+<a href="#patient-journey">Patient journey</a> shows how the example instances fit together.</p>
 </blockquote>
 
 <h3 id="description-of-scenarios-for-applying-the-modules">Description of scenarios for applying the modules</h3>
@@ -357,7 +359,7 @@ KDS Laboratory module)</li>
   <li>Clinical signs: abdominal tension, distended jugular veins</li>
   <li>Clinical scores: APGAR score, Glasgow Coma Score</li>
   <li>Personal characteristics: hair, eye and skin color</li>
-  <li>(Social) anamnestic characteristics: tobacco use, family support,
+  <li>(Social) history: tobacco use, family support,
 cognitive status</li>
   <li>Characteristics such as pregnancy status</li>
 </ol>
@@ -373,6 +375,9 @@ of a superordinate measurement:</p>
 exercise</li>
 </ol>
 
+<p>Example: <a href="Observation-mii-exa-symptom-blood-pressure.html">blood pressure</a> with systolic and diastolic
+components.</p>
+
 <p>The reference structure of clinically related measurements can be represented
 by hierarchical linking into part–whole structures. Likewise, the type of
 measurement and the performance of measurements (Procedure) can be represented
@@ -386,10 +391,10 @@ in the Observation.</p>
   <li>Traffic accident</li>
   <li>Risk of falls</li>
   <li>Former smoker</li>
-  <li>Family risk of cardiovascular disease</li>
+  <li>Familial risk of cardiovascular disease</li>
   <li>Increased burden of communicable diseases</li>
   <li>Risk of specific infections after a stay abroad</li>
-  <li>Diagnoses: diabetes, tumor with localization (but would usually be
+  <li>Diagnoses: diabetes, tumor with location (but would usually be
 represented in the corresponding KDS module)</li>
 </ol>
 
@@ -407,10 +412,15 @@ observation/measurement):</p>
 <ol>
   <li>Heart rate at 80/min within the normal range</li>
   <li>Body weight (80 kg) at body height (180 cm) within the normal range</li>
-  <li>Heart rate</li>
 </ol>
 
+<p>Example: the Condition <a href="Condition-mii-exa-symptom-chestpain-condition.html">recurrent chest pain</a> refers to
+the underlying Observation in <code class="language-plaintext highlighter-rouge">evidence.detail</code>.</p>
+
 <h4 id="symptoms-reported-by-patients">Symptoms (reported by patients)</h4>
+
+<p>Reported symptoms are usually represented as Observations, see
+<a href="profiles.html#symptom-as-observation-or-condition">Symptom as Observation or Condition</a>.</p>
 
 <ol>
   <li>Cough</li>
@@ -418,7 +428,7 @@ observation/measurement):</p>
   <li>Shortness of breath (on exertion)</li>
   <li>Weakness, fatigue</li>
   <li>Pain (in the legs (after walking 50 m))</li>
-  <li>Dejection</li>
+  <li>Low mood</li>
   <li>Injury (to the hand (after a sports accident))</li>
   <li>Headache</li>
   <li>Nausea</li>
@@ -426,6 +436,8 @@ observation/measurement):</p>
   <li>Dizziness</li>
   <li>Unconsciousness</li>
 </ol>
+
+<p>Example: <a href="Observation-mii-exa-symptom-chestpain.html">chest pain</a>.</p>
 
 <h4 id="groupscomplexes-of-symptomsclinical-signs">Groups/complexes of symptoms/clinical signs</h4>
 
@@ -436,6 +448,63 @@ observation/measurement):</p>
   <li>Ptosis, miosis, enophthalmos ⇒ Horner syndrome</li>
   <li>SARS</li>
 </ol>
+
+<h3 id="patient-journey">Patient journey</h3>
+
+<p>The <a href="examples.html">example instances</a> of a synthetic
+<a href="Patient-mii-exa-symptom-patient-1.html">patient</a> show how the scenarios work together. Each step links to the
+instances to follow.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Step</th>
+      <th>What happens</th>
+      <th>How it is represented</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1. March 10, 2026: <a href="Encounter-mii-exa-symptom-encounter-1.html">first contact</a></td>
+      <td>The patient's functioning is assessed.</td>
+      <td>The <a href="Observation-mii-exa-symptom-barthel-index-collection.html">Barthel index</a> groups the <a href="Observation-mii-exa-symptom-barthel-index-total.html">total score</a> and ten single functions with <code class="language-plaintext highlighter-rouge">hasMember</code>. The result of the <a href="Observation-mii-exa-symptom-whodas-collection.html">WHODAS 2.0</a> is recorded in the same way.</td>
+    </tr>
+    <tr>
+      <td>2. September 2026</td>
+      <td>Chest pain occurs for the first time. The exact day is not known.</td>
+      <td>This is recorded later, in <code class="language-plaintext highlighter-rouge">onsetPeriod</code> of the Condition in step 4.</td>
+    </tr>
+    <tr>
+      <td>3. November 30, 2026: <a href="Encounter-mii-exa-symptom-encounter-2.html">second contact</a></td>
+      <td>The patient reports chest pain. Blood pressure is measured, and long, slender fingers are noticed. A funnel chest is ruled out.</td>
+      <td>Four Observations: <a href="Observation-mii-exa-symptom-chestpain.html">chest pain</a> as a symptom, <a href="Observation-mii-exa-symptom-blood-pressure.html">blood pressure</a> with components, <a href="Observation-mii-exa-symptom-arachnodactyly.html">arachnodactyly</a> as a present phenotype and <a href="Observation-mii-exa-symptom-pectus-excavatum-absent.html">pectus excavatum</a> as an absent phenotype, both coded with HPO.</td>
+    </tr>
+    <tr>
+      <td>4. Same contact</td>
+      <td>The pain keeps recurring, and there is no diagnosis yet. It is to be tracked over a longer period.</td>
+      <td>In addition to the Observation, a Condition: <a href="Condition-mii-exa-symptom-chestpain-condition.html">recurrent chest pain</a>. <code class="language-plaintext highlighter-rouge">evidence.detail</code> refers to the chest pain Observation from step 3.</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>All instances refer to the patient in <code class="language-plaintext highlighter-rouge">subject</code> and to the contact in
+<code class="language-plaintext highlighter-rouge">encounter</code>. The following search returns the Condition together with its
+underlying Observation and the contact:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>GET [base]/Condition?patient=mii-exa-symptom-patient-1&amp;_include=Condition:evidence-detail&amp;_include=Condition:encounter
+</code></pre></div></div>
+
+<p>Two examples are not part of this journey:</p>
+
+<ul>
+  <li><a href="Observation-mii-exa-symptom-chestpain-precoordinated.html">Chest pain, precoordinated</a> is an alternative
+representation of the symptom from step 3, not a second symptom. See
+<a href="symptom-search.html">Finding and Analyzing Symptoms</a>.</li>
+  <li><a href="Condition-mii-exa-symptom-vitreoretinochoroidopathy.html">Vitreoretinochoroidopathy</a> belongs to a
+<a href="Patient-mii-exa-symptom-patient-2.html">second patient</a>. It shows how to state a life phase if the exact onset
+is not known.</li>
+</ul>
+
 
 
 
@@ -450,9 +519,11 @@ observation/measurement):</p>
   <script type="text/javascript" src="assets/js/flags.js"> </script>
 
   <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
   <a name="bottom"> </a>
   <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
-    <div class="container">  <!-- container -->
+    <div class="container" data-fhir="generated">  <!-- container -->
 
       <div class="inner-wrapper">
         <p>
@@ -460,8 +531,12 @@ observation/measurement):</p>
 
 
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0-ballot based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Fri, Sep 11, 2026 13:21+0000">2026-09-11</span>
+          Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Generated 
+  <span title="2026-12-18 15:29:00 +0000">
+    2026-12-18
+  </span>
+
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -471,9 +546,8 @@ observation/measurement):</p>
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -484,10 +558,25 @@ observation/measurement):</p>
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
+
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
-                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a>
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Validate an instance</a>
                  
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.netzwerk-universitaetsmedizin.de/">netzwerk-universitaetsmedizin.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.medizininformatik-initiative.de/">medizininformatik-initiative.de</a>

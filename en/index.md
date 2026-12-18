@@ -1,14 +1,6 @@
-# Home - MII IG Symptom v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* **Home**
+# Home - MII IG Symptom v2027.0.0
 
 ## Home
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-symptom/ImplementationGuide/mii-ig-symptom | *Version*:2027.0.0-ballot |
-| Active as of 2026-09-11 | *Computable Name*:MII_IG_Symptom |
 
 ### Introduction
 
@@ -16,8 +8,8 @@ This specification describes the FHIR representation of the core data set module
 
 | | |
 | :--- | :--- |
-| Date | 2026-08-31 |
-| Version | 2027.0.0-ballot (CalVer`YYYY.n.n`) |
+| Date | 2026-12-18 |
+| Version | 2027.0.0 (CalVer`YYYY.n.n`) |
 | Status | active |
 | Realm | DE |
 
@@ -25,20 +17,20 @@ This specification describes the FHIR representation of the core data set module
 
 ![](18_Abbildung_Symptome_en.jpg)
 
-The extension module Symptoms/clinical state enables representations of clinical states and clinical observations as they appear in clinical documentation — either as symptoms, clinical problems, diseases and dispositions, or as findings, observations and measurements. These are represented in summary form as a state (Condition) or an observation (Observation). Connected representations built from observations and the interpretations derived from them are possible and can be assembled hierarchically into complex aggregates (clinical phenotypes). This module can be used whenever no specific representation exists in already available dedicated modules such as Diagnosis or Laboratory, or when those are not applicable for various reasons. Whether this extension module can and should be used must be examined in the context of each specific application. Within a Condition, no distinction is made between symptoms, diseases and dispositions, since that distinction is difficult and ambivalent and therefore of little relevance in clinical medicine. The distinction between a state (Condition) and an observation (Observation), however, is of practical importance. Put simply, Observations characteristically represent measurements or questionings via attribute–value or question–answer pairs. Reference is made here to the descriptions of the FHIR resources Condition and Observation, to which the following also refers.
+The extension module Symptoms/clinical state enables representations of clinical states and clinical observations as they appear in clinical documentation — either as symptoms, clinical problems, diseases and dispositions, or as findings, observations and measurements. These are represented in summary form as a state (Condition) or an observation (Observation). Connected representations built from observations and the interpretations derived from them are possible and can be assembled hierarchically into complex aggregates (clinical phenotypes). This module can be used whenever no specific representation exists in already available dedicated modules such as Diagnosis or Laboratory, or when those are not applicable for various reasons. Whether this extension module can and should be used must be examined in the context of each specific application. A symptom is usually represented as an Observation and only in certain cases as a Condition, see [Symptom as Observation or Condition](profiles.md#symptom-as-observation-or-condition). The Condition profile itself does not distinguish between symptoms, diseases and dispositions, since that distinction is difficult and ambivalent and therefore of little relevance in clinical medicine. The distinction between a state (Condition) and an observation (Observation), however, is of practical importance. Put simply, Observations characteristically represent measurements or interviews via attribute–value or question–answer pairs. Reference is made here to the descriptions of the FHIR resources Condition and Observation, to which the following also refers.
 
-(Disease) states can be clearly distinguished from the underlying observations: states are summarizing/assessing determinations (e.g. anemia) or anamnestic statements about underlying observations or measurements (hemoglobin content with a value/quantity).
+(Disease) states can be clearly distinguished from the underlying observations: states are summarizing/assessing determinations (e.g. anemia). The underlying observations are measurements (e.g. hemoglobin content with a value/quantity) or symptoms reported by the patient (e.g. fatigue).
 
 ### Audience
 
 This implementation guide is addressed to:
 
-##### Implementers
+#### Implementers
 
 Data integration centers (DIC), software developers and system architects implementing FHIR-based solutions.
  → see [Profiles](profiles.md) and [Logical Models](logical-models.md).
 
-##### Researchers
+#### Researchers
 
 Scientists using core-data-set data for medical research.
  → see [Guidance](guidance.md).
@@ -46,7 +38,7 @@ Scientists using core-data-set data for medical research.
 ### Contents of this guide
 
 * **[Guidance](guidance.md)** — getting started and subject-matter notes.
-* **Conformance** — the KDS-wide conformance rules (requirement language, must-support, handling of missing data) are maintained centrally by the [Meta module](https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance); the module-specific aspects of [Security and Privacy](security-and-privacy.md) are part of this guide.
+* **Conformance** — the KDS-wide conformance rules (requirement language, must-support, handling of missing data) are maintained centrally by the [Meta module](https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance-English); the module-specific aspects of [Security and Privacy](security-and-privacy.md) are part of this guide.
 * **[Profiles](profiles.md)** and the further **[artifact pages](artifacts.md)** — the technical artifacts.
 * **[Examples](examples.md)** — example instances.
 * **[Dependencies](ImplementationGuide-mii-ig-symptom.md)** — the ImplementationGuide resource with its dependency table, cross-version analysis and copyright notes.
@@ -55,7 +47,7 @@ Scientists using core-data-set data for medical research.
 
 This module is part of the MII core data set; the other KDS modules and their dependencies are described at [medizininformatik-initiative.de](https://www.medizininformatik-initiative.de/).
 
-> Formal dependencies of this module (see `dependencies` in `sushi-config.yaml`): the [Meta module](https://github.com/medizininformatik-initiative/kerndatensatz-meta) (`2027.0.0-ballot`), the [German base profiles](https://ig.fhir.de/basisprofile-de/1.6.0/) (`1.6.0`) and [HL7 Europe Base](http://hl7.eu/fhir/base/) (`2.0.0`). The subject-matter relationships to the Diagnosis, Laboratory and Person modules are described in the [Guidance for Implementers](implementer-guidance.md).
+> Formal dependencies of this module (see `dependencies` in `sushi-config.yaml`): the [Meta module](https://github.com/medizininformatik-initiative/kerndatensatz-meta) (`2027.0.0`) and the [German base profiles](https://ig.fhir.de/basisprofile-de/1.6.0/Home.html) (`1.6.0`). The subject-matter relationships to the Diagnosis, Laboratory and Person modules are described in the [Guidance for Implementers](implementer-guidance.md).
 
 Further FHIR implementation guides can be found in the official **[FHIR IG Registry](https://fhir.org/guides/registry/)** (source: [`FHIR/ig-registry`](https://github.com/FHIR/ig-registry)).
 

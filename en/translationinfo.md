@@ -1,15 +1,10 @@
-# Translation Information - MII IG Symptom v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* **Translation Information**
+# Translation Information - MII IG Symptom v2027.0.0
 
 ## Translation Information
 
- This page includes translations from the original source language in which the guide was authored. Information on these translations and instructions on how to provide feedback on the translations can be found [here](translationinfo.html). 
+This guide is written in **English** (the default language); **German** is the translation. English is therefore both the base rendering of the guide and the `/en/` rendering; use the language switcher at the top right to move between `/en/` and `/de/`.
 
-This guide is **German-language** (default language); **English** is the translation. German is thus both the base rendering of the guide and the `/de/` rendering; use the language switcher at the top right to switch between `/de/` and `/en/`.
+Translated pages live under `input/translations/de/pagecontent/` (same file name as the English page); the translated page titles are a `.po` file under `input/translations/de/`.
 
-Translated pages live under `input/translations/en/pagecontent/` (same file name as the German page); the translation of the page titles as a `.po` file under `input/translations/en/`.
-
-> **Written during migration - review before release.** **Translation status:** The German pages are the source, authored and answered for by the module authors (taken over from the Simplifier guide "MII IG Symptom v2026"). The English pages were **machine-translated** during the migration and are individually marked `TODO:REVIEW` until they have been reviewed (migration review gate C).
+> All narrative pages are available in both languages. Where they differ, the English version applies. The English pages were machine-translated from German and reviewed with AI support. Please report errors as an [issue](https://github.com/medizininformatik-initiative/kerndatensatzmodul-symptome/issues).
 

@@ -11,7 +11,9 @@
     "sources" : ["2.16.840.1.113883.4.642.3.141"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-symptom-condition.html" : "MII_PR_Symptom_Condition",
-    "StructureDefinition-mii-pr-symptom-observation.html" : "MII_PR_Symptom_Observation"
+    "StructureDefinition-mii-pr-symptom-observation.html" : "MII PR Symptom Observation",
+    "StructureDefinition-mii-pr-symptom-condition.html" : "MII PR Symptom Condition",
+    "StructureDefinition-mii-pr-symptom-functional-assessment-collection.html" : "MII PR Symptom Functional Assessment Collection",
+    "StructureDefinition-mii-pr-symptom-functional-assessment-observation.html" : "MII PR Symptom Functional Assessment Observation"
   }]
 }

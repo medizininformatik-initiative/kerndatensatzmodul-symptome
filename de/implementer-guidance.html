@@ -3,10 +3,11 @@
 <!DOCTYPE HTML>
 
 
+
 <html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
-  <head>
+  <head><meta http-equiv="Content-Security-Policy" content="script-src &#39;self&#39; https://*.googletagmanager.com https://hl7.org/fhir/history-cm.js https://hl7.org/fhir/assets-hist/js/jquery.js https://hl7.org/fhir/plain-lang.js; object-src &#39;none&#39;; base-uri &#39;none&#39;"/>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Anleitung für Implementierende - MII IG Symptom v2027.0.0-ballot</title>
+    <title>Anleitung für Implementierende - MII IG Symptom v2027.0.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -20,9 +21,9 @@
     <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
     <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
   	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
     <link href="assets/css/project.css" rel="stylesheet"/>
-  	<link href="assets/css/cqf.css" rel="stylesheet" />
-    <!-- Branding override for the fhir2.base.template CSS placeholder
+  	<!-- Branding override for the fhir2.base.template CSS placeholder
      (base ships includes/fragment-css.html as a single comment; it is included
      in <head> AFTER all base stylesheets, so the linked files win the
      cascade).
@@ -47,6 +48,7 @@
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -62,10 +64,11 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
-	  <script src="assets/js/prism.js"></script>
-    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
     <style type="text/css">h2{--heading-prefix:"2.1"}
     h3,h4,h5,h6{--heading-prefix:"2.1"}</style>
@@ -138,10 +141,10 @@
 <script src="assets/js/back-to-top.js" defer></script>
 
 
-        <div id="ig-status">
+        <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG Symptom</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot - 
+            <span style="display:inline-block;">2027.0.0 - Release
 
 
 
@@ -154,7 +157,7 @@
       </div> <!-- /container -->
     </div>  <!-- /segment-header -->
 
-    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
       <div id="stripe"> </div>
       <div class="container">  <!-- container -->
         <!-- HEADER CONTENT -->
@@ -182,6 +185,7 @@
     <ul class="dropdown-menu">
       <li><a href="guidance.html">Anleitung</a></li>
       <li><a href="implementer-guidance.html">Anleitung für Implementierende</a></li>
+      <li><a href="symptom-search.html">Symptome finden und auswerten</a></li>
       <!-- Nur-Link-Eintrag: die Seite "Logische Modelle" (Begründung im Quell-Menü) -->
       <li><a href="logical-models.html">Datensätze und Beschreibungen</a></li>
       <li><a href="uml-diagrams.html">UML-Diagramme</a></li>
@@ -229,18 +233,20 @@
 
 
 
+
 <div style="float: var(--ig-right);padding: 8px 0px;" id="language">
   <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag en" src="assets/images/lang-de.png"/>Deutsch</div>
+    <div><img class="flag" alt="Flagge English" src="assets/images/lang-de.png"/>Deutsch</div>
   </div>
   <div style="float: var(--ig-right); margin: 2px 0px; padding: 1px 0;color: var(--btn-text-color);font-size:12px">Sprache:</div>
  	<div id="flaglist" class="flaglist" style="display: none;position: absolute;right: 0;z-index: 100;background-image: url(assets/images/icon_arrow_up.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag de" src="assets/images/lang-de.png"/>Deutsch</div>
+    <div><img class="flag" alt="Flagge de" src="assets/images/lang-de.png"/>Deutsch</div>
 
-    <div><a href="../en/implementer-guidance.html"><img class="flag" src="assets/images/lang-en.png" alt="flag en"/>English</a></div>
+    <div><a href="../en/implementer-guidance.html"><img class="flag" src="assets/images/lang-en.png" alt="Flagge en"/>English</a></div>
 
   </div>
 </div>
+
 
 
 
@@ -251,10 +257,10 @@
     </div>  <!-- /segment-navbar -->
     <!--status-bar-->
 
-    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
-          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><a href='guidance.html'><b>Anleitung</b></a></li><li><b>Anleitung für Implementierende</b></li>
+          <li><a href='toc.html'><b>Inhaltsverzeichnis</b></a></li><li><a href='guidance.html'><b>Anleitung</b></a></li><li><b>Anleitung für Implementierende</b></li>
 
         </ul>
       </div>  <!-- /container -->
@@ -274,11 +280,19 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">This page is part of the MII Implementation Guide Symptom (v2027.0.0-ballot: 2027 Ballot 1) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version.  For a full list of available versions, see the <a data-no-external="true" href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-symptome/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">This page is part of the MII Implementation Guide Symptom (v2027.0.0: Release) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version.  For a full list of available versions, see the <a data-no-external="true" href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-symptome/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Anleitung für Implementierende</h2>
   
 
 
+
+
+<div class="ig-highlight ig-highlight-grey">
+
+<p>Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde.  Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie <a href="translationinfo.html">hier</a>.</p>
+
+
+</div>
 
 
 
@@ -290,15 +304,14 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
     <p><!-- white space is critical inside of capture --></p>
-<div>
-<!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
-</div>
+<div class="markdown-toc">
+<ul id="markdown-toc">
+  <li><a href="#kontext-im-gesamtprojekt--bezüge-zu-anderen-modulen" id="markdown-toc-kontext-im-gesamtprojekt--bezüge-zu-anderen-modulen">Kontext im Gesamtprojekt / Bezüge zu anderen Modulen</a></li>
+  <li><a href="#funktionsfähigkeit-und-behinderung-icf" id="markdown-toc-funktionsfähigkeit-und-behinderung-icf">Funktionsfähigkeit und Behinderung (ICF)</a></li>
+</ul>
 
+</div>
 <!-- markdownlint-disable MD041 -->
-<!-- Migrated from implementation-guides/ImplementationGuide-2024.x-DE/MIIIGModulSymptom/
-     KontextimGesamtprojektBezgezuanderenModulen-1.x.page.md (page-map branch 3, verbatim
-     transfer). The source page 'Referenzen' was intentionally blank and is retired
-     (migration-log/page-map.tsv). -->
 
 <h3 id="kontext-im-gesamtprojekt--bezüge-zu-anderen-modulen">Kontext im Gesamtprojekt / Bezüge zu anderen Modulen</h3>
 
@@ -315,14 +328,15 @@ konsortialen Use Cases (z.B. SMITH Phänotypisierungspipeline) und den
 übergreifenden Verbundprojekten CORD_MI, POLAR_MI und COVID-19 assoziierten
 Projekten benötigt.</p>
 
-<p>Conditions sind Gesundheitsstatus (wie Symptome einer Erkrankung oder
-Diagnosen), die von Patient:innen geäußert bzw. von Ärzt:innen zugeordnet
-werden. Sie werden durch einen einzelnen Code angegeben, z. B. aus der
+<p>Conditions sind Gesundheitsstatus wie Diagnosen oder Probleme, die in der Regel
+von medizinischem Fachpersonal zugeordnet werden. Sie werden durch einen einzelnen Code angegeben, z. B. aus der
 Findings-Hierarchie aus Snomed CT.</p>
 
-<p>Observations sind Beobachtungen, die in der Regel von Ärzt:innen in einem
-diagnostischen Prozess erhoben werden oder auch durch Sensoren gemessen werden,
-und immer aus einem Code/Werte-Paar bestehen. Mit dem Code wird angegeben, was
+<p>Observations sind Beobachtungen, die von Patient:innen berichtet, von
+medizinischem Fachpersonal in einem diagnostischen Prozess erhoben oder durch
+Sensoren gemessen werden und aus einem Code/Werte-Paar bestehen. Symptome sind
+in der Regel Observations; die Ausnahmen beschreibt der Abschnitt
+<a href="profiles.html#symptom-als-observation-oder-condition">Symptom als Observation oder Condition</a>. Mit dem Code wird angegeben, was
 gemessen/beobachtet wird (z. B. Herzfrequenz, Hautfarbe, Gewicht, Temperatur).
 Der Wert gibt den Messwert an (z. B. 80, blass, 80,5 kg, 37,0 ˚C). Er kann
 unterschiedliche Skalenniveaus annehmen und entsprechende Einheiten besitzen.</p>
@@ -335,15 +349,14 @@ von Diagnosen, Symptomen und Observations verstanden werden, das in
 von Condition und Observation erhalten werden kann.</p>
 
 <ol>
-  <li>Im Modul Symptom/klinischer Phänotyp können Diagnosen differenziert
-abgebildet werden. Es muss daher parallel zu Einträgen im Modul Diagnosen
-ausgewertet werden. Im Gegensatz zum Modul Diagnose wird im Modul
-Symptom/Phänotyp kein Terminologiesystem für den Code vorgegeben, mit dem
-Condition kodiert werden soll, um möglichst große Flexibilität zu erlauben.</li>
+  <li>Mit ICD-10-GM kodierte Diagnosen werden nach den Vorgaben des Moduls Diagnose
+bereitgestellt. Dieses Modul deckt Symptome, Befunde und Zustände ab, für die
+es kein spezifischeres Modul gibt. Es gibt für <code class="language-plaintext highlighter-rouge">Condition.code</code> kein
+Terminologiesystem vor, um möglichst große Flexibilität zu erlauben.</li>
   <li>Das Modul Labor enthält Beobachtungen in Form von Laborbefunden und ist für
-Laborwerte in der Regel zu bevorzugen. Sind Laborwerte für einen komplexen
-Phänotyp auch über das Modul Symptom/klinischer Phänotyp abgebildet, muss es
-parallel ausgewertet werden.</li>
+Laborwerte in der Regel zu bevorzugen. Ein Laborwert ist an
+<code class="language-plaintext highlighter-rouge">Observation.category</code> (<code class="language-plaintext highlighter-rouge">laboratory</code>) und <code class="language-plaintext highlighter-rouge">Observation.code</code> zu erkennen,
+nicht an dem Profil, zu dem er konform ist.</li>
   <li>Dort wo kodierte Befunde/Beobachtungen in dafür vorgesehen spezifischen
 Modulen vorhanden sind, gelten Eintragungen im Modul Symptome/klinischer
 Phänotyp als zusätzliche (ergänzende) Informationen.
@@ -360,11 +373,177 @@ erblichen Erkrankungen von Bedeutung sind, werden nicht in diesem Modul
 abgebildet.</li>
 </ol>
 
+<h4 id="profile-legen-keinen-kontext-fest">Profile legen keinen Kontext fest</h4>
+
+<p>Module und ihre Profile schließen sich nicht gegenseitig aus. Sie sind
+unterschiedliche Sichten auf dieselben Daten mit jeweils eigenen Vorgaben. Eine
+Ressource kann daher zu Profilen aus mehreren Modulen konform sein.</p>
+
+<p>Konformität zu einem Profil bedeutet nur, dass eine Ressource die Vorgaben dieses
+Profils erfüllt. Das Modul, das ein Profil definiert, sagt nichts darüber aus, in
+welchem Kontext die Daten erhoben wurden:</p>
+
+<ul>
+  <li>Eine Condition, die zum Condition-Profil dieses Moduls konform ist, ist nicht
+zwangsläufig ein Symptom. Sie kann auch eine Diagnose oder ein Problem sein.</li>
+  <li>Eine Observation, die zum Observation-Profil dieses Moduls konform ist, ist
+nicht zwangsläufig ein von Patient:innen berichtetes Symptom. Sie kann auch
+eine Messung oder ein Phänotyp sein.</li>
+</ul>
+
+<p><code class="language-plaintext highlighter-rouge">meta.profile</code> enthält Metadaten. Es gibt an, zu welchen Profilen eine Ressource
+konform sein soll, nicht woher die Daten stammen. Auswertungen SOLLEN Daten daher
+anhand ihres Inhalts auswählen:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Frage</th>
+      <th>Elemente</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Was wird ausgesagt?</td>
+      <td><code class="language-plaintext highlighter-rouge">code</code>, <code class="language-plaintext highlighter-rouge">value[x]</code>, <code class="language-plaintext highlighter-rouge">category</code></td>
+    </tr>
+    <tr>
+      <td>In welchem Behandlungskontext?</td>
+      <td><code class="language-plaintext highlighter-rouge">encounter</code></td>
+    </tr>
+    <tr>
+      <td>Durch wen und wie?</td>
+      <td><code class="language-plaintext highlighter-rouge">Observation.performer</code>, <code class="language-plaintext highlighter-rouge">Observation.method</code>, <code class="language-plaintext highlighter-rouge">Observation.device</code></td>
+    </tr>
+    <tr>
+      <td>Wann?</td>
+      <td><code class="language-plaintext highlighter-rouge">effective[x]</code>, <code class="language-plaintext highlighter-rouge">onset[x]</code>, <code class="language-plaintext highlighter-rouge">recordedDate</code></td>
+    </tr>
+    <tr>
+      <td>Wie gesichert ist es?</td>
+      <td><code class="language-plaintext highlighter-rouge">Condition.verificationStatus</code></td>
+    </tr>
+  </tbody>
+</table>
+
 <h4 id="beziehung-zum-modul-person">Beziehung zum Modul Person</h4>
 
 <p>Die Zuordnung von Symptomen/Phänotypen zu einem Patienten bzw. einer Patientin
 erfolgt über Referenzen vom Modul Symptome/klinischer Phänotyp zum MODUL
-<a href="https://medizininformatik-initiative.github.io/kerndatensatz-basis/2026.0.0">PERSON</a>.</p>
+<a href="https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0">PERSON</a>.</p>
+
+<h3 id="funktionsfähigkeit-und-behinderung-icf">Funktionsfähigkeit und Behinderung (ICF)</h3>
+
+<p>Für Assessments der Funktionsfähigkeit leitet dieses Modul zwei Profile vom
+HL7 Symptoms IG (Version 1.0.0) ab. Konforme Instanzen sind damit auch konform
+zum Symptoms IG.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Profil</th>
+      <th>Abgeleitet von</th>
+      <th>Zweck</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="StructureDefinition-mii-pr-symptom-functional-assessment-collection.html">Functional Assessment Collection</a></td>
+      <td><a href="https://hl7.org/fhir/uv/symptoms/STU1/en/StructureDefinition-FunctionalAssessmentCollection.html">Symptoms IG</a></td>
+      <td>gruppiert die Ergebnisse über <code class="language-plaintext highlighter-rouge">hasMember</code>, selbst ohne <code class="language-plaintext highlighter-rouge">value[x]</code> und <code class="language-plaintext highlighter-rouge">component</code></td>
+    </tr>
+    <tr>
+      <td><a href="StructureDefinition-mii-pr-symptom-functional-assessment-observation.html">Functional Assessment Observation</a></td>
+      <td><a href="https://hl7.org/fhir/uv/symptoms/STU1/en/StructureDefinition-FunctionalAssessmentObservation.html">Symptoms IG</a></td>
+      <td>enthält genau ein Ergebnis in <code class="language-plaintext highlighter-rouge">value[x]</code></td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Das Muster stammt aus dem US-amerikanischen
+<a href="https://hl7.org/fhir/us/pacio-pfe/STU2/">PACIO Personal Functioning and Engagement IG</a> (PFE, Version 2.0.0). Das
+Symptoms IG hat dessen Profile ohne die Bezüge zu US Core international
+nutzbar gemacht. Das PFE IG enthält ergänzende Hinweise und
+Beispiele.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Element</th>
+      <th>Inhalt</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">category</code></td>
+      <td><code class="language-plaintext highlighter-rouge">survey</code> und die betroffenen ICF-Kategorien (<code class="language-plaintext highlighter-rouge">http://hl7.org/fhir/sid/icf</code>)</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">code</code></td>
+      <td>das Instrument in der Collection, das einzelne Item oder der Gesamtwert in der Observation, z. B. mit LOINC</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">value[x]</code></td>
+      <td>das Ergebnis, nur in der Functional Assessment Observation</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">derivedFrom</code></td>
+      <td>die QuestionnaireResponse, falls vorhanden</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">performer</code></td>
+      <td>die durchführende Person, im Symptoms IG verpflichtend (1..1)</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Wird <code class="language-plaintext highlighter-rouge">performer</code> aus Datenschutzgründen nicht übermittelt, enthält das Element
+nur die Extension
+<a href="http://hl7.org/fhir/StructureDefinition/data-absent-reason">data-absent-reason</a>
+mit dem Wert <code class="language-plaintext highlighter-rouge">masked</code>. So bleibt die Instanz konform zum Symptoms IG.</p>
+
+<p><strong>Beispiel Barthel-Index:</strong>
+<a href="Observation-mii-exa-symptom-barthel-index-collection.html">Gruppierung</a> und
+<a href="Observation-mii-exa-symptom-barthel-index-total.html">Gesamtwert</a>, dazu die zehn
+Einzelfunktionen. Die LOINC-Codes entsprechen dem Überleitungsbogen der KBV, die
+ICF-Kategorien folgen der
+<a href="https://hl7.org/fhir/us/pacio-pfe/3.0.0-202609-ballot/ConceptMap-LOINCtoICFBarthel.html">Zuordnung des PFE IG</a>
+(Ballot-Version 3.0.0). Abweichend davon steht für Treppensteigen <code class="language-plaintext highlighter-rouge">d4551</code>, da
+<code class="language-plaintext highlighter-rouge">d451</code> in der ICF 2005 nicht enthalten ist.</p>
+
+<p><strong>Beispiel WHODAS 2.0:</strong>
+<a href="Observation-mii-exa-symptom-whodas-collection.html">Gruppierung</a> und
+<a href="Observation-mii-exa-symptom-whodas-total.html">Gesamtwert</a> der Version mit 12
+Items. Der europäische Basisdatensatz für seltene Erkrankungen
+(<a href="https://eu-rd-platform.jrc.ec.europa.eu/sites/default/files/CDS/EU_RD_Platform_CDS_Final.pdf">ERDRI-CDS</a>,
+Element 8.1) sieht ein Behinderungsprofil oder einen Score nach ICF vor und
+verweist dafür auf den WHODAS.</p>
+
+<p><strong>ICF-Beurteilungsmerkmale:</strong> Die direkte Einstufung einer ICF-Kategorie mit
+Beurteilungsmerkmalen der WHO, z. B. <code class="language-plaintext highlighter-rouge">d450.32</code> für Leistung und
+Leistungsfähigkeit beim Gehen, wird derzeit nicht abgedeckt.</p>
+
+<p><strong>Auswirkung eines Symptoms:</strong> Beeinträchtigt ein Symptom die
+Funktionsfähigkeit, sieht die
+<a href="https://hl7.org/fhir/uv/symptoms/STU1/en/StructureDefinition-SymptomObservation.html">Symptom Observation</a> des Symptoms IG dafür die
+Komponente <code class="language-plaintext highlighter-rouge">impact</code> vor. Ihr Code ist eine ICF-Kategorie; die Komponente kann
+auf eine Functional Assessment Collection verweisen.</p>
+
+<p><strong>Behinderung als Befund:</strong> Eine ärztlich festgestellte Behinderung oder
+Funktionsstörung ist eine Condition. Sie kann über <code class="language-plaintext highlighter-rouge">evidence.detail</code> auf das
+Assessment verweisen. Eine ICF-Kategorie allein eignet sich nicht als
+<code class="language-plaintext highlighter-rouge">Condition.code</code>, weil ICF-Kodes ohne Beurteilungsmerkmal keine Aussage über
+das Vorliegen eines Problems treffen.</p>
+
+<p><strong>Fragebögen:</strong> Die Fragebögen selbst und die Antworten von Patient:innen, z. B.
+zu EQ-5D oder WHODAS, behandelt das
+<a href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-proms/2027.0.0-ballot/">Modul PROMs</a>.</p>
+
+<p><strong>Version der ICF:</strong> Das BfArM veröffentlicht die Ausgabe 2005. Andere
+Terminologieserver liefern unter derselben URL eine andere Ausgabe, z. B. 2017.
+Daher MUSS die verwendete Ausgabe in <code class="language-plaintext highlighter-rouge">Coding.version</code> angegeben werden
+(Invariante <code class="language-plaintext highlighter-rouge">mii-fa-2</code>).</p>
+
 
 
 
@@ -379,9 +558,11 @@ erfolgt über Referenzen vom Modul Symptome/klinischer Phänotyp zum MODUL
   <script type="text/javascript" src="assets/js/flags.js"> </script>
 
   <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
   <a name="bottom"> </a>
   <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
-    <div class="container">  <!-- container -->
+    <div class="container" data-fhir="generated">  <!-- container -->
 
       <div class="inner-wrapper">
         <p>
@@ -389,8 +570,12 @@ erfolgt über Referenzen vom Modul Symptome/klinischer Phänotyp zum MODUL
 
 
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Fri, Sep 11, 2026 13:21+0000">2026-09-11</span>
+          Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Erstellt 
+  <span title="2026-12-18 15:29:00 +0000">
+    2026-12-18
+  </span>
+
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -400,9 +585,8 @@ erfolgt über Referenzen vom Modul Symptome/klinischer Phänotyp zum MODUL
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -413,10 +597,25 @@ erfolgt über Referenzen vom Modul Symptome/klinischer Phänotyp zum MODUL
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
+
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Inhaltsverzeichnis</a> |
-                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a>
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-Bericht</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Instanz validieren</a>
                  
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.netzwerk-universitaetsmedizin.de/">netzwerk-universitaetsmedizin.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.medizininformatik-initiative.de/">medizininformatik-initiative.de</a>
