@@ -2,7 +2,7 @@
 
 ## Resource Profile: MII_PR_Symptom_Condition ( Abstract ) 
 
-Clinical states, problems, diagnoses or other events and situations. Conditions can be documented by health professionals as descriptions of diseases. Patients can also report conditions themselves during history taking (symptom).
+Clinical states, problems, diagnoses or other events and situations. Conditions can be documented by health professionals as descriptions of diseases. A symptom is represented as a Condition only if it requires long-term management or tracking or stands in for a diagnosis that is not yet determined, otherwise as an Observation, see [Symptom as Observation or Condition](profiles.md#symptom-as-observation-or-condition).
 
 ### Abstract profile
 
@@ -62,7 +62,7 @@ See also diagnostic certainty in the [FHIR base profiles](https://ig.fhir.de/bas
 
 | | | |
 | :--- | :--- | :--- |
-| `Condition` | mii-lm-symptom.Condition | Im Sinne einer FHIR Condition: klinische Zustände, Probleme, Diagnosen oder andere Ereignisse und Situationen. Conditions können als Beschreibung von Krankheiten von Health Professionals dokumentiert sein. Conditions können im Rahmen einer Anamnese vom Patienten selber geäußert werden (Symptom). |
+| `Condition` | mii-lm-symptom.Condition | Im Sinne einer FHIR Condition: klinische Zustände, Probleme, Diagnosen oder andere Ereignisse und Situationen. Conditions können als Beschreibung von Krankheiten von Health Professionals dokumentiert sein. Ein Symptom wird nur dann als Condition abgebildet, wenn es längerfristig behandelt oder beobachtet wird oder für eine noch nicht gestellte Diagnose steht, sonst als Observation. |
 | `Condition.code` | mii-lm-symptom.Condition.Code | Code für ein Symptom, Phänomen, Erkrankung, Disposition: SNOMED CT (Findings), ICD-10, OrphaCodes, HPO, MedDRA |
 | `Condition.identifier` | mii-lm-symptom.Condition.Identifikator | Externer Identifikator für die Condition |
 | `Condition.code.coding.display` | mii-lm-symptom.Condition.Bezeichnung | Natürlichsprachige Bezeichnung für ein Symptom, Diagnose, Erkrankung, Phänotyp, Disposition |
@@ -123,7 +123,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-symptom-co
   "version" : "2027.0.0",
   "name" : "MII_PR_Symptom_Condition",
   "status" : "active",
-  "date" : "2026-12-17T17:31:08+00:00",
+  "date" : "2026-12-18T08:44:10+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -132,7 +132,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-symptom-co
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Klinische Zustände, Probleme, Diagnosen oder andere Ereignisse und Situationen. Conditions können als Beschreibung von Krankheiten von Health Professionals dokumentiert sein. Conditions können im Rahmen einer Anamnese vom Patienten selber geäußert werden (Symptom).",
+  "description" : "Klinische Zustände, Probleme, Diagnosen oder andere Ereignisse und Situationen. Conditions können als Beschreibung von Krankheiten von Health Professionals dokumentiert sein. Ein Symptom wird nur dann als Condition abgebildet, wenn es längerfristig behandelt oder beobachtet wird oder für eine noch nicht gestellte Diagnose steht, sonst als Observation.",
   "_description" : {
     "extension" : [{
       "extension" : [{
@@ -141,7 +141,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-symptom-co
       },
       {
         "url" : "content",
-        "valueString" : "Clinical states, problems, diagnoses or other events and situations. Conditions can be documented by health professionals as descriptions of diseases. Patients can also report conditions themselves as symptoms during history taking."
+        "valueString" : "Clinical states, problems, diagnoses or other events and situations. Conditions can be documented by health professionals as descriptions of diseases. A symptom is represented as a Condition only if it requires long-term management or tracking or stands in for a diagnosis that is not yet determined, otherwise as an Observation."
       }],
       "url" : "http://hl7.org/fhir/StructureDefinition/translation"
     }]

@@ -52,6 +52,8 @@ Findings can be related to the evidence / the reason (the observation/measuremen
 
 #### Symptoms (reported by patients)
 
+Reported symptoms are usually represented as Observations, see [Symptom as Observation or Condition](profiles.md#symptom-as-observation-or-condition).
+
 1. Cough
 1. Hoarseness
 1. Shortness of breath (on exertion)

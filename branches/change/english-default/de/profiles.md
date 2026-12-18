@@ -16,9 +16,18 @@ Für verpflichtende oder als must-support markierte Elemente sei an dieser Stell
 
 > Die Profile dieses Moduls: **[MII PR Symptom Observation](StructureDefinition-mii-pr-symptom-observation.md)** — abstraktes Profil für Beobachtungen (Symptome, Messungen, Phänotypen) · **[MII PR Symptom Condition](StructureDefinition-mii-pr-symptom-condition.md)** — abstraktes Profil für klinische Zustände, Probleme und Diagnosen · **[MII PR Symptom Functional Assessment Collection](StructureDefinition-mii-pr-symptom-functional-assessment-collection.md)** — Gruppierung der Ergebnisse eines Funktionsassessments · **[MII PR Symptom Functional Assessment Observation](StructureDefinition-mii-pr-symptom-functional-assessment-observation.md)** — einzelnes Ergebnis eines Funktionsassessments.
 
+### Abstrakte Profile
+
+Die Profile MII PR Symptom Observation und MII PR Symptom Condition sind bewusst abstrakt. Sie legen eine gemeinsame Grundlage für Symptome, Messungen, Phänotypen und klinische Zustände fest. Für spezifischere Profile gab es im Modul bisher nicht genügend Diskussion.
+
+* **Symptome**: Es SOLLEN die Profile [Symptom Observation](https://hl7.org/fhir/uv/symptoms/STU1/en/StructureDefinition-SymptomObservation.html) und [Symptom Absent Observation](https://hl7.org/fhir/uv/symptoms/STU1/en/StructureDefinition-SymptomAbsentObservation.html) des HL7 Symptoms IG verwendet werden. Dieser Leitfaden gilt international (Universal Realm), und seine Profile sind mit MII PR Symptom Observation vereinbar.
+* **Andere Anwendungsfälle**: Andere Module oder Projekte leiten konkrete Profile von den abstrakten Profilen ab.
+
+Konformität wird gegen diese konkreten Profile deklariert und validiert.
+
 ### Beziehung zwischen Observation und Condition
 
-**Hinweis**: Der Inhalt dieses Abschnitts basiert auf dem [HL7 FHIR Symptoms Implementation Guide](https://hl7.org/fhir/uv/symptoms/STU1/en/diagnosis.html). Die Entwicklung dieses Implementation Guides wird eng verfolgt und dient als Vorlage für diesen Leitfaden.
+**Hinweis**: Der Inhalt dieses Abschnitts basiert auf dem [HL7 FHIR Symptoms Implementation Guide](https://hl7.org/fhir/uv/symptoms/STU1/en/diagnosis.html). Er ist als STU 1 (Version 1.0.0) veröffentlicht und dient als Vorlage für diesen Leitfaden.
 
 #### Beziehung zwischen Symptomen und Diagnosen
 
@@ -32,6 +41,21 @@ Innerhalb von FHIR werden diese beiden Arten von Informationen durch unterschied
 | Diagnose | Condition | SNOMED CT, ICD-10, ICD-11 | Repräsentiert die diagnostische Schlussfolgerung oder Krankheitsidentifikation des Klinikers, die ein oder mehrere Symptome und Befunde erklärt. |
 
 Beide Ressourcentypen können innerhalb einer Patientenakte koexistieren und sind häufig verknüpft, um klinisches Reasoning, Qualitätsmessung und Anwendungsfälle für klinische Entscheidungsunterstützung zu unterstützen.
+
+#### Symptom als Observation oder Condition
+
+Wie im Symptoms IG SOLL ein Symptom als **Observation** abgebildet werden, unabhängig davon, ob es von Patient:innen berichtet oder von medizinischem Fachpersonal beobachtet wird. Die FHIR-Spezifikation beschreibt, wann ein Symptom stattdessen als **Condition** abgebildet wird ([Condition, Boundaries and Relationships](https://hl7.org/fhir/R4/condition.html#bnr), englisches Original):
+
+> Use the Observation resource when a symptom is resolved without long term management, tracking, or when a symptom contributes to the establishment of a condition.Use Condition when a symptom requires long term management, tracking, or is used as a proxy for a diagnosis or problem that is not yet determined.
+
+| | | |
+| :--- | :--- | :--- |
+| Das Symptom klingt ohne längerfristige Behandlung oder Beobachtung ab | Observation | Kopfschmerzen an einem Tag |
+| Das Symptom trägt zu einer Diagnose bei | Observation | Kopfschmerzen, die zur Diagnose Meningitis (Condition) führen |
+| Das Symptom erfordert längerfristige Behandlung oder Beobachtung | Condition | Anhaltende Kopfschmerzen in Behandlung |
+| Das Symptom steht stellvertretend für eine noch nicht gestellte Diagnose | Condition | Anhaltendes Fieber unklarer Ursache |
+
+Wer das Symptom angibt, entscheidet nicht über die Ressource.
 
 #### Verknüpfung von Symptomen und Diagnosen in FHIR
 

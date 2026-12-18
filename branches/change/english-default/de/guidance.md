@@ -54,6 +54,8 @@ Befunde können auf die Evidenz / den Grund (die Beobachtung/Messung) bezogen we
 
 #### Symptome (von Patient*innen berichtet)
 
+Berichtete Symptome werden in der Regel als Observation abgebildet, siehe [Symptom als Observation oder Condition](profiles.md#symptom-als-observation-oder-condition).
+
 1. Husten
 1. Heiserkeit
 1. Luftnot (bei Belastung)

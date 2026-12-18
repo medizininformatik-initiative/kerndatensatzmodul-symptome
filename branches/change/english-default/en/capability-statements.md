@@ -12,3 +12,5 @@ Canonical: `https://www.medizininformatik-initiative.de/fhir/modul-symptom/Capab
 
 > This module's CapabilityStatement with all mandatory interactions, profiles and search parameters: **[MII CPS Symptom CapabilityStatement](CapabilityStatement-mii-cps-symptom-capabilitystatement.md)**
 
+The CapabilityStatement lists the two abstract profiles of this module as supported profiles. Since no instance can use an abstract profile directly, this means that a server SHALL support resources that meet the constraints of these profiles. The server's own CapabilityStatement lists the concrete profiles it supports, see [Abstract profiles](profiles.md#abstract-profiles).
+

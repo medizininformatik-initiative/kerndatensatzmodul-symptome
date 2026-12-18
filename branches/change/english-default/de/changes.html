@@ -330,6 +330,19 @@ andere Codesysteme bleiben erlaubt (<a href="https://hl7germany.atlassian.net/br
   <li><code class="language-plaintext highlighter-rouge">Added</code>: <a href="StructureDefinition-mii-pr-symptom-condition.html">MII PR Symptom Condition</a> — ein optionaler Slice <code class="language-plaintext highlighter-rouge">snomed-ct</code> auf <code class="language-plaintext highlighter-rouge">bodySite.coding</code>, benannt wie im Modul
 Diagnose, dokumentiert die System-URL. Er enthält kein Binding, andere Codesysteme bleiben
 erlaubt (<a href="https://hl7germany.atlassian.net/browse/HDB-1095">HDB-1095</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="profiles.html#symptom-als-observation-oder-condition">Profile</a>, <a href="index.html">Startseite</a>, <a href="implementer-guidance.html">Anleitung für Implementierende</a>, <a href="guidance.html">Anleitung</a> —
+eine Regel für Symptome auf Basis des HL7 Symptoms IG 1.0.0 und der FHIR-R4-Spezifikation: Ein
+Symptom ist eine Observation. Es ist nur dann eine Condition, wenn es längerfristig behandelt oder
+beobachtet wird oder für eine noch nicht gestellte Diagnose steht. Widersprüchliche Aussagen auf
+den Seiten und in den Beschreibungen des Condition-Profils und des Logical Model sind korrigiert
+(<a href="https://hl7germany.atlassian.net/browse/HDB-1080">HDB-1080</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="implementer-guidance.html">Anleitung für Implementierende</a> — Verhältnis zum Modul
+Diagnose klargestellt: Mit ICD-10-GM kodierte Diagnosen werden nach den Vorgaben des Moduls
+Diagnose bereitgestellt. Ein neuer Abschnitt erläutert, dass sich Module nicht ausschließen und weder ein
+Profil noch <code class="language-plaintext highlighter-rouge">meta.profile</code> Kontext oder Herkunft der Daten festlegt (<a href="https://hl7germany.atlassian.net/browse/HDB-1084">HDB-1084</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Added</code>: <a href="profiles.html#abstrakte-profile">Profile</a>, <a href="capability-statements.html">CapabilityStatement</a> —
+Erläuterung, warum die beiden Profile abstrakt sind und wie Konformität deklariert wird. Für
+Symptome sollen die Profile des HL7 Symptoms IG verwendet werden (<a href="https://hl7germany.atlassian.net/browse/HDB-1079">HDB-1079</a>).</li>
   <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="profiles.html">Profile</a> — <code class="language-plaintext highlighter-rouge">Condition.evidence.detail</code> ist führend für die Aussage, dass ein
 Symptom eine Diagnose stützt. Die optionale Extension <code class="language-plaintext highlighter-rouge">associatedSymptomOrCondition</code> kann wie im
 HL7 Symptoms IG auch die Umkehrung angeben, ersetzt diese Beziehung aber nicht (<a href="https://hl7germany.atlassian.net/browse/HDB-1094">HDB-1094</a>).</li>
@@ -447,8 +460,8 @@ FSH-Quelltext erhalten).</li>
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-17 17:31:00 +0000">
-    2026-12-17
+  <span title="2026-12-18 08:44:00 +0000">
+    2026-12-18
   </span>
 
           <br/>

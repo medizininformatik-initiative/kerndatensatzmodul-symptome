@@ -1,4 +1,4 @@
-Klinische Zustände, Probleme, Diagnosen oder andere Ereignisse und Situationen. Conditions können als Beschreibung von Krankheiten von Health Professionals dokumentiert sein. Conditions können im Rahmen einer Anamnese vom Patienten selber geäußert werden (Symptom).
+Klinische Zustände, Probleme, Diagnosen oder andere Ereignisse und Situationen. Conditions können als Beschreibung von Krankheiten von Health Professionals dokumentiert sein. Ein Symptom wird nur dann als Condition abgebildet, wenn es längerfristig behandelt oder beobachtet wird oder für eine noch nicht gestellte Diagnose steht, sonst als Observation.
 
 <div class="ig-highlight ig-highlight-orange">
 <h3>Abstraktes Profil</h3>
@@ -63,7 +63,7 @@ Siehe dazu auch Diagnosesicherheit in den [FHIR Basisprofilen](https://ig.fhir.d
 <table class="grid">
 <thead><tr><th>FHIR</th><th>Datensatz</th><th>Erklärung</th></tr></thead>
 <tbody>
-<tr><td><code>Condition</code></td><td>mii-lm-symptom.Condition</td><td>Im Sinne einer FHIR Condition: klinische Zustände, Probleme, Diagnosen oder andere Ereignisse und Situationen. Conditions können als Beschreibung von Krankheiten von Health Professionals dokumentiert sein. Conditions können im Rahmen einer Anamnese vom Patienten selber geäußert werden (Symptom).</td></tr>
+<tr><td><code>Condition</code></td><td>mii-lm-symptom.Condition</td><td>Im Sinne einer FHIR Condition: klinische Zustände, Probleme, Diagnosen oder andere Ereignisse und Situationen. Conditions können als Beschreibung von Krankheiten von Health Professionals dokumentiert sein. Ein Symptom wird nur dann als Condition abgebildet, wenn es längerfristig behandelt oder beobachtet wird oder für eine noch nicht gestellte Diagnose steht, sonst als Observation.</td></tr>
 <tr><td><code>Condition.code</code></td><td>mii-lm-symptom.Condition.Code</td><td>Code für ein Symptom, Phänomen, Erkrankung, Disposition: SNOMED CT (Findings), ICD-10, OrphaCodes, HPO, MedDRA</td></tr>
 <tr><td><code>Condition.identifier</code></td><td>mii-lm-symptom.Condition.Identifikator</td><td>Externer Identifikator für die Condition</td></tr>
 <tr><td><code>Condition.code.coding.display</code></td><td>mii-lm-symptom.Condition.Bezeichnung</td><td>Natürlichsprachige Bezeichnung für ein Symptom, Diagnose, Erkrankung, Phänotyp, Disposition</td></tr>

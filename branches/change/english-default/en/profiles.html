@@ -327,6 +327,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <div class="markdown-toc">
 <ul id="markdown-toc">
   <li><a href="#fhir-profiles" id="markdown-toc-fhir-profiles">FHIR profiles</a></li>
+  <li><a href="#abstract-profiles" id="markdown-toc-abstract-profiles">Abstract profiles</a></li>
   <li><a href="#relationship-between-observation-and-condition" id="markdown-toc-relationship-between-observation-and-condition">Relationship between Observation and Condition</a></li>
 </ul>
 
@@ -369,12 +370,33 @@ profiles:
 — single result of a functional assessment.</p>
 </blockquote>
 
+<h3 id="abstract-profiles">Abstract profiles</h3>
+
+<p>The profiles MII PR Symptom Observation and MII PR Symptom Condition are
+deliberately abstract. They define a common basis for symptoms, measurements,
+phenotypes and clinical states. The module has not yet had enough discussion to
+define more specific profiles.</p>
+
+<ul>
+  <li><strong>Symptoms</strong>: the profiles
+<a href="https://hl7.org/fhir/uv/symptoms/STU1/en/StructureDefinition-SymptomObservation.html">Symptom Observation</a>
+and
+<a href="https://hl7.org/fhir/uv/symptoms/STU1/en/StructureDefinition-SymptomAbsentObservation.html">Symptom Absent Observation</a>
+of the HL7 Symptoms IG SHOULD be used. That guide applies internationally
+(universal realm), and its profiles are compatible with MII PR Symptom
+Observation.</li>
+  <li><strong>Other use cases</strong>: other modules or projects derive concrete profiles from
+the abstract profiles.</li>
+</ul>
+
+<p>Conformance is declared and validated against these concrete profiles.</p>
+
 <h3 id="relationship-between-observation-and-condition">Relationship between Observation and Condition</h3>
 
 <p><strong>Note</strong>: The content of this section is based on the
 <a href="https://hl7.org/fhir/uv/symptoms/STU1/en/diagnosis.html">HL7 FHIR Symptoms Implementation Guide</a>.
-The development of that implementation guide is being followed closely and
-serves as a template for this guide.</p>
+It is published as STU 1 (version 1.0.0) and serves as a template for this
+guide.</p>
 
 <h4 id="relationship-between-symptoms-and-diagnoses">Relationship between symptoms and diagnoses</h4>
 
@@ -416,6 +438,56 @@ complementary resources:</p>
 <p>Both resource types can coexist within a patient record and are frequently
 linked to support clinical reasoning, quality measurement and clinical
 decision support use cases.</p>
+
+<h4 id="symptom-as-observation-or-condition">Symptom as Observation or Condition</h4>
+
+<p>As in the Symptoms IG, a symptom SHOULD be represented as an <strong>Observation</strong>,
+whether it is reported by the patient or observed by a health professional. The
+FHIR specification describes when a symptom is represented as a <strong>Condition</strong>
+instead (<a href="https://hl7.org/fhir/R4/condition.html#bnr">Condition, Boundaries and Relationships</a>):</p>
+
+<blockquote>
+  <p>Use the Observation resource when a symptom is resolved without long term
+management, tracking, or when a symptom contributes to the establishment of a
+condition.</p>
+
+  <p>Use Condition when a symptom requires long term management, tracking, or is
+used as a proxy for a diagnosis or problem that is not yet determined.</p>
+</blockquote>
+
+<table>
+  <thead>
+    <tr>
+      <th>Situation</th>
+      <th>Resource</th>
+      <th>Example</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>The symptom resolves without long-term management or tracking</td>
+      <td>Observation</td>
+      <td>Headache for one day</td>
+    </tr>
+    <tr>
+      <td>The symptom contributes to establishing a diagnosis</td>
+      <td>Observation</td>
+      <td>Headache that leads to the diagnosis of meningitis (Condition)</td>
+    </tr>
+    <tr>
+      <td>The symptom requires long-term management or tracking</td>
+      <td>Condition</td>
+      <td>Persistent headache under treatment</td>
+    </tr>
+    <tr>
+      <td>The symptom stands in for a diagnosis that is not yet determined</td>
+      <td>Condition</td>
+      <td>Persistent fever of unknown cause</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Who states the symptom does not determine the resource.</p>
 
 <h4 id="linking-symptoms-and-diagnoses-in-fhir">Linking symptoms and diagnoses in FHIR</h4>
 
@@ -551,8 +623,8 @@ support computable reasoning and interoperability.</p>
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-17 17:31:00 +0000">
-    2026-12-17
+  <span title="2026-12-18 08:44:00 +0000">
+    2026-12-18
   </span>
 
           <br/>
