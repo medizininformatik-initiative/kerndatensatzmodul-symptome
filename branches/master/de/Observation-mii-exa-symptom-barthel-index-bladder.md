@@ -1,4 +1,4 @@
-# Beispiel Funktionsassessment (Barthel-Index, Harnkontinenz) - MII IG Symptom v2027.0.0-ballot
+# Beispiel Funktionsassessment (Barthel-Index, Harnkontinenz) - MII IG Symptom v2027.0.0
 
 ## Beispiel Observation: Beispiel Funktionsassessment (Barthel-Index, Harnkontinenz)
 
@@ -10,13 +10,17 @@
 
 Profil: [MII PR Symptom Functional Assessment Observation](StructureDefinition-mii-pr-symptom-functional-assessment-observation.md)
 
+Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html)
+
 **status**: Final
 
 **category**: Survey, b620
 
 **code**: Bladder control - functional ability
 
-**subject**: [Max Mustermann-Testpatient (no stated gender), DoB: 1970-01-01](Patient-example.md)
+**subject**: [Max Mustermann-Testpatient (official) Male, DoB: 1970-01-01 ( Krankenaktennummer: SYMPTOM-PAT-1 (use: usual))](Patient-mii-exa-symptom-patient-1.md)
+
+**encounter**: [Encounter: identifier = Fallnummer: F_20260310_001; status = finished; class = ambulatory (ActCode#AMB); period = 2026-03-10 09:30:00+0100 --> 2026-03-10 11:00:00+0100](Encounter-mii-exa-symptom-encounter-1.md)
 
 **effective**: 2026-03-10 10:00:00+0100
 
@@ -33,7 +37,12 @@ Profil: [MII PR Symptom Functional Assessment Observation](StructureDefinition-m
   "resourceType" : "Observation",
   "id" : "mii-exa-symptom-barthel-index-bladder",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation"],
+    "security" : [{
+      "system" : "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+      "code" : "HTEST",
+      "display" : "test health data"
+    }]
   },
   "status" : "final",
   "category" : [{
@@ -57,7 +66,10 @@ Profil: [MII PR Symptom Functional Assessment Observation](StructureDefinition-m
     }]
   },
   "subject" : {
-    "reference" : "Patient/example"
+    "reference" : "Patient/mii-exa-symptom-patient-1"
+  },
+  "encounter" : {
+    "reference" : "Encounter/mii-exa-symptom-encounter-1"
   },
   "effectiveDateTime" : "2026-03-10T10:00:00+01:00",
   "performer" : [{

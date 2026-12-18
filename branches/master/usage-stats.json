@@ -1,6 +1,6 @@
 {
   "package": "de.medizininformatikinitiative.kerndatensatz.symptom",
-  "version": "2027.0.0-ballot",
+  "version": "2027.0.0",
   "fhirVersion": "4.0.1",
   "jurisdiction": "DE",
   "extensions": [],
@@ -8,13 +8,13 @@
     "Condition": [
       {
         "url": "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/finding-condition",
-        "title": "MII_PR_Symptom_Condition"
+        "title": "MII PR Symptom Condition"
       }
     ],
     "Observation": [
       {
         "url": "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/finding-observation",
-        "title": "MII_PR_Symptom_Observation"
+        "title": "MII PR Symptom Observation"
       },
       {
         "url": "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-collection",
@@ -28,35 +28,52 @@
   },
   "usage": {
     "http://fhir.de/StructureDefinition/lebensphase": [
-      "Condition.onset[x].end",
-      "Condition.onset[x].start"
+      "Condition.abatement[x]",
+      "Condition.onsetRange",
+      "Condition.onset[x]"
     ],
     "http://hl7.org/fhir/StructureDefinition/artifact-author": [
-      "ImplementationGuide"
+      "CapabilityStatement",
+      "ImplementationGuide",
+      "StructureDefinition"
     ],
     "http://hl7.org/fhir/StructureDefinition/artifact-editor": [
-      "ImplementationGuide"
+      "CapabilityStatement",
+      "ImplementationGuide",
+      "StructureDefinition"
     ],
     "http://hl7.org/fhir/StructureDefinition/artifact-endorser": [
-      "ImplementationGuide"
+      "CapabilityStatement",
+      "ImplementationGuide",
+      "StructureDefinition"
     ],
     "http://hl7.org/fhir/StructureDefinition/artifact-purpose": [
       "ImplementationGuide"
     ],
     "http://hl7.org/fhir/StructureDefinition/artifact-reviewer": [
-      "ImplementationGuide"
+      "CapabilityStatement",
+      "ImplementationGuide",
+      "StructureDefinition"
     ],
     "http://hl7.org/fhir/StructureDefinition/artifact-topic": [
-      "ImplementationGuide"
+      "CapabilityStatement",
+      "ImplementationGuide",
+      "StructureDefinition"
     ],
     "http://hl7.org/fhir/StructureDefinition/artifact-usage": [
-      "ImplementationGuide"
+      "CapabilityStatement",
+      "ImplementationGuide",
+      "StructureDefinition"
     ],
     "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm": [
-      "ImplementationGuide"
+      "CapabilityStatement",
+      "ImplementationGuide",
+      "StructureDefinition"
     ],
     "http://hl7.org/fhir/StructureDefinition/artifact-versionPolicy": [
-      "ImplementationGuide"
+      "CapabilityStatement",
+      "ImplementationGuide",
+      "StructureDefinition"
     ],
     "http://hl7.org/fhir/StructureDefinition/bodySite": [
       "Condition.bodySite",
@@ -65,6 +82,7 @@
     "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation": [
       "CapabilityStatement.rest.resource",
       "CapabilityStatement.rest.resource.interaction",
+      "CapabilityStatement.rest.resource.searchInclude",
       "CapabilityStatement.rest.resource.searchParam",
       "CapabilityStatement.rest.resource.supportedProfile"
     ],
@@ -75,7 +93,9 @@
       "ImplementationGuide"
     ],
     "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability": [
-      "ImplementationGuide"
+      "CapabilityStatement",
+      "ImplementationGuide",
+      "StructureDefinition"
     ],
     "http://hl7.org/fhir/StructureDefinition/data-absent-reason": [
       "Observation.performer"
@@ -96,16 +116,19 @@
       "StructureDefinition.snapshot.element"
     ],
     "http://hl7.org/fhir/StructureDefinition/package-source": [
-      "ImplementationGuide"
-    ],
-    "http://hl7.org/fhir/StructureDefinition/regex": [
-      "StructureDefinition.snapshot.element.type"
+      "CapabilityStatement.meta",
+      "ImplementationGuide",
+      "StructureDefinition.meta"
     ],
     "http://hl7.org/fhir/StructureDefinition/resource-approvalDate": [
-      "ImplementationGuide"
+      "CapabilityStatement",
+      "ImplementationGuide",
+      "StructureDefinition"
     ],
     "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod": [
-      "ImplementationGuide"
+      "CapabilityStatement",
+      "ImplementationGuide",
+      "StructureDefinition"
     ],
     "http://hl7.org/fhir/StructureDefinition/structuredefinition-display-hint": [
       "StructureDefinition.snapshot.element"
@@ -114,9 +137,11 @@
       "StructureDefinition.snapshot.element.type"
     ],
     "http://hl7.org/fhir/StructureDefinition/translation": [
+      "CapabilityStatement.description",
       "ImplementationGuide.definition.page.page.page.title",
       "ImplementationGuide.definition.page.page.title",
-      "ImplementationGuide.definition.page.title"
+      "ImplementationGuide.definition.page.title",
+      "StructureDefinition.description"
     ],
     "http://hl7.org/fhir/StructureDefinition/workflow-supportingInfo": [
       "Observation"
@@ -142,8 +167,9 @@
     "http://hl7.org/fhir/tools/StructureDefinition/type-profile-constraints": [
       "StructureDefinition.snapshot.element.type.profile"
     ],
-    "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-ex-meta-license-codeable": [
-      "ImplementationGuide"
+    "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-license": [
+      "CapabilityStatement.meta",
+      "StructureDefinition.meta"
     ]
   }
 }

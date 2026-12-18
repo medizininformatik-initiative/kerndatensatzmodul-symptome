@@ -7,7 +7,7 @@
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Logical Models - MII IG Symptom v2027.0.0-ballot</title>
+    <title>Logical Models - MII IG Symptom v2027.0.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -144,7 +144,7 @@
         <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG Symptom</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot - ci-build
+            <span style="display:inline-block;">2027.0.0 - Release
 
 
 
@@ -213,6 +213,7 @@
     <ul class="dropdown-menu">
       <li><a href="guidance.html">Guidance</a></li>
       <li><a href="implementer-guidance.html">Guidance for Implementers</a></li>
+      <li><a href="symptom-search.html">Finding and Analyzing Symptoms</a></li>
       <!-- link-only entry: Logical-Models section of the Artifacts Summary (see header note) -->
       <li><a href="logical-models.html">Datasets and Descriptions</a></li>
       <li><a href="uml-diagrams.html">UML Diagrams</a></li>
@@ -221,12 +222,12 @@
   <li class="dropdown">
     <!-- The parent and the first four entries link to the KDS-wide conformance
          rules of the Meta module (INTERIM: meta-wiki; see header note). -->
-    <a data-toggle="dropdown" href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance" class="dropdown-toggle">Conformance<b class="caret"> </b></a>
+    <a data-toggle="dropdown" href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance-English" class="dropdown-toggle">Conformance<b class="caret"> </b></a>
     <ul class="dropdown-menu">
-      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance">Conformance</a></li>
-      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance#anforderungsdokumentation">General Requirements</a></li>
-      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance#must-support-ms">Must Support</a></li>
-      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance#fehlende-daten">Handling Missing Data</a></li>
+      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance-English">Conformance</a></li>
+      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance-English#general-requirements">General Requirements</a></li>
+      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance-English#must-support-ms">Must Support</a></li>
+      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance-English#handling-missing-data">Handling Missing Data</a></li>
       <li><a href="security-and-privacy.html">Security and Privacy</a></li>
     </ul>
   </li>
@@ -307,19 +308,12 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">MII IG Symptom - Local Development build (v2027.0.0-ballot) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/modul-symptom/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">MII IG Symptom - Local Development build (v2027.0.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/modul-symptom/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Logical Models</h2>
   
 
 
 
-
-<div class="ig-highlight ig-highlight-grey">
-
-<p>This page includes translations from the original source language in which the guide was authored.  Information on these translations and instructions on how to provide feedback on the translations can be found <a href="translationinfo.html">here</a>.</p>
-
-
-</div>
 
 
 
@@ -335,25 +329,17 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
 </div>
 <!-- markdownlint-disable MD041 -->
-<!-- TODO:REVIEW — MACHINE TRANSLATION of input/pagecontent/logical-models.md
-     (DE-first migration 2026-08-31). Review at Gate C before release. -->
 
 <h3 id="datasets-including-descriptions">Datasets including descriptions</h3>
 
-<p>The official and approved version of the information model for the
-Symptoms/clinical phenotype module can be found on
-<a href="https://art-decor.org/art-decor/decor-datasets--mide-">ArtDecor</a>. To unify
-the representation, the information model was additionally mapped as a FHIR
-Logical Model:</p>
+<p>The information model for the Symptoms/clinical phenotype module is
+represented as a FHIR Logical Model:</p>
 
-<!-- DERIVED:bridge source=AnwendungsflleInformationsmodell-1.x/Datenstzeinkl.Beschreibungen-1.x.page.md gate=B -->
 <blockquote class="ig-highlight ig-highlight-blue">
-  <p><strong>Written during migration - review before release.</strong> This module's Logical
+  <p>This module's Logical
 Model is <strong><a href="StructureDefinition-mii-lm-symptom.html">MII LM Symptom</a></strong> — the
 artifact page shows the element tree, the descriptions and the 1:1 mapping
-to the FHIR profiles (<em>Mappings</em> tab). The source page embedded the model
-via a Simplifier directive against the outdated canonical URL
-<code class="language-plaintext highlighter-rouge">.../fhir/core/modul-diagnose/StructureDefinition/LogicalModel/Symptom</code>.</p>
+to the FHIR profiles (<em>Mappings</em> tab).</p>
 </blockquote>
 
 <p>Note that the Logical Model aims purely at representing the data elements and
@@ -362,15 +348,15 @@ regarded as binding. This is finally determined by the FHIR profiles. For
 every element within the Logical Model there is a 1:1 mapping to an element
 of a concrete FHIR resource.</p>
 
-<!-- DERIVED:bridge source=none gate=B -->
 <blockquote class="ig-highlight ig-highlight-blue">
-  <p><strong>Written during migration - review before release.</strong> The assignment of the
+  <p>The assignment of the
 dataset elements to the FHIR elements of the two profiles is listed in
 table form on the artifact pages
 <a href="StructureDefinition-mii-pr-symptom-observation.html">Observation</a> and
 <a href="StructureDefinition-mii-pr-symptom-condition.html">Condition</a>
 (see also <a href="profiles.html">Profiles</a>).</p>
 </blockquote>
+
 
 
 
@@ -397,10 +383,10 @@ table form on the artifact pages
 
 
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0-ballot based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-17 15:11:00 +0000">
-    2026-12-17
+  <span title="2026-12-18 13:37:00 +0000">
+    2026-12-18
   </span>
 
           <br/>

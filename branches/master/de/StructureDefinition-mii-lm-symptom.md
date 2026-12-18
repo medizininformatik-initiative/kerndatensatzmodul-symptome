@@ -1,4 +1,4 @@
-# MII LM Symptom - MII IG Symptom v2027.0.0-ballot
+# MII LM Symptom - MII IG Symptom v2027.0.0
 
 ## Logisches Modell: MII LM Symptom 
 
@@ -45,12 +45,141 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sympt
 {
   "resourceType" : "StructureDefinition",
   "id" : "mii-lm-symptom",
+  "meta" : {
+    "extension" : [{
+      "url" : "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-license",
+      "valueCode" : "CC-BY-4.0"
+    },
+    {
+      "extension" : [{
+        "url" : "packageId",
+        "valueId" : "de.medizininformatikinitiative.kerndatensatz.symptom"
+      },
+      {
+        "url" : "version",
+        "valueString" : "2027.0.0"
+      },
+      {
+        "url" : "uri",
+        "valueUri" : "https://www.medizininformatik-initiative.de/fhir/modul-symptom"
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/package-source"
+    }],
+    "profile" : ["http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition",
+    "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablestructuredefinition"]
+  },
+  "extension" : [{
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm",
+    "valueCoding" : {
+      "system" : "http://hl7.org/fhir/version-algorithm",
+      "code" : "semver",
+      "display" : "SemVer"
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability",
+    "valueCode" : "shareable"
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability",
+    "valueCode" : "publishable"
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-versionPolicy",
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
+        "code" : "package",
+        "display" : "Package"
+      }]
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-usage",
+    "valueMarkdown" : "Use this logical model as the module-specific information model for the Medical Informatics Initiative core dataset. The model describes clinically or administratively relevant information in a domain-oriented form and provides a bridge between the conceptual content specification and the corresponding technical FHIR profiles. It is a pattern for describing the intended content model and is not intended to be exchanged as a concrete FHIR resource instance. Implementers should use it to understand the scope, semantics, and structure of the module before applying the related FHIR profiles and mappings."
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-12-18"
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
+    "valuePeriod" : {
+      "start" : "2027"
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl",
+        "code" : "C4876"
+      }]
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-author",
+    "valueContactDetail" : {
+      "telecom" : [{
+        "system" : "email",
+        "value" : "info@medizininformatik-initiative.de"
+      }]
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-editor",
+    "valueContactDetail" : {
+      "name" : "Taskforce Core Data Set"
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-reviewer",
+    "valueContactDetail" : {
+      "name" : "Interoperability Working Group",
+      "telecom" : [{
+        "system" : "url",
+        "value" : "https://www.medizininformatik-initiative.de/en/collaboration/interoperability-working-group"
+      }]
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-reviewer",
+    "valueContactDetail" : {
+      "name" : "National Steering Committee",
+      "telecom" : [{
+        "system" : "url",
+        "value" : "https://www.medizininformatik-initiative.de/en/collaboration/national-steering-committee"
+      }]
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-endorser",
+    "valueContactDetail" : {
+      "name" : "Interoperability Working Group",
+      "telecom" : [{
+        "system" : "url",
+        "value" : "https://www.medizininformatik-initiative.de/en/collaboration/interoperability-working-group"
+      }]
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/artifact-endorser",
+    "valueContactDetail" : {
+      "name" : "National Steering Committee",
+      "telecom" : [{
+        "system" : "url",
+        "value" : "https://www.medizininformatik-initiative.de/en/collaboration/national-steering-committee"
+      }]
+    }
+  }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-lm-symptom",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_LM_Symptom",
   "title" : "MII LM Symptom",
   "status" : "active",
-  "date" : "2026-12-17T15:11:08+00:00",
+  "experimental" : false,
+  "date" : "2026-12-18",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -59,7 +188,20 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sympt
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Logische Repräsentation des Basismoduls Symptom/klinischer Phänotyp",
+  "description" : "Logische Repräsentation des Erweiterungsmoduls Symptom/klinischer Phänotyp",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "en-US"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Logical representation of the Symptom/clinical phenotype extension module"
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -67,6 +209,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sympt
       "display" : "Germany"
     }]
   }],
+  "purpose" : "Define the information model for symptoms and clinical phenotypes independently of a concrete FHIR resource representation.",
   "fhirVersion" : "4.0.1",
   "mapping" : [{
     "identity" : "FHIR",
@@ -82,13 +225,13 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sympt
       "id" : "mii-lm-symptom",
       "path" : "mii-lm-symptom",
       "short" : "MII LM Symptom",
-      "definition" : "Logische Repräsentation des Basismoduls Symptom/klinischer Phänotyp"
+      "definition" : "Logische Repräsentation des Erweiterungsmoduls Symptom/klinischer Phänotyp"
     },
     {
       "id" : "mii-lm-symptom.Condition",
       "path" : "mii-lm-symptom.Condition",
-      "short" : "Im Sinne einer FHIR Condition: klinische Zustände, Probleme, Diagnosen oder andere Ereignisse und Situationen. Conditions können als Beschreibung von Krankheiten von Health Professionals dokumentiert sein. Conditions können im Rahmen einer Anamnese vom Patienten selber geäußert werden (Symptom).",
-      "definition" : "Im Sinne einer FHIR Condition: klinische Zustände, Probleme, Diagnosen oder andere Ereignisse und Situationen. Conditions können als Beschreibung von Krankheiten von Health Professionals dokumentiert sein. Conditions können im Rahmen einer Anamnese vom Patienten selber geäußert werden (Symptom).",
+      "short" : "Im Sinne einer FHIR Condition: klinische Zustände, Probleme, Diagnosen oder andere Ereignisse und Situationen. Conditions können als Beschreibung von Krankheiten von Health Professionals dokumentiert sein. Ein Symptom wird nur dann als Condition abgebildet, wenn es längerfristig behandelt oder beobachtet wird oder für eine noch nicht gestellte Diagnose steht, sonst als Observation.",
+      "definition" : "Im Sinne einer FHIR Condition: klinische Zustände, Probleme, Diagnosen oder andere Ereignisse und Situationen. Conditions können als Beschreibung von Krankheiten von Health Professionals dokumentiert sein. Ein Symptom wird nur dann als Condition abgebildet, wenn es längerfristig behandelt oder beobachtet wird oder für eine noch nicht gestellte Diagnose steht, sonst als Observation.",
       "min" : 0,
       "max" : "*",
       "type" : [{
@@ -186,7 +329,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sympt
       }],
       "mapping" : [{
         "identity" : "FHIR",
-        "map" : "Conditon.bodySite"
+        "map" : "Condition.bodySite"
       }]
     },
     {
@@ -201,11 +344,11 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sympt
       }],
       "mapping" : [{
         "identity" : "FHIR",
-        "map" : "Conditon.onset[x]"
+        "map" : "Condition.onset[x]"
       },
       {
         "identity" : "FHIR",
-        "map" : "Conditon.abatement[x]"
+        "map" : "Condition.abatement[x]"
       }]
     },
     {
@@ -220,11 +363,11 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sympt
       }],
       "mapping" : [{
         "identity" : "FHIR",
-        "map" : "Conditon.onsetPeriod"
+        "map" : "Condition.onset[x]"
       },
       {
         "identity" : "FHIR",
-        "map" : "Conditon.abatementPeriod"
+        "map" : "Condition.abatement[x]"
       }]
     },
     {
@@ -239,18 +382,14 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sympt
       }],
       "mapping" : [{
         "identity" : "FHIR",
-        "map" : "Conditon.onsetPeriod.start"
-      },
-      {
-        "identity" : "FHIR",
-        "map" : "Conditon.abatementPeriod.start"
+        "map" : "Condition.onset[x]"
       }]
     },
     {
       "id" : "mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Zeitraum.end",
       "path" : "mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Zeitraum.end",
-      "short" : " Endzeitpunkt: Zeitpunkt des Verschwindens des Symptoms, der Erkrankung, der Diagnose, der Disposition, des Phänotyps",
-      "definition" : " Endzeitpunkt: Zeitpunkt des Verschwindens des Symptoms, der Erkrankung, der Diagnose, der Disposition, des Phänotyps",
+      "short" : "Endzeitpunkt: Zeitpunkt des Verschwindens des Symptoms, der Erkrankung, der Diagnose, der Disposition, des Phänotyps",
+      "definition" : "Endzeitpunkt: Zeitpunkt des Verschwindens des Symptoms, der Erkrankung, der Diagnose, der Disposition, des Phänotyps",
       "min" : 0,
       "max" : "1",
       "type" : [{
@@ -258,18 +397,14 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sympt
       }],
       "mapping" : [{
         "identity" : "FHIR",
-        "map" : "Conditon.onsetPeriod.end"
-      },
-      {
-        "identity" : "FHIR",
-        "map" : "Conditon.abatementPeriod.end"
+        "map" : "Condition.abatement[x]"
       }]
     },
     {
       "id" : "mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Lebensphase",
       "path" : "mii-lm-symptom.Condition.KlinischRelevanterZeitraum.Lebensphase",
-      "short" : "Zusätzlich zu einem Zeitraum ist die Angabe der Lebensphase, zu der eine Krankheit vorlag/vorliegt, möglich. Hiermit lässt sich beispielsweise angeben, dass eine Person eine Krankheit bereits als Säugling gehabt hat. Das entsprechende ValueSet ist derzeit noch in Arbeit.",
-      "definition" : "Zusätzlich zu einem Zeitraum ist die Angabe der Lebensphase, zu der eine Krankheit vorlag/vorliegt, möglich. Hiermit lässt sich beispielsweise angeben, dass eine Person eine Krankheit bereits als Säugling gehabt hat. Das entsprechende ValueSet ist derzeit noch in Arbeit.",
+      "short" : "Ist kein genauerer Zeitpunkt oder Zeitraum bekannt, kann stattdessen die Lebensphase angegeben werden, in der eine Krankheit begann oder endete. Hiermit lässt sich beispielsweise angeben, dass eine Person eine Krankheit bereits als Säugling gehabt hat.",
+      "definition" : "Ist kein genauerer Zeitpunkt oder Zeitraum bekannt, kann stattdessen die Lebensphase angegeben werden, in der eine Krankheit begann oder endete. Hiermit lässt sich beispielsweise angeben, dass eine Person eine Krankheit bereits als Säugling gehabt hat.",
       "min" : 0,
       "max" : "1",
       "type" : [{
@@ -277,11 +412,11 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sympt
       }],
       "mapping" : [{
         "identity" : "FHIR",
-        "map" : "Condition.onsetPeriod.start.extension.where(url='http://fhir.de/StructureDefinition/lebensphase')"
+        "map" : "Condition.onsetRange.extension.where(url='http://fhir.de/StructureDefinition/lebensphase')"
       },
       {
         "identity" : "FHIR",
-        "map" : "Condition.onsetPeriod.end.extension.where(url='http://fhir.de/StructureDefinition/lebensphase')"
+        "map" : "Condition.abatementRange.extension.where(url='http://fhir.de/StructureDefinition/lebensphase')"
       }]
     },
     {
@@ -296,7 +431,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sympt
       }],
       "mapping" : [{
         "identity" : "FHIR",
-        "map" : "Condition.onsetPeriod.start.extension.where(url='http://fhir.de/StructureDefinition/lebensphase').valueCodeableConcept"
+        "map" : "Condition.onsetRange.extension.where(url='http://fhir.de/StructureDefinition/lebensphase').valueCodeableConcept"
       }]
     },
     {
@@ -311,7 +446,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sympt
       }],
       "mapping" : [{
         "identity" : "FHIR",
-        "map" : "Condition.onsetPeriod.end.extension.where(url='http://fhir.de/StructureDefinition/lebensphase').valueCodeableConcept"
+        "map" : "Condition.abatementRange.extension.where(url='http://fhir.de/StructureDefinition/lebensphase').valueCodeableConcept"
       }]
     },
     {
@@ -326,14 +461,14 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sympt
       }],
       "mapping" : [{
         "identity" : "FHIR",
-        "map" : "Conditon.extension.where(url='http://hl7.org/fhir/StructureDefinition/condition-assertedDate')"
+        "map" : "Condition.extension.where(url='http://hl7.org/fhir/StructureDefinition/condition-assertedDate')"
       }]
     },
     {
       "id" : "mii-lm-symptom.Condition.Dokumentationszeitpunkt",
       "path" : "mii-lm-symptom.Condition.Dokumentationszeitpunkt",
-      "short" : "Zeitpunkt der Dokumentation das Symptoms, Erkrankung, Diagnose, Disposition",
-      "definition" : "Zeitpunkt der Dokumentation das Symptoms, Erkrankung, Diagnose, Disposition",
+      "short" : "Zeitpunkt der Dokumentation des Symptoms, Erkrankung, Diagnose, Disposition",
+      "definition" : "Zeitpunkt der Dokumentation des Symptoms, Erkrankung, Diagnose, Disposition",
       "min" : 0,
       "max" : "1",
       "type" : [{
@@ -347,9 +482,9 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sympt
     {
       "id" : "mii-lm-symptom.Condition.Status",
       "path" : "mii-lm-symptom.Condition.Status",
-      "short" : "Status des Symptoms, Erkrankung, Diagnose, Disposition: \"Aktiv\", \"Zustand nach\", \"in Remission\", \"beseitigt/geheilt\"). Codiert z. B. mit ValueSet aus FHIR oder SNOMED CT.",
-      "definition" : "Status des Symptoms, Erkrankung, Diagnose, Disposition: \"Aktiv\", \"Zustand nach\", \"in Remission\", \"beseitigt/geheilt\"). Codiert z. B. mit ValueSet aus FHIR oder SNOMED CT.",
-      "min" : 1,
+      "short" : "Status des Symptoms, Erkrankung, Diagnose, Disposition: \"Aktiv\", \"Zustand nach\", \"in Remission\", \"beseitigt/geheilt\"). Codesystem: http://terminology.hl7.org/CodeSystem/condition-clinical.",
+      "definition" : "Status des Symptoms, Erkrankung, Diagnose, Disposition: \"Aktiv\", \"Zustand nach\", \"in Remission\", \"beseitigt/geheilt\"). Codesystem: http://terminology.hl7.org/CodeSystem/condition-clinical.",
+      "min" : 0,
       "max" : "1",
       "type" : [{
         "code" : "CodeableConcept"
@@ -377,8 +512,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sympt
     {
       "id" : "mii-lm-symptom.Condition.Verifikationsstatus",
       "path" : "mii-lm-symptom.Condition.Verifikationsstatus",
-      "short" : "Empirische, epistemologische, algorithmische, diagnostische Gewissheit  des Symptoms, Erkrankung, Diagnose, Disposition. Codesystem: SNOMED CT.",
-      "definition" : "Empirische, epistemologische, algorithmische, diagnostische Gewissheit  des Symptoms, Erkrankung, Diagnose, Disposition. Codesystem: SNOMED CT.",
+      "short" : "Empirische, epistemologische, algorithmische, diagnostische Gewissheit des Symptoms, Erkrankung, Diagnose, Disposition. Codesystem: http://terminology.hl7.org/CodeSystem/condition-ver-status.",
+      "definition" : "Empirische, epistemologische, algorithmische, diagnostische Gewissheit des Symptoms, Erkrankung, Diagnose, Disposition. Codesystem: http://terminology.hl7.org/CodeSystem/condition-ver-status.",
       "min" : 0,
       "max" : "1",
       "type" : [{
@@ -392,8 +527,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sympt
     {
       "id" : "mii-lm-symptom.Condition.ZugrundeliegendeBeobachtungEvidenz",
       "path" : "mii-lm-symptom.Condition.ZugrundeliegendeBeobachtungEvidenz",
-      "short" : "Die dem Symptom, Erkrankung, Diagnose, Disposition zugrundeliegend Beobachtung",
-      "definition" : "Die dem Symptom, Erkrankung, Diagnose, Disposition zugrundeliegend Beobachtung",
+      "short" : "Die dem Symptom, Erkrankung, Diagnose, Disposition zugrundeliegende Beobachtung",
+      "definition" : "Die dem Symptom, Erkrankung, Diagnose, Disposition zugrundeliegende Beobachtung",
       "min" : 0,
       "max" : "*",
       "type" : [{
@@ -407,8 +542,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sympt
     {
       "id" : "mii-lm-symptom.Condition.ZugrundeliegendeBeobachtungEvidenz.BeschreibungZugrundeliegendeBeobachtung",
       "path" : "mii-lm-symptom.Condition.ZugrundeliegendeBeobachtungEvidenz.BeschreibungZugrundeliegendeBeobachtung",
-      "short" : "Natürlichsprachige Beschreibung einer dem Symptom zugrundeliegenden Beobachtung,  Symptoms, Erkrankung, Diagnose, Disposition",
-      "definition" : "Natürlichsprachige Beschreibung einer dem Symptom zugrundeliegenden Beobachtung,  Symptoms, Erkrankung, Diagnose, Disposition",
+      "short" : "Natürlichsprachige Beschreibung einer dem Symptom zugrundeliegenden Beobachtung, Symptoms, Erkrankung, Diagnose, Disposition",
+      "definition" : "Natürlichsprachige Beschreibung einer dem Symptom zugrundeliegenden Beobachtung, Symptoms, Erkrankung, Diagnose, Disposition",
       "min" : 0,
       "max" : "1",
       "type" : [{
@@ -422,8 +557,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sympt
     {
       "id" : "mii-lm-symptom.Condition.ZugrundeliegendeBeobachtungEvidenz.CodeZugrundeliegendeBeobachtung",
       "path" : "mii-lm-symptom.Condition.ZugrundeliegendeBeobachtungEvidenz.CodeZugrundeliegendeBeobachtung",
-      "short" : "Code der zugrundeliegenden Beobachtung des  Symptoms, Erkrankung, Diagnose, Disposition: SNOMED CT, LOINC",
-      "definition" : "Code der zugrundeliegenden Beobachtung des  Symptoms, Erkrankung, Diagnose, Disposition: SNOMED CT, LOINC",
+      "short" : "Code der zugrundeliegenden Beobachtung des Symptoms, Erkrankung, Diagnose, Disposition: SNOMED CT, LOINC",
+      "definition" : "Code der zugrundeliegenden Beobachtung des Symptoms, Erkrankung, Diagnose, Disposition: SNOMED CT, LOINC",
       "min" : 0,
       "max" : "*",
       "type" : [{
@@ -437,8 +572,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sympt
     {
       "id" : "mii-lm-symptom.Condition.ZugrundeliegendeBeobachtungEvidenz.LinkAufZugrundeliegendeBeobachtung",
       "path" : "mii-lm-symptom.Condition.ZugrundeliegendeBeobachtungEvidenz.LinkAufZugrundeliegendeBeobachtung",
-      "short" : "Link auf die dem Symptom zugrundeliegenden Beobachtung für das  Symptoms, Erkrankung, Diagnose, Disposition",
-      "definition" : "Link auf die dem Symptom zugrundeliegenden Beobachtung für das  Symptoms, Erkrankung, Diagnose, Disposition",
+      "short" : "Link auf die dem Symptom zugrundeliegende Beobachtung für das Symptom, Erkrankung, Diagnose, Disposition",
+      "definition" : "Link auf die dem Symptom zugrundeliegende Beobachtung für das Symptom, Erkrankung, Diagnose, Disposition",
       "min" : 0,
       "max" : "*",
       "type" : [{
@@ -780,7 +915,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sympt
       }],
       "mapping" : [{
         "identity" : "FHIR",
-        "map" : "Observation.dataAbesentReason"
+        "map" : "Observation.dataAbsentReason"
       }]
     },
     {
@@ -921,8 +1056,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-sympt
     {
       "id" : "mii-lm-symptom.Observation.BezugVonIstTeilVon",
       "path" : "mii-lm-symptom.Observation.BezugVonIstTeilVon",
-      "short" : "Referenz auf Messunger/Beobachtungen, aus denen diese Observation hervorgeht.",
-      "definition" : "Referenz auf Messunger/Beobachtungen, aus denen diese Observation hervorgeht.",
+      "short" : "Referenz auf Messungen/Beobachtungen, aus denen diese Observation abgeleitet ist.",
+      "definition" : "Referenz auf Messungen/Beobachtungen, aus denen diese Observation abgeleitet ist.",
       "min" : 0,
       "max" : "*",
       "type" : [{

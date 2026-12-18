@@ -7,7 +7,7 @@
 <html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>CapabilityStatements - MII IG Symptom v2027.0.0-ballot</title>
+    <title>CapabilityStatements - MII IG Symptom v2027.0.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -144,7 +144,7 @@
         <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG Symptom</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot - ci-build
+            <span style="display:inline-block;">2027.0.0 - Release
 
 
 
@@ -185,6 +185,7 @@
     <ul class="dropdown-menu">
       <li><a href="guidance.html">Anleitung</a></li>
       <li><a href="implementer-guidance.html">Anleitung für Implementierende</a></li>
+      <li><a href="symptom-search.html">Symptome finden und auswerten</a></li>
       <!-- Nur-Link-Eintrag: die Seite "Logische Modelle" (Begründung im Quell-Menü) -->
       <li><a href="logical-models.html">Datensätze und Beschreibungen</a></li>
       <li><a href="uml-diagrams.html">UML-Diagramme</a></li>
@@ -259,7 +260,7 @@
     <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
-          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><b>CapabilityStatements</b></li>
+          <li><a href='toc.html'><b>Inhaltsverzeichnis</b></a></li><li><b>CapabilityStatements</b></li>
 
         </ul>
       </div>  <!-- /container -->
@@ -279,12 +280,19 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">MII IG Symptom - Local Development build (v2027.0.0-ballot) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/modul-symptom/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">MII IG Symptom - Local Development build (v2027.0.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/modul-symptom/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>CapabilityStatements</h2>
   
 
 
 
+
+<div class="ig-highlight ig-highlight-grey">
+
+<p>Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde.  Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie <a href="translationinfo.html">hier</a>.</p>
+
+
+</div>
 
 
 
@@ -300,23 +308,18 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
 </div>
 <!-- markdownlint-disable MD041 -->
-<!-- Migrated from the Simplifier guide mii-ig-modul-symptom-2024-de, page 
-     TechnischeImplementierung-1.x/CapabilityStatement.page.md (page-map branch 3,
-     verbatim transfer). The source's render-directive (canonical URL) is replaced by
-     the artifact-page link (the publisher renders the CapabilityStatement natively);
-     the Simplifier resolve link is superseded by the artifact page. -->
 
 <h3 id="capabilitystatement">CapabilityStatement</h3>
 
-<p>Um eine dezentrale Datenauswertung mittel des Deutsche Forschungsdatenportal
-für Gesundheit der Medizininformatik-Initiative zu ermöglichen MUSS die
+<p>Um eine dezentrale Datenauswertung mittels des Deutschen Forschungsdatenportals
+für Gesundheit der Medizininformatik-Initiative zu ermöglichen, MUSS die
 <a href="https://www.hl7.org/fhir/R4/http.html#capabilities">capabilities-Interaktion</a>
-untersützt werden, sodass durch durch den FHIR-Server unter
+unterstützt werden, sodass durch den FHIR-Server unter
 <code class="language-plaintext highlighter-rouge">[BASE_URL]/metadata</code> ein CapabilityStatement exponiert wird. Innerhalb
-dieses CapabilityStatement MUSS angegeben werden welche Profile inkl. Version,
-sowie welche Suchparameter unterstüzt werden.</p>
+dieses CapabilityStatement MUSS angegeben werden, welche Profile inkl. Version
+sowie welche Suchparameter unterstützt werden.</p>
 
-<p>Nachfolgend wird aufgelistet weleche Inhalte verpflichtend im
+<p>Nachfolgend wird aufgelistet, welche Inhalte verpflichtend im
 CapabilityStatement angegeben werden MÜSSEN. Darüber hinaus MUSS eine
 Konformität zu dem nachfolgenden CapabilityStatement in der jeweiligen
 CapabilityStatement Instanz unter
@@ -326,15 +329,26 @@ angegeben werden.</p>
 <p>Canonical:
 <code class="language-plaintext highlighter-rouge">https://www.medizininformatik-initiative.de/fhir/modul-symptom/CapabilityStatement/metadata</code></p>
 
-<!-- DERIVED:bridge source=TechnischeImplementierung-1.x/CapabilityStatement.page.md gate=B -->
 <blockquote class="ig-highlight ig-highlight-blue">
-  <p><strong>Written during migration - review before release.</strong> Das CapabilityStatement
-dieses Moduls mit allen verpflichtenden Interaktionen, Profilen und
-Suchparametern:
-<strong><a href="CapabilityStatement-mii-cps-symptom-capabilitystatement.html">MII CPS Symptom CapabilityStatement</a></strong>
-(die Quellseite band es über eine Simplifier-Direktive ein; die Artefakt-Seite
-rendert es nativ).</p>
+  <p>Das CapabilityStatement
+dieses Moduls mit Interaktionen, Profilen und Suchparametern, jeweils
+gekennzeichnet als SHALL, SHOULD oder MAY:
+<strong><a href="CapabilityStatement-mii-cps-symptom-capabilitystatement.html">MII CPS Symptom CapabilityStatement</a></strong></p>
 </blockquote>
+
+<p>Das CapabilityStatement führt die beiden abstrakten Profile dieses Moduls als
+unterstützte Profile auf. Da keine Instanz ein abstraktes Profil direkt verwenden
+kann, bedeutet das: Ein Server MUSS Ressourcen unterstützen, die die Vorgaben
+dieser Profile erfüllen. Das CapabilityStatement des Servers führt die konkreten
+Profile auf, die er unterstützt, siehe <a href="profiles.html#abstrakte-profile">Abstrakte Profile</a>.</p>
+
+<p>Verpflichtend (SHALL) sind nur die Suchparameter, die allgemein zum Auffinden von
+Symptomen benötigt werden. Der Suchparameter <code class="language-plaintext highlighter-rouge">body-site</code> für Observation ist
+empfohlen (SHOULD). Er ist nicht Teil von FHIR R4, sondern wird vom
+<a href="https://medizininformatik-initiative.github.io/kerndatensatz-meta/2027.0.0/de/SearchParameter-mii-sp-meta-observation-bodysite.html">Meta-Modul</a>
+definiert und muss auf dem Server geladen sein. Beispiele zeigt die Seite
+<a href="symptom-search.html">Symptome finden und auswerten</a>.</p>
+
 
 
 
@@ -361,10 +375,10 @@ rendert es nativ).</p>
 
 
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-17 15:11:00 +0000">
-    2026-12-17
+  <span title="2026-12-18 13:37:00 +0000">
+    2026-12-18
   </span>
 
           <br/>

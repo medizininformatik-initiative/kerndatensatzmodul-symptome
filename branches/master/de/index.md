@@ -1,15 +1,17 @@
-# Startseite - MII IG Symptom v2027.0.0-ballot
+# Startseite - MII IG Symptom v2027.0.0
 
 ## Startseite
 
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
+
 ### Einleitung
 
-Die vorliegende Spezifikation beschreibt die FHIR-Repräsentation des Kerndatensatz-Moduls 'Symptom/klinischer Phänotyp' der Medizinformatik-Initative. Im Folgenden werden die Use Cases des Moduls, sowie die dazuhegörigen FHIR-Profile und Terminologie-Ressourcen in ihrer verbindlichen Form beschrieben.
+Die vorliegende Spezifikation beschreibt die FHIR-Repräsentation des Kerndatensatz-Moduls 'Symptom/klinischer Phänotyp' der Medizininformatik-Initiative. Im Folgenden werden die Use Cases des Moduls, sowie die dazugehörigen FHIR-Profile und Terminologie-Ressourcen in ihrer verbindlichen Form beschrieben.
 
 | | |
 | :--- | :--- |
-| Datum | 2026-08-31 |
-| Version | 2027.0.0-ballot (CalVer`JJJJ.n.n`) |
+| Datum | 2026-12-18 |
+| Version | 2027.0.0 (CalVer`JJJJ.n.n`) |
 | Status | active |
 | Realm | DE |
 
@@ -17,20 +19,20 @@ Die vorliegende Spezifikation beschreibt die FHIR-Repräsentation des Kerndatens
 
 ![](17_Abbildung_Symptome_de.jpg)
 
-Das Erweiterungsmodul Symptome/klinischer Zustand ermöglicht Repräsentationen klinischer Zustände bzw. klinischer Beobachtungen, wie sie in der klinischen Dokumentation entweder als Symptome, klinische Probleme, Erkrankungen und Dispositionen oder als Befunde, Beobachtungen und Messungen angegeben sind. Dabei sollen diese zusammenfassend als Zustand (Condition) bzw. Beobachtung (Observation) repräsentiert werden. Zusammenhängende Darstellungen aus Beobachtungen und daraus abgeleiteten Interpretationen sind möglich und können hierarchisch zu komplexen Aggregaten (klinische Phänotypen) aufgebaut werden. Dieses Modul kann immer dann eingesetzt werden, wenn es keine spezifischen Repräsentationen in bereits vorhandenen dedizierten Modulen wie z. B. Diagnose oder Labor gibt oder wenn diese aus verschiedensten Gründen nicht anwendbar sind. Es ist jeweils im Kontext einer spezifischen Anwendung zu prüfen, ob dieses Erweiterungsmodul eingesetzt werden kann und soll. Innerhalb einer Condition erfolgt keine Unterscheidung zwischen Symptomen, Erkrankungen und Dispositionen, da sie schwierig und ambivalent ist und daher in der klinischen Medizin kaum eine Bedeutung hat. Die Unterscheidung zwischen Zustand (Condition) und Beobachtung (Observation) hingegen ist von praktischer Bedeutung. Charakteristisch für Observations ist, vereinfacht formuliert, die Repräsentation von Messungen oder Befragungen über Attribut-Wert- oder Frage-Antwort-Paare. Es sei an dieser Stelle auf die Beschreibung der FHIR Ressourcen Condition und Observation hingewiesen, auf die wir uns auch im Folgenden beziehen.
+Das Erweiterungsmodul Symptome/klinischer Zustand ermöglicht Repräsentationen klinischer Zustände bzw. klinischer Beobachtungen, wie sie in der klinischen Dokumentation entweder als Symptome, klinische Probleme, Erkrankungen und Dispositionen oder als Befunde, Beobachtungen und Messungen angegeben sind. Dabei sollen diese zusammenfassend als Zustand (Condition) bzw. Beobachtung (Observation) repräsentiert werden. Zusammenhängende Darstellungen aus Beobachtungen und daraus abgeleiteten Interpretationen sind möglich und können hierarchisch zu komplexen Aggregaten (klinische Phänotypen) aufgebaut werden. Dieses Modul kann immer dann eingesetzt werden, wenn es keine spezifischen Repräsentationen in bereits vorhandenen dedizierten Modulen wie z. B. Diagnose oder Labor gibt oder wenn diese aus verschiedensten Gründen nicht anwendbar sind. Es ist jeweils im Kontext einer spezifischen Anwendung zu prüfen, ob dieses Erweiterungsmodul eingesetzt werden kann und soll. Ein Symptom wird in der Regel als Observation und nur in bestimmten Fällen als Condition abgebildet, siehe [Symptom als Observation oder Condition](profiles.md#symptom-als-observation-oder-condition). Das Condition-Profil selbst unterscheidet nicht zwischen Symptomen, Erkrankungen und Dispositionen, da diese Unterscheidung schwierig und ambivalent ist und daher in der klinischen Medizin kaum eine Bedeutung hat. Die Unterscheidung zwischen Zustand (Condition) und Beobachtung (Observation) hingegen ist von praktischer Bedeutung. Charakteristisch für Observations ist, vereinfacht formuliert, die Repräsentation von Messungen oder Befragungen über Attribut-Wert- oder Frage-Antwort-Paare. Es sei an dieser Stelle auf die Beschreibung der FHIR Ressourcen Condition und Observation hingewiesen, auf die wir uns auch im Folgenden beziehen.
 
-(Krankheits-) Zustände können von den zugrundeliegenden Beobachtungen eindeutig abgegrenzt werden: Zustände sind zusammenfassende/beurteilende Feststellungen (z. B. Anämie) oder anamnestische Auskünfte über zugrundeliegende Beobachtungen oder Messungen (Hämoglobin-Gehalt mit einem Wert/Quantität).
+(Krankheits-) Zustände können von den zugrundeliegenden Beobachtungen eindeutig abgegrenzt werden: Zustände sind zusammenfassende/beurteilende Feststellungen (z. B. Anämie). Die zugrundeliegenden Beobachtungen sind Messungen (z. B. Hämoglobin-Gehalt mit einem Wert/Quantität) oder von Patient:innen berichtete Symptome (z. B. Müdigkeit).
 
 ### Zielgruppe
 
 Dieser Implementierungsleitfaden richtet sich an:
 
-##### Implementierende
+#### Implementierende
 
 Datenintegrationszentren (DIZ), Software-Entwickelnde und System-Architekt:innen, die FHIR-basierte Lösungen umsetzen.
  → siehe [Profile](profiles.md) und [Logische Modelle](logical-models.md).
 
-##### Forschende
+#### Forschende
 
 Wissenschaftler:innen, die KDS-Daten für die medizinische Forschung nutzen.
  → siehe [Anleitung](guidance.md).
@@ -47,13 +49,13 @@ Wissenschaftler:innen, die KDS-Daten für die medizinische Forschung nutzen.
 
 Dieses Modul ist Teil des MII-Kerndatensatzes; die weiteren KDS-Module und ihre Abhängigkeiten sind unter [medizininformatik-initiative.de](https://www.medizininformatik-initiative.de/) beschrieben.
 
-> Formale Abhängigkeiten dieses Moduls (siehe `dependencies` in `sushi-config.yaml`): das [Meta-Modul](https://github.com/medizininformatik-initiative/kerndatensatz-meta) (`2027.0.0`) und die [Deutschen Basisprofile](https://ig.fhir.de/basisprofile-de/1.6.0/) (`1.6.0`). Die fachlichen Bezüge zu den Modulen Diagnose, Labor und Person beschreibt die [Anleitung für Implementierende](implementer-guidance.md).
+> Formale Abhängigkeiten dieses Moduls (siehe `dependencies` in `sushi-config.yaml`): das [Meta-Modul](https://github.com/medizininformatik-initiative/kerndatensatz-meta) (`2027.0.0`) und die [Deutschen Basisprofile](https://ig.fhir.de/basisprofile-de/1.6.0/Home.html) (`1.6.0`). Die fachlichen Bezüge zu den Modulen Diagnose, Labor und Person beschreibt die [Anleitung für Implementierende](implementer-guidance.md).
 
 Weitere FHIR-Implementierungsleitfäden finden Sie im offiziellen **[FHIR IG Registry](https://fhir.org/guides/registry/)** (Quelle: [`FHIR/ig-registry`](https://github.com/FHIR/ig-registry)).
 
 ### Impressum
 
-Dieser Leitfaden ist im Rahmen der Medizininformatik-Initiative erstellt wurden und unterliegt per Governance-Prozess dem Abstimmungsverfahren des Interoperabilitätsforums und der Technischen Komitees von HL7 Deutschland e. V..
+Dieser Leitfaden ist im Rahmen der Medizininformatik-Initiative erstellt worden und unterliegt per Governance-Prozess dem Abstimmungsverfahren des Interoperabilitätsforums und der Technischen Komitees von HL7 Deutschland e. V.
 
 ### Ansprechpartner
 

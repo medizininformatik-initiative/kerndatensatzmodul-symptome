@@ -7,7 +7,7 @@
 <html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Profile - MII IG Symptom v2027.0.0-ballot</title>
+    <title>Profile - MII IG Symptom v2027.0.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -144,7 +144,7 @@
         <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG Symptom</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot - ci-build
+            <span style="display:inline-block;">2027.0.0 - Release
 
 
 
@@ -185,6 +185,7 @@
     <ul class="dropdown-menu">
       <li><a href="guidance.html">Anleitung</a></li>
       <li><a href="implementer-guidance.html">Anleitung für Implementierende</a></li>
+      <li><a href="symptom-search.html">Symptome finden und auswerten</a></li>
       <!-- Nur-Link-Eintrag: die Seite "Logische Modelle" (Begründung im Quell-Menü) -->
       <li><a href="logical-models.html">Datensätze und Beschreibungen</a></li>
       <li><a href="uml-diagrams.html">UML-Diagramme</a></li>
@@ -259,7 +260,7 @@
     <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
-          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><b>Profile</b></li>
+          <li><a href='toc.html'><b>Inhaltsverzeichnis</b></a></li><li><b>Profile</b></li>
 
         </ul>
       </div>  <!-- /container -->
@@ -279,12 +280,19 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">MII IG Symptom - Local Development build (v2027.0.0-ballot) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/modul-symptom/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">MII IG Symptom - Local Development build (v2027.0.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/modul-symptom/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Profile</h2>
   
 
 
 
+
+<div class="ig-highlight ig-highlight-grey">
+
+<p>Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde.  Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie <a href="translationinfo.html">hier</a>.</p>
+
+
+</div>
 
 
 
@@ -299,15 +307,12 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <div class="markdown-toc">
 <ul id="markdown-toc">
   <li><a href="#fhir-profile" id="markdown-toc-fhir-profile">FHIR-Profile</a></li>
+  <li><a href="#abstrakte-profile" id="markdown-toc-abstrakte-profile">Abstrakte Profile</a></li>
   <li><a href="#beziehung-zwischen-observation-und-condition" id="markdown-toc-beziehung-zwischen-observation-und-condition">Beziehung zwischen Observation und Condition</a></li>
 </ul>
 
 </div>
 <!-- markdownlint-disable MD041 -->
-<!-- Migrated from the Simplifier guide mii-ig-modul-symptom-2024-de, page 
-     TechnischeImplementierung-1.x/FHIR-Profile-1.x/Index.page.md (family overview,
-     page-map branch 2) + Observation-Condition-Relationship.page.md (subsection of the
-     family overview). The source's Warning.jpg note table renders as an ig-highlight box. -->
 
 <h3 id="fhir-profile">FHIR-Profile</h3>
 
@@ -316,26 +321,17 @@ internationalen Standards und Terminologien. Insbesondere sei hier die
 <a href="http://hl7.org/fhir/uv/ips/history.html">International Patient Summary</a>
 hervorgehoben. Eine Anpassung an die allgemeinen Gegebenheiten des deutschen
 Gesundheitswesens erfolgt durch die Verwendung der
-<a href="https://ig.fhir.de/basisprofile-de/1.4.0/Home.html">Deutschen Basisprofile</a>
+<a href="https://ig.fhir.de/basisprofile-de/1.6.0/Home.html">Deutschen Basisprofile</a>
 von HL7 Deutschland.</p>
 
 <p>Alle Elemente des Kerndatensatzes, angepasst an die Details und Anforderungen
-für die Use Cases der Medizininformatik-Initative, werden nachfolgend in Form
+für die Use Cases der Medizininformatik-Initiative, werden nachfolgend in Form
 von FHIR StructureDefinitions beschrieben. Die Notwendigkeit der Anpassung der
 FHIR-Profile wird in textueller Form unterhalb der jeweiligen Profile
 erläutert.</p>
 
-<div class="ig-highlight ig-highlight-orange">
-<h5>Verpflichtende / must-support Elemente</h5>
-<p>Für verpflichtende oder als must-support markierte Elemente sei an dieser
-Stelle auf die entsprechenden
-<a href="https://build.fhir.org/ig/HL7/fhir-ips/design.html#must-support">Regeln der IPS</a>
-verwiesen, die auch für diesen ImplementationGuide gelten.</p>
-</div>
-
-<!-- DERIVED:summary source=none gate=B -->
 <blockquote class="ig-highlight ig-highlight-blue">
-  <p><strong>Written during migration - review before release.</strong> Die Profile dieses
+  <p>Die Profile dieses
 Moduls:
 <strong><a href="StructureDefinition-mii-pr-symptom-observation.html">MII PR Symptom Observation</a></strong>
 — abstraktes Profil für Beobachtungen (Symptome, Messungen, Phänotypen) ·
@@ -347,12 +343,33 @@ Moduls:
 — einzelnes Ergebnis eines Funktionsassessments.</p>
 </blockquote>
 
+<h3 id="abstrakte-profile">Abstrakte Profile</h3>
+
+<p>Die Profile MII PR Symptom Observation und MII PR Symptom Condition sind bewusst
+abstrakt. Sie legen eine gemeinsame Grundlage für Symptome, Messungen,
+Phänotypen und klinische Zustände fest. Für spezifischere Profile gab es im Modul
+bisher nicht genügend Diskussion.</p>
+
+<ul>
+  <li><strong>Symptome</strong>: Es SOLLEN die Profile
+<a href="https://hl7.org/fhir/uv/symptoms/STU1/en/StructureDefinition-SymptomObservation.html">Symptom Observation</a>
+und
+<a href="https://hl7.org/fhir/uv/symptoms/STU1/en/StructureDefinition-SymptomAbsentObservation.html">Symptom Absent Observation</a>
+des HL7 Symptoms IG verwendet werden. Dieser Leitfaden gilt international
+(Universal Realm), und seine Profile sind mit MII PR Symptom Observation
+vereinbar.</li>
+  <li><strong>Andere Anwendungsfälle</strong>: Andere Module oder Projekte leiten konkrete Profile
+von den abstrakten Profilen ab.</li>
+</ul>
+
+<p>Konformität wird gegen diese konkreten Profile deklariert und validiert.</p>
+
 <h3 id="beziehung-zwischen-observation-und-condition">Beziehung zwischen Observation und Condition</h3>
 
 <p><strong>Hinweis</strong>: Der Inhalt dieses Abschnitts basiert auf dem
-<a href="https://hl7.org/fhir/uv/symptoms/2026Jan/en/diagnosis.html">HL7 FHIR Symptoms Implementation Guide</a>.
-Die Entwicklung dieses Implementation Guides wird eng verfolgt und dient als
-Vorlage für diesen Leitfaden.</p>
+<a href="https://hl7.org/fhir/uv/symptoms/STU1/en/diagnosis.html">HL7 FHIR Symptoms Implementation Guide</a>.
+Er ist als STU 1 (Version 1.0.0) veröffentlicht und dient als Vorlage für
+diesen Leitfaden.</p>
 
 <h4 id="beziehung-zwischen-symptomen-und-diagnosen">Beziehung zwischen Symptomen und Diagnosen</h4>
 
@@ -395,6 +412,112 @@ unterschiedliche, aber sich ergänzende Ressourcen repräsentiert:</p>
 sind häufig verknüpft, um klinisches Reasoning, Qualitätsmessung und
 Anwendungsfälle für klinische Entscheidungsunterstützung zu unterstützen.</p>
 
+<h4 id="symptom-als-observation-oder-condition">Symptom als Observation oder Condition</h4>
+
+<p>Wie im Symptoms IG SOLL ein Symptom als <strong>Observation</strong> abgebildet werden,
+unabhängig davon, ob es von Patient:innen berichtet oder von medizinischem
+Fachpersonal beobachtet wird. Die FHIR-Spezifikation beschreibt, wann ein
+Symptom stattdessen als <strong>Condition</strong> abgebildet wird
+(<a href="https://hl7.org/fhir/R4/condition.html#bnr">Condition, Boundaries and Relationships</a>,
+englisches Original):</p>
+
+<blockquote>
+  <p>Use the Observation resource when a symptom is resolved without long term
+management, tracking, or when a symptom contributes to the establishment of a
+condition.</p>
+
+  <p>Use Condition when a symptom requires long term management, tracking, or is
+used as a proxy for a diagnosis or problem that is not yet determined.</p>
+</blockquote>
+
+<table>
+  <thead>
+    <tr>
+      <th>Situation</th>
+      <th>Ressource</th>
+      <th>Beispiel</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Das Symptom klingt ohne längerfristige Behandlung oder Beobachtung ab</td>
+      <td>Observation</td>
+      <td>Kopfschmerzen an einem Tag</td>
+    </tr>
+    <tr>
+      <td>Das Symptom trägt zu einer Diagnose bei</td>
+      <td>Observation</td>
+      <td>Kopfschmerzen, die zur Diagnose Meningitis (Condition) führen</td>
+    </tr>
+    <tr>
+      <td>Das Symptom erfordert längerfristige Behandlung oder Beobachtung</td>
+      <td>Condition</td>
+      <td>Anhaltende Kopfschmerzen in Behandlung</td>
+    </tr>
+    <tr>
+      <td>Das Symptom steht stellvertretend für eine noch nicht gestellte Diagnose</td>
+      <td>Condition</td>
+      <td>Anhaltendes Fieber unklarer Ursache</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Wer das Symptom angibt, entscheidet nicht über die Ressource.</p>
+
+<h4 id="präkoordinierte-und-postkoordinierte-symptome">Präkoordinierte und postkoordinierte Symptome</h4>
+
+<p>Ein präkoordinierter Code fasst mehrere Angaben zusammen, z. B. enthält
+„Brustschmerz“ das Symptom und die Körperstelle. Für Symptom-Observations folgt
+dieser Leitfaden dem Symptoms IG, das die <strong>Postkoordination</strong> empfiehlt und eine
+<a href="https://hl7.org/fhir/uv/symptoms/STU1/en/index.html#from-pre-coordinated-to-post-coordinated-best-practices-for-symptom-data-exchange">Tabelle mit weiteren Beispielen</a>
+enthält:</p>
+
+<ul>
+  <li>Das Symptom SOLL in <code class="language-plaintext highlighter-rouge">valueCodeableConcept</code> stehen, Einzelheiten in eigenen
+Elementen: die Körperstelle in <code class="language-plaintext highlighter-rouge">bodySite</code>, weitere wie der Schweregrad in
+<code class="language-plaintext highlighter-rouge">component</code>.</li>
+  <li>Wurde das Symptom ursprünglich mit einem präkoordinierten Code oder als Text
+dokumentiert, MUSS diese Angabe erhalten bleiben
+(<a href="https://hl7.org/fhir/uv/symptoms/STU1/en/exchange.html#symptoms-sending">Symptoms Sending</a>):
+als zusätzliches <code class="language-plaintext highlighter-rouge">Coding</code> mit <code class="language-plaintext highlighter-rouge">userSelected = true</code> oder in
+<code class="language-plaintext highlighter-rouge">valueCodeableConcept.text</code>.</li>
+</ul>
+
+<p>Beispiele mit SNOMED CT:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Präkoordinierter Code</th>
+      <th><code class="language-plaintext highlighter-rouge">valueCodeableConcept</code></th>
+      <th><code class="language-plaintext highlighter-rouge">bodySite</code></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">29857009</code> Chest pain</td>
+      <td><code class="language-plaintext highlighter-rouge">22253000</code> Pain</td>
+      <td><code class="language-plaintext highlighter-rouge">51185008</code> Thoracic structure</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">25064002</code> Headache</td>
+      <td><code class="language-plaintext highlighter-rouge">22253000</code> Pain</td>
+      <td><code class="language-plaintext highlighter-rouge">69536005</code> Head structure</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">10601006</code> Pain in lower limb</td>
+      <td><code class="language-plaintext highlighter-rouge">22253000</code> Pain</td>
+      <td><code class="language-plaintext highlighter-rouge">61685007</code> Lower limb structure</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Die Instanz
+<a href="Observation-mii-exa-symptom-chestpain.html">mii-exa-symptom-chestpain</a> zeigt die
+erste Zeile vollständig. Die Seite
+<a href="symptom-search.html">Symptome finden und auswerten</a> vergleicht sie mit der
+präkoordinierten Variante und beschreibt, wie sich beide finden lassen.</p>
+
 <h4 id="verknüpfung-von-symptomen-und-diagnosen-in-fhir">Verknüpfung von Symptomen und Diagnosen in FHIR</h4>
 
 <p>FHIR bietet mehrere Mechanismen zur Herstellung von Beziehungen zwischen
@@ -407,13 +530,18 @@ repräsentieren.</p>
 Nachweisen ist das Element <code class="language-plaintext highlighter-rouge">Condition.evidence.detail</code>. Dies ermöglicht es
 einer Condition, auf eine oder mehrere Observations (Symptome, Testergebnisse
 oder andere Befunde) zu verweisen, die zur diagnostischen Schlussfolgerung
-beigetragen haben.</p>
+beigetragen haben. Dieses Element ist führend: Stützt ein Symptom eine Diagnose,
+MUSS die Beziehung hier abgebildet werden.</p>
 
 <h5 id="observation-extension-associatedsymptomorcondition">Observation Extension: associatedSymptomOrCondition</h5>
 
-<p>Bei der Dokumentation einer Symptom-Observation kann die Extension
-<code class="language-plaintext highlighter-rouge">associatedSymptomOrCondition</code> dieses Symptom mit einer bekannten oder
-vermuteten Condition verknüpfen, auf die es sich bezieht.</p>
+<p>Die optionale Extension <code class="language-plaintext highlighter-rouge">associatedSymptomOrCondition</code> verknüpft ein Symptom mit
+anderen, gemeinsam auftretenden Symptomen oder mit einer bekannten oder
+vermuteten Condition, auf die es sich bezieht. Sie kann auch die Umkehrung von
+<code class="language-plaintext highlighter-rouge">Condition.evidence.detail</code> angeben, ersetzt diese Beziehung aber nicht und DARF
+ihr NICHT widersprechen. Der Slice entspricht der
+<a href="https://hl7.org/fhir/uv/symptoms/STU1/en/StructureDefinition-SymptomObservation.html">Symptom Observation</a>
+des HL7 Symptoms IG.</p>
 
 <h4 id="konzeptionelles-modell">Konzeptionelles Modell</h4>
 
@@ -478,7 +606,7 @@ Observations gestützt werden.</li>
     </tr>
     <tr>
       <td>Beziehungselement</td>
-      <td>Observation.extension:associatedSymptomOrCondition</td>
+      <td>Observation.extension:associatedSymptomOrCondition (optional)</td>
       <td>Condition.evidence.detail</td>
     </tr>
     <tr>
@@ -488,7 +616,7 @@ Observations gestützt werden.</li>
     </tr>
     <tr>
       <td>Beispielhafte Beziehung</td>
-      <td>Symptom unterstützt eine oder mehrere Conditions</td>
+      <td>Symptom tritt gemeinsam mit anderen Symptomen auf oder bezieht sich auf eine Condition</td>
       <td>Condition verweist auf mehrere unterstützende Observations</td>
     </tr>
   </tbody>
@@ -498,10 +626,11 @@ Observations gestützt werden.</li>
 
 <p>Verwenden Sie <code class="language-plaintext highlighter-rouge">Condition.evidence.detail</code>, um Conditions mit den Observations
 (Symptomen) zu verknüpfen, die sie unterstützen. Optional kann
-<code class="language-plaintext highlighter-rouge">Observation.extension:associatedSymptomOrCondition</code> verwendet werden, um die
-umgekehrte Beziehung anzugeben. Stellen Sie eine konsistente Kodierung,
+<code class="language-plaintext highlighter-rouge">Observation.extension:associatedSymptomOrCondition</code> zusätzlich die umgekehrte
+Beziehung angeben. Führend bleibt <code class="language-plaintext highlighter-rouge">evidence.detail</code>. Stellen Sie eine konsistente Kodierung,
 Provenienz und zeitliche Ausrichtung sicher, um computergestütztes Reasoning
 und Interoperabilität zu unterstützen.</p>
+
 
 
 
@@ -528,10 +657,10 @@ und Interoperabilität zu unterstützen.</p>
 
 
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-17 15:11:00 +0000">
-    2026-12-17
+  <span title="2026-12-18 13:37:00 +0000">
+    2026-12-18
   </span>
 
           <br/>

@@ -7,23 +7,14 @@
     <profile value="http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishableimplementationguide"/>
     <profile value="http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-implementationguide"/>
   </meta>
-  <language value="de"/>
+  <language value="en"/>
   <text>
-    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><div xml:lang="de" lang="de"><hr/><p><b>German</b></p><hr/><p class="res-header-id"><b>Generated Narrative: ImplementationGuide mii-ig-symptom</b></p><a name="mii-ig-symptom"> </a><a name="hcmii-ig-symptom"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: de</p><p style="margin-bottom: 0px">Profils: <a href="http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-shareableimplementationguide.html">CRMI Shareable ImplementationGuide</a>, <a href="http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-publishableimplementationguide.html">CRMI Publishable ImplementationGuide</a>, <a href="http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-implementationguide.html">CRMI ImplementationGuide</a></p></div><h2>MII_IG_Symptom</h2><p>The official URL for this implementation guide is: </p><pre>https://www.medizininformatik-initiative.de/fhir/modul-symptom/ImplementationGuide/mii-ig-symptom</pre><div><p>Medizininformatik Initiative - Modul Symptom</p>
-</div></div><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><p class="res-header-id"><b>Generated Narrative: ImplementationGuide mii-ig-symptom</b></p><a name="en-mii-ig-symptom"> </a><a name="en-hcmii-ig-symptom"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: de</p><p style="margin-bottom: 0px">Profiles: <a href="http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-shareableimplementationguide.html">CRMI Shareable ImplementationGuide</a>, <a href="http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-publishableimplementationguide.html">CRMI Publishable ImplementationGuide</a>, <a href="http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-implementationguide.html">CRMI ImplementationGuide</a></p></div><h2>MII_IG_Symptom</h2><p>The official URL for this implementation guide is: </p><pre>https://www.medizininformatik-initiative.de/fhir/modul-symptom/ImplementationGuide/mii-ig-symptom</pre><div><p>Medizininformatik Initiative - Modul Symptom</p>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><p class="res-header-id"><b>Generated Narrative: ImplementationGuide mii-ig-symptom</b></p><a name="mii-ig-symptom"> </a><a name="hcmii-ig-symptom"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: en</p><p style="margin-bottom: 0px">Profiles: <a href="http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-shareableimplementationguide.html">CRMI Shareable ImplementationGuide</a>, <a href="http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-publishableimplementationguide.html">CRMI Publishable ImplementationGuide</a>, <a href="http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-implementationguide.html">CRMI ImplementationGuide</a></p></div><h2>MII_IG_Symptom</h2><p>The official URL for this implementation guide is: </p><pre>https://www.medizininformatik-initiative.de/fhir/modul-symptom/ImplementationGuide/mii-ig-symptom</pre><div><p>Medizininformatik Initiative - Modul Symptom</p>
+</div></div><div xml:lang="de" lang="de"><hr/><p><b>German</b></p><hr/><p class="res-header-id"><b>Generated Narrative: ImplementationGuide mii-ig-symptom</b></p><a name="de-mii-ig-symptom"> </a><a name="de-hcmii-ig-symptom"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: en</p><p style="margin-bottom: 0px">Profils: <a href="http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-shareableimplementationguide.html">CRMI Shareable ImplementationGuide</a>, <a href="http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-publishableimplementationguide.html">CRMI Publishable ImplementationGuide</a>, <a href="http://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/StructureDefinition-crmi-implementationguide.html">CRMI ImplementationGuide</a></p></div><h2>MII_IG_Symptom</h2><p>The official URL for this implementation guide is: </p><pre>https://www.medizininformatik-initiative.de/fhir/modul-symptom/ImplementationGuide/mii-ig-symptom</pre><div><p>Medizininformatik Initiative - Modul Symptom</p>
 </div></div></div>
   </text>
-  <extension url="https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-ex-meta-license-codeable">
-    <valueCodeableConcept>
-      <coding>
-        <system value="http://spdx.org/licenses/"/>
-        <code value="CC-BY-4.0"/>
-        <display value="Creative Commons Attribution 4.0 International License"/>
-      </coding>
-    </valueCodeableConcept>
-  </extension>
   <extension url="http://hl7.org/fhir/StructureDefinition/resource-approvalDate">
-    <valueDate value="2026-09-11"/>
+    <valueDate value="2026-12-18"/>
   </extension>
   <extension url="http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability">
     <valueCode value="shareable"/>
@@ -35,6 +26,7 @@
     <valueCodeableConcept>
       <coding>
         <system value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes"/>
+        <version value="3.0.0"/>
         <code value="package"/>
         <display value="Package"/>
       </coding>
@@ -45,7 +37,7 @@
       <valueId value="de.medizininformatikinitiative.kerndatensatz.symptom"/>
     </extension>
     <extension url="version">
-      <valueString value="2027.0.0-ballot"/>
+      <valueString value="2027.0.0"/>
     </extension>
     <extension url="uri">
       <valueUri value="https://www.medizininformatik-initiative.de/fhir/modul-symptom"/>
@@ -131,12 +123,12 @@
     </valueCodeableConcept>
   </extension>
   <url value="https://www.medizininformatik-initiative.de/fhir/modul-symptom/ImplementationGuide/mii-ig-symptom"/>
-  <version value="2027.0.0-ballot"/>
+  <version value="2027.0.0"/>
   <name value="MII_IG_Symptom"/>
   <title value="MII IG Symptom"/>
   <status value="active"/>
   <experimental value="false"/>
-  <date value="2026-09-11"/>
+  <date value="2026-12-18"/>
   <publisher value="Medizininformatik Initiative"/>
   <contact>
     <name value="Medizininformatik Initiative"/>
@@ -208,7 +200,7 @@
         <valueCode value="releaselabel"/>
       </extension>
       <extension url="value">
-        <valueString value="ci-build"/>
+        <valueString value="Release"/>
       </extension>
     </extension>
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
@@ -216,7 +208,7 @@
         <valueCode value="i18n-default-lang"/>
       </extension>
       <extension url="value">
-        <valueString value="de"/>
+        <valueString value="en"/>
       </extension>
     </extension>
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
@@ -224,7 +216,7 @@
         <valueCode value="i18n-lang"/>
       </extension>
       <extension url="value">
-        <valueString value="en"/>
+        <valueString value="de"/>
       </extension>
     </extension>
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
@@ -232,7 +224,7 @@
         <valueCode value="translation-sources"/>
       </extension>
       <extension url="value">
-        <valueString value="input/translations/en"/>
+        <valueString value="input/translations/de"/>
       </extension>
     </extension>
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
@@ -589,6 +581,28 @@
     </extension>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Condition"/>
+      </extension>
+      <reference>
+        <reference value="Condition/mii-exa-symptom-vitreoretinochoroidopathy"/>
+      </reference>
+      <name value="Beispiel Condition (Vitreoretinochoroidopathie)"/>
+      <description value="Condition Autosomal-dominante Vitreoretinochoroidopathie. Der genaue Beginn ist unbekannt, daher ist die Lebensphase des Beginns angegeben."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Condition"/>
+      </extension>
+      <reference>
+        <reference value="Condition/mii-exa-symptom-chestpain-condition"/>
+      </reference>
+      <name value="Beispiel Condition (wiederkehrender Brustschmerz)"/>
+      <description value="Wiederkehrender Brustschmerz, der längerfristig beobachtet wird und für den noch keine Diagnose gestellt ist. evidence.detail verweist auf die zugrundeliegende Observation."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
         <valueString value="Observation"/>
       </extension>
       <reference>
@@ -743,10 +757,98 @@
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-symptom-blood-pressure"/>
+      </reference>
+      <name value="Beispiel Messung mit Komponenten (Blutdruck)"/>
+      <description value="Blutdruckmessung mit systolischem und diastolischem Wert als Komponenten, konform zum FHIR-Profil Blood Pressure."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-symptom-arachnodactyly"/>
+      </reference>
+      <name value="Beispiel Phänotyp-Observation (Arachnodaktylie)"/>
+      <description value="Phänotyp Arachnodaktylie, kodiert mit HPO. Der Wert gibt an, dass das Merkmal vorhanden ist."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-symptom-pectus-excavatum-absent"/>
+      </reference>
+      <name value="Beispiel Phänotyp-Observation (Trichterbrust, abwesend)"/>
+      <description value="Phänotyp Trichterbrust (Pectus excavatum), kodiert mit HPO. Der Wert gibt an, dass das Merkmal untersucht wurde und nicht vorhanden ist."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-symptom-chestpain"/>
+      </reference>
+      <name value="Beispiel Symptom-Observation (Brustschmerz)"/>
+      <description value="Symptom Brustschmerz, postkoordiniert nach dem HL7 Symptoms IG: Symptom in value, Körperstelle in bodySite, Schweregrad in component. Der ursprünglich dokumentierte präkoordinierte Code ist als zweites Coding mit userSelected angegeben."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-symptom-chestpain-precoordinated"/>
+      </reference>
+      <name value="Beispiel Symptom-Observation (Brustschmerz, präkoordiniert)"/>
+      <description value="Symptom Brustschmerz, präkoordiniert: Ein einziger SNOMED-CT-Code enthält Symptom und Körperstelle."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Encounter"/>
+      </extension>
+      <reference>
+        <reference value="Encounter/mii-exa-symptom-encounter-1"/>
+      </reference>
+      <name value="Beispiel-Kontakt 1 (synthetisch)"/>
+      <description value="Synthetischer ambulanter Kontakt. Bezug: Funktionsassessments."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Encounter"/>
+      </extension>
+      <reference>
+        <reference value="Encounter/mii-exa-symptom-encounter-2"/>
+      </reference>
+      <name value="Beispiel-Kontakt 2 (synthetisch)"/>
+      <description value="Synthetischer ambulanter Kontakt. Bezug: Beispiele zu Brustschmerz, Blutdruck und Arachnodaktylie."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Encounter"/>
+      </extension>
+      <reference>
+        <reference value="Encounter/mii-exa-symptom-encounter-3"/>
+      </reference>
+      <name value="Beispiel-Kontakt 3 (synthetisch)"/>
+      <description value="Synthetischer ambulanter Kontakt. Bezug: Condition zur Vitreoretinochoroidopathie."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
         <valueString value="Patient"/>
       </extension>
       <reference>
-        <reference value="Patient/example"/>
+        <reference value="Patient/mii-exa-symptom-patient-1"/>
       </reference>
       <name value="Beispiel-Patient (synthetisch)"/>
       <description value="Synthetischer Minimal-Patient, auf den die Beispiel-Observations dieses Moduls verweisen. Kein realer Patientenbezug."/>
@@ -757,7 +859,7 @@
         <valueString value="Patient"/>
       </extension>
       <reference>
-        <reference value="Patient/example-patient"/>
+        <reference value="Patient/mii-exa-symptom-patient-2"/>
       </reference>
       <name value="Beispiel-Patientin (synthetisch)"/>
       <description value="Synthetische Minimal-Patientin, auf die das Beispiel der Condition dieses Moduls verweist. Kein realer Patientenbezug."/>
@@ -771,7 +873,7 @@
         <reference value="CapabilityStatement/mii-cps-symptom-capabilitystatement"/>
       </reference>
       <name value="MII CPS Symptom CapabilityStatement"/>
-      <description value="Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktionen die ein konformes System unterstützen muss, um das Modul Symptom/klinischer Phänotyp der Medizininformatik Initiative zu implementieren."/>
+      <description value="Das vorliegende CapabilityStatement beschreibt die Interaktionen, Profile und Suchparameter, die ein konformes System unterstützen muss, sollte oder kann, um das Modul Symptom/klinischer Phänotyp der Medizininformatik Initiative zu implementieren."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -782,7 +884,18 @@
         <reference value="StructureDefinition/mii-lm-symptom"/>
       </reference>
       <name value="MII LM Symptom"/>
-      <description value="Logische Repräsentation des Basismoduls Symptom/klinischer Phänotyp"/>
+      <description value="Logische Repräsentation des Erweiterungsmoduls Symptom/klinischer Phänotyp"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource:abstract"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/mii-pr-symptom-condition"/>
+      </reference>
+      <name value="MII PR Symptom Condition"/>
+      <description value="Klinische Zustände, Probleme, Diagnosen oder andere Ereignisse und Situationen. Conditions können als Beschreibung von Krankheiten von Health Professionals dokumentiert sein. Ein Symptom wird nur dann als Condition abgebildet, wenn es längerfristig behandelt oder beobachtet wird oder für eine noch nicht gestellte Diagnose steht, sonst als Observation."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -809,35 +922,14 @@
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="Observation"/>
+        <valueString value="StructureDefinition:resource:abstract"/>
       </extension>
       <reference>
-        <reference value="Observation/mii-exa-symptom-arachnodactyly"/>
+        <reference value="StructureDefinition/mii-pr-symptom-observation"/>
       </reference>
-      <name value="mii-exa-symptom-arachnodactyly"/>
-      <description value="Observation Phänotyp Arachnodactyly"/>
-      <exampleBoolean value="true"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="Observation"/>
-      </extension>
-      <reference>
-        <reference value="Observation/mii-exa-symptom-chestpain"/>
-      </reference>
-      <name value="mii-exa-symptom-chestpain"/>
-      <description value="Observation Symptom Chest Pain"/>
-      <exampleBoolean value="true"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="Condition"/>
-      </extension>
-      <reference>
-        <reference value="Condition/mii-exa-symptom-vitreoretinochoroidopathy"/>
-      </reference>
-      <name value="mii-exa-symptom-vitreoretinochoroidopathy"/>
-      <exampleBoolean value="true"/>
+      <name value="MII PR Symptom Observation"/>
+      <description value="Messungen oder Zuweisungen zu einem Patienten. Die meisten Beobachtungen sind einfache Entity/Value Paare, sie können aber auch komplex hierarchisch aufgebaut sein."/>
+      <exampleBoolean value="false"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
@@ -849,50 +941,28 @@
       <name value="mii-param-symptom-manifest"/>
       <exampleBoolean value="false"/>
     </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="StructureDefinition:resource:abstract"/>
-      </extension>
-      <reference>
-        <reference value="StructureDefinition/mii-pr-symptom-condition"/>
-      </reference>
-      <name value="MII_PR_Symptom_Condition"/>
-      <description value="Klinische Zustände, Probleme, Diagnosen oder andere Ereignisse und Situationen. Conditions können als Beschreibung von Krankheiten von Health Professionals dokumentiert sein. Conditions können im Rahmen einer Anamnese vom Patienten selber geäußert werden (Symptom)."/>
-      <exampleBoolean value="false"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="StructureDefinition:resource:abstract"/>
-      </extension>
-      <reference>
-        <reference value="StructureDefinition/mii-pr-symptom-observation"/>
-      </reference>
-      <name value="MII_PR_Symptom_Observation"/>
-      <description value="Messungen oder Zuweisungen zu einem Patienten. Die meisten Beobachtungen sind einfache Entity/Value Paare, sie können aber auch komplex hierarchisch aufgebaut sein."/>
-      <exampleBoolean value="false"/>
-    </resource>
     <page>
       <nameUrl value="toc.html"/>
       <title value="Table of Contents">
         <extension url="http://hl7.org/fhir/StructureDefinition/translation">
           <extension url="lang">
-            <valueCode value="en"/>
+            <valueCode value="de"/>
           </extension>
           <extension url="content">
-            <valueString value="Table of Contents"/>
+            <valueString value="Inhaltsverzeichnis"/>
           </extension>
         </extension>
       </title>
       <generation value="html"/>
       <page>
         <nameUrl value="index.html"/>
-        <title value="Startseite">
+        <title value="Home">
           <extension url="http://hl7.org/fhir/StructureDefinition/translation">
             <extension url="lang">
-              <valueCode value="en"/>
+              <valueCode value="de"/>
             </extension>
             <extension url="content">
-              <valueString value="Home"/>
+              <valueString value="Startseite"/>
             </extension>
           </extension>
         </title>
@@ -900,26 +970,40 @@
       </page>
       <page>
         <nameUrl value="guidance.html"/>
-        <title value="Anleitung">
+        <title value="Guidance">
           <extension url="http://hl7.org/fhir/StructureDefinition/translation">
             <extension url="lang">
-              <valueCode value="en"/>
+              <valueCode value="de"/>
             </extension>
             <extension url="content">
-              <valueString value="Guidance"/>
+              <valueString value="Anleitung"/>
             </extension>
           </extension>
         </title>
         <generation value="markdown"/>
         <page>
           <nameUrl value="implementer-guidance.html"/>
-          <title value="Anleitung für Implementierende">
+          <title value="Guidance for Implementers">
             <extension url="http://hl7.org/fhir/StructureDefinition/translation">
               <extension url="lang">
-                <valueCode value="en"/>
+                <valueCode value="de"/>
               </extension>
               <extension url="content">
-                <valueString value="Guidance for Implementers"/>
+                <valueString value="Anleitung für Implementierende"/>
+              </extension>
+            </extension>
+          </title>
+          <generation value="markdown"/>
+        </page>
+        <page>
+          <nameUrl value="symptom-search.html"/>
+          <title value="Finding and Analyzing Symptoms">
+            <extension url="http://hl7.org/fhir/StructureDefinition/translation">
+              <extension url="lang">
+                <valueCode value="de"/>
+              </extension>
+              <extension url="content">
+                <valueString value="Symptome finden und auswerten"/>
               </extension>
             </extension>
           </title>
@@ -927,13 +1011,13 @@
         </page>
         <page>
           <nameUrl value="uml-diagrams.html"/>
-          <title value="UML-Diagramme">
+          <title value="UML Diagrams">
             <extension url="http://hl7.org/fhir/StructureDefinition/translation">
               <extension url="lang">
-                <valueCode value="en"/>
+                <valueCode value="de"/>
               </extension>
               <extension url="content">
-                <valueString value="UML Diagrams"/>
+                <valueString value="UML-Diagramme"/>
               </extension>
             </extension>
           </title>
@@ -942,13 +1026,13 @@
       </page>
       <page>
         <nameUrl value="security-and-privacy.html"/>
-        <title value="Sicherheit und Datenschutz">
+        <title value="Security and Privacy">
           <extension url="http://hl7.org/fhir/StructureDefinition/translation">
             <extension url="lang">
-              <valueCode value="en"/>
+              <valueCode value="de"/>
             </extension>
             <extension url="content">
-              <valueString value="Security and Privacy"/>
+              <valueString value="Sicherheit und Datenschutz"/>
             </extension>
           </extension>
         </title>
@@ -956,13 +1040,13 @@
       </page>
       <page>
         <nameUrl value="profiles.html"/>
-        <title value="Profile">
+        <title value="Profiles">
           <extension url="http://hl7.org/fhir/StructureDefinition/translation">
             <extension url="lang">
-              <valueCode value="en"/>
+              <valueCode value="de"/>
             </extension>
             <extension url="content">
-              <valueString value="Profiles"/>
+              <valueString value="Profile"/>
             </extension>
           </extension>
         </title>
@@ -970,13 +1054,13 @@
       </page>
       <page>
         <nameUrl value="capability-statements.html"/>
-        <title value="CapabilityStatements">
+        <title value="Capability Statements">
           <extension url="http://hl7.org/fhir/StructureDefinition/translation">
             <extension url="lang">
-              <valueCode value="en"/>
+              <valueCode value="de"/>
             </extension>
             <extension url="content">
-              <valueString value="Capability Statements"/>
+              <valueString value="CapabilityStatements"/>
             </extension>
           </extension>
         </title>
@@ -984,13 +1068,13 @@
       </page>
       <page>
         <nameUrl value="logical-models.html"/>
-        <title value="Logische Modelle">
+        <title value="Logical Models">
           <extension url="http://hl7.org/fhir/StructureDefinition/translation">
             <extension url="lang">
-              <valueCode value="en"/>
+              <valueCode value="de"/>
             </extension>
             <extension url="content">
-              <valueString value="Logical Models"/>
+              <valueString value="Logische Modelle"/>
             </extension>
           </extension>
         </title>
@@ -998,13 +1082,13 @@
       </page>
       <page>
         <nameUrl value="examples.html"/>
-        <title value="Beispiele">
+        <title value="Examples">
           <extension url="http://hl7.org/fhir/StructureDefinition/translation">
             <extension url="lang">
-              <valueCode value="en"/>
+              <valueCode value="de"/>
             </extension>
             <extension url="content">
-              <valueString value="Examples"/>
+              <valueString value="Beispiele"/>
             </extension>
           </extension>
         </title>
@@ -1015,7 +1099,7 @@
         <title value="Downloads">
           <extension url="http://hl7.org/fhir/StructureDefinition/translation">
             <extension url="lang">
-              <valueCode value="en"/>
+              <valueCode value="de"/>
             </extension>
             <extension url="content">
               <valueString value="Downloads"/>
@@ -1026,13 +1110,13 @@
       </page>
       <page>
         <nameUrl value="changes.html"/>
-        <title value="Änderungshistorie">
+        <title value="Changelog">
           <extension url="http://hl7.org/fhir/StructureDefinition/translation">
             <extension url="lang">
-              <valueCode value="en"/>
+              <valueCode value="de"/>
             </extension>
             <extension url="content">
-              <valueString value="Changelog"/>
+              <valueString value="Änderungshistorie"/>
             </extension>
           </extension>
         </title>
@@ -1040,13 +1124,13 @@
       </page>
       <page>
         <nameUrl value="version-history.html"/>
-        <title value="Versionierung">
+        <title value="Versioning">
           <extension url="http://hl7.org/fhir/StructureDefinition/translation">
             <extension url="lang">
-              <valueCode value="en"/>
+              <valueCode value="de"/>
             </extension>
             <extension url="content">
-              <valueString value="Versioning"/>
+              <valueString value="Versionierung"/>
             </extension>
           </extension>
         </title>
@@ -1054,13 +1138,13 @@
       </page>
       <page>
         <nameUrl value="ImplementationGuide-mii-ig-symptom.html"/>
-        <title value="MII ImplementationGuide Ressource">
+        <title value="MII ImplementationGuide Resource">
           <extension url="http://hl7.org/fhir/StructureDefinition/translation">
             <extension url="lang">
-              <valueCode value="en"/>
+              <valueCode value="de"/>
             </extension>
             <extension url="content">
-              <valueString value="MII ImplementationGuide Resource"/>
+              <valueString value="MII ImplementationGuide Ressource"/>
             </extension>
           </extension>
         </title>
@@ -1068,13 +1152,13 @@
       </page>
       <page>
         <nameUrl value="translationinfo.html"/>
-        <title value="Hinweise zur Übersetzung">
+        <title value="Translation Information">
           <extension url="http://hl7.org/fhir/StructureDefinition/translation">
             <extension url="lang">
-              <valueCode value="en"/>
+              <valueCode value="de"/>
             </extension>
             <extension url="content">
-              <valueString value="Translation Information"/>
+              <valueString value="Hinweise zur Übersetzung"/>
             </extension>
           </extension>
         </title>

@@ -1,8 +1,6 @@
-# MII ImplementationGuide Resource - MII IG Symptom v2027.0.0-ballot
+# MII ImplementationGuide Resource - MII IG Symptom v2027.0.0
 
 ## MII ImplementationGuide Resource
-
-This page includes translations from the original source language in which the guide was authored. Information on these translations and instructions on how to provide feedback on the translations can be found [here](translationinfo.md).
 
 This ImplementationGuide resource defines the technical details of this publication, including dependencies and publishing parameters.
 
@@ -26,7 +24,7 @@ This IG contains the following dependencies on other IGs.
 
 
 
-> **Where the versions come from.** Every package in the table is pinned directly in [`sushi-config.yaml`](https://github.com/medizininformatik-initiative/kerndatensatzmodul-symptome/blob/main/sushi-config.yaml) (`dependencies:`) — including `hl7.terminology.r4` (THO) and `hl7.fhir.uv.extensions.r4`, and those two deliberately so: the IG Publisher's [automatic-packages rule](https://build.fhir.org/ig/FHIR/ig-guidance/versions.html#automatic-packages) consults only this guide's **own** dependency list, so without a direct pin every build would silently inject the latest THO/extensions release — a version pinned by the MII meta package alone cannot control the build (verified in the publisher source at the pinned release). A weekly check warns when these two pins drift from what the pinned meta package ships, and the exact versions a concrete build used are recorded in its `qa-versions.json` output.
+> **Where the versions come from.** Every package in the table is pinned directly in [`sushi-config.yaml`](https://github.com/medizininformatik-initiative/kerndatensatzmodul-symptome/blob/master/sushi-config.yaml) (`dependencies:`) — including `hl7.terminology.r4` (THO) and `hl7.fhir.uv.extensions.r4`, and those two deliberately so: the IG Publisher's [automatic-packages rule](https://build.fhir.org/ig/FHIR/ig-guidance/versions.html#automatic-packages) consults only this guide's **own** dependency list, so without a direct pin every build would silently inject the latest THO/extensions release — a version pinned by the MII meta package alone cannot control the build (verified in the publisher source at the pinned release). A weekly check warns when these two pins drift from what the pinned meta package ships, and the exact versions a concrete build used are recorded in its `qa-versions.json` output.
 
 ### Global Profiles
 
@@ -40,24 +38,28 @@ This publication includes IP covered under the following statements.
 
 * This material contains content from [LOINC](http://loinc.org). LOINC is copyright © 1995-2020, Regenstrief Institute, Inc. and the Logical Observation Identifiers Names and Codes (LOINC) Committee and is available at no cost under the [license](http://loinc.org/license). LOINC® is a registered United States trademark of Regenstrief Institute, Inc.
 
-* LOINC: [Observation/mii-exa-symptom-arachnodactyly](Observation-mii-exa-symptom-arachnodactyly.md), [Observation/mii-exa-symptom-barthel-index-bathing](Observation-mii-exa-symptom-barthel-index-bathing.md)... Show 12 more, [Observation/mii-exa-symptom-barthel-index-bladder](Observation-mii-exa-symptom-barthel-index-bladder.md), [Observation/mii-exa-symptom-barthel-index-bowel](Observation-mii-exa-symptom-barthel-index-bowel.md), [Observation/mii-exa-symptom-barthel-index-collection](Observation-mii-exa-symptom-barthel-index-collection.md), [Observation/mii-exa-symptom-barthel-index-dressing](Observation-mii-exa-symptom-barthel-index-dressing.md), [Observation/mii-exa-symptom-barthel-index-feeding](Observation-mii-exa-symptom-barthel-index-feeding.md), [Observation/mii-exa-symptom-barthel-index-grooming](Observation-mii-exa-symptom-barthel-index-grooming.md), [Observation/mii-exa-symptom-barthel-index-mobility](Observation-mii-exa-symptom-barthel-index-mobility.md), [Observation/mii-exa-symptom-barthel-index-stairs](Observation-mii-exa-symptom-barthel-index-stairs.md), [Observation/mii-exa-symptom-barthel-index-toileting](Observation-mii-exa-symptom-barthel-index-toileting.md), [Observation/mii-exa-symptom-barthel-index-total](Observation-mii-exa-symptom-barthel-index-total.md), [Observation/mii-exa-symptom-barthel-index-transfer](Observation-mii-exa-symptom-barthel-index-transfer.md) and [Observation/mii-exa-symptom-chestpain](Observation-mii-exa-symptom-chestpain.md)
+* LOINC: [Observation/mii-exa-symptom-arachnodactyly](Observation-mii-exa-symptom-arachnodactyly.md), [Observation/mii-exa-symptom-barthel-index-bathing](Observation-mii-exa-symptom-barthel-index-bathing.md)... Show 15 more, [Observation/mii-exa-symptom-barthel-index-bladder](Observation-mii-exa-symptom-barthel-index-bladder.md), [Observation/mii-exa-symptom-barthel-index-bowel](Observation-mii-exa-symptom-barthel-index-bowel.md), [Observation/mii-exa-symptom-barthel-index-collection](Observation-mii-exa-symptom-barthel-index-collection.md), [Observation/mii-exa-symptom-barthel-index-dressing](Observation-mii-exa-symptom-barthel-index-dressing.md), [Observation/mii-exa-symptom-barthel-index-feeding](Observation-mii-exa-symptom-barthel-index-feeding.md), [Observation/mii-exa-symptom-barthel-index-grooming](Observation-mii-exa-symptom-barthel-index-grooming.md), [Observation/mii-exa-symptom-barthel-index-mobility](Observation-mii-exa-symptom-barthel-index-mobility.md), [Observation/mii-exa-symptom-barthel-index-stairs](Observation-mii-exa-symptom-barthel-index-stairs.md), [Observation/mii-exa-symptom-barthel-index-toileting](Observation-mii-exa-symptom-barthel-index-toileting.md), [Observation/mii-exa-symptom-barthel-index-total](Observation-mii-exa-symptom-barthel-index-total.md), [Observation/mii-exa-symptom-barthel-index-transfer](Observation-mii-exa-symptom-barthel-index-transfer.md), [Observation/mii-exa-symptom-blood-pressure](Observation-mii-exa-symptom-blood-pressure.md), [Observation/mii-exa-symptom-chestpain](Observation-mii-exa-symptom-chestpain.md), [Observation/mii-exa-symptom-chestpain-precoordinated](Observation-mii-exa-symptom-chestpain-precoordinated.md) and [Observation/mii-exa-symptom-pectus-excavatum-absent](Observation-mii-exa-symptom-pectus-excavatum-absent.md)
 
 
 * This material contains content that is copyright of SNOMED International. Implementers of these specifications must have the appropriate SNOMED CT Affiliate license - for more information contact [https://www.snomed.org/get-snomed](https://www.snomed.org/get-snomed) or [info@snomed.org](mailto:info@snomed.org).
 
-* [SNOMED Clinical Terms&reg; (SNOMED CT&reg;)](http://hl7.org/fhir/R4/codesystem-snomedct.html): [Condition/mii-exa-symptom-vitreoretinochoroidopathy](Condition-mii-exa-symptom-vitreoretinochoroidopathy.md), [MII_PR_Symptom_Condition](StructureDefinition-mii-pr-symptom-condition.md)... Show 5 more, [MII_PR_Symptom_Observation](StructureDefinition-mii-pr-symptom-observation.md), [Observation/mii-exa-symptom-barthel-index-total](Observation-mii-exa-symptom-barthel-index-total.md), [Observation/mii-exa-symptom-chestpain](Observation-mii-exa-symptom-chestpain.md), [Observation/mii-exa-symptom-whodas-collection](Observation-mii-exa-symptom-whodas-collection.md) and [Observation/mii-exa-symptom-whodas-total](Observation-mii-exa-symptom-whodas-total.md)
+* [SNOMED Clinical Terms&reg; (SNOMED CT&reg;)](http://hl7.org/fhir/R4/codesystem-snomedct.html): [Condition/mii-exa-symptom-chestpain-condition](Condition-mii-exa-symptom-chestpain-condition.md), [Condition/mii-exa-symptom-vitreoretinochoroidopathy](Condition-mii-exa-symptom-vitreoretinochoroidopathy.md)... Show 7 more, [MII_PR_Symptom_Condition](StructureDefinition-mii-pr-symptom-condition.md), [MII_PR_Symptom_Observation](StructureDefinition-mii-pr-symptom-observation.md), [Observation/mii-exa-symptom-barthel-index-total](Observation-mii-exa-symptom-barthel-index-total.md), [Observation/mii-exa-symptom-chestpain](Observation-mii-exa-symptom-chestpain.md), [Observation/mii-exa-symptom-chestpain-precoordinated](Observation-mii-exa-symptom-chestpain-precoordinated.md), [Observation/mii-exa-symptom-whodas-collection](Observation-mii-exa-symptom-whodas-collection.md) and [Observation/mii-exa-symptom-whodas-total](Observation-mii-exa-symptom-whodas-total.md)
 
 
 * This material derives from the HL7 Terminology (THO). THO is copyright ©1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: [https://terminology.hl7.org/license.html](https://terminology.hl7.org/license.html)
 
-* [Condition Clinical Status Codes](http://terminology.hl7.org/7.5.0/CodeSystem-condition-clinical.html): [Condition/mii-exa-symptom-vitreoretinochoroidopathy](Condition-mii-exa-symptom-vitreoretinochoroidopathy.md)
-* [ConditionVerificationStatus](http://terminology.hl7.org/7.5.0/CodeSystem-condition-ver-status.html): [Condition/mii-exa-symptom-vitreoretinochoroidopathy](Condition-mii-exa-symptom-vitreoretinochoroidopathy.md)
-* [Observation Category Codes](http://terminology.hl7.org/7.5.0/CodeSystem-observation-category.html): [MII_PR_Symptom_Functional_Assessment_Collection](StructureDefinition-mii-pr-symptom-functional-assessment-collection.md), [MII_PR_Symptom_Functional_Assessment_Observation](StructureDefinition-mii-pr-symptom-functional-assessment-observation.md)... Show 14 more, [Observation/mii-exa-symptom-barthel-index-bathing](Observation-mii-exa-symptom-barthel-index-bathing.md), [Observation/mii-exa-symptom-barthel-index-bladder](Observation-mii-exa-symptom-barthel-index-bladder.md), [Observation/mii-exa-symptom-barthel-index-bowel](Observation-mii-exa-symptom-barthel-index-bowel.md), [Observation/mii-exa-symptom-barthel-index-collection](Observation-mii-exa-symptom-barthel-index-collection.md), [Observation/mii-exa-symptom-barthel-index-dressing](Observation-mii-exa-symptom-barthel-index-dressing.md), [Observation/mii-exa-symptom-barthel-index-feeding](Observation-mii-exa-symptom-barthel-index-feeding.md), [Observation/mii-exa-symptom-barthel-index-grooming](Observation-mii-exa-symptom-barthel-index-grooming.md), [Observation/mii-exa-symptom-barthel-index-mobility](Observation-mii-exa-symptom-barthel-index-mobility.md), [Observation/mii-exa-symptom-barthel-index-stairs](Observation-mii-exa-symptom-barthel-index-stairs.md), [Observation/mii-exa-symptom-barthel-index-toileting](Observation-mii-exa-symptom-barthel-index-toileting.md), [Observation/mii-exa-symptom-barthel-index-total](Observation-mii-exa-symptom-barthel-index-total.md), [Observation/mii-exa-symptom-barthel-index-transfer](Observation-mii-exa-symptom-barthel-index-transfer.md), [Observation/mii-exa-symptom-whodas-collection](Observation-mii-exa-symptom-whodas-collection.md) and [Observation/mii-exa-symptom-whodas-total](Observation-mii-exa-symptom-whodas-total.md)
+* [Condition Category Codes](http://terminology.hl7.org/7.5.0/CodeSystem-condition-category.html): [Condition/mii-exa-symptom-chestpain-condition](Condition-mii-exa-symptom-chestpain-condition.md) and [Condition/mii-exa-symptom-vitreoretinochoroidopathy](Condition-mii-exa-symptom-vitreoretinochoroidopathy.md)
+* [Condition Clinical Status Codes](http://terminology.hl7.org/7.5.0/CodeSystem-condition-clinical.html): [Condition/mii-exa-symptom-chestpain-condition](Condition-mii-exa-symptom-chestpain-condition.md) and [Condition/mii-exa-symptom-vitreoretinochoroidopathy](Condition-mii-exa-symptom-vitreoretinochoroidopathy.md)
+* [ConditionVerificationStatus](http://terminology.hl7.org/7.5.0/CodeSystem-condition-ver-status.html): [Condition/mii-exa-symptom-chestpain-condition](Condition-mii-exa-symptom-chestpain-condition.md) and [Condition/mii-exa-symptom-vitreoretinochoroidopathy](Condition-mii-exa-symptom-vitreoretinochoroidopathy.md)
+* [Observation Category Codes](http://terminology.hl7.org/7.5.0/CodeSystem-observation-category.html): [MII_PR_Symptom_Functional_Assessment_Collection](StructureDefinition-mii-pr-symptom-functional-assessment-collection.md), [MII_PR_Symptom_Functional_Assessment_Observation](StructureDefinition-mii-pr-symptom-functional-assessment-observation.md)... Show 17 more, [Observation/mii-exa-symptom-arachnodactyly](Observation-mii-exa-symptom-arachnodactyly.md), [Observation/mii-exa-symptom-barthel-index-bathing](Observation-mii-exa-symptom-barthel-index-bathing.md), [Observation/mii-exa-symptom-barthel-index-bladder](Observation-mii-exa-symptom-barthel-index-bladder.md), [Observation/mii-exa-symptom-barthel-index-bowel](Observation-mii-exa-symptom-barthel-index-bowel.md), [Observation/mii-exa-symptom-barthel-index-collection](Observation-mii-exa-symptom-barthel-index-collection.md), [Observation/mii-exa-symptom-barthel-index-dressing](Observation-mii-exa-symptom-barthel-index-dressing.md), [Observation/mii-exa-symptom-barthel-index-feeding](Observation-mii-exa-symptom-barthel-index-feeding.md), [Observation/mii-exa-symptom-barthel-index-grooming](Observation-mii-exa-symptom-barthel-index-grooming.md), [Observation/mii-exa-symptom-barthel-index-mobility](Observation-mii-exa-symptom-barthel-index-mobility.md), [Observation/mii-exa-symptom-barthel-index-stairs](Observation-mii-exa-symptom-barthel-index-stairs.md), [Observation/mii-exa-symptom-barthel-index-toileting](Observation-mii-exa-symptom-barthel-index-toileting.md), [Observation/mii-exa-symptom-barthel-index-total](Observation-mii-exa-symptom-barthel-index-total.md), [Observation/mii-exa-symptom-barthel-index-transfer](Observation-mii-exa-symptom-barthel-index-transfer.md), [Observation/mii-exa-symptom-blood-pressure](Observation-mii-exa-symptom-blood-pressure.md), [Observation/mii-exa-symptom-pectus-excavatum-absent](Observation-mii-exa-symptom-pectus-excavatum-absent.md), [Observation/mii-exa-symptom-whodas-collection](Observation-mii-exa-symptom-whodas-collection.md) and [Observation/mii-exa-symptom-whodas-total](Observation-mii-exa-symptom-whodas-total.md)
+* [identifierType](http://terminology.hl7.org/7.5.0/CodeSystem-v2-0203.html): [Encounter/mii-exa-symptom-encounter-1](Encounter-mii-exa-symptom-encounter-1.md), [Encounter/mii-exa-symptom-encounter-2](Encounter-mii-exa-symptom-encounter-2.md), [Encounter/mii-exa-symptom-encounter-3](Encounter-mii-exa-symptom-encounter-3.md), [Patient/mii-exa-symptom-patient-1](Patient-mii-exa-symptom-patient-1.md) and [Patient/mii-exa-symptom-patient-2](Patient-mii-exa-symptom-patient-2.md)
+* [ActCode](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActCode.html): [Encounter/mii-exa-symptom-encounter-1](Encounter-mii-exa-symptom-encounter-1.md), [Encounter/mii-exa-symptom-encounter-2](Encounter-mii-exa-symptom-encounter-2.md) and [Encounter/mii-exa-symptom-encounter-3](Encounter-mii-exa-symptom-encounter-3.md)
+* [ActReason](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html): [Condition/mii-exa-symptom-chestpain-condition](Condition-mii-exa-symptom-chestpain-condition.md), [Condition/mii-exa-symptom-vitreoretinochoroidopathy](Condition-mii-exa-symptom-vitreoretinochoroidopathy.md)... Show 24 more, [Encounter/mii-exa-symptom-encounter-1](Encounter-mii-exa-symptom-encounter-1.md), [Encounter/mii-exa-symptom-encounter-2](Encounter-mii-exa-symptom-encounter-2.md), [Encounter/mii-exa-symptom-encounter-3](Encounter-mii-exa-symptom-encounter-3.md), [Observation/mii-exa-symptom-arachnodactyly](Observation-mii-exa-symptom-arachnodactyly.md), [Observation/mii-exa-symptom-barthel-index-bathing](Observation-mii-exa-symptom-barthel-index-bathing.md), [Observation/mii-exa-symptom-barthel-index-bladder](Observation-mii-exa-symptom-barthel-index-bladder.md), [Observation/mii-exa-symptom-barthel-index-bowel](Observation-mii-exa-symptom-barthel-index-bowel.md), [Observation/mii-exa-symptom-barthel-index-collection](Observation-mii-exa-symptom-barthel-index-collection.md), [Observation/mii-exa-symptom-barthel-index-dressing](Observation-mii-exa-symptom-barthel-index-dressing.md), [Observation/mii-exa-symptom-barthel-index-feeding](Observation-mii-exa-symptom-barthel-index-feeding.md), [Observation/mii-exa-symptom-barthel-index-grooming](Observation-mii-exa-symptom-barthel-index-grooming.md), [Observation/mii-exa-symptom-barthel-index-mobility](Observation-mii-exa-symptom-barthel-index-mobility.md), [Observation/mii-exa-symptom-barthel-index-stairs](Observation-mii-exa-symptom-barthel-index-stairs.md), [Observation/mii-exa-symptom-barthel-index-toileting](Observation-mii-exa-symptom-barthel-index-toileting.md), [Observation/mii-exa-symptom-barthel-index-total](Observation-mii-exa-symptom-barthel-index-total.md), [Observation/mii-exa-symptom-barthel-index-transfer](Observation-mii-exa-symptom-barthel-index-transfer.md), [Observation/mii-exa-symptom-blood-pressure](Observation-mii-exa-symptom-blood-pressure.md), [Observation/mii-exa-symptom-chestpain](Observation-mii-exa-symptom-chestpain.md), [Observation/mii-exa-symptom-chestpain-precoordinated](Observation-mii-exa-symptom-chestpain-precoordinated.md), [Observation/mii-exa-symptom-pectus-excavatum-absent](Observation-mii-exa-symptom-pectus-excavatum-absent.md), [Observation/mii-exa-symptom-whodas-collection](Observation-mii-exa-symptom-whodas-collection.md), [Observation/mii-exa-symptom-whodas-total](Observation-mii-exa-symptom-whodas-total.md), [Patient/mii-exa-symptom-patient-1](Patient-mii-exa-symptom-patient-1.md) and [Patient/mii-exa-symptom-patient-2](Patient-mii-exa-symptom-patient-2.md)
 
 
 ### IG Parameter Settings and Expansion Parameters
 
-Expansion parameters are query parameters that can be passed to a `ValueSet` `$expand` operation to control how the ValueSet is expanded — that is, how the full list of codes is generated from the ValueSet definition. The [IG Parameters](https://hl7.org/fhir/tools/en/CodeSystem-ig-parameters.html) used for this IG are declared in [`sushi-config.yaml`](https://github.com/medizininformatik-initiative/kerndatensatzmodul-symptome/blob/main/sushi-config.yaml) (`parameters:`). A module that pins its expansion parameters through a CRMI manifest additionally links the generated `Parameters` resource from here (see the commented manifest blocks in `sushi-config.yaml` and the Metadata Overview page, if the module keeps it).
+Expansion parameters are query parameters that can be passed to a `ValueSet` `$expand` operation to control how the ValueSet is expanded — that is, how the full list of codes is generated from the ValueSet definition. The [IG Parameters](https://hl7.org/fhir/tools/en/CodeSystem-ig-parameters.html) used for this IG are declared in [`sushi-config.yaml`](https://github.com/medizininformatik-initiative/kerndatensatzmodul-symptome/blob/master/sushi-config.yaml) (`parameters:`). The expansion parameters, including the SNOMED CT version used, are listed in the [manifest parameters](Parameters-mii-param-symptom-manifest.md).
 
 
 
@@ -72,20 +74,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishableimplementationguide",
     "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-implementationguide"]
   },
-  "language" : "de",
+  "language" : "en",
   "extension" : [{
-    "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-ex-meta-license-codeable",
-    "valueCodeableConcept" : {
-      "coding" : [{
-        "system" : "http://spdx.org/licenses/",
-        "code" : "CC-BY-4.0",
-        "display" : "Creative Commons Attribution 4.0 International License"
-      }]
-    }
-  },
-  {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-11"
+    "valueDate" : "2026-12-18"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability",
@@ -100,6 +92,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+        "version" : "3.0.0",
         "code" : "package",
         "display" : "Package"
       }]
@@ -112,7 +105,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     },
     {
       "url" : "version",
-      "valueString" : "2027.0.0-ballot"
+      "valueString" : "2027.0.0"
     },
     {
       "url" : "uri",
@@ -212,12 +205,12 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-symptom/ImplementationGuide/mii-ig-symptom",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_IG_Symptom",
   "title" : "MII IG Symptom",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-11",
+  "date" : "2026-12-18",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -302,7 +295,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       },
       {
         "url" : "value",
-        "valueString" : "ci-build"
+        "valueString" : "Release"
       }],
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
     },
@@ -313,7 +306,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       },
       {
         "url" : "value",
-        "valueString" : "de"
+        "valueString" : "en"
       }],
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
     },
@@ -324,7 +317,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       },
       {
         "url" : "value",
-        "valueString" : "en"
+        "valueString" : "de"
       }],
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
     },
@@ -335,7 +328,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       },
       {
         "url" : "value",
-        "valueString" : "input/translations/en"
+        "valueString" : "input/translations/de"
       }],
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
     },
@@ -826,6 +819,38 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     "resource" : [{
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Condition"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Condition-mii-exa-symptom-vitreoretinochoroidopathy.html"
+      }],
+      "reference" : {
+        "reference" : "Condition/mii-exa-symptom-vitreoretinochoroidopathy"
+      },
+      "name" : "Beispiel Condition (Vitreoretinochoroidopathie)",
+      "description" : "Condition Autosomal-dominante Vitreoretinochoroidopathie. Der genaue Beginn ist unbekannt, daher ist die Lebensphase des Beginns angegeben.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Condition"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Condition-mii-exa-symptom-chestpain-condition.html"
+      }],
+      "reference" : {
+        "reference" : "Condition/mii-exa-symptom-chestpain-condition"
+      },
+      "name" : "Beispiel Condition (wiederkehrender Brustschmerz)",
+      "description" : "Wiederkehrender Brustschmerz, der längerfristig beobachtet wird und für den noch keine Diagnose gestellt ist. evidence.detail verweist auf die zugrundeliegende Observation.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "Observation"
       },
       {
@@ -1050,14 +1075,142 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-mii-exa-symptom-blood-pressure.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-symptom-blood-pressure"
+      },
+      "name" : "Beispiel Messung mit Komponenten (Blutdruck)",
+      "description" : "Blutdruckmessung mit systolischem und diastolischem Wert als Komponenten, konform zum FHIR-Profil Blood Pressure.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-mii-exa-symptom-arachnodactyly.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-symptom-arachnodactyly"
+      },
+      "name" : "Beispiel Phänotyp-Observation (Arachnodaktylie)",
+      "description" : "Phänotyp Arachnodaktylie, kodiert mit HPO. Der Wert gibt an, dass das Merkmal vorhanden ist.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-mii-exa-symptom-pectus-excavatum-absent.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-symptom-pectus-excavatum-absent"
+      },
+      "name" : "Beispiel Phänotyp-Observation (Trichterbrust, abwesend)",
+      "description" : "Phänotyp Trichterbrust (Pectus excavatum), kodiert mit HPO. Der Wert gibt an, dass das Merkmal untersucht wurde und nicht vorhanden ist.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-mii-exa-symptom-chestpain.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-symptom-chestpain"
+      },
+      "name" : "Beispiel Symptom-Observation (Brustschmerz)",
+      "description" : "Symptom Brustschmerz, postkoordiniert nach dem HL7 Symptoms IG: Symptom in value, Körperstelle in bodySite, Schweregrad in component. Der ursprünglich dokumentierte präkoordinierte Code ist als zweites Coding mit userSelected angegeben.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-mii-exa-symptom-chestpain-precoordinated.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-symptom-chestpain-precoordinated"
+      },
+      "name" : "Beispiel Symptom-Observation (Brustschmerz, präkoordiniert)",
+      "description" : "Symptom Brustschmerz, präkoordiniert: Ein einziger SNOMED-CT-Code enthält Symptom und Körperstelle.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Encounter"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Encounter-mii-exa-symptom-encounter-1.html"
+      }],
+      "reference" : {
+        "reference" : "Encounter/mii-exa-symptom-encounter-1"
+      },
+      "name" : "Beispiel-Kontakt 1 (synthetisch)",
+      "description" : "Synthetischer ambulanter Kontakt. Bezug: Funktionsassessments.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Encounter"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Encounter-mii-exa-symptom-encounter-2.html"
+      }],
+      "reference" : {
+        "reference" : "Encounter/mii-exa-symptom-encounter-2"
+      },
+      "name" : "Beispiel-Kontakt 2 (synthetisch)",
+      "description" : "Synthetischer ambulanter Kontakt. Bezug: Beispiele zu Brustschmerz, Blutdruck und Arachnodaktylie.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Encounter"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Encounter-mii-exa-symptom-encounter-3.html"
+      }],
+      "reference" : {
+        "reference" : "Encounter/mii-exa-symptom-encounter-3"
+      },
+      "name" : "Beispiel-Kontakt 3 (synthetisch)",
+      "description" : "Synthetischer ambulanter Kontakt. Bezug: Condition zur Vitreoretinochoroidopathie.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "Patient"
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Patient-example.html"
+        "valueUri" : "Patient-mii-exa-symptom-patient-1.html"
       }],
       "reference" : {
-        "reference" : "Patient/example"
+        "reference" : "Patient/mii-exa-symptom-patient-1"
       },
       "name" : "Beispiel-Patient (synthetisch)",
       "description" : "Synthetischer Minimal-Patient, auf den die Beispiel-Observations dieses Moduls verweisen. Kein realer Patientenbezug.",
@@ -1070,10 +1223,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Patient-example-patient.html"
+        "valueUri" : "Patient-mii-exa-symptom-patient-2.html"
       }],
       "reference" : {
-        "reference" : "Patient/example-patient"
+        "reference" : "Patient/mii-exa-symptom-patient-2"
       },
       "name" : "Beispiel-Patientin (synthetisch)",
       "description" : "Synthetische Minimal-Patientin, auf die das Beispiel der Condition dieses Moduls verweist. Kein realer Patientenbezug.",
@@ -1092,7 +1245,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "CapabilityStatement/mii-cps-symptom-capabilitystatement"
       },
       "name" : "MII CPS Symptom CapabilityStatement",
-      "description" : "Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktionen die ein konformes System unterstützen muss, um das Modul Symptom/klinischer Phänotyp der Medizininformatik Initiative zu implementieren.",
+      "description" : "Das vorliegende CapabilityStatement beschreibt die Interaktionen, Profile und Suchparameter, die ein konformes System unterstützen muss, sollte oder kann, um das Modul Symptom/klinischer Phänotyp der Medizininformatik Initiative zu implementieren.",
       "exampleBoolean" : false
     },
     {
@@ -1108,7 +1261,23 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "StructureDefinition/mii-lm-symptom"
       },
       "name" : "MII LM Symptom",
-      "description" : "Logische Repräsentation des Basismoduls Symptom/klinischer Phänotyp",
+      "description" : "Logische Repräsentation des Erweiterungsmoduls Symptom/klinischer Phänotyp",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:resource:abstract"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-mii-pr-symptom-condition.html"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/mii-pr-symptom-condition"
+      },
+      "name" : "MII PR Symptom Condition",
+      "description" : "Klinische Zustände, Probleme, Diagnosen oder andere Ereignisse und Situationen. Conditions können als Beschreibung von Krankheiten von Health Professionals dokumentiert sein. Ein Symptom wird nur dann als Condition abgebildet, wenn es längerfristig behandelt oder beobachtet wird oder für eine noch nicht gestellte Diagnose steht, sonst als Observation.",
       "exampleBoolean" : false
     },
     {
@@ -1146,49 +1315,18 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Observation"
+        "valueString" : "StructureDefinition:resource:abstract"
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Observation-mii-exa-symptom-arachnodactyly.html"
+        "valueUri" : "StructureDefinition-mii-pr-symptom-observation.html"
       }],
       "reference" : {
-        "reference" : "Observation/mii-exa-symptom-arachnodactyly"
+        "reference" : "StructureDefinition/mii-pr-symptom-observation"
       },
-      "name" : "mii-exa-symptom-arachnodactyly",
-      "description" : "Observation Phänotyp Arachnodactyly",
-      "exampleBoolean" : true
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Observation"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Observation-mii-exa-symptom-chestpain.html"
-      }],
-      "reference" : {
-        "reference" : "Observation/mii-exa-symptom-chestpain"
-      },
-      "name" : "mii-exa-symptom-chestpain",
-      "description" : "Observation Symptom Chest Pain",
-      "exampleBoolean" : true
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Condition"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Condition-mii-exa-symptom-vitreoretinochoroidopathy.html"
-      }],
-      "reference" : {
-        "reference" : "Condition/mii-exa-symptom-vitreoretinochoroidopathy"
-      },
-      "name" : "mii-exa-symptom-vitreoretinochoroidopathy",
-      "exampleBoolean" : true
+      "name" : "MII PR Symptom Observation",
+      "description" : "Messungen oder Zuweisungen zu einem Patienten. Die meisten Beobachtungen sind einfache Entity/Value Paare, sie können aber auch komplex hierarchisch aufgebaut sein.",
+      "exampleBoolean" : false
     },
     {
       "extension" : [{
@@ -1204,38 +1342,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       },
       "name" : "mii-param-symptom-manifest",
       "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:resource:abstract"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "StructureDefinition-mii-pr-symptom-condition.html"
-      }],
-      "reference" : {
-        "reference" : "StructureDefinition/mii-pr-symptom-condition"
-      },
-      "name" : "MII_PR_Symptom_Condition",
-      "description" : "Klinische Zustände, Probleme, Diagnosen oder andere Ereignisse und Situationen. Conditions können als Beschreibung von Krankheiten von Health Professionals dokumentiert sein. Conditions können im Rahmen einer Anamnese vom Patienten selber geäußert werden (Symptom).",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:resource:abstract"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "StructureDefinition-mii-pr-symptom-observation.html"
-      }],
-      "reference" : {
-        "reference" : "StructureDefinition/mii-pr-symptom-observation"
-      },
-      "name" : "MII_PR_Symptom_Observation",
-      "description" : "Messungen oder Zuweisungen zu einem Patienten. Die meisten Beobachtungen sind einfache Entity/Value Paare, sie können aber auch komplex hierarchisch aufgebaut sein.",
-      "exampleBoolean" : false
     }],
     "page" : {
       "nameUrl" : "toc.html",
@@ -1244,11 +1350,11 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "extension" : [{
           "extension" : [{
             "url" : "lang",
-            "valueCode" : "en"
+            "valueCode" : "de"
           },
           {
             "url" : "content",
-            "valueString" : "Table of Contents"
+            "valueString" : "Inhaltsverzeichnis"
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
@@ -1256,16 +1362,16 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       "generation" : "html",
       "page" : [{
         "nameUrl" : "index.html",
-        "title" : "Startseite",
+        "title" : "Home",
         "_title" : {
           "extension" : [{
             "extension" : [{
               "url" : "lang",
-              "valueCode" : "en"
+              "valueCode" : "de"
             },
             {
               "url" : "content",
-              "valueString" : "Home"
+              "valueString" : "Startseite"
             }],
             "url" : "http://hl7.org/fhir/StructureDefinition/translation"
           }]
@@ -1274,16 +1380,16 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       },
       {
         "nameUrl" : "guidance.html",
-        "title" : "Anleitung",
+        "title" : "Guidance",
         "_title" : {
           "extension" : [{
             "extension" : [{
               "url" : "lang",
-              "valueCode" : "en"
+              "valueCode" : "de"
             },
             {
               "url" : "content",
-              "valueString" : "Guidance"
+              "valueString" : "Anleitung"
             }],
             "url" : "http://hl7.org/fhir/StructureDefinition/translation"
           }]
@@ -1291,16 +1397,34 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown",
         "page" : [{
           "nameUrl" : "implementer-guidance.html",
-          "title" : "Anleitung für Implementierende",
+          "title" : "Guidance for Implementers",
           "_title" : {
             "extension" : [{
               "extension" : [{
                 "url" : "lang",
-                "valueCode" : "en"
+                "valueCode" : "de"
               },
               {
                 "url" : "content",
-                "valueString" : "Guidance for Implementers"
+                "valueString" : "Anleitung für Implementierende"
+              }],
+              "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+            }]
+          },
+          "generation" : "markdown"
+        },
+        {
+          "nameUrl" : "symptom-search.html",
+          "title" : "Finding and Analyzing Symptoms",
+          "_title" : {
+            "extension" : [{
+              "extension" : [{
+                "url" : "lang",
+                "valueCode" : "de"
+              },
+              {
+                "url" : "content",
+                "valueString" : "Symptome finden und auswerten"
               }],
               "url" : "http://hl7.org/fhir/StructureDefinition/translation"
             }]
@@ -1309,16 +1433,16 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         },
         {
           "nameUrl" : "uml-diagrams.html",
-          "title" : "UML-Diagramme",
+          "title" : "UML Diagrams",
           "_title" : {
             "extension" : [{
               "extension" : [{
                 "url" : "lang",
-                "valueCode" : "en"
+                "valueCode" : "de"
               },
               {
                 "url" : "content",
-                "valueString" : "UML Diagrams"
+                "valueString" : "UML-Diagramme"
               }],
               "url" : "http://hl7.org/fhir/StructureDefinition/translation"
             }]
@@ -1328,16 +1452,16 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       },
       {
         "nameUrl" : "security-and-privacy.html",
-        "title" : "Sicherheit und Datenschutz",
+        "title" : "Security and Privacy",
         "_title" : {
           "extension" : [{
             "extension" : [{
               "url" : "lang",
-              "valueCode" : "en"
+              "valueCode" : "de"
             },
             {
               "url" : "content",
-              "valueString" : "Security and Privacy"
+              "valueString" : "Sicherheit und Datenschutz"
             }],
             "url" : "http://hl7.org/fhir/StructureDefinition/translation"
           }]
@@ -1346,16 +1470,16 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       },
       {
         "nameUrl" : "profiles.html",
-        "title" : "Profile",
+        "title" : "Profiles",
         "_title" : {
           "extension" : [{
             "extension" : [{
               "url" : "lang",
-              "valueCode" : "en"
+              "valueCode" : "de"
             },
             {
               "url" : "content",
-              "valueString" : "Profiles"
+              "valueString" : "Profile"
             }],
             "url" : "http://hl7.org/fhir/StructureDefinition/translation"
           }]
@@ -1364,16 +1488,16 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       },
       {
         "nameUrl" : "capability-statements.html",
-        "title" : "CapabilityStatements",
+        "title" : "Capability Statements",
         "_title" : {
           "extension" : [{
             "extension" : [{
               "url" : "lang",
-              "valueCode" : "en"
+              "valueCode" : "de"
             },
             {
               "url" : "content",
-              "valueString" : "Capability Statements"
+              "valueString" : "CapabilityStatements"
             }],
             "url" : "http://hl7.org/fhir/StructureDefinition/translation"
           }]
@@ -1382,16 +1506,16 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       },
       {
         "nameUrl" : "logical-models.html",
-        "title" : "Logische Modelle",
+        "title" : "Logical Models",
         "_title" : {
           "extension" : [{
             "extension" : [{
               "url" : "lang",
-              "valueCode" : "en"
+              "valueCode" : "de"
             },
             {
               "url" : "content",
-              "valueString" : "Logical Models"
+              "valueString" : "Logische Modelle"
             }],
             "url" : "http://hl7.org/fhir/StructureDefinition/translation"
           }]
@@ -1400,16 +1524,16 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       },
       {
         "nameUrl" : "examples.html",
-        "title" : "Beispiele",
+        "title" : "Examples",
         "_title" : {
           "extension" : [{
             "extension" : [{
               "url" : "lang",
-              "valueCode" : "en"
+              "valueCode" : "de"
             },
             {
               "url" : "content",
-              "valueString" : "Examples"
+              "valueString" : "Beispiele"
             }],
             "url" : "http://hl7.org/fhir/StructureDefinition/translation"
           }]
@@ -1423,7 +1547,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
           "extension" : [{
             "extension" : [{
               "url" : "lang",
-              "valueCode" : "en"
+              "valueCode" : "de"
             },
             {
               "url" : "content",
@@ -1436,16 +1560,16 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       },
       {
         "nameUrl" : "changes.html",
-        "title" : "Änderungshistorie",
+        "title" : "Changelog",
         "_title" : {
           "extension" : [{
             "extension" : [{
               "url" : "lang",
-              "valueCode" : "en"
+              "valueCode" : "de"
             },
             {
               "url" : "content",
-              "valueString" : "Changelog"
+              "valueString" : "Änderungshistorie"
             }],
             "url" : "http://hl7.org/fhir/StructureDefinition/translation"
           }]
@@ -1454,16 +1578,16 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       },
       {
         "nameUrl" : "version-history.html",
-        "title" : "Versionierung",
+        "title" : "Versioning",
         "_title" : {
           "extension" : [{
             "extension" : [{
               "url" : "lang",
-              "valueCode" : "en"
+              "valueCode" : "de"
             },
             {
               "url" : "content",
-              "valueString" : "Versioning"
+              "valueString" : "Versionierung"
             }],
             "url" : "http://hl7.org/fhir/StructureDefinition/translation"
           }]
@@ -1472,16 +1596,16 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       },
       {
         "nameUrl" : "ImplementationGuide-mii-ig-symptom.html",
-        "title" : "MII ImplementationGuide Ressource",
+        "title" : "MII ImplementationGuide Resource",
         "_title" : {
           "extension" : [{
             "extension" : [{
               "url" : "lang",
-              "valueCode" : "en"
+              "valueCode" : "de"
             },
             {
               "url" : "content",
-              "valueString" : "MII ImplementationGuide Resource"
+              "valueString" : "MII ImplementationGuide Ressource"
             }],
             "url" : "http://hl7.org/fhir/StructureDefinition/translation"
           }]
@@ -1490,16 +1614,16 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       },
       {
         "nameUrl" : "translationinfo.html",
-        "title" : "Hinweise zur Übersetzung",
+        "title" : "Translation Information",
         "_title" : {
           "extension" : [{
             "extension" : [{
               "url" : "lang",
-              "valueCode" : "en"
+              "valueCode" : "de"
             },
             {
               "url" : "content",
-              "valueString" : "Translation Information"
+              "valueString" : "Hinweise zur Übersetzung"
             }],
             "url" : "http://hl7.org/fhir/StructureDefinition/translation"
           }]

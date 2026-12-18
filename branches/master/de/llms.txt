@@ -1,4 +1,4 @@
-# de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0-ballot: MII IG Symptom(de)
+# de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0: MII IG Symptom(de)
 
 ## Pages
 
@@ -13,6 +13,7 @@
 * [Profile](profiles.md)
 * [Beispiele](examples.md)
 * [Anleitung](guidance.md)
+* [Symptome finden und auswerten](symptom-search.md)
 * [Sicherheit und Datenschutz](security-and-privacy.md)
 * [CapabilityStatements](capability-statements.md)
 * [Artefaktübersicht](artifacts.md)
@@ -26,10 +27,10 @@
 
 ### Resource Profiles
 
-* [MII_PR_Symptom_Condition](StructureDefinition-mii-pr-symptom-condition.md)
+* [MII PR Symptom Condition](StructureDefinition-mii-pr-symptom-condition.md)
 * [MII PR Symptom Functional Assessment Collection](StructureDefinition-mii-pr-symptom-functional-assessment-collection.md)
 * [MII PR Symptom Functional Assessment Observation](StructureDefinition-mii-pr-symptom-functional-assessment-observation.md)
-* [MII_PR_Symptom_Observation](StructureDefinition-mii-pr-symptom-observation.md)
+* [MII PR Symptom Observation](StructureDefinition-mii-pr-symptom-observation.md)
 
 ### CapabilityStatements
 
@@ -45,7 +46,11 @@
 
 ### Examples
 
+* [mii-exa-symptom-chestpain-condition (Condition)](Condition-mii-exa-symptom-chestpain-condition.md)
 * [mii-exa-symptom-vitreoretinochoroidopathy (Condition)](Condition-mii-exa-symptom-vitreoretinochoroidopathy.md)
+* [mii-exa-symptom-encounter-1 (Encounter)](Encounter-mii-exa-symptom-encounter-1.md)
+* [mii-exa-symptom-encounter-2 (Encounter)](Encounter-mii-exa-symptom-encounter-2.md)
+* [mii-exa-symptom-encounter-3 (Encounter)](Encounter-mii-exa-symptom-encounter-3.md)
 * [mii-exa-symptom-arachnodactyly (Observation)](Observation-mii-exa-symptom-arachnodactyly.md)
 * [mii-exa-symptom-barthel-index-bathing (Observation)](Observation-mii-exa-symptom-barthel-index-bathing.md)
 * [mii-exa-symptom-barthel-index-bladder (Observation)](Observation-mii-exa-symptom-barthel-index-bladder.md)
@@ -59,8 +64,11 @@
 * [mii-exa-symptom-barthel-index-toileting (Observation)](Observation-mii-exa-symptom-barthel-index-toileting.md)
 * [mii-exa-symptom-barthel-index-total (Observation)](Observation-mii-exa-symptom-barthel-index-total.md)
 * [mii-exa-symptom-barthel-index-transfer (Observation)](Observation-mii-exa-symptom-barthel-index-transfer.md)
+* [mii-exa-symptom-blood-pressure (Observation)](Observation-mii-exa-symptom-blood-pressure.md)
+* [mii-exa-symptom-chestpain-precoordinated (Observation)](Observation-mii-exa-symptom-chestpain-precoordinated.md)
 * [mii-exa-symptom-chestpain (Observation)](Observation-mii-exa-symptom-chestpain.md)
+* [mii-exa-symptom-pectus-excavatum-absent (Observation)](Observation-mii-exa-symptom-pectus-excavatum-absent.md)
 * [mii-exa-symptom-whodas-collection (Observation)](Observation-mii-exa-symptom-whodas-collection.md)
 * [mii-exa-symptom-whodas-total (Observation)](Observation-mii-exa-symptom-whodas-total.md)
-* [example-patient (Patient)](Patient-example-patient.md)
-* [example (Patient)](Patient-example.md)
+* [mii-exa-symptom-patient-1 (Patient)](Patient-mii-exa-symptom-patient-1.md)
+* [mii-exa-symptom-patient-2 (Patient)](Patient-mii-exa-symptom-patient-2.md)

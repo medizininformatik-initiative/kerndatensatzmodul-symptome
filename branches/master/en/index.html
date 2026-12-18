@@ -7,7 +7,7 @@
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Home - MII IG Symptom v2027.0.0-ballot</title>
+    <title>Home - MII IG Symptom v2027.0.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -144,7 +144,7 @@
         <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG Symptom</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot - ci-build
+            <span style="display:inline-block;">2027.0.0 - Release
 
 
 
@@ -213,6 +213,7 @@
     <ul class="dropdown-menu">
       <li><a href="guidance.html">Guidance</a></li>
       <li><a href="implementer-guidance.html">Guidance for Implementers</a></li>
+      <li><a href="symptom-search.html">Finding and Analyzing Symptoms</a></li>
       <!-- link-only entry: Logical-Models section of the Artifacts Summary (see header note) -->
       <li><a href="logical-models.html">Datasets and Descriptions</a></li>
       <li><a href="uml-diagrams.html">UML Diagrams</a></li>
@@ -221,12 +222,12 @@
   <li class="dropdown">
     <!-- The parent and the first four entries link to the KDS-wide conformance
          rules of the Meta module (INTERIM: meta-wiki; see header note). -->
-    <a data-toggle="dropdown" href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance" class="dropdown-toggle">Conformance<b class="caret"> </b></a>
+    <a data-toggle="dropdown" href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance-English" class="dropdown-toggle">Conformance<b class="caret"> </b></a>
     <ul class="dropdown-menu">
-      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance">Conformance</a></li>
-      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance#anforderungsdokumentation">General Requirements</a></li>
-      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance#must-support-ms">Must Support</a></li>
-      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance#fehlende-daten">Handling Missing Data</a></li>
+      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance-English">Conformance</a></li>
+      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance-English#general-requirements">General Requirements</a></li>
+      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance-English#must-support-ms">Must Support</a></li>
+      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance-English#handling-missing-data">Handling Missing Data</a></li>
       <li><a href="security-and-privacy.html">Security and Privacy</a></li>
     </ul>
   </li>
@@ -307,7 +308,7 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">MII IG Symptom - Local Development build (v2027.0.0-ballot) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/modul-symptom/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">MII IG Symptom - Local Development build (v2027.0.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/modul-symptom/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Home</h2>
   
 
@@ -320,7 +321,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
       <td colspan="4"><i>Official URL</i>: <span class="copy-text">https://www.medizininformatik-initiative.de/fhir/modul-symptom/ImplementationGuide/mii-ig-symptom<button title="Click to copy URL" class="btn-copy" data-clipboard-text="https://www.medizininformatik-initiative.de/fhir/modul-symptom/ImplementationGuide/mii-ig-symptom"/></span>
       </td>
       <td><i>Version</i>:
-      <span class="copy-text">2027.0.0-ballot<button title="Click to copy versioned URL" class="btn-copy" data-clipboard-text="https://www.medizininformatik-initiative.de/fhir/modul-symptom/ImplementationGuide/mii-ig-symptom|2027.0.0-ballot"/></span>
+      <span class="copy-text">2027.0.0<button title="Click to copy versioned URL" class="btn-copy" data-clipboard-text="https://www.medizininformatik-initiative.de/fhir/modul-symptom/ImplementationGuide/mii-ig-symptom|2027.0.0"/></span>
       </td>
       <td style="text-align: right;border-left-style: hidden" title="Enable this to see changes since the last official release">
         <span id="toggle-change-display"><label style="margin:0;font-weight:normal" for="showChanges">Highlight text changes?</label>
@@ -345,7 +346,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
           
 
             as of 
-2026-09-11
+2026-12-18
 
           
         
@@ -362,13 +363,6 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   </table>
 
 
-
-<div class="ig-highlight ig-highlight-grey">
-
-<p>This page includes translations from the original source language in which the guide was authored.  Information on these translations and instructions on how to provide feedback on the translations can be found <a href="translationinfo.html">here</a>.</p>
-
-
-</div>
 
 
 
@@ -396,9 +390,6 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 </div>
 <!-- markdownlint-disable MD041 -->
-<!-- TODO:REVIEW — MACHINE TRANSLATION of input/pagecontent/index.md (German is
-     this module's default language, DE-first migration 2026-08-31). Review at
-     Gate C before release. -->
 
 <h3 id="introduction">Introduction</h3>
 
@@ -417,11 +408,11 @@ resources are described below in their binding form.</p>
   <tbody>
     <tr>
       <td>Date</td>
-      <td>2026-08-31</td>
+      <td>2026-12-18</td>
     </tr>
     <tr>
       <td>Version</td>
-      <td>2027.0.0-ballot (CalVer <code class="language-plaintext highlighter-rouge">YYYY.n.n</code>)</td>
+      <td>2027.0.0 (CalVer <code class="language-plaintext highlighter-rouge">YYYY.n.n</code>)</td>
     </tr>
     <tr>
       <td>Status</td>
@@ -449,34 +440,36 @@ hierarchically into complex aggregates (clinical phenotypes). This module can
 be used whenever no specific representation exists in already available
 dedicated modules such as Diagnosis or Laboratory, or when those are not
 applicable for various reasons. Whether this extension module can and should
-be used must be examined in the context of each specific application. Within
-a Condition, no distinction is made between symptoms, diseases and
-dispositions, since that distinction is difficult and ambivalent and
+be used must be examined in the context of each specific application. A
+symptom is usually represented as an Observation and only in certain cases as
+a Condition, see <a href="profiles.html#symptom-as-observation-or-condition">Symptom as Observation or Condition</a>.
+The Condition profile itself does not distinguish between symptoms, diseases
+and dispositions, since that distinction is difficult and ambivalent and
 therefore of little relevance in clinical medicine. The distinction between a
 state (Condition) and an observation (Observation), however, is of practical
 importance. Put simply, Observations characteristically represent
-measurements or questionings via attribute–value or question–answer pairs.
+measurements or interviews via attribute–value or question–answer pairs.
 Reference is made here to the descriptions of the FHIR resources Condition
 and Observation, to which the following also refers.</p>
 
 <p>(Disease) states can be clearly distinguished from the underlying
-observations: states are summarizing/assessing determinations (e.g. anemia)
-or anamnestic statements about underlying observations or measurements
-(hemoglobin content with a value/quantity).</p>
+observations: states are summarizing/assessing determinations (e.g. anemia).
+The underlying observations are measurements (e.g. hemoglobin content with a
+value/quantity) or symptoms reported by the patient (e.g. fatigue).</p>
 
 <h3 id="audience">Audience</h3>
 
 <p>This implementation guide is addressed to:</p>
 
 <div class="ig-highlight ig-highlight-blue">
-<h5>Implementers</h5>
+<h4>Implementers</h4>
 <p>Data integration centers (DIC), software developers and system architects
 implementing FHIR-based solutions.<br />
 → see <a href="profiles.html">Profiles</a> and <a href="logical-models.html">Logical Models</a>.</p>
 </div>
 
 <div class="ig-highlight ig-highlight-green">
-<h5>Researchers</h5>
+<h4>Researchers</h4>
 <p>Scientists using core-data-set data for medical research.<br />
 → see <a href="guidance.html">Guidance</a>.</p>
 </div>
@@ -487,7 +480,7 @@ implementing FHIR-based solutions.<br />
   <li><strong><a href="guidance.html">Guidance</a></strong> — getting started and subject-matter notes.</li>
   <li><strong>Conformance</strong> — the KDS-wide conformance rules (requirement language,
 must-support, handling of missing data) are maintained centrally by the
-<a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance">Meta module</a>;
+<a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance-English">Meta module</a>;
 the module-specific aspects of
 <a href="security-and-privacy.html">Security and Privacy</a> are part of this guide.</li>
   <li><strong><a href="profiles.html">Profiles</a></strong> and the further
@@ -504,13 +497,12 @@ analysis and copyright notes.</li>
 dependencies are described at
 <a href="https://www.medizininformatik-initiative.de/">medizininformatik-initiative.de</a>.</p>
 
-<!-- DERIVED:bridge source=none gate=B -->
 <blockquote class="ig-highlight ig-highlight-blue">
   <p>Formal dependencies of
 this module (see <code class="language-plaintext highlighter-rouge">dependencies</code> in <code class="language-plaintext highlighter-rouge">sushi-config.yaml</code>): the
 <a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta">Meta module</a>
 (<code class="language-plaintext highlighter-rouge">2027.0.0</code>) and the
-<a href="https://ig.fhir.de/basisprofile-de/1.6.0/">German base profiles</a>
+<a href="https://ig.fhir.de/basisprofile-de/1.6.0/Home.html">German base profiles</a>
 (<code class="language-plaintext highlighter-rouge">1.6.0</code>). The subject-matter
 relationships to the Diagnosis, Laboratory and Person modules are described
 in the <a href="implementer-guidance.html">Guidance for Implementers</a>.</p>
@@ -581,6 +573,7 @@ from the content of this specification.</li>
 
 
 
+
 </div>
         </div>  <!-- /inner-wrapper -->
       </div>  <!-- /row -->
@@ -604,10 +597,10 @@ from the content of this specification.</li>
 
 
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0-ballot based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-17 15:11:00 +0000">
-    2026-12-17
+  <span title="2026-12-18 13:37:00 +0000">
+    2026-12-18
   </span>
 
           <br/>

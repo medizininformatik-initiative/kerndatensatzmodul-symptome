@@ -12,9 +12,9 @@
     "uses" : {
     },
     "StructureDefinition-mii-pr-symptom-functional-assessment-collection.html" : "MII PR Symptom Functional Assessment Collection",
-    "StructureDefinition-mii-pr-symptom-functional-assessment-observation.html" : "MII PR Symptom Functional Assessment Observation",
-    "StructureDefinition-mii-pr-symptom-condition.html" : "MII_PR_Symptom_Condition",
-    "StructureDefinition-mii-pr-symptom-observation.html" : "MII_PR_Symptom_Observation"
+    "StructureDefinition-mii-pr-symptom-condition.html" : "MII PR Symptom Condition",
+    "StructureDefinition-mii-pr-symptom-observation.html" : "MII PR Symptom Observation",
+    "StructureDefinition-mii-pr-symptom-functional-assessment-observation.html" : "MII PR Symptom Functional Assessment Observation"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/condition-category",
@@ -28,7 +28,7 @@
     "sources" : ["2.16.840.1.113883.4.642.3.162"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-symptom-condition.html" : "MII_PR_Symptom_Condition"
+    "StructureDefinition-mii-pr-symptom-condition.html" : "MII PR Symptom Condition"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/condition-clinical",
@@ -42,7 +42,7 @@
     "sources" : ["2.16.840.1.113883.4.642.3.164"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-symptom-condition.html" : "MII_PR_Symptom_Condition"
+    "StructureDefinition-mii-pr-symptom-condition.html" : "MII PR Symptom Condition"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/condition-code",
@@ -56,7 +56,7 @@
     "sources" : ["2.16.840.1.113883.4.642.3.161"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-symptom-condition.html" : "MII_PR_Symptom_Condition"
+    "StructureDefinition-mii-pr-symptom-condition.html" : "MII PR Symptom Condition"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/condition-severity",
@@ -70,7 +70,7 @@
     "sources" : ["2.16.840.1.113883.4.642.3.168"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-symptom-condition.html" : "MII_PR_Symptom_Condition"
+    "StructureDefinition-mii-pr-symptom-condition.html" : "MII PR Symptom Condition"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/condition-stage",
@@ -84,7 +84,7 @@
     "sources" : ["2.16.840.1.113883.4.642.3.170"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-symptom-condition.html" : "MII_PR_Symptom_Condition"
+    "StructureDefinition-mii-pr-symptom-condition.html" : "MII PR Symptom Condition"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/condition-stage-type",
@@ -98,7 +98,7 @@
     "sources" : ["2.16.840.1.113883.4.642.3.171"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-symptom-condition.html" : "MII_PR_Symptom_Condition"
+    "StructureDefinition-mii-pr-symptom-condition.html" : "MII PR Symptom Condition"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/condition-ver-status",
@@ -112,7 +112,7 @@
     "sources" : ["2.16.840.1.113883.4.642.3.166"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-symptom-condition.html" : "MII_PR_Symptom_Condition"
+    "StructureDefinition-mii-pr-symptom-condition.html" : "MII PR Symptom Condition"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/data-absent-reason",
@@ -128,7 +128,7 @@
     },
     "StructureDefinition-mii-pr-symptom-functional-assessment-collection.html" : "MII PR Symptom Functional Assessment Collection",
     "StructureDefinition-mii-pr-symptom-functional-assessment-observation.html" : "MII PR Symptom Functional Assessment Observation",
-    "StructureDefinition-mii-pr-symptom-observation.html" : "MII_PR_Symptom_Observation"
+    "StructureDefinition-mii-pr-symptom-observation.html" : "MII PR Symptom Observation"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/languages",
@@ -143,9 +143,9 @@
     "uses" : {
     },
     "StructureDefinition-mii-pr-symptom-functional-assessment-collection.html" : "MII PR Symptom Functional Assessment Collection",
+    "StructureDefinition-mii-pr-symptom-condition.html" : "MII PR Symptom Condition",
     "StructureDefinition-mii-pr-symptom-functional-assessment-observation.html" : "MII PR Symptom Functional Assessment Observation",
-    "StructureDefinition-mii-pr-symptom-condition.html" : "MII_PR_Symptom_Condition",
-    "StructureDefinition-mii-pr-symptom-observation.html" : "MII_PR_Symptom_Observation"
+    "StructureDefinition-mii-pr-symptom-observation.html" : "MII PR Symptom Observation"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/manifestation-or-symptom",
@@ -159,7 +159,7 @@
     "sources" : ["2.16.840.1.113883.4.642.3.169"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-symptom-condition.html" : "MII_PR_Symptom_Condition"
+    "StructureDefinition-mii-pr-symptom-condition.html" : "MII PR Symptom Condition"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/observation-category",
@@ -175,7 +175,7 @@
     },
     "StructureDefinition-mii-pr-symptom-functional-assessment-collection.html" : "MII PR Symptom Functional Assessment Collection",
     "StructureDefinition-mii-pr-symptom-functional-assessment-observation.html" : "MII PR Symptom Functional Assessment Observation",
-    "StructureDefinition-mii-pr-symptom-observation.html" : "MII_PR_Symptom_Observation"
+    "StructureDefinition-mii-pr-symptom-observation.html" : "MII PR Symptom Observation"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/observation-codes",
@@ -191,7 +191,7 @@
     },
     "StructureDefinition-mii-pr-symptom-functional-assessment-collection.html" : "MII PR Symptom Functional Assessment Collection",
     "StructureDefinition-mii-pr-symptom-functional-assessment-observation.html" : "MII PR Symptom Functional Assessment Observation",
-    "StructureDefinition-mii-pr-symptom-observation.html" : "MII_PR_Symptom_Observation"
+    "StructureDefinition-mii-pr-symptom-observation.html" : "MII PR Symptom Observation"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/observation-interpretation",
@@ -207,7 +207,7 @@
     },
     "StructureDefinition-mii-pr-symptom-functional-assessment-collection.html" : "MII PR Symptom Functional Assessment Collection",
     "StructureDefinition-mii-pr-symptom-functional-assessment-observation.html" : "MII PR Symptom Functional Assessment Observation",
-    "StructureDefinition-mii-pr-symptom-observation.html" : "MII_PR_Symptom_Observation"
+    "StructureDefinition-mii-pr-symptom-observation.html" : "MII PR Symptom Observation"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/observation-methods",
@@ -223,7 +223,7 @@
     },
     "StructureDefinition-mii-pr-symptom-functional-assessment-collection.html" : "MII PR Symptom Functional Assessment Collection",
     "StructureDefinition-mii-pr-symptom-functional-assessment-observation.html" : "MII PR Symptom Functional Assessment Observation",
-    "StructureDefinition-mii-pr-symptom-observation.html" : "MII_PR_Symptom_Observation"
+    "StructureDefinition-mii-pr-symptom-observation.html" : "MII PR Symptom Observation"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/observation-status",
@@ -239,7 +239,7 @@
     },
     "StructureDefinition-mii-pr-symptom-functional-assessment-collection.html" : "MII PR Symptom Functional Assessment Collection",
     "StructureDefinition-mii-pr-symptom-functional-assessment-observation.html" : "MII PR Symptom Functional Assessment Observation",
-    "StructureDefinition-mii-pr-symptom-observation.html" : "MII_PR_Symptom_Observation"
+    "StructureDefinition-mii-pr-symptom-observation.html" : "MII PR Symptom Observation"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/referencerange-appliesto",
@@ -256,7 +256,7 @@
     },
     "StructureDefinition-mii-pr-symptom-functional-assessment-collection.html" : "MII PR Symptom Functional Assessment Collection",
     "StructureDefinition-mii-pr-symptom-functional-assessment-observation.html" : "MII PR Symptom Functional Assessment Observation",
-    "StructureDefinition-mii-pr-symptom-observation.html" : "MII_PR_Symptom_Observation"
+    "StructureDefinition-mii-pr-symptom-observation.html" : "MII PR Symptom Observation"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/referencerange-meaning",
@@ -272,7 +272,7 @@
     },
     "StructureDefinition-mii-pr-symptom-functional-assessment-collection.html" : "MII PR Symptom Functional Assessment Collection",
     "StructureDefinition-mii-pr-symptom-functional-assessment-observation.html" : "MII PR Symptom Functional Assessment Observation",
-    "StructureDefinition-mii-pr-symptom-observation.html" : "MII_PR_Symptom_Observation"
+    "StructureDefinition-mii-pr-symptom-observation.html" : "MII PR Symptom Observation"
   },
   {
     "url" : "http://hl7.org/fhir/uv/symptoms/ValueSet/FunctionalClassification",

@@ -7,7 +7,7 @@
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Beispiel Funktionsassessment (WHODAS 2.0, Gruppierung) - MII IG Symptom v2027.0.0-ballot</title>
+    <title>Beispiel Funktionsassessment (WHODAS 2.0, Gruppierung) - MII IG Symptom v2027.0.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -70,8 +70,8 @@
 	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
 	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
-    <style type="text/css">h2{--heading-prefix:"13.20"}
-    h3,h4,h5,h6{--heading-prefix:"13.20"}</style>
+    <style type="text/css">h2{--heading-prefix:"13.22"}
+    h3,h4,h5,h6{--heading-prefix:"13.22"}</style>
     <div id="segment-header" class="segment">  <!-- segment-header -->
       <div class="container">  <!-- container -->
 
@@ -144,7 +144,7 @@
         <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG Symptom</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot - ci-build
+            <span style="display:inline-block;">2027.0.0 - Release
 
 
 
@@ -213,6 +213,7 @@
     <ul class="dropdown-menu">
       <li><a href="guidance.html">Guidance</a></li>
       <li><a href="implementer-guidance.html">Guidance for Implementers</a></li>
+      <li><a href="symptom-search.html">Finding and Analyzing Symptoms</a></li>
       <!-- link-only entry: Logical-Models section of the Artifacts Summary (see header note) -->
       <li><a href="logical-models.html">Datasets and Descriptions</a></li>
       <li><a href="uml-diagrams.html">UML Diagrams</a></li>
@@ -221,12 +222,12 @@
   <li class="dropdown">
     <!-- The parent and the first four entries link to the KDS-wide conformance
          rules of the Meta module (INTERIM: meta-wiki; see header note). -->
-    <a data-toggle="dropdown" href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance" class="dropdown-toggle">Conformance<b class="caret"> </b></a>
+    <a data-toggle="dropdown" href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance-English" class="dropdown-toggle">Conformance<b class="caret"> </b></a>
     <ul class="dropdown-menu">
-      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance">Conformance</a></li>
-      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance#anforderungsdokumentation">General Requirements</a></li>
-      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance#must-support-ms">Must Support</a></li>
-      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance#fehlende-daten">Handling Missing Data</a></li>
+      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance-English">Conformance</a></li>
+      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance-English#general-requirements">General Requirements</a></li>
+      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance-English#must-support-ms">Must Support</a></li>
+      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance-English#handling-missing-data">Handling Missing Data</a></li>
       <li><a href="security-and-privacy.html">Security and Privacy</a></li>
     </ul>
   </li>
@@ -301,7 +302,7 @@
 
 <!-- layouts\layout-instance-base -->
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">MII IG Symptom - Local Development build (v2027.0.0-ballot) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/modul-symptom/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">MII IG Symptom - Local Development build (v2027.0.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/modul-symptom/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
 
 
   
@@ -361,7 +362,7 @@
 
 
 
-  <div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><a name="en-mii-exa-symptom-whodas-collection"> </a><a name="en-hcmii-exa-symptom-whodas-collection"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-mii-pr-symptom-functional-assessment-collection.html">MII PR Symptom Functional Assessment Collection</a></p></div><p><b>status</b>: Final</p><p><b>category</b>: <span title="Codes:{http://terminology.hl7.org/CodeSystem/observation-category survey}">Survey</span>, <span title="Codes:{http://hl7.org/fhir/sid/icf d}">d</span></p><p><b>code</b>: <span title="Codes:{http://snomed.info/sct 1354559009}">WHODAS (World Health Organization Disability Assessment Schedule) 2.0 12-item short version</span></p><p><b>subject</b>: <a href="Patient-example.html">Max Mustermann-Testpatient  (no stated gender), DoB: 1970-01-01</a></p><p><b>effective</b>: 2026-03-10 10:00:00+0100</p><p><b>performer</b>: ?rref?</p><p><b>hasMember</b>: <a href="Observation-mii-exa-symptom-whodas-total.html">Observation WHODAS (World Health Organization Disability Assessment Schedule) 2.0 12-item short version score</a></p></div>
+  <div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><a name="mii-exa-symptom-whodas-collection"> </a><a name="hcmii-exa-symptom-whodas-collection"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-mii-pr-symptom-functional-assessment-collection.html">MII PR Symptom Functional Assessment Collection</a></p><p style="margin-bottom: 0px">Security Label: <a href="http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html">test health data (Details: ActReason code HTEST = 'test health data')</a></p></div><p><b>status</b>: Final</p><p><b>category</b>: <span title="Codes:{http://terminology.hl7.org/CodeSystem/observation-category survey}">Survey</span>, <span title="Codes:{http://hl7.org/fhir/sid/icf d}">d</span></p><p><b>code</b>: <span title="Codes:{http://snomed.info/sct 1354559009}">WHODAS (World Health Organization Disability Assessment Schedule) 2.0 12-item short version</span></p><p><b>subject</b>: <a href="Patient-mii-exa-symptom-patient-1.html">Max Mustermann-Testpatient (official) Male, DoB: 1970-01-01 ( Medical record number: SYMPTOM-PAT-1 (use: usual))</a></p><p><b>encounter</b>: <a href="Encounter-mii-exa-symptom-encounter-1.html">Encounter: identifier = Visit number: F_20260310_001; status = finished; class = ambulatory (ActCode#AMB); period = 2026-03-10 09:30:00+0100 --&gt; 2026-03-10 11:00:00+0100</a></p><p><b>effective</b>: 2026-03-10 10:00:00+0100</p><p><b>performer</b>: ?rref?</p><p><b>hasMember</b>: <a href="Observation-mii-exa-symptom-whodas-total.html">Observation WHODAS (World Health Organization Disability Assessment Schedule) 2.0 12-item short version score</a></p></div>
 
   
 
@@ -393,10 +394,10 @@
 
 
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0-ballot based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-17 15:11:00 +0000">
-    2026-12-17
+  <span title="2026-12-18 13:37:00 +0000">
+    2026-12-18
   </span>
 
           <br/>
