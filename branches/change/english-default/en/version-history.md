@@ -18,7 +18,7 @@ Stable releases can be compared by reading the numeric components as SemVer-styl
 
 ### Artifact versions
 
-All released FHIR artifacts in the package carry the same version as the guide and its package. An artifact may therefore receive a new version on release even when the artifact itself did not change. The computable metadata (version algorithm, versioning policy, package source and manifest parameters) is declared by this module's [ImplementationGuide resource](ImplementationGuide-mii-ig-symptom.md).
+All released FHIR artifacts in the package carry the same version as the guide and its package. An artifact may therefore receive a new version on release even when the artifact itself did not change. The computable metadata (version algorithm, versioning policy and package source) is declared by the [ImplementationGuide resource](ImplementationGuide-mii-ig-symptom.md) and by each profile, the logical model and the CapabilityStatement. The manifest parameters are declared by the ImplementationGuide resource only.
 
 ### Release process
 

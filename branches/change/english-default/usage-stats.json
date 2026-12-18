@@ -33,31 +33,47 @@
       "Condition.onset[x]"
     ],
     "http://hl7.org/fhir/StructureDefinition/artifact-author": [
-      "ImplementationGuide"
+      "CapabilityStatement",
+      "ImplementationGuide",
+      "StructureDefinition"
     ],
     "http://hl7.org/fhir/StructureDefinition/artifact-editor": [
-      "ImplementationGuide"
+      "CapabilityStatement",
+      "ImplementationGuide",
+      "StructureDefinition"
     ],
     "http://hl7.org/fhir/StructureDefinition/artifact-endorser": [
-      "ImplementationGuide"
+      "CapabilityStatement",
+      "ImplementationGuide",
+      "StructureDefinition"
     ],
     "http://hl7.org/fhir/StructureDefinition/artifact-purpose": [
       "ImplementationGuide"
     ],
     "http://hl7.org/fhir/StructureDefinition/artifact-reviewer": [
-      "ImplementationGuide"
+      "CapabilityStatement",
+      "ImplementationGuide",
+      "StructureDefinition"
     ],
     "http://hl7.org/fhir/StructureDefinition/artifact-topic": [
-      "ImplementationGuide"
+      "CapabilityStatement",
+      "ImplementationGuide",
+      "StructureDefinition"
     ],
     "http://hl7.org/fhir/StructureDefinition/artifact-usage": [
-      "ImplementationGuide"
+      "CapabilityStatement",
+      "ImplementationGuide",
+      "StructureDefinition"
     ],
     "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm": [
-      "ImplementationGuide"
+      "CapabilityStatement",
+      "ImplementationGuide",
+      "StructureDefinition"
     ],
     "http://hl7.org/fhir/StructureDefinition/artifact-versionPolicy": [
-      "ImplementationGuide"
+      "CapabilityStatement",
+      "ImplementationGuide",
+      "StructureDefinition"
     ],
     "http://hl7.org/fhir/StructureDefinition/bodySite": [
       "Condition.bodySite",
@@ -77,7 +93,9 @@
       "ImplementationGuide"
     ],
     "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability": [
-      "ImplementationGuide"
+      "CapabilityStatement",
+      "ImplementationGuide",
+      "StructureDefinition"
     ],
     "http://hl7.org/fhir/StructureDefinition/data-absent-reason": [
       "Observation.performer"
@@ -98,13 +116,19 @@
       "StructureDefinition.snapshot.element"
     ],
     "http://hl7.org/fhir/StructureDefinition/package-source": [
-      "ImplementationGuide"
+      "CapabilityStatement.meta",
+      "ImplementationGuide",
+      "StructureDefinition.meta"
     ],
     "http://hl7.org/fhir/StructureDefinition/resource-approvalDate": [
-      "ImplementationGuide"
+      "CapabilityStatement",
+      "ImplementationGuide",
+      "StructureDefinition"
     ],
     "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod": [
-      "ImplementationGuide"
+      "CapabilityStatement",
+      "ImplementationGuide",
+      "StructureDefinition"
     ],
     "http://hl7.org/fhir/StructureDefinition/structuredefinition-display-hint": [
       "StructureDefinition.snapshot.element"
@@ -143,8 +167,9 @@
     "http://hl7.org/fhir/tools/StructureDefinition/type-profile-constraints": [
       "StructureDefinition.snapshot.element.type.profile"
     ],
-    "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-ex-meta-license-codeable": [
-      "ImplementationGuide"
+    "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-license": [
+      "CapabilityStatement.meta",
+      "StructureDefinition.meta"
     ]
   }
 }

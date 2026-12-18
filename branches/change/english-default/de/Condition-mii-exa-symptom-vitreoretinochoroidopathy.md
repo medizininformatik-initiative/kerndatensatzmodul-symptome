@@ -12,7 +12,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
 
 **Condition Asserted Date**: 2023-10-30
 
-**identifier**: [Uniform Resource Identifier (URI)](http://terminology.hl7.org/7.1.0/NamingSystem-uri.html)/urn:uuid:aa4d7f0c-4335-4348-8058-e2a42ab99bb8
+**identifier**: [Uniform Resource Identifier (URI)](http://terminology.hl7.org/7.0.1/NamingSystem-uri.html)/urn:uuid:aa4d7f0c-4335-4348-8058-e2a42ab99bb8
 
 **clinicalStatus**: Active
 

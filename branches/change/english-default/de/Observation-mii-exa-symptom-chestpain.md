@@ -12,7 +12,7 @@ Profil: [Symptom Observation](http://hl7.org/fhir/uv/symptoms/STU1/StructureDefi
 
 Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html)
 
-**identifier**: [Uniform Resource Identifier (URI)](http://terminology.hl7.org/7.1.0/NamingSystem-uri.html)/urn:uuid:af528d99-8a82-46c1-a71b-8f9b27c963c7
+**identifier**: [Uniform Resource Identifier (URI)](http://terminology.hl7.org/7.0.1/NamingSystem-uri.html)/urn:uuid:af528d99-8a82-46c1-a71b-8f9b27c963c7
 
 **status**: Final
 

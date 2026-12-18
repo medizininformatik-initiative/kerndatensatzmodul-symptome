@@ -8,7 +8,7 @@ Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfade
 
 **Version 2027.0.0** — 18.12.2026
 
-Finale Version, freigegeben am 08.12.2026.
+Finale Version, freigegeben am 18.12.2026.
 
 Breaking Changes gegenüber 2024.0.0-ballot. Sie wurden mit 2027.0.0-ballot eingeführt, dort aber nicht als Breaking Change gekennzeichnet oder nicht aufgeführt ([HDB-1096](https://hl7germany.atlassian.net/browse/HDB-1096)).
 
@@ -56,6 +56,8 @@ Weitere Änderungen:
 * `Changed`: [UML-Diagramme](uml-diagrams.md) — das Klassendiagramm wird jetzt aus der PlantUML-Quelle `Symptome.puml` erzeugt. Der Inhalt ist unverändert.
 * `Changed`: [ImplementationGuide](ImplementationGuide-mii-ig-symptom.md) — Abhängigkeiten `de.medizininformatikinitiative.kerndatensatz.meta` 2027.0.0-ballot → 2027.0.0, `hl7.fhir.uv.crmi` 2.0.0 → 3.0.0-ballot, `hl7.terminology.r4` 7.3.0 → 7.5.0 und `hl7.fhir.uv.extensions.r4` 5.3.0 → 5.4.1, abgestimmt mit dem MII-Metamodul. `hl7.fhir.uv.symptoms` 1.0.0 ist neu.
 * `Changed`: [Manifest-Parameter](Parameters-mii-param-symptom-manifest.md) — SNOMED-CT-Expansionen verwenden die German Edition `http://snomed.info/sct/11000274103/version/20261115` statt der International Edition vom 01.07.2025, wie es die [Terminology Version Policy](https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Terminology-Version-Policy) der MII für 2027 vorgibt.
+* `Added`: [MII PR Symptom Observation](StructureDefinition-mii-pr-symptom-observation.md), [MII PR Symptom Condition](StructureDefinition-mii-pr-symptom-condition.md), [MII PR Symptom Functional Assessment Collection](StructureDefinition-mii-pr-symptom-functional-assessment-collection.md), [MII PR Symptom Functional Assessment Observation](StructureDefinition-mii-pr-symptom-functional-assessment-observation.md), [MII LM Symptom](StructureDefinition-mii-lm-symptom.md), [MII CPS Symptom CapabilityStatement](CapabilityStatement-mii-cps-symptom-capabilitystatement.md) — CRMI-Metadaten wie im Basismodul: CRMI-Profile, Lizenz, Paketquelle, Versionierungsrichtlinie, Freigabedatum, Gültigkeitszeitraum, Thema, Mitwirkende, Verwendung und Zweck. Die Konformitätsregeln ändern sich nicht.
+* `Removed`: [ImplementationGuide](ImplementationGuide-mii-ig-symptom.md) — veraltete Lizenz-Extension des Metamoduls. Die Lizenz steht weiterhin in `ImplementationGuide.license`.
 
 **Version 2027.0.0-ballot** — 11.09.2026
 

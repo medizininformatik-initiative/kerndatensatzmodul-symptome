@@ -6,7 +6,7 @@
 
 **Version 2027.0.0** — 2026-12-18
 
-Final release, approved on 2026-12-08.
+Final release, approved on 2026-12-18.
 
 Breaking changes compared with 2024.0.0-ballot. They were introduced with 2027.0.0-ballot, whose changelog does not mark them as breaking or omits them ([HDB-1096](https://hl7germany.atlassian.net/browse/HDB-1096)).
 
@@ -54,6 +54,8 @@ Other changes:
 * `Changed`: [UML Diagrams](uml-diagrams.md) — the class diagram is now generated from the PlantUML source `Symptome.puml`. Its content is unchanged.
 * `Changed`: [ImplementationGuide](ImplementationGuide-mii-ig-symptom.md) — dependencies `de.medizininformatikinitiative.kerndatensatz.meta` 2027.0.0-ballot → 2027.0.0, `hl7.fhir.uv.crmi` 2.0.0 → 3.0.0-ballot, `hl7.terminology.r4` 7.3.0 → 7.5.0 and `hl7.fhir.uv.extensions.r4` 5.3.0 → 5.4.1, aligned with the MII meta module. `hl7.fhir.uv.symptoms` 1.0.0 is new.
 * `Changed`: [Manifest parameters](Parameters-mii-param-symptom-manifest.md) — SNOMED CT expansions use the German Edition `http://snomed.info/sct/11000274103/version/20261115` instead of the International Edition of 2025-07-01, as the MII [Terminology Version Policy](https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Terminology-Version-Policy) sets for 2027.
+* `Added`: [MII PR Symptom Observation](StructureDefinition-mii-pr-symptom-observation.md), [MII PR Symptom Condition](StructureDefinition-mii-pr-symptom-condition.md), [MII PR Symptom Functional Assessment Collection](StructureDefinition-mii-pr-symptom-functional-assessment-collection.md), [MII PR Symptom Functional Assessment Observation](StructureDefinition-mii-pr-symptom-functional-assessment-observation.md), [MII LM Symptom](StructureDefinition-mii-lm-symptom.md), [MII CPS Symptom CapabilityStatement](CapabilityStatement-mii-cps-symptom-capabilitystatement.md) — CRMI metadata as in the Base module: CRMI profiles, license, package source, version policy, approval date, effective period, topic, contributors, usage and purpose. The conformance rules do not change.
+* `Removed`: [ImplementationGuide](ImplementationGuide-mii-ig-symptom.md) — deprecated license extension of the Meta module. The license is still given in `ImplementationGuide.license`.
 
 **Version 2027.0.0-ballot** — 2026-09-11
 

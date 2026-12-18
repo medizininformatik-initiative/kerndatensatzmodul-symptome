@@ -12,7 +12,7 @@ Profil: [Observation Blood Pressure Profile](http://hl7.org/fhir/R4/bp.html)
 
 Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html)
 
-**identifier**: [Uniform Resource Identifier (URI)](http://terminology.hl7.org/7.1.0/NamingSystem-uri.html)/urn:uuid:5314e7d5-f8af-4b73-87b7-1a2110fca724
+**identifier**: [Uniform Resource Identifier (URI)](http://terminology.hl7.org/7.0.1/NamingSystem-uri.html)/urn:uuid:5314e7d5-f8af-4b73-87b7-1a2110fca724
 
 **status**: Final
 
