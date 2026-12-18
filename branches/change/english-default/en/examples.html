@@ -363,9 +363,24 @@ on the profile pages).</p>
       <td>Phenotype Observation with a presence/absence statement (LOINC <code class="language-plaintext highlighter-rouge">LA9633-4</code> "Present" from the answer list LL1937-3)</td>
     </tr>
     <tr>
+      <td><a href="Observation-mii-exa-symptom-pectus-excavatum-absent.html">Example phenotype Observation (pectus excavatum, absent)</a></td>
+      <td>Observation</td>
+      <td>Phenotype that was examined and is not present (LOINC <code class="language-plaintext highlighter-rouge">LA9634-2</code> "Absent")</td>
+    </tr>
+    <tr>
+      <td><a href="Observation-mii-exa-symptom-blood-pressure.html">Example measurement with components (blood pressure)</a></td>
+      <td>Observation</td>
+      <td>Systolic and diastolic values as components, conforms to the FHIR profile Blood Pressure</td>
+    </tr>
+    <tr>
+      <td><a href="Condition-mii-exa-symptom-chestpain-condition.html">Example Condition (recurrent chest pain)</a></td>
+      <td>Condition</td>
+      <td>Symptom that is tracked over a longer period without a diagnosis. <code class="language-plaintext highlighter-rouge">evidence.detail</code> refers to the chest pain Observation, and <code class="language-plaintext highlighter-rouge">onsetPeriod</code> states when the symptom began</td>
+    </tr>
+    <tr>
       <td><a href="Condition-mii-exa-symptom-vitreoretinochoroidopathy.html">Example Condition (vitreoretinochoroidopathy)</a></td>
       <td>Condition</td>
-      <td>Condition resource for a clinical state</td>
+      <td>Clinical state whose onset is given as a life phase (childhood) in <code class="language-plaintext highlighter-rouge">onsetRange</code></td>
     </tr>
     <tr>
       <td><a href="Observation-mii-exa-symptom-barthel-index-collection.html">Example functional assessment (Barthel index, grouping)</a></td>
@@ -389,6 +404,18 @@ on the profile pages).</p>
     </tr>
   </tbody>
 </table>
+
+<p>The examples illustrate the scenarios on the <a href="guidance.html">Guidance</a> page.
+<a href="guidance.html#patient-journey">Patient journey</a> explains step by step how they fit
+together.
+<code class="language-plaintext highlighter-rouge">meta.profile</code> is only given where a published concrete profile applies. The two
+Conditions have none, because the profiles of this module are abstract. The two
+phenotype Observations are coded with HPO and conform to the Phenotype Observation
+profile of the <a href="https://hl7.org/fhir/uv/phenomics-exchange/2026Jan/en/">Phenomics Exchange IG</a>.
+They do not declare it, because that guide is only a ballot version (1.0.0-ballot)
+and may still change. The encounters conform to the profile
+<code class="language-plaintext highlighter-rouge">KontaktGesundheitseinrichtung</code> of the Basis module 2027.0.0. All examples are
+synthetic and labeled as test data in <code class="language-plaintext highlighter-rouge">meta.security</code> (<code class="language-plaintext highlighter-rouge">HTEST</code>).</p>
 
 <p>Each artifact page shows the example instance in its <em>XML</em> and <em>JSON</em> tabs.</p>
 
@@ -420,7 +447,7 @@ on the profile pages).</p>
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-18 09:51:00 +0000">
+  <span title="2026-12-18 10:22:00 +0000">
     2026-12-18
   </span>
 

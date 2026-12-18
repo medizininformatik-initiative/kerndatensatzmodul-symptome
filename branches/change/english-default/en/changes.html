@@ -438,8 +438,14 @@ invalid. The Diagnosis module has the same requirement (<a href="https://hl7germ
 as in HL7 Terminology (<a href="https://hl7germany.atlassian.net/browse/HDB-1083">HDB-1083</a>).</li>
   <li><code class="language-plaintext highlighter-rouge">Fixed</code>: <a href="StructureDefinition-mii-lm-symptom.html">MII LM Symptom</a>, <a href="StructureDefinition-mii-pr-symptom-observation.html">MII PR Symptom Observation</a>, <a href="StructureDefinition-mii-pr-symptom-condition.html">MII PR Symptom Condition</a> — typing errors in mapping paths and descriptions corrected, for example
 <code class="language-plaintext highlighter-rouge">Conditon.bodySite</code>. Both profiles now have a <code class="language-plaintext highlighter-rouge">title</code>, and the logical model is described as an extension module (<a href="https://hl7germany.atlassian.net/browse/HDB-1097">HDB-1097</a>).</li>
-  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="examples.html">Examples</a> — the arachnodactyly Observation now has a category, a date and a performer, and the
-vitreoretinochoroidopathy Condition has a <code class="language-plaintext highlighter-rouge">recordedDate</code>. The example patients are renamed to
+  <li><code class="language-plaintext highlighter-rouge">Added</code>: <a href="examples.html">Examples</a> — new examples for a measurement with components
+(<a href="Observation-mii-exa-symptom-blood-pressure.html">blood pressure</a>) and for a symptom as a Condition with <code class="language-plaintext highlighter-rouge">evidence.detail</code>
+(<a href="Condition-mii-exa-symptom-chestpain-condition.html">recurrent chest pain</a>). A second phenotype example shows an absent
+HPO phenotype (<a href="Observation-mii-exa-symptom-pectus-excavatum-absent.html">pectus excavatum</a>). The vitreoretinochoroidopathy Condition now shows
+a life phase. The existing examples are completed with category, encounter, dates, identifier and
+performer where missing, and refer to three new example encounters.
+All examples are labeled as test data (<code class="language-plaintext highlighter-rouge">HTEST</code>). A <a href="guidance.html#patient-journey">patient journey</a>
+on the Guidance page explains how they fit together. The example patients are renamed to
 <code class="language-plaintext highlighter-rouge">mii-exa-symptom-patient-1</code> and <code class="language-plaintext highlighter-rouge">mii-exa-symptom-patient-2</code> (<a href="https://hl7germany.atlassian.net/browse/HDB-1088">HDB-1088</a>).</li>
 </ul>
 
@@ -528,7 +534,7 @@ FSH sources).</li>
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-18 09:51:00 +0000">
+  <span title="2026-12-18 10:22:00 +0000">
     2026-12-18
   </span>
 

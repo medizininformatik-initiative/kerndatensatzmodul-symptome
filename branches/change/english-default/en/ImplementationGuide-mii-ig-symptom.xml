@@ -594,7 +594,18 @@
         <reference value="Condition/mii-exa-symptom-vitreoretinochoroidopathy"/>
       </reference>
       <name value="Beispiel Condition (Vitreoretinochoroidopathie)"/>
-      <description value="Condition Autosomal-dominante Vitreoretinochoroidopathie"/>
+      <description value="Condition Autosomal-dominante Vitreoretinochoroidopathie. Der genaue Beginn ist unbekannt, daher ist die Lebensphase des Beginns angegeben."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Condition"/>
+      </extension>
+      <reference>
+        <reference value="Condition/mii-exa-symptom-chestpain-condition"/>
+      </reference>
+      <name value="Beispiel Condition (wiederkehrender Brustschmerz)"/>
+      <description value="Wiederkehrender Brustschmerz, der längerfristig beobachtet wird und für den noch keine Diagnose gestellt ist. evidence.detail verweist auf die zugrundeliegende Observation."/>
       <exampleBoolean value="true"/>
     </resource>
     <resource>
@@ -756,10 +767,32 @@
         <valueString value="Observation"/>
       </extension>
       <reference>
+        <reference value="Observation/mii-exa-symptom-blood-pressure"/>
+      </reference>
+      <name value="Beispiel Messung mit Komponenten (Blutdruck)"/>
+      <description value="Blutdruckmessung mit systolischem und diastolischem Wert als Komponenten, konform zum FHIR-Profil Blood Pressure."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
         <reference value="Observation/mii-exa-symptom-arachnodactyly"/>
       </reference>
       <name value="Beispiel Phänotyp-Observation (Arachnodaktylie)"/>
       <description value="Phänotyp Arachnodaktylie, kodiert mit HPO. Der Wert gibt an, dass das Merkmal vorhanden ist."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-symptom-pectus-excavatum-absent"/>
+      </reference>
+      <name value="Beispiel Phänotyp-Observation (Trichterbrust, abwesend)"/>
+      <description value="Phänotyp Trichterbrust (Pectus excavatum), kodiert mit HPO. Der Wert gibt an, dass das Merkmal untersucht wurde und nicht vorhanden ist."/>
       <exampleBoolean value="true"/>
     </resource>
     <resource>
@@ -782,6 +815,39 @@
       </reference>
       <name value="Beispiel Symptom-Observation (Brustschmerz, präkoordiniert)"/>
       <description value="Symptom Brustschmerz, präkoordiniert: Ein einziger SNOMED-CT-Code enthält Symptom und Körperstelle."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Encounter"/>
+      </extension>
+      <reference>
+        <reference value="Encounter/mii-exa-symptom-encounter-1"/>
+      </reference>
+      <name value="Beispiel-Kontakt 1 (synthetisch)"/>
+      <description value="Synthetischer ambulanter Kontakt. Bezug: Funktionsassessments."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Encounter"/>
+      </extension>
+      <reference>
+        <reference value="Encounter/mii-exa-symptom-encounter-2"/>
+      </reference>
+      <name value="Beispiel-Kontakt 2 (synthetisch)"/>
+      <description value="Synthetischer ambulanter Kontakt. Bezug: Beispiele zu Brustschmerz, Blutdruck und Arachnodaktylie."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Encounter"/>
+      </extension>
+      <reference>
+        <reference value="Encounter/mii-exa-symptom-encounter-3"/>
+      </reference>
+      <name value="Beispiel-Kontakt 3 (synthetisch)"/>
+      <description value="Synthetischer ambulanter Kontakt. Bezug: Condition zur Vitreoretinochoroidopathie."/>
       <exampleBoolean value="true"/>
     </resource>
     <resource>

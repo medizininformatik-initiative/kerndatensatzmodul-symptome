@@ -46,7 +46,11 @@
 
 ### Examples
 
+* [mii-exa-symptom-chestpain-condition (Condition)](en/Condition-mii-exa-symptom-chestpain-condition.md)
 * [mii-exa-symptom-vitreoretinochoroidopathy (Condition)](en/Condition-mii-exa-symptom-vitreoretinochoroidopathy.md)
+* [mii-exa-symptom-encounter-1 (Encounter)](en/Encounter-mii-exa-symptom-encounter-1.md)
+* [mii-exa-symptom-encounter-2 (Encounter)](en/Encounter-mii-exa-symptom-encounter-2.md)
+* [mii-exa-symptom-encounter-3 (Encounter)](en/Encounter-mii-exa-symptom-encounter-3.md)
 * [mii-exa-symptom-arachnodactyly (Observation)](en/Observation-mii-exa-symptom-arachnodactyly.md)
 * [mii-exa-symptom-barthel-index-bathing (Observation)](en/Observation-mii-exa-symptom-barthel-index-bathing.md)
 * [mii-exa-symptom-barthel-index-bladder (Observation)](en/Observation-mii-exa-symptom-barthel-index-bladder.md)
@@ -60,8 +64,10 @@
 * [mii-exa-symptom-barthel-index-toileting (Observation)](en/Observation-mii-exa-symptom-barthel-index-toileting.md)
 * [mii-exa-symptom-barthel-index-total (Observation)](en/Observation-mii-exa-symptom-barthel-index-total.md)
 * [mii-exa-symptom-barthel-index-transfer (Observation)](en/Observation-mii-exa-symptom-barthel-index-transfer.md)
+* [mii-exa-symptom-blood-pressure (Observation)](en/Observation-mii-exa-symptom-blood-pressure.md)
 * [mii-exa-symptom-chestpain-precoordinated (Observation)](en/Observation-mii-exa-symptom-chestpain-precoordinated.md)
 * [mii-exa-symptom-chestpain (Observation)](en/Observation-mii-exa-symptom-chestpain.md)
+* [mii-exa-symptom-pectus-excavatum-absent (Observation)](en/Observation-mii-exa-symptom-pectus-excavatum-absent.md)
 * [mii-exa-symptom-whodas-collection (Observation)](en/Observation-mii-exa-symptom-whodas-collection.md)
 * [mii-exa-symptom-whodas-total (Observation)](en/Observation-mii-exa-symptom-whodas-total.md)
 * [mii-exa-symptom-patient-1 (Patient)](en/Patient-mii-exa-symptom-patient-1.md)

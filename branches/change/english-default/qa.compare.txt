@@ -1,12 +1,16 @@
 MII_IG_Symptom : Validation Results
 =========================================
 
-err = 0, warn = 199, info = 599, broken links = 0
+err = 0, warn = 205, info = 605, broken links = 0
 $--
 Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz.symptom#$-- (canonical = https://www.medizininformatik-initiative.de/fhir/modul-symptom)
  Build Errors : 0 / 4 / 0
  /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/CapabilityStatement-mii-cps-symptom-capabilitystatement : 0 / 1 / 63
+ /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/Condition-mii-exa-symptom-chestpain-condition : 0 / 0 / 2
  /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/Condition-mii-exa-symptom-vitreoretinochoroidopathy : 0 / 0 / 1
+ /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/Encounter-mii-exa-symptom-encounter-1 : 0 / 1 / 1
+ /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/Encounter-mii-exa-symptom-encounter-2 : 0 / 1 / 1
+ /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/Encounter-mii-exa-symptom-encounter-3 : 0 / 1 / 1
  /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/ImplementationGuide-mii-ig-symptom : 0 / 5 / 62
  /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/Observation-mii-exa-symptom-arachnodactyly : 0 / 1 / 2
  /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/Observation-mii-exa-symptom-barthel-index-bathing : 0 / 3 / 3
@@ -21,8 +25,10 @@ Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz
  /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/Observation-mii-exa-symptom-barthel-index-toileting : 0 / 3 / 3
  /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/Observation-mii-exa-symptom-barthel-index-total : 0 / 2 / 3
  /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/Observation-mii-exa-symptom-barthel-index-transfer : 0 / 3 / 3
+ /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/Observation-mii-exa-symptom-blood-pressure : 0 / 2 / 6
  /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/Observation-mii-exa-symptom-chestpain : 0 / 1 / 7
  /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/Observation-mii-exa-symptom-chestpain-precoordinated : 0 / 1 / 7
+ /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/Observation-mii-exa-symptom-pectus-excavatum-absent : 0 / 1 / 2
  /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/Observation-mii-exa-symptom-whodas-collection : 0 / 1 / 2
  /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/Observation-mii-exa-symptom-whodas-total : 0 / 2 / 3
  /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/Patient-mii-exa-symptom-patient-1 : 0 / 0 / 1
@@ -108,27 +114,43 @@ WARNING: CapabilityStatement/mii-cps-symptom-capabilitystatement: CapabilityStat
 INFORMATION: Resource: The resource CapabilityStatement/mii-cps-symptom-capabilitystatement could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
+== fsh-generated/resources/Condition-mii-exa-symptom-chestpain-condition.json ==
+INFORMATION: Condition/mii-exa-symptom-chestpain-condition: Condition.severity: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/condition-severity|4.0.1
+
+
 == fsh-generated/resources/Condition-mii-exa-symptom-vitreoretinochoroidopathy.json ==
+
+
+== fsh-generated/resources/Encounter-mii-exa-symptom-encounter-1.json ==
+WARNING: Encounter/mii-exa-symptom-encounter-1: Encounter.identifier[0].system: No definition could be found for URL value 'https://www.charite.de/fhir/sid/aufnahmenummer'
+
+
+== fsh-generated/resources/Encounter-mii-exa-symptom-encounter-2.json ==
+WARNING: Encounter/mii-exa-symptom-encounter-2: Encounter.identifier[0].system: No definition could be found for URL value 'https://www.charite.de/fhir/sid/aufnahmenummer'
+
+
+== fsh-generated/resources/Encounter-mii-exa-symptom-encounter-3.json ==
+WARNING: Encounter/mii-exa-symptom-encounter-3: Encounter.identifier[0].system: No definition could be found for URL value 'https://www.charite.de/fhir/sid/aufnahmenummer'
 
 
 == fsh-generated/resources/ImplementationGuide-mii-ig-symptom.json ==
 INFORMATION: ImplementationGuide.meta.profile[0]: Pinned the version of http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareableimplementationguide to 3.0.0-ballot
 INFORMATION: ImplementationGuide.meta.profile[1]: Pinned the version of http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishableimplementationguide to 3.0.0-ballot
 INFORMATION: ImplementationGuide.meta.profile[2]: Pinned the version of http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-implementationguide to 3.0.0-ballot
-INFORMATION: ImplementationGuide.definition.resource[1].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation to 2027.0.0
 INFORMATION: ImplementationGuide.definition.resource[2].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation to 2027.0.0
 INFORMATION: ImplementationGuide.definition.resource[3].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation to 2027.0.0
 INFORMATION: ImplementationGuide.definition.resource[4].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation to 2027.0.0
 INFORMATION: ImplementationGuide.definition.resource[5].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation to 2027.0.0
 INFORMATION: ImplementationGuide.definition.resource[6].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[7].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-collection to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[8].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[7].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[8].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-collection to 2027.0.0
 INFORMATION: ImplementationGuide.definition.resource[9].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation to 2027.0.0
 INFORMATION: ImplementationGuide.definition.resource[10].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation to 2027.0.0
 INFORMATION: ImplementationGuide.definition.resource[11].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation to 2027.0.0
 INFORMATION: ImplementationGuide.definition.resource[12].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation to 2027.0.0
 INFORMATION: ImplementationGuide.definition.resource[13].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation to 2027.0.0
-INFORMATION: ImplementationGuide.definition.resource[14].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-collection to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[14].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-observation to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[15].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-pr-symptom-functional-assessment-collection to 2027.0.0
 INFORMATION: ImplementationGuide/mii-ig-symptom: ImplementationGuide.language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
 INFORMATION: ImplementationGuide/mii-ig-symptom: ImplementationGuide.language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
 WARNING: ImplementationGuide/mii-ig-symptom: ImplementationGuide.extension[0].value.ofType(CodeableConcept).coding[0].system: A definition for CodeSystem 'http://spdx.org/licenses/' could not be found, so the code cannot be validated
@@ -276,6 +298,15 @@ WARNING: Observation/mii-exa-symptom-barthel-index-transfer: Observation.value.o
 WARNING: Observation/mii-exa-symptom-barthel-index-transfer: Observation.value.ofType(Quantity): The LOINC code 83185-9 ('Transferring - functional ability') is for a coded result (scale Ord), so the value should be a CodeableConcept, not a Quantity
 
 
+== fsh-generated/resources/Observation-mii-exa-symptom-blood-pressure.json ==
+WARNING: Observation/mii-exa-symptom-blood-pressure: Observation.performer[0]: A Reference without an actual reference or identifier should have a display
+INFORMATION: Observation/mii-exa-symptom-blood-pressure: Observation.component[0].value.ofType(Quantity): Reference to draft ValueSet http://hl7.org/fhir/ValueSet/ucum-vitals-common|4.0.1
+INFORMATION: Observation/mii-exa-symptom-blood-pressure: Observation.component[0].value.ofType(Quantity): Reference to experimental CodeSystem http://unitsofmeasure.org|
+INFORMATION: Observation/mii-exa-symptom-blood-pressure: Observation.component[1].value.ofType(Quantity): Reference to draft ValueSet http://hl7.org/fhir/ValueSet/ucum-vitals-common|4.0.1
+INFORMATION: Observation/mii-exa-symptom-blood-pressure: Observation.component[1].value.ofType(Quantity): Reference to experimental CodeSystem http://unitsofmeasure.org|
+WARNING: Observation/mii-exa-symptom-blood-pressure: Observation.code: The LOINC code 85354-9 ('Blood pressure panel with all children optional') is only for ordering a test (ORDER_OBS = Order), not for reporting a result: it belongs in ServiceRequest.code
+
+
 == fsh-generated/resources/Observation-mii-exa-symptom-chestpain.json ==
 INFORMATION: Observation/mii-exa-symptom-chestpain: Observation.category[0]: None of the codings provided are in the value set 'Observation Category Codes' (http://hl7.org/fhir/ValueSet/observation-category|4.0.1), and a coding is recommended to come from this value set (codes = http://hl7.org/fhir/uv/symptoms/CodeSystem/SymptomTemporary#symptom)
 WARNING: Observation/mii-exa-symptom-chestpain: Observation.performer[0]: A Reference without an actual reference or identifier should have a display
@@ -294,6 +325,11 @@ INFORMATION: Observation/mii-exa-symptom-chestpain-precoordinated: Observation.v
 INFORMATION: Observation/mii-exa-symptom-chestpain-precoordinated: Observation.value.ofType(CodeableConcept): Reference to draft ValueSet http://hl7.org/fhir/ValueSet/clinical-findings|4.0.1
 INFORMATION: Observation/mii-exa-symptom-chestpain-precoordinated: Observation.component[0].value.ofType(CodeableConcept): Reference to trial-use ValueSet http://hl7.org/fhir/uv/symptoms/ValueSet/SeverityCodes|1.0.0
 INFORMATION: Observation/mii-exa-symptom-chestpain-precoordinated: Observation.component[0].value.ofType(CodeableConcept): None of the codings provided are in the value set 'LOINC Answer Codes for LL1156-0' (http://loinc.org/vs/LL1156-0) specified in an additional binding, and a coding is recommended to come from this value set (codes = http://snomed.info/sct#6736007)
+
+
+== fsh-generated/resources/Observation-mii-exa-symptom-pectus-excavatum-absent.json ==
+INFORMATION: Observation/mii-exa-symptom-pectus-excavatum-absent: Observation.code: Reference to draft CodeSystem http://human-phenotype-ontology.org|20260623
+WARNING: Observation/mii-exa-symptom-pectus-excavatum-absent: Observation.performer[0]: A Reference without an actual reference or identifier should have a display
 
 
 == fsh-generated/resources/Observation-mii-exa-symptom-whodas-collection.json ==

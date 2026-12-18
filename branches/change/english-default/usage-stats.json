@@ -29,6 +29,7 @@
   "usage": {
     "http://fhir.de/StructureDefinition/lebensphase": [
       "Condition.abatement[x]",
+      "Condition.onsetRange",
       "Condition.onset[x]"
     ],
     "http://hl7.org/fhir/StructureDefinition/artifact-author": [

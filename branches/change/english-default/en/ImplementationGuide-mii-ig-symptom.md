@@ -38,19 +38,23 @@ This publication includes IP covered under the following statements.
 
 * This material contains content from [LOINC](http://loinc.org). LOINC is copyright © 1995-2020, Regenstrief Institute, Inc. and the Logical Observation Identifiers Names and Codes (LOINC) Committee and is available at no cost under the [license](http://loinc.org/license). LOINC® is a registered United States trademark of Regenstrief Institute, Inc.
 
-* LOINC: [Observation/mii-exa-symptom-arachnodactyly](Observation-mii-exa-symptom-arachnodactyly.md), [Observation/mii-exa-symptom-barthel-index-bathing](Observation-mii-exa-symptom-barthel-index-bathing.md)... Show 13 more, [Observation/mii-exa-symptom-barthel-index-bladder](Observation-mii-exa-symptom-barthel-index-bladder.md), [Observation/mii-exa-symptom-barthel-index-bowel](Observation-mii-exa-symptom-barthel-index-bowel.md), [Observation/mii-exa-symptom-barthel-index-collection](Observation-mii-exa-symptom-barthel-index-collection.md), [Observation/mii-exa-symptom-barthel-index-dressing](Observation-mii-exa-symptom-barthel-index-dressing.md), [Observation/mii-exa-symptom-barthel-index-feeding](Observation-mii-exa-symptom-barthel-index-feeding.md), [Observation/mii-exa-symptom-barthel-index-grooming](Observation-mii-exa-symptom-barthel-index-grooming.md), [Observation/mii-exa-symptom-barthel-index-mobility](Observation-mii-exa-symptom-barthel-index-mobility.md), [Observation/mii-exa-symptom-barthel-index-stairs](Observation-mii-exa-symptom-barthel-index-stairs.md), [Observation/mii-exa-symptom-barthel-index-toileting](Observation-mii-exa-symptom-barthel-index-toileting.md), [Observation/mii-exa-symptom-barthel-index-total](Observation-mii-exa-symptom-barthel-index-total.md), [Observation/mii-exa-symptom-barthel-index-transfer](Observation-mii-exa-symptom-barthel-index-transfer.md), [Observation/mii-exa-symptom-chestpain](Observation-mii-exa-symptom-chestpain.md) and [Observation/mii-exa-symptom-chestpain-precoordinated](Observation-mii-exa-symptom-chestpain-precoordinated.md)
+* LOINC: [Observation/mii-exa-symptom-arachnodactyly](Observation-mii-exa-symptom-arachnodactyly.md), [Observation/mii-exa-symptom-barthel-index-bathing](Observation-mii-exa-symptom-barthel-index-bathing.md)... Show 15 more, [Observation/mii-exa-symptom-barthel-index-bladder](Observation-mii-exa-symptom-barthel-index-bladder.md), [Observation/mii-exa-symptom-barthel-index-bowel](Observation-mii-exa-symptom-barthel-index-bowel.md), [Observation/mii-exa-symptom-barthel-index-collection](Observation-mii-exa-symptom-barthel-index-collection.md), [Observation/mii-exa-symptom-barthel-index-dressing](Observation-mii-exa-symptom-barthel-index-dressing.md), [Observation/mii-exa-symptom-barthel-index-feeding](Observation-mii-exa-symptom-barthel-index-feeding.md), [Observation/mii-exa-symptom-barthel-index-grooming](Observation-mii-exa-symptom-barthel-index-grooming.md), [Observation/mii-exa-symptom-barthel-index-mobility](Observation-mii-exa-symptom-barthel-index-mobility.md), [Observation/mii-exa-symptom-barthel-index-stairs](Observation-mii-exa-symptom-barthel-index-stairs.md), [Observation/mii-exa-symptom-barthel-index-toileting](Observation-mii-exa-symptom-barthel-index-toileting.md), [Observation/mii-exa-symptom-barthel-index-total](Observation-mii-exa-symptom-barthel-index-total.md), [Observation/mii-exa-symptom-barthel-index-transfer](Observation-mii-exa-symptom-barthel-index-transfer.md), [Observation/mii-exa-symptom-blood-pressure](Observation-mii-exa-symptom-blood-pressure.md), [Observation/mii-exa-symptom-chestpain](Observation-mii-exa-symptom-chestpain.md), [Observation/mii-exa-symptom-chestpain-precoordinated](Observation-mii-exa-symptom-chestpain-precoordinated.md) and [Observation/mii-exa-symptom-pectus-excavatum-absent](Observation-mii-exa-symptom-pectus-excavatum-absent.md)
 
 
 * This material contains content that is copyright of SNOMED International. Implementers of these specifications must have the appropriate SNOMED CT Affiliate license - for more information contact [https://www.snomed.org/get-snomed](https://www.snomed.org/get-snomed) or [info@snomed.org](mailto:info@snomed.org).
 
-* [SNOMED Clinical Terms&reg; (SNOMED CT&reg;)](http://hl7.org/fhir/R4/codesystem-snomedct.html): [Condition/mii-exa-symptom-vitreoretinochoroidopathy](Condition-mii-exa-symptom-vitreoretinochoroidopathy.md), [MII_PR_Symptom_Condition](StructureDefinition-mii-pr-symptom-condition.md)... Show 6 more, [MII_PR_Symptom_Observation](StructureDefinition-mii-pr-symptom-observation.md), [Observation/mii-exa-symptom-barthel-index-total](Observation-mii-exa-symptom-barthel-index-total.md), [Observation/mii-exa-symptom-chestpain](Observation-mii-exa-symptom-chestpain.md), [Observation/mii-exa-symptom-chestpain-precoordinated](Observation-mii-exa-symptom-chestpain-precoordinated.md), [Observation/mii-exa-symptom-whodas-collection](Observation-mii-exa-symptom-whodas-collection.md) and [Observation/mii-exa-symptom-whodas-total](Observation-mii-exa-symptom-whodas-total.md)
+* [SNOMED Clinical Terms&reg; (SNOMED CT&reg;)](http://hl7.org/fhir/R4/codesystem-snomedct.html): [Condition/mii-exa-symptom-chestpain-condition](Condition-mii-exa-symptom-chestpain-condition.md), [Condition/mii-exa-symptom-vitreoretinochoroidopathy](Condition-mii-exa-symptom-vitreoretinochoroidopathy.md)... Show 7 more, [MII_PR_Symptom_Condition](StructureDefinition-mii-pr-symptom-condition.md), [MII_PR_Symptom_Observation](StructureDefinition-mii-pr-symptom-observation.md), [Observation/mii-exa-symptom-barthel-index-total](Observation-mii-exa-symptom-barthel-index-total.md), [Observation/mii-exa-symptom-chestpain](Observation-mii-exa-symptom-chestpain.md), [Observation/mii-exa-symptom-chestpain-precoordinated](Observation-mii-exa-symptom-chestpain-precoordinated.md), [Observation/mii-exa-symptom-whodas-collection](Observation-mii-exa-symptom-whodas-collection.md) and [Observation/mii-exa-symptom-whodas-total](Observation-mii-exa-symptom-whodas-total.md)
 
 
 * This material derives from the HL7 Terminology (THO). THO is copyright ©1989+ Health Level Seven International and is made available under the CC0 designation. For more licensing information see: [https://terminology.hl7.org/license.html](https://terminology.hl7.org/license.html)
 
-* [Condition Clinical Status Codes](http://terminology.hl7.org/7.5.0/CodeSystem-condition-clinical.html): [Condition/mii-exa-symptom-vitreoretinochoroidopathy](Condition-mii-exa-symptom-vitreoretinochoroidopathy.md)
-* [ConditionVerificationStatus](http://terminology.hl7.org/7.5.0/CodeSystem-condition-ver-status.html): [Condition/mii-exa-symptom-vitreoretinochoroidopathy](Condition-mii-exa-symptom-vitreoretinochoroidopathy.md)
-* [Observation Category Codes](http://terminology.hl7.org/7.5.0/CodeSystem-observation-category.html): [MII_PR_Symptom_Functional_Assessment_Collection](StructureDefinition-mii-pr-symptom-functional-assessment-collection.md), [MII_PR_Symptom_Functional_Assessment_Observation](StructureDefinition-mii-pr-symptom-functional-assessment-observation.md)... Show 15 more, [Observation/mii-exa-symptom-arachnodactyly](Observation-mii-exa-symptom-arachnodactyly.md), [Observation/mii-exa-symptom-barthel-index-bathing](Observation-mii-exa-symptom-barthel-index-bathing.md), [Observation/mii-exa-symptom-barthel-index-bladder](Observation-mii-exa-symptom-barthel-index-bladder.md), [Observation/mii-exa-symptom-barthel-index-bowel](Observation-mii-exa-symptom-barthel-index-bowel.md), [Observation/mii-exa-symptom-barthel-index-collection](Observation-mii-exa-symptom-barthel-index-collection.md), [Observation/mii-exa-symptom-barthel-index-dressing](Observation-mii-exa-symptom-barthel-index-dressing.md), [Observation/mii-exa-symptom-barthel-index-feeding](Observation-mii-exa-symptom-barthel-index-feeding.md), [Observation/mii-exa-symptom-barthel-index-grooming](Observation-mii-exa-symptom-barthel-index-grooming.md), [Observation/mii-exa-symptom-barthel-index-mobility](Observation-mii-exa-symptom-barthel-index-mobility.md), [Observation/mii-exa-symptom-barthel-index-stairs](Observation-mii-exa-symptom-barthel-index-stairs.md), [Observation/mii-exa-symptom-barthel-index-toileting](Observation-mii-exa-symptom-barthel-index-toileting.md), [Observation/mii-exa-symptom-barthel-index-total](Observation-mii-exa-symptom-barthel-index-total.md), [Observation/mii-exa-symptom-barthel-index-transfer](Observation-mii-exa-symptom-barthel-index-transfer.md), [Observation/mii-exa-symptom-whodas-collection](Observation-mii-exa-symptom-whodas-collection.md) and [Observation/mii-exa-symptom-whodas-total](Observation-mii-exa-symptom-whodas-total.md)
+* [Condition Category Codes](http://terminology.hl7.org/7.5.0/CodeSystem-condition-category.html): [Condition/mii-exa-symptom-chestpain-condition](Condition-mii-exa-symptom-chestpain-condition.md) and [Condition/mii-exa-symptom-vitreoretinochoroidopathy](Condition-mii-exa-symptom-vitreoretinochoroidopathy.md)
+* [Condition Clinical Status Codes](http://terminology.hl7.org/7.5.0/CodeSystem-condition-clinical.html): [Condition/mii-exa-symptom-chestpain-condition](Condition-mii-exa-symptom-chestpain-condition.md) and [Condition/mii-exa-symptom-vitreoretinochoroidopathy](Condition-mii-exa-symptom-vitreoretinochoroidopathy.md)
+* [ConditionVerificationStatus](http://terminology.hl7.org/7.5.0/CodeSystem-condition-ver-status.html): [Condition/mii-exa-symptom-chestpain-condition](Condition-mii-exa-symptom-chestpain-condition.md) and [Condition/mii-exa-symptom-vitreoretinochoroidopathy](Condition-mii-exa-symptom-vitreoretinochoroidopathy.md)
+* [Observation Category Codes](http://terminology.hl7.org/7.5.0/CodeSystem-observation-category.html): [MII_PR_Symptom_Functional_Assessment_Collection](StructureDefinition-mii-pr-symptom-functional-assessment-collection.md), [MII_PR_Symptom_Functional_Assessment_Observation](StructureDefinition-mii-pr-symptom-functional-assessment-observation.md)... Show 17 more, [Observation/mii-exa-symptom-arachnodactyly](Observation-mii-exa-symptom-arachnodactyly.md), [Observation/mii-exa-symptom-barthel-index-bathing](Observation-mii-exa-symptom-barthel-index-bathing.md), [Observation/mii-exa-symptom-barthel-index-bladder](Observation-mii-exa-symptom-barthel-index-bladder.md), [Observation/mii-exa-symptom-barthel-index-bowel](Observation-mii-exa-symptom-barthel-index-bowel.md), [Observation/mii-exa-symptom-barthel-index-collection](Observation-mii-exa-symptom-barthel-index-collection.md), [Observation/mii-exa-symptom-barthel-index-dressing](Observation-mii-exa-symptom-barthel-index-dressing.md), [Observation/mii-exa-symptom-barthel-index-feeding](Observation-mii-exa-symptom-barthel-index-feeding.md), [Observation/mii-exa-symptom-barthel-index-grooming](Observation-mii-exa-symptom-barthel-index-grooming.md), [Observation/mii-exa-symptom-barthel-index-mobility](Observation-mii-exa-symptom-barthel-index-mobility.md), [Observation/mii-exa-symptom-barthel-index-stairs](Observation-mii-exa-symptom-barthel-index-stairs.md), [Observation/mii-exa-symptom-barthel-index-toileting](Observation-mii-exa-symptom-barthel-index-toileting.md), [Observation/mii-exa-symptom-barthel-index-total](Observation-mii-exa-symptom-barthel-index-total.md), [Observation/mii-exa-symptom-barthel-index-transfer](Observation-mii-exa-symptom-barthel-index-transfer.md), [Observation/mii-exa-symptom-blood-pressure](Observation-mii-exa-symptom-blood-pressure.md), [Observation/mii-exa-symptom-pectus-excavatum-absent](Observation-mii-exa-symptom-pectus-excavatum-absent.md), [Observation/mii-exa-symptom-whodas-collection](Observation-mii-exa-symptom-whodas-collection.md) and [Observation/mii-exa-symptom-whodas-total](Observation-mii-exa-symptom-whodas-total.md)
+* [identifierType](http://terminology.hl7.org/7.5.0/CodeSystem-v2-0203.html): [Encounter/mii-exa-symptom-encounter-1](Encounter-mii-exa-symptom-encounter-1.md), [Encounter/mii-exa-symptom-encounter-2](Encounter-mii-exa-symptom-encounter-2.md) and [Encounter/mii-exa-symptom-encounter-3](Encounter-mii-exa-symptom-encounter-3.md)
+* [ActCode](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActCode.html): [Encounter/mii-exa-symptom-encounter-1](Encounter-mii-exa-symptom-encounter-1.md), [Encounter/mii-exa-symptom-encounter-2](Encounter-mii-exa-symptom-encounter-2.md) and [Encounter/mii-exa-symptom-encounter-3](Encounter-mii-exa-symptom-encounter-3.md)
+* [ActReason](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html): [Condition/mii-exa-symptom-chestpain-condition](Condition-mii-exa-symptom-chestpain-condition.md), [Condition/mii-exa-symptom-vitreoretinochoroidopathy](Condition-mii-exa-symptom-vitreoretinochoroidopathy.md)... Show 24 more, [Encounter/mii-exa-symptom-encounter-1](Encounter-mii-exa-symptom-encounter-1.md), [Encounter/mii-exa-symptom-encounter-2](Encounter-mii-exa-symptom-encounter-2.md), [Encounter/mii-exa-symptom-encounter-3](Encounter-mii-exa-symptom-encounter-3.md), [Observation/mii-exa-symptom-arachnodactyly](Observation-mii-exa-symptom-arachnodactyly.md), [Observation/mii-exa-symptom-barthel-index-bathing](Observation-mii-exa-symptom-barthel-index-bathing.md), [Observation/mii-exa-symptom-barthel-index-bladder](Observation-mii-exa-symptom-barthel-index-bladder.md), [Observation/mii-exa-symptom-barthel-index-bowel](Observation-mii-exa-symptom-barthel-index-bowel.md), [Observation/mii-exa-symptom-barthel-index-collection](Observation-mii-exa-symptom-barthel-index-collection.md), [Observation/mii-exa-symptom-barthel-index-dressing](Observation-mii-exa-symptom-barthel-index-dressing.md), [Observation/mii-exa-symptom-barthel-index-feeding](Observation-mii-exa-symptom-barthel-index-feeding.md), [Observation/mii-exa-symptom-barthel-index-grooming](Observation-mii-exa-symptom-barthel-index-grooming.md), [Observation/mii-exa-symptom-barthel-index-mobility](Observation-mii-exa-symptom-barthel-index-mobility.md), [Observation/mii-exa-symptom-barthel-index-stairs](Observation-mii-exa-symptom-barthel-index-stairs.md), [Observation/mii-exa-symptom-barthel-index-toileting](Observation-mii-exa-symptom-barthel-index-toileting.md), [Observation/mii-exa-symptom-barthel-index-total](Observation-mii-exa-symptom-barthel-index-total.md), [Observation/mii-exa-symptom-barthel-index-transfer](Observation-mii-exa-symptom-barthel-index-transfer.md), [Observation/mii-exa-symptom-blood-pressure](Observation-mii-exa-symptom-blood-pressure.md), [Observation/mii-exa-symptom-chestpain](Observation-mii-exa-symptom-chestpain.md), [Observation/mii-exa-symptom-chestpain-precoordinated](Observation-mii-exa-symptom-chestpain-precoordinated.md), [Observation/mii-exa-symptom-pectus-excavatum-absent](Observation-mii-exa-symptom-pectus-excavatum-absent.md), [Observation/mii-exa-symptom-whodas-collection](Observation-mii-exa-symptom-whodas-collection.md), [Observation/mii-exa-symptom-whodas-total](Observation-mii-exa-symptom-whodas-total.md), [Patient/mii-exa-symptom-patient-1](Patient-mii-exa-symptom-patient-1.md) and [Patient/mii-exa-symptom-patient-2](Patient-mii-exa-symptom-patient-2.md)
 
 
 ### IG Parameter Settings and Expansion Parameters
@@ -834,7 +838,23 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "Condition/mii-exa-symptom-vitreoretinochoroidopathy"
       },
       "name" : "Beispiel Condition (Vitreoretinochoroidopathie)",
-      "description" : "Condition Autosomal-dominante Vitreoretinochoroidopathie",
+      "description" : "Condition Autosomal-dominante Vitreoretinochoroidopathie. Der genaue Beginn ist unbekannt, daher ist die Lebensphase des Beginns angegeben.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Condition"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Condition-mii-exa-symptom-chestpain-condition.html"
+      }],
+      "reference" : {
+        "reference" : "Condition/mii-exa-symptom-chestpain-condition"
+      },
+      "name" : "Beispiel Condition (wiederkehrender Brustschmerz)",
+      "description" : "Wiederkehrender Brustschmerz, der längerfristig beobachtet wird und für den noch keine Diagnose gestellt ist. evidence.detail verweist auf die zugrundeliegende Observation.",
       "exampleBoolean" : true
     },
     {
@@ -1068,6 +1088,22 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-mii-exa-symptom-blood-pressure.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-symptom-blood-pressure"
+      },
+      "name" : "Beispiel Messung mit Komponenten (Blutdruck)",
+      "description" : "Blutdruckmessung mit systolischem und diastolischem Wert als Komponenten, konform zum FHIR-Profil Blood Pressure.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Observation-mii-exa-symptom-arachnodactyly.html"
       }],
       "reference" : {
@@ -1075,6 +1111,22 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       },
       "name" : "Beispiel Phänotyp-Observation (Arachnodaktylie)",
       "description" : "Phänotyp Arachnodaktylie, kodiert mit HPO. Der Wert gibt an, dass das Merkmal vorhanden ist.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Observation-mii-exa-symptom-pectus-excavatum-absent.html"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-symptom-pectus-excavatum-absent"
+      },
+      "name" : "Beispiel Phänotyp-Observation (Trichterbrust, abwesend)",
+      "description" : "Phänotyp Trichterbrust (Pectus excavatum), kodiert mit HPO. Der Wert gibt an, dass das Merkmal untersucht wurde und nicht vorhanden ist.",
       "exampleBoolean" : true
     },
     {
@@ -1107,6 +1159,54 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       },
       "name" : "Beispiel Symptom-Observation (Brustschmerz, präkoordiniert)",
       "description" : "Symptom Brustschmerz, präkoordiniert: Ein einziger SNOMED-CT-Code enthält Symptom und Körperstelle.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Encounter"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Encounter-mii-exa-symptom-encounter-1.html"
+      }],
+      "reference" : {
+        "reference" : "Encounter/mii-exa-symptom-encounter-1"
+      },
+      "name" : "Beispiel-Kontakt 1 (synthetisch)",
+      "description" : "Synthetischer ambulanter Kontakt. Bezug: Funktionsassessments.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Encounter"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Encounter-mii-exa-symptom-encounter-2.html"
+      }],
+      "reference" : {
+        "reference" : "Encounter/mii-exa-symptom-encounter-2"
+      },
+      "name" : "Beispiel-Kontakt 2 (synthetisch)",
+      "description" : "Synthetischer ambulanter Kontakt. Bezug: Beispiele zu Brustschmerz, Blutdruck und Arachnodaktylie.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Encounter"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Encounter-mii-exa-symptom-encounter-3.html"
+      }],
+      "reference" : {
+        "reference" : "Encounter/mii-exa-symptom-encounter-3"
+      },
+      "name" : "Beispiel-Kontakt 3 (synthetisch)",
+      "description" : "Synthetischer ambulanter Kontakt. Bezug: Condition zur Vitreoretinochoroidopathie.",
       "exampleBoolean" : true
     },
     {

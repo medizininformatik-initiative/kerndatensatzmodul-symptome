@@ -141,7 +141,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-symptom-ob
   "name" : "MII_PR_Symptom_Observation",
   "title" : "MII PR Symptom Observation",
   "status" : "active",
-  "date" : "2026-12-18T09:51:17+00:00",
+  "date" : "2026-12-18T10:22:07+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

@@ -770,7 +770,19 @@
         "reference" : "Condition/mii-exa-symptom-vitreoretinochoroidopathy"
       },
       "name" : "Beispiel Condition (Vitreoretinochoroidopathie)",
-      "description" : "Condition Autosomal-dominante Vitreoretinochoroidopathie",
+      "description" : "Condition Autosomal-dominante Vitreoretinochoroidopathie. Der genaue Beginn ist unbekannt, daher ist die Lebensphase des Beginns angegeben.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Condition"
+      }],
+      "reference" : {
+        "reference" : "Condition/mii-exa-symptom-chestpain-condition"
+      },
+      "name" : "Beispiel Condition (wiederkehrender Brustschmerz)",
+      "description" : "Wiederkehrender Brustschmerz, der längerfristig beobachtet wird und für den noch keine Diagnose gestellt ist. evidence.detail verweist auf die zugrundeliegende Observation.",
       "exampleBoolean" : true
     },
     {
@@ -947,10 +959,34 @@
         "valueString" : "Observation"
       }],
       "reference" : {
+        "reference" : "Observation/mii-exa-symptom-blood-pressure"
+      },
+      "name" : "Beispiel Messung mit Komponenten (Blutdruck)",
+      "description" : "Blutdruckmessung mit systolischem und diastolischem Wert als Komponenten, konform zum FHIR-Profil Blood Pressure.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      }],
+      "reference" : {
         "reference" : "Observation/mii-exa-symptom-arachnodactyly"
       },
       "name" : "Beispiel Phänotyp-Observation (Arachnodaktylie)",
       "description" : "Phänotyp Arachnodaktylie, kodiert mit HPO. Der Wert gibt an, dass das Merkmal vorhanden ist.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-symptom-pectus-excavatum-absent"
+      },
+      "name" : "Beispiel Phänotyp-Observation (Trichterbrust, abwesend)",
+      "description" : "Phänotyp Trichterbrust (Pectus excavatum), kodiert mit HPO. Der Wert gibt an, dass das Merkmal untersucht wurde und nicht vorhanden ist.",
       "exampleBoolean" : true
     },
     {
@@ -975,6 +1011,42 @@
       },
       "name" : "Beispiel Symptom-Observation (Brustschmerz, präkoordiniert)",
       "description" : "Symptom Brustschmerz, präkoordiniert: Ein einziger SNOMED-CT-Code enthält Symptom und Körperstelle.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Encounter"
+      }],
+      "reference" : {
+        "reference" : "Encounter/mii-exa-symptom-encounter-1"
+      },
+      "name" : "Beispiel-Kontakt 1 (synthetisch)",
+      "description" : "Synthetischer ambulanter Kontakt. Bezug: Funktionsassessments.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Encounter"
+      }],
+      "reference" : {
+        "reference" : "Encounter/mii-exa-symptom-encounter-2"
+      },
+      "name" : "Beispiel-Kontakt 2 (synthetisch)",
+      "description" : "Synthetischer ambulanter Kontakt. Bezug: Beispiele zu Brustschmerz, Blutdruck und Arachnodaktylie.",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Encounter"
+      }],
+      "reference" : {
+        "reference" : "Encounter/mii-exa-symptom-encounter-3"
+      },
+      "name" : "Beispiel-Kontakt 3 (synthetisch)",
+      "description" : "Synthetischer ambulanter Kontakt. Bezug: Condition zur Vitreoretinochoroidopathie.",
       "exampleBoolean" : true
     },
     {

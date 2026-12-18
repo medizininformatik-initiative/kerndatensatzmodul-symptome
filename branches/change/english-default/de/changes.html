@@ -420,9 +420,15 @@ werden ungültig. Das Modul Diagnose stellt dieselbe Anforderung (<a href="https
 kodiert, wie in HL7 Terminology (<a href="https://hl7germany.atlassian.net/browse/HDB-1083">HDB-1083</a>).</li>
   <li><code class="language-plaintext highlighter-rouge">Fixed</code>: <a href="StructureDefinition-mii-lm-symptom.html">MII LM Symptom</a>, <a href="StructureDefinition-mii-pr-symptom-observation.html">MII PR Symptom Observation</a>, <a href="StructureDefinition-mii-pr-symptom-condition.html">MII PR Symptom Condition</a> — Tippfehler in Mapping-Pfaden und Beschreibungen korrigiert, z. B.
 <code class="language-plaintext highlighter-rouge">Conditon.bodySite</code>. Beide Profile haben jetzt einen <code class="language-plaintext highlighter-rouge">title</code>, und das logische Modell ist als Erweiterungsmodul beschrieben (<a href="https://hl7germany.atlassian.net/browse/HDB-1097">HDB-1097</a>).</li>
-  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="examples.html">Beispiele</a> — die Observation zur Arachnodaktylie hat jetzt Kategorie, Datum und Performer, die
-Condition zur Vitreoretinochoroidopathie ein <code class="language-plaintext highlighter-rouge">recordedDate</code>. Die Beispiel-Patienten heißen jetzt
-<code class="language-plaintext highlighter-rouge">mii-exa-symptom-patient-1</code> und <code class="language-plaintext highlighter-rouge">mii-exa-symptom-patient-2</code> (<a href="https://hl7germany.atlassian.net/browse/HDB-1088">HDB-1088</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Added</code>: <a href="examples.html">Beispiele</a> — neue Beispiele für eine Messung mit Komponenten
+(<a href="Observation-mii-exa-symptom-blood-pressure.html">Blutdruck</a>) und für ein Symptom als Condition mit <code class="language-plaintext highlighter-rouge">evidence.detail</code>
+(<a href="Condition-mii-exa-symptom-chestpain-condition.html">wiederkehrender Brustschmerz</a>). Ein zweites Phänotyp-Beispiel zeigt einen
+abwesenden HPO-Phänotyp (<a href="Observation-mii-exa-symptom-pectus-excavatum-absent.html">Trichterbrust</a>). Die Condition zur Vitreoretinochoroidopathie
+zeigt jetzt eine Lebensphase. Die bestehenden Beispiele sind um fehlende Angaben zu Kategorie, Kontakt, Datum,
+Identifier und Performer ergänzt und verweisen auf drei neue Beispiel-Kontakte.
+Alle Beispiele sind als Testdaten gekennzeichnet (<code class="language-plaintext highlighter-rouge">HTEST</code>). Ein <a href="guidance.html#patientenverlauf">Patientenverlauf</a>
+auf der Seite Anleitung erklärt, wie sie zusammenhängen. Die Beispiel-Patienten heißen
+jetzt <code class="language-plaintext highlighter-rouge">mii-exa-symptom-patient-1</code> und <code class="language-plaintext highlighter-rouge">mii-exa-symptom-patient-2</code> (<a href="https://hl7germany.atlassian.net/browse/HDB-1088">HDB-1088</a>).</li>
 </ul>
 
 <p>Weitere Änderungen:</p>
@@ -510,7 +516,7 @@ FSH-Quelltext erhalten).</li>
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-18 09:51:00 +0000">
+  <span title="2026-12-18 10:22:00 +0000">
     2026-12-18
   </span>
 

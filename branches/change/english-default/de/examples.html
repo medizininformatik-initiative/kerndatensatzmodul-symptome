@@ -342,9 +342,24 @@ Hinweis auf den Profil-Seiten).</p>
       <td>Phänotyp-Observation mit Vorhandensein/Abwesenheits-Angabe (LOINC <code class="language-plaintext highlighter-rouge">LA9633-4</code> „Present“ aus der Antwortliste LL1937-3)</td>
     </tr>
     <tr>
+      <td><a href="Observation-mii-exa-symptom-pectus-excavatum-absent.html">Beispiel Phänotyp-Observation (Trichterbrust, abwesend)</a></td>
+      <td>Observation</td>
+      <td>Phänotyp, der untersucht wurde und nicht vorhanden ist (LOINC <code class="language-plaintext highlighter-rouge">LA9634-2</code> „Absent“)</td>
+    </tr>
+    <tr>
+      <td><a href="Observation-mii-exa-symptom-blood-pressure.html">Beispiel Messung mit Komponenten (Blutdruck)</a></td>
+      <td>Observation</td>
+      <td>Systolischer und diastolischer Wert als Komponenten, konform zum FHIR-Profil Blood Pressure</td>
+    </tr>
+    <tr>
+      <td><a href="Condition-mii-exa-symptom-chestpain-condition.html">Beispiel Condition (wiederkehrender Brustschmerz)</a></td>
+      <td>Condition</td>
+      <td>Symptom, das längerfristig beobachtet wird und für das noch keine Diagnose gestellt ist. <code class="language-plaintext highlighter-rouge">evidence.detail</code> verweist auf die Observation zum Brustschmerz, <code class="language-plaintext highlighter-rouge">onsetPeriod</code> gibt an, wann das Symptom begann</td>
+    </tr>
+    <tr>
       <td><a href="Condition-mii-exa-symptom-vitreoretinochoroidopathy.html">Beispiel Condition (Vitreoretinochoroidopathie)</a></td>
       <td>Condition</td>
-      <td>Condition-Ressource für einen klinischen Zustand</td>
+      <td>Klinischer Zustand, dessen Beginn als Lebensphase (Kindheit) in <code class="language-plaintext highlighter-rouge">onsetRange</code> angegeben ist</td>
     </tr>
     <tr>
       <td><a href="Observation-mii-exa-symptom-barthel-index-collection.html">Beispiel Funktionsassessment (Barthel-Index, Gruppierung)</a></td>
@@ -368,6 +383,18 @@ Hinweis auf den Profil-Seiten).</p>
     </tr>
   </tbody>
 </table>
+
+<p>Die Beispiele veranschaulichen die Szenarien der Seite <a href="guidance.html">Anleitung</a>.
+Der Abschnitt <a href="guidance.html#patientenverlauf">Patientenverlauf</a> erklärt Schritt für
+Schritt, wie sie zusammenhängen.
+<code class="language-plaintext highlighter-rouge">meta.profile</code> ist nur angegeben, wenn ein veröffentlichtes konkretes Profil zutrifft.
+Die beiden Conditions haben keines, weil die Profile dieses Moduls abstrakt sind. Die
+beiden Phänotyp-Observations sind mit HPO kodiert und entsprechen dem Profil Phenotype
+Observation des <a href="https://hl7.org/fhir/uv/phenomics-exchange/2026Jan/en/">Phenomics Exchange IG</a>.
+Sie geben es nicht an, weil dieser Leitfaden nur als Ballot-Version (1.0.0-ballot)
+vorliegt und sich noch ändern kann. Die Kontakte entsprechen dem Profil
+<code class="language-plaintext highlighter-rouge">KontaktGesundheitseinrichtung</code> des Basismoduls 2027.0.0. Alle Beispiele sind
+synthetisch und in <code class="language-plaintext highlighter-rouge">meta.security</code> als Testdaten gekennzeichnet (<code class="language-plaintext highlighter-rouge">HTEST</code>).</p>
 
 <p>Jede Artefakt-Seite zeigt die Beispielinstanz in den Reitern <em>XML</em> und <em>JSON</em>.</p>
 
@@ -399,7 +426,7 @@ Hinweis auf den Profil-Seiten).</p>
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-18 09:51:00 +0000">
+  <span title="2026-12-18 10:22:00 +0000">
     2026-12-18
   </span>
 
