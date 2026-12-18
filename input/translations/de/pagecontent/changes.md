@@ -41,6 +41,10 @@ Finale Version, freigegeben am 08.12.2026.
 * `Added`: [Symptome finden und auswerten](symptom-search.html), Beispiel [mii-exa-symptom-chestpain-precoordinated](Observation-mii-exa-symptom-chestpain-precoordinated.html) —
   wie sich präkoordinierte und postkoordinierte Symptome mit der FHIR-API und SNOMED CT finden lassen
   ([HDB-1028](https://hl7germany.atlassian.net/browse/HDB-1028)).
+* `Changed`: [MII CPS Symptom CapabilityStatement](CapabilityStatement-mii-cps-symptom-capabilitystatement.html) — nur die
+  Suchparameter, die allgemein zum Auffinden von Symptomen benötigt werden, bleiben SHALL, alle anderen sind nun
+  MAY. Neu sind `body-site` aus dem Meta-Modul für Observation (SHOULD) sowie `_include` für Patient und
+  Encounter (SHOULD) und für `Condition.evidence.detail` (MAY) ([HDB-1085](https://hl7germany.atlassian.net/browse/HDB-1085)).
 * `Changed`: [Profile](profiles.html) — `Condition.evidence.detail` ist führend für die Aussage, dass ein
   Symptom eine Diagnose stützt. Die optionale Extension `associatedSymptomOrCondition` kann wie im
   HL7 Symptoms IG auch die Umkehrung angeben, ersetzt diese Beziehung aber nicht ([HDB-1094](https://hl7germany.atlassian.net/browse/HDB-1094)).

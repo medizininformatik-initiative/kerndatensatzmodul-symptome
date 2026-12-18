@@ -21,8 +21,8 @@ Canonical:
 ```https://www.medizininformatik-initiative.de/fhir/modul-symptom/CapabilityStatement/metadata```
 
 > Das CapabilityStatement
-> dieses Moduls mit allen verpflichtenden Interaktionen, Profilen und
-> Suchparametern:
+> dieses Moduls mit Interaktionen, Profilen und Suchparametern, jeweils
+> gekennzeichnet als SHALL, SHOULD oder MAY:
 > **[MII CPS Symptom CapabilityStatement](CapabilityStatement-mii-cps-symptom-capabilitystatement.html)**
 {: .ig-highlight .ig-highlight-blue}
 
@@ -31,3 +31,10 @@ unterstützte Profile auf. Da keine Instanz ein abstraktes Profil direkt verwend
 kann, bedeutet das: Ein Server MUSS Ressourcen unterstützen, die die Vorgaben
 dieser Profile erfüllen. Das CapabilityStatement des Servers führt die konkreten
 Profile auf, die er unterstützt, siehe [Abstrakte Profile](profiles.html#abstrakte-profile).
+
+Verpflichtend (SHALL) sind nur die Suchparameter, die allgemein zum Auffinden von
+Symptomen benötigt werden. Der Suchparameter `body-site` für Observation ist
+empfohlen (SHOULD). Er ist nicht Teil von FHIR R4, sondern wird vom
+[Meta-Modul](https://medizininformatik-initiative.github.io/kerndatensatz-meta/2027.0.0/de/SearchParameter-mii-sp-meta-observation-bodysite.html)
+definiert und muss auf dem Server geladen sein. Beispiele zeigt die Seite
+[Symptome finden und auswerten](symptom-search.html).

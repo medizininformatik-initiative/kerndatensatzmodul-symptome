@@ -39,6 +39,10 @@ Changes from the ballot reconciliation of 2027.0.0-ballot:
 * `Added`: [Finding and Analyzing Symptoms](symptom-search.html), example [mii-exa-symptom-chestpain-precoordinated](Observation-mii-exa-symptom-chestpain-precoordinated.html) —
   how precoordinated and postcoordinated symptoms are found with the FHIR API and SNOMED CT
   ([HDB-1028](https://hl7germany.atlassian.net/browse/HDB-1028)).
+* `Changed`: [MII CPS Symptom CapabilityStatement](CapabilityStatement-mii-cps-symptom-capabilitystatement.html) — only the
+  search parameters needed to find symptoms in general stay SHALL, all others are now MAY. `body-site` from
+  the Meta module is added for Observation (SHOULD), as is `_include` for patient and encounter (SHOULD)
+  and for `Condition.evidence.detail` (MAY) ([HDB-1085](https://hl7germany.atlassian.net/browse/HDB-1085)).
 * `Changed`: [Profiles](profiles.html) — `Condition.evidence.detail` is authoritative for stating that a
   symptom supports a diagnosis. The optional extension `associatedSymptomOrCondition` may also
   state the reverse, as in the HL7 Symptoms IG, but does not replace that link ([HDB-1094](https://hl7germany.atlassian.net/browse/HDB-1094)).
