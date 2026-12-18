@@ -10,13 +10,13 @@
 
 Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html)
 
-**identifier**: Fallnummer/SYMPTOM-2
+**identifier**: Fallnummer/F_20261130_001
 
 **status**: Finished
 
 **class**: [ActCode: AMB](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActCode.html#v3-ActCode-AMB) (ambulatory)
 
-**subject**: [Max Mustermann-Testpatient (no stated gender), DoB: 1970-01-01](Patient-mii-exa-symptom-patient-1.md)
+**subject**: [Max Mustermann-Testpatient (official) Male, DoB: 1970-01-01 ( Krankenaktennummer: SYMPTOM-PAT-1 (use: usual))](Patient-mii-exa-symptom-patient-1.md)
 
 **period**: 2026-11-30 09:00:00+0100 --> 2026-11-30 10:30:00+0100
 
@@ -43,7 +43,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
       }]
     },
     "system" : "https://www.charite.de/fhir/sid/aufnahmenummer",
-    "value" : "SYMPTOM-2"
+    "value" : "F_20261130_001"
   }],
   "status" : "finished",
   "class" : {

@@ -12,7 +12,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
 
 **Condition Asserted Date**: 2023-10-30
 
-**identifier**: [Uniform Resource Identifier (URI)](http://terminology.hl7.org/7.5.0/NamingSystem-uri.html)/urn:uuid:aa4d7f0c-4335-4348-8058-e2a42ab99bb8
+**identifier**: [Uniform Resource Identifier (URI)](http://terminology.hl7.org/7.1.0/NamingSystem-uri.html)/urn:uuid:aa4d7f0c-4335-4348-8058-e2a42ab99bb8
 
 **clinicalStatus**: Active
 
@@ -22,9 +22,9 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
 
 **code**: Autosomal dominant vitreoretinochoroidopathy
 
-**subject**: [Erika Musterfrau-Testpatientin (no stated gender), DoB: 1970-01-01](Patient-mii-exa-symptom-patient-2.md)
+**subject**: [Erika Musterfrau-Testpatientin (official) Female, DoB: 1970-01-01 ( Krankenaktennummer: SYMPTOM-PAT-2 (use: usual))](Patient-mii-exa-symptom-patient-2.md)
 
-**encounter**: [Encounter: identifier = Fallnummer: SYMPTOM-3; status = finished; class = ambulatory (ActCode#AMB); period = 2023-10-30 10:00:00+0100 --> 2023-10-30 11:00:00+0100](Encounter-mii-exa-symptom-encounter-3.md)
+**encounter**: [Encounter: identifier = Fallnummer: F_20231030_001; status = finished; class = ambulatory (ActCode#AMB); period = 2023-10-30 10:00:00+0100 --> 2023-10-30 11:00:00+0100](Encounter-mii-exa-symptom-encounter-3.md)
 
 **onset**: ?-?
 

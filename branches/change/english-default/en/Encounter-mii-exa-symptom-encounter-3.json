@@ -11,7 +11,7 @@
   "language" : "en",
   "text" : {
     "status" : "generated",
-    "div" : "<div xml:lang=\"en\" lang=\"en\"><hr/><p><b>English</b></p><hr/><p class=\"res-header-id\"><b>Generated Narrative: Encounter mii-exa-symptom-encounter-3</b></p><a name=\"mii-exa-symptom-encounter-3\"> </a><a name=\"hcmii-exa-symptom-encounter-3\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Security Label: <a href=\"http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html\">test health data (Details: ActReason code HTEST = 'test health data')</a></p></div><p><b>identifier</b>: Visit number/SYMPTOM-3</p><p><b>status</b>: Finished</p><p><b>class</b>: <a href=\"http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActCode.html#v3-ActCode-AMB\">ActCode: AMB</a> (ambulatory)</p><p><b>subject</b>: <a href=\"Patient-mii-exa-symptom-patient-2.html\">Erika Musterfrau-Testpatientin  (no stated gender), DoB: 1970-01-01</a></p><p><b>period</b>: 2023-10-30 10:00:00+0100 --&gt; 2023-10-30 11:00:00+0100</p></div>"
+    "div" : "<div xml:lang=\"en\" lang=\"en\"><hr/><p><b>English</b></p><hr/><p class=\"res-header-id\"><b>Generated Narrative: Encounter mii-exa-symptom-encounter-3</b></p><a name=\"mii-exa-symptom-encounter-3\"> </a><a name=\"hcmii-exa-symptom-encounter-3\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Security Label: <a href=\"http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html\">test health data (Details: ActReason code HTEST = 'test health data')</a></p></div><p><b>identifier</b>: Visit number/F_20231030_001</p><p><b>status</b>: Finished</p><p><b>class</b>: <a href=\"http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActCode.html#v3-ActCode-AMB\">ActCode: AMB</a> (ambulatory)</p><p><b>subject</b>: <a href=\"Patient-mii-exa-symptom-patient-2.html\">Erika Musterfrau-Testpatientin (official) Female, DoB: 1970-01-01 ( Medical record number: SYMPTOM-PAT-2\u00a0(use:\u00a0usual))</a></p><p><b>period</b>: 2023-10-30 10:00:00+0100 --&gt; 2023-10-30 11:00:00+0100</p></div>"
   },
   "identifier" : [{
     "type" : {
@@ -21,7 +21,7 @@
       }]
     },
     "system" : "https://www.charite.de/fhir/sid/aufnahmenummer",
-    "value" : "SYMPTOM-3"
+    "value" : "F_20231030_001"
   }],
   "status" : "finished",
   "class" : {

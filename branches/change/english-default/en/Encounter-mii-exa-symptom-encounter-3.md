@@ -10,13 +10,13 @@
 
 Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html)
 
-**identifier**: Visit number/SYMPTOM-3
+**identifier**: Visit number/F_20231030_001
 
 **status**: Finished
 
 **class**: [ActCode: AMB](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActCode.html#v3-ActCode-AMB) (ambulatory)
 
-**subject**: [Erika Musterfrau-Testpatientin (no stated gender), DoB: 1970-01-01](Patient-mii-exa-symptom-patient-2.md)
+**subject**: [Erika Musterfrau-Testpatientin (official) Female, DoB: 1970-01-01 ( Medical record number: SYMPTOM-PAT-2 (use: usual))](Patient-mii-exa-symptom-patient-2.md)
 
 **period**: 2023-10-30 10:00:00+0100 --> 2023-10-30 11:00:00+0100
 
@@ -43,7 +43,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
       }]
     },
     "system" : "https://www.charite.de/fhir/sid/aufnahmenummer",
-    "value" : "SYMPTOM-3"
+    "value" : "F_20231030_001"
   }],
   "status" : "finished",
   "class" : {

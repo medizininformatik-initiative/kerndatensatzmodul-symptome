@@ -1,7 +1,7 @@
 MII_IG_Symptom : Validation Results
 =========================================
 
-err = 0, warn = 205, info = 605, broken links = 0
+err = 0, warn = 207, info = 605, broken links = 0
 $--
 Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz.symptom#$-- (canonical = https://www.medizininformatik-initiative.de/fhir/modul-symptom)
  Build Errors : 0 / 4 / 0
@@ -31,8 +31,8 @@ Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz
  /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/Observation-mii-exa-symptom-pectus-excavatum-absent : 0 / 1 / 2
  /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/Observation-mii-exa-symptom-whodas-collection : 0 / 1 / 2
  /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/Observation-mii-exa-symptom-whodas-total : 0 / 2 / 3
- /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/Patient-mii-exa-symptom-patient-1 : 0 / 0 / 1
- /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/Patient-mii-exa-symptom-patient-2 : 0 / 0 / 1
+ /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/Patient-mii-exa-symptom-patient-1 : 0 / 1 / 1
+ /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/Patient-mii-exa-symptom-patient-2 : 0 / 1 / 1
  /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/StructureDefinition-mii-lm-symptom : 0 / 135 / 46
  /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/StructureDefinition-mii-pr-symptom-condition : 0 / 6 / 133
  /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/StructureDefinition-mii-pr-symptom-functional-assessment-collection : 0 / 1 / 77
@@ -345,9 +345,11 @@ WARNING: Observation/mii-exa-symptom-whodas-total: Observation.value.ofType(Quan
 
 
 == fsh-generated/resources/Patient-mii-exa-symptom-patient-1.json ==
+WARNING: Patient/mii-exa-symptom-patient-1: Patient.identifier[0].system: No definition could be found for URL value 'https://www.charite.de/fhir/sid/patienten'
 
 
 == fsh-generated/resources/Patient-mii-exa-symptom-patient-2.json ==
+WARNING: Patient/mii-exa-symptom-patient-2: Patient.identifier[0].system: No definition could be found for URL value 'https://www.charite.de/fhir/sid/patienten'
 
 
 == fsh-generated/resources/StructureDefinition-mii-lm-symptom.json ==

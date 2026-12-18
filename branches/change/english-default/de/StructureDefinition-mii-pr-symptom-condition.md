@@ -164,7 +164,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-sympt
   "name" : "MII_PR_Symptom_Condition",
   "title" : "MII PR Symptom Condition",
   "status" : "active",
-  "date" : "2026-12-18T10:22:07+00:00",
+  "date" : "2026-12-18T10:50:21+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

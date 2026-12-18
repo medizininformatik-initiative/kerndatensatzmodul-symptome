@@ -10,7 +10,7 @@
 
 Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html)
 
-Max Mustermann-Testpatient (no stated gender), DoB: 1970-01-01
+Max Mustermann-Testpatient (official) Male, DoB: 1970-01-01 ( Medical record number: SYMPTOM-PAT-1 (use: usual))
 
 -------
 
@@ -29,10 +29,30 @@ Max Mustermann-Testpatient (no stated gender), DoB: 1970-01-01
       "display" : "test health data"
     }]
   },
+  "identifier" : [{
+    "use" : "usual",
+    "type" : {
+      "coding" : [{
+        "system" : "http://terminology.hl7.org/CodeSystem/v2-0203",
+        "code" : "MR"
+      }]
+    },
+    "system" : "https://www.charite.de/fhir/sid/patienten",
+    "value" : "SYMPTOM-PAT-1",
+    "assigner" : {
+      "identifier" : {
+        "system" : "https://www.medizininformatik-initiative.de/fhir/core/CodeSystem/core-location-identifier",
+        "value" : "Charité"
+      },
+      "display" : "Charité – Universitätsmedizin Berlin"
+    }
+  }],
   "name" : [{
+    "use" : "official",
     "family" : "Mustermann-Testpatient",
     "given" : ["Max"]
   }],
+  "gender" : "male",
   "birthDate" : "1970-01-01"
 }
 

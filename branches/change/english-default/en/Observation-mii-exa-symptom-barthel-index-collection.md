@@ -18,9 +18,9 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
 
 **code**: Barthel index panel
 
-**subject**: [Max Mustermann-Testpatient (no stated gender), DoB: 1970-01-01](Patient-mii-exa-symptom-patient-1.md)
+**subject**: [Max Mustermann-Testpatient (official) Male, DoB: 1970-01-01 ( Medical record number: SYMPTOM-PAT-1 (use: usual))](Patient-mii-exa-symptom-patient-1.md)
 
-**encounter**: [Encounter: identifier = Visit number: SYMPTOM-1; status = finished; class = ambulatory (ActCode#AMB); period = 2026-03-10 09:30:00+0100 --> 2026-03-10 11:00:00+0100](Encounter-mii-exa-symptom-encounter-1.md)
+**encounter**: [Encounter: identifier = Visit number: F_20260310_001; status = finished; class = ambulatory (ActCode#AMB); period = 2026-03-10 09:30:00+0100 --> 2026-03-10 11:00:00+0100](Encounter-mii-exa-symptom-encounter-1.md)
 
 **effective**: 2026-03-10 10:00:00+0100
 

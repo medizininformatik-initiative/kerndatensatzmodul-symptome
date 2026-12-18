@@ -10,7 +10,7 @@
 
 Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html)
 
-Erika Musterfrau-Testpatientin (no stated gender), DoB: 1970-01-01
+Erika Musterfrau-Testpatientin (official) Female, DoB: 1970-01-01 ( Krankenaktennummer: SYMPTOM-PAT-2 (use: usual))
 
 -------
 
@@ -29,10 +29,30 @@ Erika Musterfrau-Testpatientin (no stated gender), DoB: 1970-01-01
       "display" : "test health data"
     }]
   },
+  "identifier" : [{
+    "use" : "usual",
+    "type" : {
+      "coding" : [{
+        "system" : "http://terminology.hl7.org/CodeSystem/v2-0203",
+        "code" : "MR"
+      }]
+    },
+    "system" : "https://www.charite.de/fhir/sid/patienten",
+    "value" : "SYMPTOM-PAT-2",
+    "assigner" : {
+      "identifier" : {
+        "system" : "https://www.medizininformatik-initiative.de/fhir/core/CodeSystem/core-location-identifier",
+        "value" : "Charité"
+      },
+      "display" : "Charité – Universitätsmedizin Berlin"
+    }
+  }],
   "name" : [{
+    "use" : "official",
     "family" : "Musterfrau-Testpatientin",
     "given" : ["Erika"]
   }],
+  "gender" : "female",
   "birthDate" : "1970-01-01"
 }
 
