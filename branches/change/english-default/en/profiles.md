@@ -8,10 +8,6 @@ Wherever possible, the work on the core data set specifications is based on inte
 
 All elements of the core data set, adapted to the details and requirements of the use cases of the Medical Informatics Initiative, are described below in the form of FHIR StructureDefinitions. The necessity of adapting the FHIR profiles is explained in textual form beneath the respective profiles.
 
-#### Mandatory / must-support elements
-
-For mandatory or must-support elements, reference is made to the corresponding [IPS rules](https://hl7.org/fhir/uv/ips/design.html#must-support), which also apply to this implementation guide.
-
 > This module's profiles: **[MII PR Symptom Observation](StructureDefinition-mii-pr-symptom-observation.md)** — abstract profile for observations (symptoms, measurements, phenotypes) · **[MII PR Symptom Condition](StructureDefinition-mii-pr-symptom-condition.md)** — abstract profile for clinical states, problems and diagnoses · **[MII PR Symptom Functional Assessment Collection](StructureDefinition-mii-pr-symptom-functional-assessment-collection.md)** — groups the results of a functional assessment · **[MII PR Symptom Functional Assessment Observation](StructureDefinition-mii-pr-symptom-functional-assessment-observation.md)** — single result of a functional assessment.
 
 ### Abstract profiles

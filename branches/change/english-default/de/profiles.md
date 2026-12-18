@@ -10,10 +10,6 @@ Die Arbeiten der Kerndatensatzspezifikationen basieren, wo möglich, auf interna
 
 Alle Elemente des Kerndatensatzes, angepasst an die Details und Anforderungen für die Use Cases der Medizininformatik-Initiative, werden nachfolgend in Form von FHIR StructureDefinitions beschrieben. Die Notwendigkeit der Anpassung der FHIR-Profile wird in textueller Form unterhalb der jeweiligen Profile erläutert.
 
-#### Verpflichtende / must-support Elemente
-
-Für verpflichtende oder als must-support markierte Elemente sei an dieser Stelle auf die entsprechenden [Regeln der IPS](https://hl7.org/fhir/uv/ips/design.html#must-support) verwiesen, die auch für diesen ImplementationGuide gelten.
-
 > Die Profile dieses Moduls: **[MII PR Symptom Observation](StructureDefinition-mii-pr-symptom-observation.md)** — abstraktes Profil für Beobachtungen (Symptome, Messungen, Phänotypen) · **[MII PR Symptom Condition](StructureDefinition-mii-pr-symptom-condition.md)** — abstraktes Profil für klinische Zustände, Probleme und Diagnosen · **[MII PR Symptom Functional Assessment Collection](StructureDefinition-mii-pr-symptom-functional-assessment-collection.md)** — Gruppierung der Ergebnisse eines Funktionsassessments · **[MII PR Symptom Functional Assessment Observation](StructureDefinition-mii-pr-symptom-functional-assessment-observation.md)** — einzelnes Ergebnis eines Funktionsassessments.
 
 ### Abstrakte Profile
