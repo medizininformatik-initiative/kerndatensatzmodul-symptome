@@ -12,8 +12,8 @@
     "uses" : {
     },
     "StructureDefinition-mii-pr-symptom-functional-assessment-collection.html" : "MII PR Symptom Functional Assessment Collection",
-    "StructureDefinition-mii-pr-symptom-functional-assessment-observation.html" : "MII PR Symptom Functional Assessment Observation",
     "StructureDefinition-mii-pr-symptom-condition.html" : "MII PR Symptom Condition",
-    "StructureDefinition-mii-pr-symptom-observation.html" : "MII PR Symptom Observation"
+    "StructureDefinition-mii-pr-symptom-observation.html" : "MII PR Symptom Observation",
+    "StructureDefinition-mii-pr-symptom-functional-assessment-observation.html" : "MII PR Symptom Functional Assessment Observation"
   }]
 }

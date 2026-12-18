@@ -59,6 +59,7 @@ Weitere Änderungen:
 * `Added`: [MII PR Symptom Observation](StructureDefinition-mii-pr-symptom-observation.md), [MII PR Symptom Condition](StructureDefinition-mii-pr-symptom-condition.md), [MII PR Symptom Functional Assessment Collection](StructureDefinition-mii-pr-symptom-functional-assessment-collection.md), [MII PR Symptom Functional Assessment Observation](StructureDefinition-mii-pr-symptom-functional-assessment-observation.md), [MII LM Symptom](StructureDefinition-mii-lm-symptom.md), [MII CPS Symptom CapabilityStatement](CapabilityStatement-mii-cps-symptom-capabilitystatement.md) — CRMI-Metadaten wie im Basismodul: CRMI-Profile, Lizenz, Paketquelle, Versionierungsrichtlinie, Freigabedatum, Gültigkeitszeitraum, Thema, Mitwirkende, Verwendung und Zweck. Die Konformitätsregeln ändern sich nicht.
 * `Removed`: [ImplementationGuide](ImplementationGuide-mii-ig-symptom.md) — veraltete Lizenz-Extension des Metamoduls. Die Lizenz steht weiterhin in `ImplementationGuide.license`.
 * `Removed`: [Profile](profiles.md) — veraltete Aussage, dass die Must-Support-Regeln der International Patient Summary gelten. Die MII-weiten Regeln sind im Menü unter Konformität verlinkt.
+* `Removed`: [Logische Modelle](logical-models.md), [UML-Diagramme](uml-diagrams.md) — Verweise auf ART-DECOR, weil der Link nicht mehr antwortet.
 
 **Version 2027.0.0-ballot** — 11.09.2026
 

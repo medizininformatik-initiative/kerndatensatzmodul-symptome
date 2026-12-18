@@ -3,7 +3,7 @@ MII_IG_Symptom : Validation Results
 
 err = 0, warn = 212, info = 697, broken links = 0
 IG Publisher Version: 3.0.11
-Generated Fri Dec 18 13:14:14 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0 (canonical = https://www.medizininformatik-initiative.de/fhir/modul-symptom)
+Generated Fri Dec 18 13:30:51 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0 (canonical = https://www.medizininformatik-initiative.de/fhir/modul-symptom)
  Build Errors : 0 / 4 / 0
  /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/CapabilityStatement-mii-cps-symptom-capabilitystatement : 0 / 2 / 82
  /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/Condition-mii-exa-symptom-chestpain-condition : 0 / 0 / 2
