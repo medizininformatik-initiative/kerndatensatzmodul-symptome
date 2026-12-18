@@ -10,20 +10,8 @@
   },
   "extension": [
     {
-      "url": "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-ex-meta-license-codeable",
-      "valueCodeableConcept": {
-        "coding": [
-          {
-            "system": "http://spdx.org/licenses/",
-            "code": "CC-BY-4.0",
-            "display": "Creative Commons Attribution 4.0 International License"
-          }
-        ]
-      }
-    },
-    {
       "url": "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-      "valueDate": "2026-09-11"
+      "valueDate": "2026-12-18"
     },
     {
       "url": "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability",
@@ -39,6 +27,7 @@
         "coding": [
           {
             "system": "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+            "version": "3.0.0",
             "code": "package",
             "display": "Package"
           }
@@ -54,7 +43,7 @@
         },
         {
           "url": "version",
-          "valueString": "2027.0.0-ballot"
+          "valueString": "2027.0.0"
         },
         {
           "url": "uri",
@@ -167,12 +156,12 @@
     }
   ],
   "url": "https://www.medizininformatik-initiative.de/fhir/modul-symptom/ImplementationGuide/mii-ig-symptom",
-  "version": "2027.0.0-ballot",
+  "version": "2027.0.0",
   "name": "MII_IG_Symptom",
   "title": "MII IG Symptom",
   "status": "active",
   "experimental": false,
-  "date": "2026-09-11",
+  "date": "2026-12-18",
   "publisher": "Medizininformatik Initiative",
   "contact": [
     {
@@ -242,6 +231,22 @@
   ],
   "definition": {
     "resource": [
+      {
+        "reference": {
+          "reference": "Condition/mii-exa-symptom-vitreoretinochoroidopathy"
+        },
+        "name": "Beispiel Condition (Vitreoretinochoroidopathie)",
+        "description": "Condition Autosomal-dominante Vitreoretinochoroidopathie. Der genaue Beginn ist unbekannt, daher ist die Lebensphase des Beginns angegeben.",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Condition/mii-exa-symptom-chestpain-condition"
+        },
+        "name": "Beispiel Condition (wiederkehrender Brustschmerz)",
+        "description": "Wiederkehrender Brustschmerz, der längerfristig beobachtet wird und für den noch keine Diagnose gestellt ist. evidence.detail verweist auf die zugrundeliegende Observation.",
+        "exampleBoolean": true
+      },
       {
         "reference": {
           "reference": "Observation/mii-exa-symptom-barthel-index-dressing"
@@ -356,7 +361,71 @@
       },
       {
         "reference": {
-          "reference": "Patient/example"
+          "reference": "Observation/mii-exa-symptom-blood-pressure"
+        },
+        "name": "Beispiel Messung mit Komponenten (Blutdruck)",
+        "description": "Blutdruckmessung mit systolischem und diastolischem Wert als Komponenten, konform zum FHIR-Profil Blood Pressure.",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-symptom-arachnodactyly"
+        },
+        "name": "Beispiel Phänotyp-Observation (Arachnodaktylie)",
+        "description": "Phänotyp Arachnodaktylie, kodiert mit HPO. Der Wert gibt an, dass das Merkmal vorhanden ist.",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-symptom-pectus-excavatum-absent"
+        },
+        "name": "Beispiel Phänotyp-Observation (Trichterbrust, abwesend)",
+        "description": "Phänotyp Trichterbrust (Pectus excavatum), kodiert mit HPO. Der Wert gibt an, dass das Merkmal untersucht wurde und nicht vorhanden ist.",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-symptom-chestpain"
+        },
+        "name": "Beispiel Symptom-Observation (Brustschmerz)",
+        "description": "Symptom Brustschmerz, postkoordiniert nach dem HL7 Symptoms IG: Symptom in value, Körperstelle in bodySite, Schweregrad in component. Der ursprünglich dokumentierte präkoordinierte Code ist als zweites Coding mit userSelected angegeben.",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-symptom-chestpain-precoordinated"
+        },
+        "name": "Beispiel Symptom-Observation (Brustschmerz, präkoordiniert)",
+        "description": "Symptom Brustschmerz, präkoordiniert: Ein einziger SNOMED-CT-Code enthält Symptom und Körperstelle.",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Encounter/mii-exa-symptom-encounter-1"
+        },
+        "name": "Beispiel-Kontakt 1 (synthetisch)",
+        "description": "Synthetischer ambulanter Kontakt. Bezug: Funktionsassessments.",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Encounter/mii-exa-symptom-encounter-2"
+        },
+        "name": "Beispiel-Kontakt 2 (synthetisch)",
+        "description": "Synthetischer ambulanter Kontakt. Bezug: Beispiele zu Brustschmerz, Blutdruck und Arachnodaktylie.",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Encounter/mii-exa-symptom-encounter-3"
+        },
+        "name": "Beispiel-Kontakt 3 (synthetisch)",
+        "description": "Synthetischer ambulanter Kontakt. Bezug: Condition zur Vitreoretinochoroidopathie.",
+        "exampleBoolean": true
+      },
+      {
+        "reference": {
+          "reference": "Patient/mii-exa-symptom-patient-1"
         },
         "name": "Beispiel-Patient (synthetisch)",
         "description": "Synthetischer Minimal-Patient, auf den die Beispiel-Observations dieses Moduls verweisen. Kein realer Patientenbezug.",
@@ -364,7 +433,7 @@
       },
       {
         "reference": {
-          "reference": "Patient/example-patient"
+          "reference": "Patient/mii-exa-symptom-patient-2"
         },
         "name": "Beispiel-Patientin (synthetisch)",
         "description": "Synthetische Minimal-Patientin, auf die das Beispiel der Condition dieses Moduls verweist. Kein realer Patientenbezug.",
@@ -375,7 +444,7 @@
           "reference": "CapabilityStatement/mii-cps-symptom-capabilitystatement"
         },
         "name": "MII CPS Symptom CapabilityStatement",
-        "description": "Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktionen die ein konformes System unterstützen muss, um das Modul Symptom/klinischer Phänotyp der Medizininformatik Initiative zu implementieren.",
+        "description": "Das vorliegende CapabilityStatement beschreibt die Interaktionen, Profile und Suchparameter, die ein konformes System unterstützen muss, sollte oder kann, um das Modul Symptom/klinischer Phänotyp der Medizininformatik Initiative zu implementieren.",
         "exampleBoolean": false
       },
       {
@@ -383,7 +452,15 @@
           "reference": "StructureDefinition/mii-lm-symptom"
         },
         "name": "MII LM Symptom",
-        "description": "Logische Repräsentation des Basismoduls Symptom/klinischer Phänotyp",
+        "description": "Logische Repräsentation des Erweiterungsmoduls Symptom/klinischer Phänotyp",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "StructureDefinition/mii-pr-symptom-condition"
+        },
+        "name": "MII PR Symptom Condition",
+        "description": "Klinische Zustände, Probleme, Diagnosen oder andere Ereignisse und Situationen. Conditions können als Beschreibung von Krankheiten von Health Professionals dokumentiert sein. Ein Symptom wird nur dann als Condition abgebildet, wenn es längerfristig behandelt oder beobachtet wird oder für eine noch nicht gestellte Diagnose steht, sonst als Observation.",
         "exampleBoolean": false
       },
       {
@@ -404,26 +481,11 @@
       },
       {
         "reference": {
-          "reference": "Observation/mii-exa-symptom-arachnodactyly"
+          "reference": "StructureDefinition/mii-pr-symptom-observation"
         },
-        "name": "mii-exa-symptom-arachnodactyly",
-        "description": "Observation Phänotyp Arachnodactyly",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Observation/mii-exa-symptom-chestpain"
-        },
-        "name": "mii-exa-symptom-chestpain",
-        "description": "Observation Symptom Chest Pain",
-        "exampleBoolean": true
-      },
-      {
-        "reference": {
-          "reference": "Condition/mii-exa-symptom-vitreoretinochoroidopathy"
-        },
-        "name": "mii-exa-symptom-vitreoretinochoroidopathy",
-        "exampleBoolean": true
+        "name": "MII PR Symptom Observation",
+        "description": "Messungen oder Zuweisungen zu einem Patienten. Die meisten Beobachtungen sind einfache Entity/Value Paare, sie können aber auch komplex hierarchisch aufgebaut sein.",
+        "exampleBoolean": false
       },
       {
         "reference": {
@@ -431,22 +493,6 @@
         },
         "exampleBoolean": false,
         "name": "mii-param-symptom-manifest"
-      },
-      {
-        "reference": {
-          "reference": "StructureDefinition/mii-pr-symptom-condition"
-        },
-        "name": "MII_PR_Symptom_Condition",
-        "description": "Klinische Zustände, Probleme, Diagnosen oder andere Ereignisse und Situationen. Conditions können als Beschreibung von Krankheiten von Health Professionals dokumentiert sein. Conditions können im Rahmen einer Anamnese vom Patienten selber geäußert werden (Symptom).",
-        "exampleBoolean": false
-      },
-      {
-        "reference": {
-          "reference": "StructureDefinition/mii-pr-symptom-observation"
-        },
-        "name": "MII_PR_Symptom_Observation",
-        "description": "Messungen oder Zuweisungen zu einem Patienten. Die meisten Beobachtungen sind einfache Entity/Value Paare, sie können aber auch komplex hierarchisch aufgebaut sein.",
-        "exampleBoolean": false
       }
     ],
     "page": {
@@ -456,49 +502,54 @@
       "page": [
         {
           "nameUrl": "index.html",
-          "title": "Startseite",
+          "title": "Home",
           "generation": "markdown"
         },
         {
           "nameUrl": "guidance.html",
-          "title": "Anleitung",
+          "title": "Guidance",
           "generation": "markdown",
           "page": [
             {
               "nameUrl": "implementer-guidance.html",
-              "title": "Anleitung für Implementierende",
+              "title": "Guidance for Implementers",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "symptom-search.html",
+              "title": "Finding and Analyzing Symptoms",
               "generation": "markdown"
             },
             {
               "nameUrl": "uml-diagrams.html",
-              "title": "UML-Diagramme",
+              "title": "UML Diagrams",
               "generation": "markdown"
             }
           ]
         },
         {
           "nameUrl": "security-and-privacy.html",
-          "title": "Sicherheit und Datenschutz",
+          "title": "Security and Privacy",
           "generation": "markdown"
         },
         {
           "nameUrl": "profiles.html",
-          "title": "Profile",
+          "title": "Profiles",
           "generation": "markdown"
         },
         {
           "nameUrl": "capability-statements.html",
-          "title": "CapabilityStatements",
+          "title": "Capability Statements",
           "generation": "markdown"
         },
         {
           "nameUrl": "logical-models.html",
-          "title": "Logische Modelle",
+          "title": "Logical Models",
           "generation": "markdown"
         },
         {
           "nameUrl": "examples.html",
-          "title": "Beispiele",
+          "title": "Examples",
           "generation": "markdown"
         },
         {
@@ -508,22 +559,22 @@
         },
         {
           "nameUrl": "changes.html",
-          "title": "Änderungshistorie",
+          "title": "Changelog",
           "generation": "markdown"
         },
         {
           "nameUrl": "version-history.html",
-          "title": "Versionierung",
+          "title": "Versioning",
           "generation": "markdown"
         },
         {
           "nameUrl": "ImplementationGuide-mii-ig-symptom.html",
-          "title": "MII ImplementationGuide Ressource",
+          "title": "MII ImplementationGuide Resource",
           "generation": "markdown"
         },
         {
           "nameUrl": "translationinfo.html",
-          "title": "Hinweise zur Übersetzung",
+          "title": "Translation Information",
           "generation": "markdown"
         }
       ]
@@ -535,7 +586,7 @@
       },
       {
         "code": "releaselabel",
-        "value": "ci-build"
+        "value": "Release"
       },
       {
         "code": "path-resource",
@@ -547,15 +598,15 @@
       },
       {
         "code": "i18n-default-lang",
-        "value": "de"
-      },
-      {
-        "code": "i18n-lang",
         "value": "en"
       },
       {
+        "code": "i18n-lang",
+        "value": "de"
+      },
+      {
         "code": "translation-sources",
-        "value": "input/translations/en"
+        "value": "input/translations/de"
       },
       {
         "code": "excludexml",
