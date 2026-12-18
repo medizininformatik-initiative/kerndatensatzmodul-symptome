@@ -7,7 +7,7 @@
 <html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Änderungshistorie - MII IG Symptom v2027.0.0-ballot</title>
+    <title>Änderungshistorie - MII IG Symptom v2027.0.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -144,7 +144,7 @@
         <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG Symptom</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot - ci-build
+            <span style="display:inline-block;">2027.0.0 - Release
 
 
 
@@ -185,6 +185,7 @@
     <ul class="dropdown-menu">
       <li><a href="guidance.html">Anleitung</a></li>
       <li><a href="implementer-guidance.html">Anleitung für Implementierende</a></li>
+      <li><a href="symptom-search.html">Symptome finden und auswerten</a></li>
       <!-- Nur-Link-Eintrag: die Seite "Logische Modelle" (Begründung im Quell-Menü) -->
       <li><a href="logical-models.html">Datensätze und Beschreibungen</a></li>
       <li><a href="uml-diagrams.html">UML-Diagramme</a></li>
@@ -259,7 +260,7 @@
     <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
-          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><b>Änderungshistorie</b></li>
+          <li><a href='toc.html'><b>Inhaltsverzeichnis</b></a></li><li><b>Änderungshistorie</b></li>
 
         </ul>
       </div>  <!-- /container -->
@@ -279,12 +280,19 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">MII IG Symptom - Local Development build (v2027.0.0-ballot) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/modul-symptom/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">MII IG Symptom - Local Development build (v2027.0.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/modul-symptom/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Änderungshistorie</h2>
   
 
 
 
+
+<div class="ig-highlight ig-highlight-grey">
+
+<p>Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde.  Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie <a href="translationinfo.html">hier</a>.</p>
+
+
+</div>
 
 
 
@@ -296,142 +304,198 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
     <p><!-- white space is critical inside of capture --></p>
-<div class="markdown-toc">
-<ul id="markdown-toc">
-  <li><a href="#version-202700-ballot" id="markdown-toc-version-202700-ballot">Version 2027.0.0-ballot</a></li>
-  <li><a href="#version-202400-ballot" id="markdown-toc-version-202400-ballot">Version 2024.0.0-ballot</a></li>
-</ul>
-
+<div>
+<!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
 </div>
 <!-- markdownlint-disable MD041 -->
-<!-- Deutsche Übersetzung der Standardsprachseite input/pagecontent/changes.md
-     — beide Dateien müssen dasselbe aussagen. Struktur aus kerndatensatz-basis
-     input/pagecontent/changes.md (Branch main) — ein Abschnitt je Version,
-     neueste zuerst — und aus der MII-Release-Notes-Vorlage
-     (kerndatensatz-meta/implementation-guides/MedizininformatikInitiative-ImplementationGuide-Template/
-     MII-IG-Modul--Modul/Release-notes.page.md), die "Keep a Changelog" vorgibt.
 
-     Pflegeregel: Für jedes Release oben einen neuen Abschnitt
-     `#### Version <x>` ergänzen, in BEIDEN Sprachen, als Teil des
-     Release-Pull-Requests. Einen veröffentlichten Abschnitt danach nicht mehr
-     ändern. -->
+<h3 id="release-notes">Release Notes</h3>
 
-<p>Diese Seite hält die Änderungen zwischen den veröffentlichten Versionen des
-Moduls <strong>Symptom</strong> fest, die neueste Version zuerst. Sie folgt
-<a href="https://keepachangelog.com/de/1.1.0/">Keep a Changelog</a> und dem
-KDS-CalVer-Schema, das die Seite <a href="version-history.html">Versionierung</a>
-beschreibt.</p>
+<p><strong>Version 2027.0.0</strong> — 18.12.2026</p>
 
-<p>Jede Version erhält einen eigenen Abschnitt mit dem Release-Datum und den nach
-Kategorien gruppierten Änderungen:</p>
+<p>Finale Version, freigegeben am 18.12.2026.</p>
+
+<!-- Ab 2027.0.0 beginnt jeder Eintrag mit einem Link auf das betroffene Artefakt. -->
+
+<p>Breaking Changes gegenüber 2024.0.0-ballot. Sie wurden mit 2027.0.0-ballot eingeführt, dort aber
+nicht als Breaking Change gekennzeichnet oder nicht aufgeführt (<a href="https://hl7germany.atlassian.net/browse/HDB-1096">HDB-1096</a>).</p>
 
 <ul>
-  <li><strong>Hinzugefügt</strong> — neue Profile, Extensions, ValueSets, Suchparameter, Seiten.</li>
-  <li><strong>Geändert</strong> — geänderte Einschränkungen, Bindings, Hinweise oder
-Dokumentation.</li>
-  <li><strong>Abgekündigt</strong> — Artefakte, die noch existieren, aber nicht mehr genutzt
-werden sollen.</li>
-  <li><strong>Entfernt</strong> — zurückgezogene Artefakte.</li>
-  <li><strong>Behoben</strong> — Korrekturen von Fehlern.</li>
-  <li><strong>Sicherheit</strong> — Änderungen mit Auswirkung auf Sicherheit oder Datenschutz.</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="StructureDefinition-mii-pr-symptom-observation.html">MII PR Symptom Observation</a>, <a href="StructureDefinition-mii-pr-symptom-condition.html">MII PR Symptom Condition</a>, <a href="CapabilityStatement-mii-cps-symptom-capabilitystatement.html">MII CPS Symptom CapabilityStatement</a> — <strong>breaking:</strong> Die kanonischen URLs wurden von
+<code class="language-plaintext highlighter-rouge">https://www.medizininformatik-initiative.de/fhir/ext/modul-symptom/…</code> auf
+<code class="language-plaintext highlighter-rouge">https://www.medizininformatik-initiative.de/fhir/modul-symptom/…</code> umgestellt. Der letzte Teil der
+URLs ist unverändert, z. B. <code class="language-plaintext highlighter-rouge">StructureDefinition/finding-condition</code>. <em>Migration:</em> Die alten URLs
+überall ersetzen, wo sie verwendet werden, z. B. in <code class="language-plaintext highlighter-rouge">baseDefinition</code>, <code class="language-plaintext highlighter-rouge">meta.profile</code>,
+<code class="language-plaintext highlighter-rouge">CapabilityStatement.instantiates</code> und bei Suchen mit <code class="language-plaintext highlighter-rouge">_profile</code>. Der klinische Inhalt der Daten
+ändert sich nicht.</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="StructureDefinition-mii-pr-symptom-observation.html">MII PR Symptom Observation</a>, <a href="StructureDefinition-mii-pr-symptom-condition.html">MII PR Symptom Condition</a> — <strong>breaking:</strong> Beide Profile sind abstrakt. Instanzen können nicht mehr direkt
+gegen sie validiert werden. <em>Migration:</em> Die beiden Profile aus <code class="language-plaintext highlighter-rouge">meta.profile</code> entfernen und
+stattdessen ein konkretes Profil angeben, z. B. eines aus dem HL7 Symptoms IG oder ein davon
+abgeleitetes Profil, siehe <a href="profiles.html#abstrakte-profile">Abstrakte Profile</a>.</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="StructureDefinition-mii-lm-symptom.html">MII LM Symptom</a> — <strong>breaking:</strong> Die kanonische URL wurde von
+<code class="language-plaintext highlighter-rouge">https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/LogicalModel/Symptom</code>
+auf <code class="language-plaintext highlighter-rouge">https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/mii-lm-symptom</code>
+umgestellt. Vier Elemente wurden umbenannt: <code class="language-plaintext highlighter-rouge">vonAm</code> und <code class="language-plaintext highlighter-rouge">bis</code> in
+<code class="language-plaintext highlighter-rouge">Condition.KlinischRelevanterZeitraum.Zeitraum</code> sowie <code class="language-plaintext highlighter-rouge">Startzeitpunkt</code> und <code class="language-plaintext highlighter-rouge">Endzeitpunkt</code> in
+<code class="language-plaintext highlighter-rouge">Observation.Zeitspanne</code> heißen jetzt <code class="language-plaintext highlighter-rouge">start</code> und <code class="language-plaintext highlighter-rouge">end</code>. <em>Migration:</em> Mappings anpassen, die auf das
+logische Modell verweisen. FHIR-Daten sind nicht betroffen.</li>
 </ul>
 
-<p>Kategorien ohne Inhalt werden weggelassen. Geht eine Änderung auf ein Issue oder
-einen Pull-Request zurück, wird darauf verlinkt.</p>
+<p>Weitere Änderungen seit 2024.0.0-ballot:</p>
 
-<div class="ig-highlight ig-highlight-red">
-<h4>Breaking Changes MÜSSEN berichtet und erläutert werden</h4>
-<p>Ein Versionsabschnitt mit einer Breaking Change ist erst vollständig, wenn
-er ausdrücklich und in diesem Changelog beantwortet:</p>
 <ul>
-<li><b>Was genau sich geändert hat</b> zwischen den beiden Versionen — das
-Artefakt, das Element, die alte und die neue Einschränkung (nicht nur
-„Profil X wurde überarbeitet“).</li>
-<li><b>Was das für bestehende Daten bedeutet:</b> Validieren Daten, die der
-Vorversion entsprachen, weiterhin gegen die neue Version? Falls nein: welche
-Ressourcen und Elemente sind betroffen, und wie zeigt sich der Fehler?</li>
-<li><b>Was Implementierende tun sollten:</b> die Empfehlung der Autorinnen
-und Autoren zur Migration bestehender Daten auf die neue Version —
-Transformationsschritte, Standardwerte, Umkodierungs-Hinweise — oder die
-ausdrückliche Aussage, dass kein Migrationspfad bereitgestellt wird, und
-warum.</li>
+  <li><code class="language-plaintext highlighter-rouge">Removed</code>: Glasgow-Coma-Score-Profil mit seinen drei ValueSets. Alle vier hatten den Status <code class="language-plaintext highlighter-rouge">draft</code>
+und waren nie aktiv. Bestehende Daten bleiben als FHIR-Observations gültig.</li>
+  <li><code class="language-plaintext highlighter-rouge">Added</code>: <a href="StructureDefinition-mii-pr-symptom-observation.html">MII PR Symptom Observation</a> — optionale Extension <code class="language-plaintext highlighter-rouge">associatedSymptomOrCondition</code>.</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="StructureDefinition-mii-pr-symptom-observation.html">MII PR Symptom Observation</a> — <code class="language-plaintext highlighter-rouge">subject</code> verlangt nicht mehr das Datentyp-Profil <code class="language-plaintext highlighter-rouge">MII-Reference</code>.</li>
 </ul>
-<p><b>Was als Breaking Change zählt</b> — behandeln Sie eine Änderung als
-Breaking Change, wenn sie eines der Folgenden tut, auch wenn sie klein wirkt:
-eine Kardinalität verschärft (<code>0..*</code> → <code>1..1</code>), eine
-Binding-Stärke erhöht (example → required), Codes aus einem required-ValueSet
-entfernt, ein Element oder einen Slice entfernt oder umbenennt, einen Typ
-einengt, eine Invariante oder eine Must-Support-Pflicht hinzufügt oder eine
-kanonische URL ändert. Im Zweifel: als Breaking Change berichten.</p>
-<p><b>Breaking für wen:</b> benennen Sie beide Perspektiven — <i>gespeicherte
-Daten</i> (Instanzen, die gegen die alte Version valide sind) und
-<i>Implementierungen</i> (Clients und Server, die dagegen gebaut wurden; ein
-entfernter Suchparameter bricht Implementierungen, während jede gespeicherte
-Instanz valide bleibt).</p>
-<p><b>Die Versionsnummer warnt niemanden.</b> Das KDS-Kalender-Versionsschema
-(<code>JJJJ.n.n</code>) trägt kein Major-Signal wie SemVer — dieser
-Changelog-Abschnitt ist die <i>einzige</i> Warnung, die Lesende bekommen.</p>
-<p><b>Verlinken Sie das technische Delta.</b> Ab der zweiten formalen
-Publikation aktivieren Sie den Versionsvergleich des IG Publishers
-(<code>version-comparison</code> in <code>sushi-config.yaml</code> — siehe die
-Seite <a href="version-history.html">Versionierung</a> zur Einrichtung und
-ihren Voraussetzungen); er veröffentlicht einen maschinell erzeugten
-Vergleich unter <code>comparison-v&lt;Vorversion&gt;/index.html</code>.
-Verlinken Sie ihn aus dem Versionsabschnitt, damit die Erläuterung und der
-technische Diff nebeneinanderstehen.</p>
-<p>Kennzeichnen Sie solche Einträge deutlich (zum Beispiel mit dem Präfix
-<b>BREAKING:</b>), damit sie beim Überfliegen des Abschnitts nicht übersehen
-werden können.</p>
-</div>
 
-<hr />
-
-<!-- DERIVED:summary source=none gate=B -->
-<blockquote class="ig-highlight ig-highlight-blue">
-  <p><strong>Written during migration - review before release.</strong> Die folgenden Einträge
-wurden bei der Migration aus der Git- und Registry-Historie des Moduls
-rekonstruiert (v2026-Zyklus Jan–Feb 2026, Ballot-Paket 2023-11-17).</p>
-</blockquote>
-
-<h3 id="version-202700-ballot">Version 2027.0.0-ballot</h3>
-
-<p><strong>Datum:</strong> 2026-09-11 (Ballot-Release der Linie 2027. Der v2026-Zyklus endete beim ungetaggten Stand 2026.0.0-rc.1; seine Änderungen sind unten aufgeführt.)</p>
-
-<h4 id="geändert">Geändert</h4>
+<p>Änderungen aus der Ballot-Kommentierung zu 2027.0.0-ballot:</p>
 
 <ul>
-  <li><strong>Migration des Implementierungsleitfadens von Simplifier auf den HL7 IG
-Publisher</strong> mit dem MII-KDS-Modul-Template (2026-08-31; Details im
-Migrationsbericht des zugehörigen Pull Requests).</li>
-  <li>Abhängigkeiten für die Ballot-Linie 2027 angehoben: Meta-Modul
-<code class="language-plaintext highlighter-rouge">2026.0.0</code> → <code class="language-plaintext highlighter-rouge">2027.0.0-ballot</code>, Deutsche Basisprofile <code class="language-plaintext highlighter-rouge">1.5.4</code> → <code class="language-plaintext highlighter-rouge">1.6.0</code>,
-<code class="language-plaintext highlighter-rouge">hl7.fhir.eu.base</code> <code class="language-plaintext highlighter-rouge">0.1.0</code> → <code class="language-plaintext highlighter-rouge">2.0.0</code>.</li>
-  <li>Kanonische URL des Moduls von <code class="language-plaintext highlighter-rouge">.../fhir/ext/modul-symptom</code> auf
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="StructureDefinition-mii-pr-symptom-observation.html">MII PR Symptom Observation</a>, <a href="StructureDefinition-mii-pr-symptom-condition.html">MII PR Symptom Condition</a> — die Extension <code class="language-plaintext highlighter-rouge">bodySite</code> ist nicht mehr auf das Profil
+BodyStructure EU Core eingeschränkt und erlaubt jede BodyStructure. Instanzen, die zur
+Ballot-Version konform sind, bleiben konform. Die Abhängigkeit <code class="language-plaintext highlighter-rouge">hl7.fhir.eu.base</code> entfällt
+(<a href="https://hl7germany.atlassian.net/browse/HDB-1074">HDB-1074</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Added</code>: <a href="StructureDefinition-mii-pr-symptom-observation.html">MII PR Symptom Observation</a>, <a href="StructureDefinition-mii-pr-symptom-condition.html">MII PR Symptom Condition</a> — optionale Slices auf <code class="language-plaintext highlighter-rouge">code.coding</code> dokumentieren die System-URLs gängiger
+Codesysteme: <code class="language-plaintext highlighter-rouge">sct</code>, <code class="language-plaintext highlighter-rouge">icd10-gm</code>, <code class="language-plaintext highlighter-rouge">alpha-id</code> und <code class="language-plaintext highlighter-rouge">orphanet</code> (benannt wie im Modul Diagnose), <code class="language-plaintext highlighter-rouge">hpo</code>
+und <code class="language-plaintext highlighter-rouge">meddra</code> im Condition-Profil, <code class="language-plaintext highlighter-rouge">hpo</code> im Observation-Profil. Sie enthalten keine Bindings,
+andere Codesysteme bleiben erlaubt (<a href="https://hl7germany.atlassian.net/browse/HDB-1082">HDB-1082</a>, <a href="https://hl7germany.atlassian.net/browse/HDB-1083">HDB-1083</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Added</code>: <a href="StructureDefinition-mii-pr-symptom-condition.html">MII PR Symptom Condition</a> — ein optionaler Slice <code class="language-plaintext highlighter-rouge">snomed-ct</code> auf <code class="language-plaintext highlighter-rouge">bodySite.coding</code>, benannt wie im Modul
+Diagnose, dokumentiert die System-URL. Er enthält kein Binding, andere Codesysteme bleiben
+erlaubt (<a href="https://hl7germany.atlassian.net/browse/HDB-1095">HDB-1095</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="profiles.html#symptom-als-observation-oder-condition">Profile</a>, <a href="index.html">Startseite</a>, <a href="implementer-guidance.html">Anleitung für Implementierende</a>, <a href="guidance.html">Anleitung</a> —
+eine Regel für Symptome auf Basis des HL7 Symptoms IG 1.0.0 und der FHIR-R4-Spezifikation: Ein
+Symptom ist eine Observation. Es ist nur dann eine Condition, wenn es längerfristig behandelt oder
+beobachtet wird oder für eine noch nicht gestellte Diagnose steht. Widersprüchliche Aussagen auf
+den Seiten und in den Beschreibungen des Condition-Profils und des Logical Model sind korrigiert
+(<a href="https://hl7germany.atlassian.net/browse/HDB-1080">HDB-1080</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="implementer-guidance.html">Anleitung für Implementierende</a> — Verhältnis zum Modul
+Diagnose klargestellt: Mit ICD-10-GM kodierte Diagnosen werden nach den Vorgaben des Moduls
+Diagnose bereitgestellt. Ein neuer Abschnitt erläutert, dass sich Module nicht ausschließen und weder ein
+Profil noch <code class="language-plaintext highlighter-rouge">meta.profile</code> Kontext oder Herkunft der Daten festlegt (<a href="https://hl7germany.atlassian.net/browse/HDB-1084">HDB-1084</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Added</code>: <a href="profiles.html#abstrakte-profile">Profile</a>, <a href="capability-statements.html">CapabilityStatement</a> —
+Erläuterung, warum die beiden Profile abstrakt sind und wie Konformität deklariert wird. Für
+Symptome sollen die Profile des HL7 Symptoms IG verwendet werden (<a href="https://hl7germany.atlassian.net/browse/HDB-1079">HDB-1079</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Added</code>: <a href="profiles.html#präkoordinierte-und-postkoordinierte-symptome">Profile</a>, Beispiel <a href="Observation-mii-exa-symptom-chestpain.html">mii-exa-symptom-chestpain</a> —
+für Symptom-Observations wird wie im HL7 Symptoms IG die Postkoordination empfohlen, ein
+ursprünglicher präkoordinierter Code bleibt erhalten. Das Beispiel ist jetzt konform zur Symptom
+Observation dieses Leitfadens (<a href="https://hl7germany.atlassian.net/browse/HDB-1028">HDB-1028</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Added</code>: <a href="symptom-search.html">Symptome finden und auswerten</a>, Beispiel <a href="Observation-mii-exa-symptom-chestpain-precoordinated.html">mii-exa-symptom-chestpain-precoordinated</a> —
+wie sich präkoordinierte und postkoordinierte Symptome mit der FHIR-API und SNOMED CT finden lassen
+(<a href="https://hl7germany.atlassian.net/browse/HDB-1028">HDB-1028</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="CapabilityStatement-mii-cps-symptom-capabilitystatement.html">MII CPS Symptom CapabilityStatement</a> — nur die
+Suchparameter, die allgemein zum Auffinden von Symptomen benötigt werden, bleiben SHALL, alle anderen sind nun
+MAY. Neu sind <code class="language-plaintext highlighter-rouge">body-site</code> aus dem Meta-Modul für Observation (SHOULD) sowie <code class="language-plaintext highlighter-rouge">_include</code> für Patient und
+Encounter (SHOULD) und für <code class="language-plaintext highlighter-rouge">Condition.evidence.detail</code> (MAY) (<a href="https://hl7germany.atlassian.net/browse/HDB-1085">HDB-1085</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="profiles.html">Profile</a> — <code class="language-plaintext highlighter-rouge">Condition.evidence.detail</code> ist führend für die Aussage, dass ein
+Symptom eine Diagnose stützt. Die optionale Extension <code class="language-plaintext highlighter-rouge">associatedSymptomOrCondition</code> kann wie im
+HL7 Symptoms IG auch die Umkehrung angeben, ersetzt diese Beziehung aber nicht (<a href="https://hl7germany.atlassian.net/browse/HDB-1094">HDB-1094</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="StructureDefinition-mii-pr-symptom-observation.html">MII PR Symptom Observation</a> — Must Support benennt jetzt die Datentypen: <code class="language-plaintext highlighter-rouge">dateTime</code> und <code class="language-plaintext highlighter-rouge">Period</code> für
+<code class="language-plaintext highlighter-rouge">effective[x]</code>; <code class="language-plaintext highlighter-rouge">Quantity</code>, <code class="language-plaintext highlighter-rouge">CodeableConcept</code>, <code class="language-plaintext highlighter-rouge">string</code>, <code class="language-plaintext highlighter-rouge">boolean</code>, <code class="language-plaintext highlighter-rouge">integer</code> und <code class="language-plaintext highlighter-rouge">Range</code> für
+<code class="language-plaintext highlighter-rouge">value[x]</code>. Die übrigen Datentypen bleiben erlaubt (<a href="https://hl7germany.atlassian.net/browse/HDB-1087">HDB-1087</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="StructureDefinition-mii-lm-symptom.html">MII LM Symptom</a> — <code class="language-plaintext highlighter-rouge">Condition.Status</code> ist optional (<code class="language-plaintext highlighter-rouge">1..1</code> → <code class="language-plaintext highlighter-rouge">0..1</code>), wie <code class="language-plaintext highlighter-rouge">clinicalStatus</code> im
+Profil. <code class="language-plaintext highlighter-rouge">Condition.Status</code> und <code class="language-plaintext highlighter-rouge">Condition.Verifikationsstatus</code> nennen die HL7-Codesysteme, die
+das Profil verlangt (<a href="https://hl7germany.atlassian.net/browse/HDB-1092">HDB-1092</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="StructureDefinition-mii-pr-symptom-condition.html">MII PR Symptom Condition</a> — Must Support ergänzt für <code class="language-plaintext highlighter-rouge">onsetDateTime</code>, <code class="language-plaintext highlighter-rouge">onsetAge</code> sowie <code class="language-plaintext highlighter-rouge">abatement[x]</code> mit
+<code class="language-plaintext highlighter-rouge">abatementDateTime</code> und <code class="language-plaintext highlighter-rouge">abatementPeriod</code> (<a href="https://hl7germany.atlassian.net/browse/HDB-1081">HDB-1081</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Fixed</code>: <a href="StructureDefinition-mii-lm-symptom.html">MII LM Symptom</a> — der Beginn von <code class="language-plaintext highlighter-rouge">KlinischRelevanterZeitraum.Zeitraum</code> ist nur noch auf <code class="language-plaintext highlighter-rouge">onset[x]</code>
+gemappt, das Ende nur noch auf <code class="language-plaintext highlighter-rouge">abatement[x]</code>. Das Ende war auch auf <code class="language-plaintext highlighter-rouge">onsetPeriod.end</code> gemappt,
+also auf das Ende des Zeitraums, in dem der Beginn lag (<a href="https://hl7germany.atlassian.net/browse/HDB-1081">HDB-1081</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="StructureDefinition-mii-pr-symptom-observation.html">MII PR Symptom Observation</a>, <a href="StructureDefinition-mii-pr-symptom-condition.html">MII PR Symptom Condition</a> — Must Support ergänzt für <code class="language-plaintext highlighter-rouge">note</code> in beiden Profilen sowie für <code class="language-plaintext highlighter-rouge">bodySite</code>
+und <code class="language-plaintext highlighter-rouge">performer</code> im Observation-Profil (<a href="https://hl7germany.atlassian.net/browse/HDB-1091">HDB-1091</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="StructureDefinition-mii-pr-symptom-observation.html">MII PR Symptom Observation</a> — Must Support ergänzt für <code class="language-plaintext highlighter-rouge">encounter</code>, wie im Condition-Profil
+(<a href="https://hl7germany.atlassian.net/browse/HDB-1086">HDB-1086</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="StructureDefinition-mii-pr-symptom-condition.html">MII PR Symptom Condition</a>, <a href="StructureDefinition-mii-lm-symptom.html">MII LM Symptom</a> — <strong>breaking für abgeleitete Profile:</strong> die Extension Lebensphase
+<code class="language-plaintext highlighter-rouge">http://fhir.de/StructureDefinition/lebensphase</code> ist von <code class="language-plaintext highlighter-rouge">onsetPeriod.start</code> und
+<code class="language-plaintext highlighter-rouge">onsetPeriod.end</code> nach <code class="language-plaintext highlighter-rouge">onsetRange</code> und <code class="language-plaintext highlighter-rouge">abatementRange</code> verschoben, mit den Slice-Namen
+<code class="language-plaintext highlighter-rouge">Lebensphase-Beginn</code> und <code class="language-plaintext highlighter-rouge">Lebensphase-Ende</code>, wie im Modul Diagnose. Die deutschen Basisprofile
+empfehlen <code class="language-plaintext highlighter-rouge">Range</code>, da eine Lebensphase relativ zum Geburtsdatum zu verstehen ist. Das Mapping
+im Logical Model ist angepasst. Bestehende Instanzen bleiben gültig (siehe <a href="https://hl7germany.atlassian.net/browse/HDB-1075">HDB-1075</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="StructureDefinition-mii-pr-symptom-condition.html">MII PR Symptom Condition</a> — <strong>breaking:</strong> eine ICD-10-GM- oder Alpha-ID-Kodierung in <code class="language-plaintext highlighter-rouge">Condition.code</code> muss
+<code class="language-plaintext highlighter-rouge">version</code> tragen (<code class="language-plaintext highlighter-rouge">0..1</code> → <code class="language-plaintext highlighter-rouge">1..1</code>, Must Support). Beide Codesysteme erscheinen jährlich, ein
+Code ohne Version ist daher mehrdeutig. ICD-10-GM- und Alpha-ID-Kodierungen ohne <code class="language-plaintext highlighter-rouge">version</code>
+werden ungültig. Das Modul Diagnose stellt dieselbe Anforderung (<a href="https://hl7germany.atlassian.net/browse/HDB-1082">HDB-1082</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Fixed</code>: Beispiel <a href="Observation-mii-exa-symptom-arachnodactyly.html">Arachnodactyly</a> — HPO ist mit der System-URL <code class="language-plaintext highlighter-rouge">http://human-phenotype-ontology.org</code>
+kodiert, wie in HL7 Terminology (<a href="https://hl7germany.atlassian.net/browse/HDB-1083">HDB-1083</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Fixed</code>: <a href="StructureDefinition-mii-lm-symptom.html">MII LM Symptom</a>, <a href="StructureDefinition-mii-pr-symptom-observation.html">MII PR Symptom Observation</a>, <a href="StructureDefinition-mii-pr-symptom-condition.html">MII PR Symptom Condition</a> — Tippfehler in Mapping-Pfaden und Beschreibungen korrigiert, z. B.
+<code class="language-plaintext highlighter-rouge">Conditon.bodySite</code>. Beide Profile haben jetzt einen <code class="language-plaintext highlighter-rouge">title</code>, und das logische Modell ist als Erweiterungsmodul beschrieben (<a href="https://hl7germany.atlassian.net/browse/HDB-1097">HDB-1097</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Added</code>: <a href="examples.html">Beispiele</a> — neue Beispiele für eine Messung mit Komponenten
+(<a href="Observation-mii-exa-symptom-blood-pressure.html">Blutdruck</a>) und für ein Symptom als Condition mit <code class="language-plaintext highlighter-rouge">evidence.detail</code>
+(<a href="Condition-mii-exa-symptom-chestpain-condition.html">wiederkehrender Brustschmerz</a>). Ein zweites Phänotyp-Beispiel zeigt einen
+abwesenden HPO-Phänotyp (<a href="Observation-mii-exa-symptom-pectus-excavatum-absent.html">Trichterbrust</a>). Die Condition zur Vitreoretinochoroidopathie
+zeigt jetzt eine Lebensphase. Die bestehenden Beispiele sind um fehlende Angaben zu Kategorie, Kontakt, Datum,
+Identifier und Performer ergänzt und verweisen auf drei neue Beispiel-Kontakte.
+Alle Beispiele sind als Testdaten gekennzeichnet (<code class="language-plaintext highlighter-rouge">HTEST</code>). Ein <a href="guidance.html#patientenverlauf">Patientenverlauf</a>
+auf der Seite Anleitung erklärt, wie sie zusammenhängen. Die Beispiel-Patienten heißen
+jetzt <code class="language-plaintext highlighter-rouge">mii-exa-symptom-patient-1</code> und <code class="language-plaintext highlighter-rouge">mii-exa-symptom-patient-2</code> (<a href="https://hl7germany.atlassian.net/browse/HDB-1088">HDB-1088</a>).</li>
+</ul>
+
+<p>Weitere Änderungen:</p>
+
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="translationinfo.html">Hinweise zur Übersetzung</a> — Englisch ist jetzt die
+Standardsprache des Leitfadens, Deutsch die Übersetzung. Seiten ohne Sprachpfad sind
+englisch, die deutschen Seiten liegen unter <code class="language-plaintext highlighter-rouge">/de/</code>.</li>
+  <li><code class="language-plaintext highlighter-rouge">Added</code>: <a href="StructureDefinition-mii-pr-symptom-functional-assessment-collection.html">MII PR Symptom Functional Assessment Collection</a>, <a href="StructureDefinition-mii-pr-symptom-functional-assessment-observation.html">MII PR Symptom Functional Assessment Observation</a> — zwei Profile für Assessments der Funktionsfähigkeit, klassifiziert mit
+der ICF. Sie sind von den entsprechenden Profilen des HL7 Symptoms IG 1.0.0 abgeleitet. Die
+Invariante <code class="language-plaintext highlighter-rouge">mii-fa-1</code> warnt, wenn keine ICF-Kategorie mit Version angegeben ist, und <code class="language-plaintext highlighter-rouge">mii-fa-2</code> verlangt <code class="language-plaintext highlighter-rouge">version</code>
+für jede ICF-Kodierung (<a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-symptome/issues/32">#32</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Added</code>: <a href="CapabilityStatement-mii-cps-symptom-capabilitystatement.html">MII CPS Symptom CapabilityStatement</a> — die beiden neuen Profile sind als unterstützte Profile (MAY) aufgenommen.</li>
+  <li><code class="language-plaintext highlighter-rouge">Added</code>: <a href="implementer-guidance.html">Anleitung für Implementierende</a>, <a href="examples.html">Beispiele</a> —
+Abschnitt zu Funktionsfähigkeit und Behinderung (ICF) sowie Beispiele zu Barthel-Index und
+WHODAS 2.0 (<a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-symptome/issues/32">#32</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="StructureDefinition-mii-pr-symptom-observation.html">MII PR Symptom Observation</a>, <a href="StructureDefinition-mii-pr-symptom-condition.html">MII PR Symptom Condition</a>, <a href="profiles.html">Profile</a> — Verweise auf das HL7 Symptoms IG zeigen auf
+die veröffentlichte Version STU 1 statt auf die Ballot-Version. Der LOINC-Code <code class="language-plaintext highlighter-rouge">111551-8</code>
+(Symptom absent) ist nicht mehr als vorläufig beschrieben.</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="uml-diagrams.html">UML-Diagramme</a> — das Klassendiagramm wird jetzt aus der
+PlantUML-Quelle <code class="language-plaintext highlighter-rouge">Symptome.puml</code> erzeugt. Der Inhalt ist unverändert.</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="ImplementationGuide-mii-ig-symptom.html">ImplementationGuide</a> — Abhängigkeiten <code class="language-plaintext highlighter-rouge">de.medizininformatikinitiative.kerndatensatz.meta</code>
+2027.0.0-ballot → 2027.0.0, <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.crmi</code> 2.0.0 → 3.0.0-ballot, <code class="language-plaintext highlighter-rouge">hl7.terminology.r4</code>
+7.3.0 → 7.5.0 und <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.extensions.r4</code> 5.3.0 → 5.4.1, abgestimmt mit dem
+MII-Metamodul. <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.symptoms</code> 1.0.0 ist neu.</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="Parameters-mii-param-symptom-manifest.html">Manifest-Parameter</a> —
+SNOMED-CT-Expansionen verwenden die German Edition
+<code class="language-plaintext highlighter-rouge">http://snomed.info/sct/11000274103/version/20261115</code> statt der International Edition vom
+01.07.2025, wie es die <a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Terminology-Version-Policy">Terminology Version Policy</a> der MII für 2027 vorgibt.</li>
+  <li><code class="language-plaintext highlighter-rouge">Added</code>: <a href="StructureDefinition-mii-pr-symptom-observation.html">MII PR Symptom Observation</a>, <a href="StructureDefinition-mii-pr-symptom-condition.html">MII PR Symptom Condition</a>, <a href="StructureDefinition-mii-pr-symptom-functional-assessment-collection.html">MII PR Symptom Functional Assessment Collection</a>, <a href="StructureDefinition-mii-pr-symptom-functional-assessment-observation.html">MII PR Symptom Functional Assessment Observation</a>, <a href="StructureDefinition-mii-lm-symptom.html">MII LM Symptom</a>, <a href="CapabilityStatement-mii-cps-symptom-capabilitystatement.html">MII CPS Symptom CapabilityStatement</a> —
+CRMI-Metadaten wie im Basismodul: CRMI-Profile, Lizenz, Paketquelle, Versionierungsrichtlinie,
+Freigabedatum, Gültigkeitszeitraum, Thema, Mitwirkende, Verwendung und Zweck. Die
+Konformitätsregeln ändern sich nicht.</li>
+  <li><code class="language-plaintext highlighter-rouge">Removed</code>: <a href="ImplementationGuide-mii-ig-symptom.html">ImplementationGuide</a> — veraltete
+Lizenz-Extension des Metamoduls. Die Lizenz steht weiterhin in <code class="language-plaintext highlighter-rouge">ImplementationGuide.license</code>.</li>
+  <li><code class="language-plaintext highlighter-rouge">Removed</code>: <a href="profiles.html">Profile</a> — veraltete Aussage, dass die Must-Support-Regeln der
+International Patient Summary gelten. Die MII-weiten Regeln sind im Menü unter Konformität verlinkt.</li>
+  <li><code class="language-plaintext highlighter-rouge">Removed</code>: <a href="logical-models.html">Logische Modelle</a>, <a href="uml-diagrams.html">UML-Diagramme</a> — Verweise
+auf ART-DECOR, weil der Link nicht mehr antwortet.</li>
+</ul>
+
+<p><strong>Version 2027.0.0-ballot</strong> — 11.09.2026</p>
+
+<p>Ballot-Release der Linie 2027. Der v2026-Zyklus endete beim ungetaggten Stand 2026.0.0-rc.1;
+seine Änderungen sind hier aufgeführt.</p>
+
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: Der Implementierungsleitfaden wurde von Simplifier auf den HL7 IG Publisher und das
+MII-KDS-Modul-Template migriert.</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: Abhängigkeiten für die Ballot-Linie 2027 angehoben: Meta-Modul 2026.0.0 →
+2027.0.0-ballot, Deutsche Basisprofile 1.5.4 → 1.6.0, <code class="language-plaintext highlighter-rouge">hl7.fhir.eu.base</code> 0.1.0 → 2.0.0.</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: Kanonische URL des Moduls von <code class="language-plaintext highlighter-rouge">.../fhir/ext/modul-symptom</code> auf
 <code class="language-plaintext highlighter-rouge">.../fhir/modul-symptom</code> umgestellt (v2026-Zyklus).</li>
-  <li>Beide Profile (<code class="language-plaintext highlighter-rouge">MII_PR_Symptom_Observation</code>, <code class="language-plaintext highlighter-rouge">MII_PR_Symptom_Condition</code>) als
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: Die Profile <code class="language-plaintext highlighter-rouge">MII_PR_Symptom_Observation</code> und <code class="language-plaintext highlighter-rouge">MII_PR_Symptom_Condition</code> sind als
 <strong>abstrakt</strong> markiert.</li>
-  <li>Deutsche Basisprofile von 1.4.0 auf 1.5.4 angehoben; <code class="language-plaintext highlighter-rouge">hl7.fhir.eu.base</code>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: Deutsche Basisprofile von 1.4.0 auf 1.5.4 angehoben; <code class="language-plaintext highlighter-rouge">hl7.fhir.eu.base</code>
 (EU-Core-BodyStructure) ergänzt.</li>
-  <li>Beispiel <code class="language-plaintext highlighter-rouge">mii-exa-symptom-chestpain</code> ergänzt.</li>
-</ul>
-
-<h4 id="entfernt">Entfernt</h4>
-
-<ul>
-  <li>Glasgow-Coma-Score-Profil samt ValueSets und Beispiel (auskommentiert im
+  <li><code class="language-plaintext highlighter-rouge">Added</code>: Beispiel <code class="language-plaintext highlighter-rouge">mii-exa-symptom-chestpain</code>.</li>
+  <li><code class="language-plaintext highlighter-rouge">Removed</code>: Glasgow-Coma-Score-Profil samt ValueSets und Beispiel (auskommentiert im
 FSH-Quelltext erhalten).</li>
 </ul>
 
-<h3 id="version-202400-ballot">Version 2024.0.0-ballot</h3>
-
-<p><strong>Datum:</strong> 2023-11-17</p>
-
-<h4 id="hinzugefügt">Hinzugefügt</h4>
+<p><strong>Version 2024.0.0-ballot</strong> — 17.11.2023</p>
 
 <ul>
-  <li>Ballot-Erstveröffentlichung des Moduls <strong>Symptom/klinischer Phänotyp</strong>
-(Simplifier-Paket <code class="language-plaintext highlighter-rouge">de.medizininformatikinitiative.kerndatensatz.symptom</code>
-2024.0.0-ballot).</li>
+  <li><code class="language-plaintext highlighter-rouge">Added</code>: Ballot-Erstveröffentlichung des Moduls Symptom/klinischer Phänotyp (Simplifier-Paket
+<code class="language-plaintext highlighter-rouge">de.medizininformatikinitiative.kerndatensatz.symptom</code> 2024.0.0-ballot).</li>
 </ul>
 
 
@@ -460,10 +524,10 @@ FSH-Quelltext erhalten).</li>
 
 
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-16 16:15:00 +0000">
-    2026-12-16
+  <span title="2026-12-18 13:41:00 +0000">
+    2026-12-18
   </span>
 
           <br/>

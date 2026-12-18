@@ -7,7 +7,7 @@
 <html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Versionierung - MII IG Symptom v2027.0.0-ballot</title>
+    <title>Versionierung - MII IG Symptom v2027.0.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -144,7 +144,7 @@
         <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG Symptom</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot - ci-build
+            <span style="display:inline-block;">2027.0.0 - Release
 
 
 
@@ -185,6 +185,7 @@
     <ul class="dropdown-menu">
       <li><a href="guidance.html">Anleitung</a></li>
       <li><a href="implementer-guidance.html">Anleitung für Implementierende</a></li>
+      <li><a href="symptom-search.html">Symptome finden und auswerten</a></li>
       <!-- Nur-Link-Eintrag: die Seite "Logische Modelle" (Begründung im Quell-Menü) -->
       <li><a href="logical-models.html">Datensätze und Beschreibungen</a></li>
       <li><a href="uml-diagrams.html">UML-Diagramme</a></li>
@@ -259,7 +260,7 @@
     <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
-          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><b>Versionierung</b></li>
+          <li><a href='toc.html'><b>Inhaltsverzeichnis</b></a></li><li><b>Versionierung</b></li>
 
         </ul>
       </div>  <!-- /container -->
@@ -279,12 +280,19 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">MII IG Symptom - Local Development build (v2027.0.0-ballot) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/modul-symptom/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">MII IG Symptom - Local Development build (v2027.0.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/modul-symptom/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Versionierung</h2>
   
 
 
 
+
+<div class="ig-highlight ig-highlight-grey">
+
+<p>Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde.  Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie <a href="translationinfo.html">hier</a>.</p>
+
+
+</div>
 
 
 
@@ -308,12 +316,6 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 </div>
 <!-- markdownlint-disable MD041 -->
-<!-- Deutsche Übersetzung der Standardsprachseite
-     input/pagecontent/version-history.md — beide Dateien müssen dasselbe
-     aussagen. Quelle: kerndatensatz-basis input/pagecontent/version-history.md
-     (Branch main); der Release-Prozess ist die Seite "Module Release Workflow"
-     des MII-Meta-Wikis
-     (https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Module-Release-Workflow). -->
 
 <h3 id="versionsschema">Versionsschema</h3>
 
@@ -322,7 +324,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <ul>
   <li>Format <strong><code class="language-plaintext highlighter-rouge">JJJJ.MINOR.PATCH[-label]</code></strong> — die aktuelle Version ist
-<code class="language-plaintext highlighter-rouge">2027.0.0-ballot</code>;</li>
+<code class="language-plaintext highlighter-rouge">2027.0.0</code>;</li>
   <li><strong><code class="language-plaintext highlighter-rouge">JJJJ</code></strong> — das Jahr, in dem der Leitfaden gilt und genutzt werden soll; es
 tritt an die Stelle der Major-Version;</li>
   <li><strong><code class="language-plaintext highlighter-rouge">MINOR</code></strong> — wird für nicht brechende Ergänzungen und Präzisierungen erhöht;</li>
@@ -343,10 +345,11 @@ den Vorab- oder Build-Status; zwischen Labels wird keine Reihenfolge abgeleitet.
 <p>Alle veröffentlichten FHIR-Artefakte im Paket tragen dieselbe Version wie der
 Leitfaden und sein Paket. Ein Artefakt kann daher beim Release eine neue Version
 erhalten, obwohl es selbst unverändert geblieben ist. Die maschinenlesbaren
-Metadaten (Versionsalgorithmus, Versionierungs-Politik, Paketquelle und
-Manifest-Parameter) deklariert die
-<a href="ImplementationGuide-mii-ig-symptom.html">ImplementationGuide-Ressource</a>
-dieses Moduls.</p>
+Metadaten (Versionsalgorithmus, Versionierungs-Politik und Paketquelle)
+deklarieren die
+<a href="ImplementationGuide-mii-ig-symptom.html">ImplementationGuide-Ressource</a> sowie
+jedes Profil, das logische Modell und das CapabilityStatement. Die
+Manifest-Parameter deklariert nur die ImplementationGuide-Ressource.</p>
 
 <h3 id="release-prozess">Release-Prozess</h3>
 
@@ -385,10 +388,8 @@ und rendert den Bericht in die Build-Ausgabe — er wird also mit der Website
 veröffentlicht, ohne zusätzlichen Deployment-Schritt. Aktiviert wird er über den Parameter <code class="language-plaintext highlighter-rouge">version-comparison</code> — einen
 offiziellen IG-Publisher-Parameter aus der
 <a href="https://build.fhir.org/ig/FHIR/fhir-tools-ig/CodeSystem-ig-parameters.html">ig-parameters-Registry</a>,
-durchgereicht über die <code class="language-plaintext highlighter-rouge">sushi-config.yaml</code> (der auskommentierte Block dort
-erklärt die Einrichtung und ihre beiden Voraussetzungen: eine
-Publikationshistorie an der kanonischen URL und ein ladbares
-Vorversions-Paket). Fehlt der Parameter, gilt der Standard <code class="language-plaintext highlighter-rouge">{last}</code>; der
+durchgereicht über die <code class="language-plaintext highlighter-rouge">sushi-config.yaml</code>. Voraussetzung sind eine
+Publikationshistorie und ein ladbares Vorversions-Paket. Fehlt der Parameter, gilt der Standard <code class="language-plaintext highlighter-rouge">{last}</code>; der
 Wert <code class="language-plaintext highlighter-rouge">n/a</code> ist der dokumentierte Weg, den Vergleich abzuschalten.</p>
 
 
@@ -417,10 +418,10 @@ Wert <code class="language-plaintext highlighter-rouge">n/a</code> ist der dokum
 
 
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-16 16:15:00 +0000">
-    2026-12-16
+  <span title="2026-12-18 13:41:00 +0000">
+    2026-12-18
   </span>
 
           <br/>

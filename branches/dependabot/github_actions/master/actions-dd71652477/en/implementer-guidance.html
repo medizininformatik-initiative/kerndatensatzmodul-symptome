@@ -7,7 +7,7 @@
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Guidance for Implementers - MII IG Symptom v2027.0.0-ballot</title>
+    <title>Guidance for Implementers - MII IG Symptom v2027.0.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -144,7 +144,7 @@
         <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG Symptom</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot - ci-build
+            <span style="display:inline-block;">2027.0.0 - Release
 
 
 
@@ -213,6 +213,7 @@
     <ul class="dropdown-menu">
       <li><a href="guidance.html">Guidance</a></li>
       <li><a href="implementer-guidance.html">Guidance for Implementers</a></li>
+      <li><a href="symptom-search.html">Finding and Analyzing Symptoms</a></li>
       <!-- link-only entry: Logical-Models section of the Artifacts Summary (see header note) -->
       <li><a href="logical-models.html">Datasets and Descriptions</a></li>
       <li><a href="uml-diagrams.html">UML Diagrams</a></li>
@@ -221,12 +222,12 @@
   <li class="dropdown">
     <!-- The parent and the first four entries link to the KDS-wide conformance
          rules of the Meta module (INTERIM: meta-wiki; see header note). -->
-    <a data-toggle="dropdown" href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance" class="dropdown-toggle">Conformance<b class="caret"> </b></a>
+    <a data-toggle="dropdown" href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance-English" class="dropdown-toggle">Conformance<b class="caret"> </b></a>
     <ul class="dropdown-menu">
-      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance">Conformance</a></li>
-      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance#anforderungsdokumentation">General Requirements</a></li>
-      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance#must-support-ms">Must Support</a></li>
-      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance#fehlende-daten">Handling Missing Data</a></li>
+      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance-English">Conformance</a></li>
+      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance-English#general-requirements">General Requirements</a></li>
+      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance-English#must-support-ms">Must Support</a></li>
+      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance-English#handling-missing-data">Handling Missing Data</a></li>
       <li><a href="security-and-privacy.html">Security and Privacy</a></li>
     </ul>
   </li>
@@ -307,19 +308,12 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">MII IG Symptom - Local Development build (v2027.0.0-ballot) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/modul-symptom/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">MII IG Symptom - Local Development build (v2027.0.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/modul-symptom/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Guidance for Implementers</h2>
   
 
 
 
-
-<div class="ig-highlight ig-highlight-grey">
-
-<p>This page includes translations from the original source language in which the guide was authored.  Information on these translations and instructions on how to provide feedback on the translations can be found <a href="translationinfo.html">here</a>.</p>
-
-
-</div>
 
 
 
@@ -331,12 +325,14 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
     <p><!-- white space is critical inside of capture --></p>
-<div>
-<!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
+<div class="markdown-toc">
+<ul id="markdown-toc">
+  <li><a href="#context-in-the-overall-project--relations-to-other-modules" id="markdown-toc-context-in-the-overall-project--relations-to-other-modules">Context in the overall project / relations to other modules</a></li>
+  <li><a href="#functioning-and-disability-icf" id="markdown-toc-functioning-and-disability-icf">Functioning and disability (ICF)</a></li>
+</ul>
+
 </div>
 <!-- markdownlint-disable MD041 -->
-<!-- TODO:REVIEW — MACHINE TRANSLATION of input/pagecontent/implementer-guidance.md
-     (DE-first migration 2026-08-31). Review at Gate C before release. -->
 
 <h3 id="context-in-the-overall-project--relations-to-other-modules">Context in the overall project / relations to other modules</h3>
 
@@ -345,23 +341,23 @@ and the status of patients — such as examination results, current and
 historical diseases, symptoms and possibly also disease predispositions —
 cannot be represented with the Diagnosis module or specific extension modules
 alone. The summarizing statements/designations about states originate from
-different sources such as observations, examinations and self- or
-third-party anamneses. Further sources can be observations and clinical
+different sources such as observations, examinations and histories given by
+patients or others. Further sources can be observations and clinical
 states derived algorithmically by means of NLP or mathematical models.
 Statements about observations and clinical states are currently needed in
 individual consortium use cases (e.g. the SMITH phenotyping pipeline) and the
 overarching joint projects CORD_MI, POLAR_MI and COVID-19-associated
 projects.</p>
 
-<p>Conditions are health statuses (such as symptoms of a disease or diagnoses)
-expressed by patients or assigned by physicians. They are specified by a
-single code, e.g. from the findings hierarchy of SNOMED CT.</p>
+<p>Conditions are health statuses, such as diagnoses or problems, usually assigned
+by health professionals. They are specified by a single code, e.g. from the findings hierarchy of SNOMED CT.</p>
 
-<p>Observations are observations that are usually collected by physicians in a
-diagnostic process or measured by sensors, and always consist of a code/value
-pair. The code specifies what is measured/observed (e.g. heart rate, skin
+<p>Observations are reported by patients, collected by health professionals in a
+diagnostic process or measured by sensors, and consist of a code/value pair.
+Symptoms are usually Observations; the exceptions are described under
+<a href="profiles.html#symptom-as-observation-or-condition">Symptom as Observation or Condition</a>. The code specifies what is measured/observed (e.g. heart rate, skin
 color, weight, temperature). The value specifies the measured value (e.g. 80,
-pale, 80.5 kg, 37.0 ˚C). It can take different scale levels and have
+pale, 80.5 kg, 37.0 ˚C). It can have different levels of measurement and
 corresponding units.</p>
 
 <p>The Symptom/phenotype module is always used when there is (as yet) no
@@ -371,16 +367,14 @@ symptoms and observations, applied in superordinate modules so that
 consistency of Condition and Observation can be maintained across modules.</p>
 
 <ol>
-  <li>Diagnoses can be represented in a differentiated way in the
-Symptom/clinical phenotype module. It must therefore be evaluated in
-parallel with entries in the Diagnosis module. In contrast to the
-Diagnosis module, the Symptom/phenotype module does not prescribe a
-terminology system for the code with which a Condition is to be coded, in
-order to allow the greatest possible flexibility.</li>
+  <li>Diagnoses coded with ICD-10-GM are provided according to the Diagnosis
+module. This module covers symptoms, findings and states for which there is
+no more specific module. It does not prescribe a terminology system for
+<code class="language-plaintext highlighter-rouge">Condition.code</code>, in order to allow the greatest possible flexibility.</li>
   <li>The Laboratory module contains observations in the form of laboratory
-findings and is generally to be preferred for laboratory values. If
-laboratory values for a complex phenotype are also represented via the
-Symptom/clinical phenotype module, it must be evaluated in parallel.</li>
+findings and is generally to be preferred for laboratory values. A
+laboratory value is identified by <code class="language-plaintext highlighter-rouge">Observation.category</code> (<code class="language-plaintext highlighter-rouge">laboratory</code>) and
+<code class="language-plaintext highlighter-rouge">Observation.code</code>, not by the profile it conforms to.</li>
   <li>Where coded findings/observations exist in specific modules intended for
 them, entries in the Symptom/clinical phenotype module count as additional
 (supplementary) information.
@@ -392,15 +386,177 @@ specific application context whether and how the Symptom/clinical
 phenotype module can and should be used.</li>
     </ol>
   </li>
-  <li>Family relationships, which are important for family anamneses and the
+  <li>Family relationships, which are important for family histories and the
 description of hereditary diseases, are not represented in this module.</li>
 </ol>
+
+<h4 id="profiles-do-not-establish-context">Profiles do not establish context</h4>
+
+<p>Modules and their profiles are not mutually exclusive. They are different views
+of, and constraints on, the same data, so one resource can conform to profiles
+from several modules.</p>
+
+<p>Conformance to a profile only means that a resource meets the constraints of
+that profile. The module that defines the profile says nothing about the context
+in which the data was collected:</p>
+
+<ul>
+  <li>A Condition that conforms to the Condition profile of this module is not
+necessarily a symptom. It can also be a diagnosis or a problem.</li>
+  <li>An Observation that conforms to the Observation profile of this module is not
+necessarily a symptom reported by the patient. It can also be a measurement or
+a phenotype.</li>
+</ul>
+
+<p><code class="language-plaintext highlighter-rouge">meta.profile</code> is metadata. It states which profiles a resource claims to conform
+to, not where the data comes from. Evaluations SHOULD therefore select data by
+its content:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Question</th>
+      <th>Elements</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>What is stated?</td>
+      <td><code class="language-plaintext highlighter-rouge">code</code>, <code class="language-plaintext highlighter-rouge">value[x]</code>, <code class="language-plaintext highlighter-rouge">category</code></td>
+    </tr>
+    <tr>
+      <td>In which setting?</td>
+      <td><code class="language-plaintext highlighter-rouge">encounter</code></td>
+    </tr>
+    <tr>
+      <td>By whom and how?</td>
+      <td><code class="language-plaintext highlighter-rouge">Observation.performer</code>, <code class="language-plaintext highlighter-rouge">Observation.method</code>, <code class="language-plaintext highlighter-rouge">Observation.device</code></td>
+    </tr>
+    <tr>
+      <td>When?</td>
+      <td><code class="language-plaintext highlighter-rouge">effective[x]</code>, <code class="language-plaintext highlighter-rouge">onset[x]</code>, <code class="language-plaintext highlighter-rouge">recordedDate</code></td>
+    </tr>
+    <tr>
+      <td>How certain is it?</td>
+      <td><code class="language-plaintext highlighter-rouge">Condition.verificationStatus</code></td>
+    </tr>
+  </tbody>
+</table>
 
 <h4 id="relationship-to-the-person-module">Relationship to the Person module</h4>
 
 <p>The assignment of symptoms/phenotypes to a patient is made via references
 from the Symptom/clinical phenotype module to the MODULE
-<a href="https://medizininformatik-initiative.github.io/kerndatensatz-basis/2026.0.0">PERSON</a>.</p>
+<a href="https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0">PERSON</a>.</p>
+
+<h3 id="functioning-and-disability-icf">Functioning and disability (ICF)</h3>
+
+<p>For assessments of functioning, this module derives two profiles from the HL7
+Symptoms IG (version 1.0.0). Conformant instances therefore also conform to the
+Symptoms IG.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Profile</th>
+      <th>Derived from</th>
+      <th>Purpose</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="StructureDefinition-mii-pr-symptom-functional-assessment-collection.html">Functional Assessment Collection</a></td>
+      <td><a href="https://hl7.org/fhir/uv/symptoms/STU1/en/StructureDefinition-FunctionalAssessmentCollection.html">Symptoms IG</a></td>
+      <td>groups the results through <code class="language-plaintext highlighter-rouge">hasMember</code>, has no <code class="language-plaintext highlighter-rouge">value[x]</code> or <code class="language-plaintext highlighter-rouge">component</code> itself</td>
+    </tr>
+    <tr>
+      <td><a href="StructureDefinition-mii-pr-symptom-functional-assessment-observation.html">Functional Assessment Observation</a></td>
+      <td><a href="https://hl7.org/fhir/uv/symptoms/STU1/en/StructureDefinition-FunctionalAssessmentObservation.html">Symptoms IG</a></td>
+      <td>holds exactly one result in <code class="language-plaintext highlighter-rouge">value[x]</code></td>
+    </tr>
+  </tbody>
+</table>
+
+<p>The pattern originates from the US
+<a href="https://hl7.org/fhir/us/pacio-pfe/STU2/">PACIO Personal Functioning and Engagement IG</a> (PFE, version 2.0.0). The
+Symptoms IG made its profiles usable internationally by removing the references
+to US Core. The PFE IG offers additional guidance and
+examples.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Element</th>
+      <th>Content</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">category</code></td>
+      <td><code class="language-plaintext highlighter-rouge">survey</code> and the ICF categories concerned (<code class="language-plaintext highlighter-rouge">http://hl7.org/fhir/sid/icf</code>)</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">code</code></td>
+      <td>the instrument in the Collection, the single item or total score in the Observation, e.g. with LOINC</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">value[x]</code></td>
+      <td>the result, only in the Functional Assessment Observation</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">derivedFrom</code></td>
+      <td>the QuestionnaireResponse, if there is one</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">performer</code></td>
+      <td>the person who conducted the assessment, mandatory in the Symptoms IG (1..1)</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>If <code class="language-plaintext highlighter-rouge">performer</code> is not transmitted for privacy reasons, the element contains only
+the extension
+<a href="http://hl7.org/fhir/StructureDefinition/data-absent-reason">data-absent-reason</a>
+with the value <code class="language-plaintext highlighter-rouge">masked</code>. The instance then still conforms to the Symptoms IG.</p>
+
+<p><strong>Barthel index example:</strong>
+<a href="Observation-mii-exa-symptom-barthel-index-collection.html">grouping</a> and
+<a href="Observation-mii-exa-symptom-barthel-index-total.html">total score</a>, plus the ten
+single functions. The LOINC codes match the KBV care transfer form
+(Überleitungsbogen), the ICF categories follow the
+<a href="https://hl7.org/fhir/us/pacio-pfe/3.0.0-202609-ballot/ConceptMap-LOINCtoICFBarthel.html">mapping of the PFE IG</a>
+(ballot version 3.0.0). The exception is climbing stairs, coded as <code class="language-plaintext highlighter-rouge">d4551</code>,
+because ICF 2005 does not contain <code class="language-plaintext highlighter-rouge">d451</code>.</p>
+
+<p><strong>WHODAS 2.0 example:</strong>
+<a href="Observation-mii-exa-symptom-whodas-collection.html">grouping</a> and
+<a href="Observation-mii-exa-symptom-whodas-total.html">total score</a> of the 12-item
+version. The European set of common data elements for rare diseases
+(<a href="https://eu-rd-platform.jrc.ec.europa.eu/sites/default/files/CDS/EU_RD_Platform_CDS_Final.pdf">ERDRI-CDS</a>,
+element 8.1) asks for a disability profile or score according to ICF and refers
+to WHODAS for this.</p>
+
+<p><strong>ICF qualifiers:</strong> Rating an ICF category directly with WHO qualifiers, e.g.
+<code class="language-plaintext highlighter-rouge">d450.32</code> for performance and capacity in walking, is currently not covered.</p>
+
+<p><strong>Impact of a symptom:</strong> If a symptom impairs functioning, the
+<a href="https://hl7.org/fhir/uv/symptoms/STU1/en/StructureDefinition-SymptomObservation.html">Symptom Observation</a> of the Symptoms IG provides
+the component <code class="language-plaintext highlighter-rouge">impact</code>. Its code is an ICF category; the component can refer to
+a Functional Assessment Collection.</p>
+
+<p><strong>Disability as a finding:</strong> A disability or functional disorder established by
+a physician is a Condition. It can refer to the assessment through
+<code class="language-plaintext highlighter-rouge">evidence.detail</code>. An ICF category alone is not suitable as <code class="language-plaintext highlighter-rouge">Condition.code</code>,
+because ICF codes without a qualifier do not state whether a problem exists.</p>
+
+<p><strong>Questionnaires:</strong> The questionnaires themselves and the answers given by
+patients, e.g. for EQ-5D or WHODAS, are covered by the
+<a href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-proms/2027.0.0-ballot/">PROMs module</a>.</p>
+
+<p><strong>ICF edition:</strong> BfArM publishes the 2005 edition. Other terminology servers
+provide a different edition under the same URL, e.g. 2017. The edition used
+SHALL therefore be stated in <code class="language-plaintext highlighter-rouge">Coding.version</code> (invariant <code class="language-plaintext highlighter-rouge">mii-fa-2</code>).</p>
+
 
 
 
@@ -427,10 +583,10 @@ from the Symptom/clinical phenotype module to the MODULE
 
 
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0-ballot based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-16 16:15:00 +0000">
-    2026-12-16
+  <span title="2026-12-18 13:41:00 +0000">
+    2026-12-18
   </span>
 
           <br/>

@@ -7,7 +7,7 @@
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Capability Statements - MII IG Symptom v2027.0.0-ballot</title>
+    <title>Capability Statements - MII IG Symptom v2027.0.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -144,7 +144,7 @@
         <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG Symptom</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot - ci-build
+            <span style="display:inline-block;">2027.0.0 - Release
 
 
 
@@ -213,6 +213,7 @@
     <ul class="dropdown-menu">
       <li><a href="guidance.html">Guidance</a></li>
       <li><a href="implementer-guidance.html">Guidance for Implementers</a></li>
+      <li><a href="symptom-search.html">Finding and Analyzing Symptoms</a></li>
       <!-- link-only entry: Logical-Models section of the Artifacts Summary (see header note) -->
       <li><a href="logical-models.html">Datasets and Descriptions</a></li>
       <li><a href="uml-diagrams.html">UML Diagrams</a></li>
@@ -221,12 +222,12 @@
   <li class="dropdown">
     <!-- The parent and the first four entries link to the KDS-wide conformance
          rules of the Meta module (INTERIM: meta-wiki; see header note). -->
-    <a data-toggle="dropdown" href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance" class="dropdown-toggle">Conformance<b class="caret"> </b></a>
+    <a data-toggle="dropdown" href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance-English" class="dropdown-toggle">Conformance<b class="caret"> </b></a>
     <ul class="dropdown-menu">
-      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance">Conformance</a></li>
-      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance#anforderungsdokumentation">General Requirements</a></li>
-      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance#must-support-ms">Must Support</a></li>
-      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance#fehlende-daten">Handling Missing Data</a></li>
+      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance-English">Conformance</a></li>
+      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance-English#general-requirements">General Requirements</a></li>
+      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance-English#must-support-ms">Must Support</a></li>
+      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance-English#handling-missing-data">Handling Missing Data</a></li>
       <li><a href="security-and-privacy.html">Security and Privacy</a></li>
     </ul>
   </li>
@@ -307,19 +308,12 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">MII IG Symptom - Local Development build (v2027.0.0-ballot) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/modul-symptom/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">MII IG Symptom - Local Development build (v2027.0.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/modul-symptom/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Capability Statements</h2>
   
 
 
 
-
-<div class="ig-highlight ig-highlight-grey">
-
-<p>This page includes translations from the original source language in which the guide was authored.  Information on these translations and instructions on how to provide feedback on the translations can be found <a href="translationinfo.html">here</a>.</p>
-
-
-</div>
 
 
 
@@ -335,13 +329,11 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
 </div>
 <!-- markdownlint-disable MD041 -->
-<!-- TODO:REVIEW — MACHINE TRANSLATION of input/pagecontent/capability-statements.md
-     (DE-first migration 2026-08-31). Review at Gate C before release. -->
 
 <h3 id="capabilitystatement">CapabilityStatement</h3>
 
-<p>To enable decentralized data analysis by means of the German Research Data
-Portal for Health of the Medical Informatics Initiative, the
+<p>To enable decentralized data analysis by means of the German Portal for
+Medical Research Data (FDPG) of the Medical Informatics Initiative, the
 <a href="https://www.hl7.org/fhir/R4/http.html#capabilities">capabilities interaction</a>
 MUST be supported, so that the FHIR server exposes a CapabilityStatement at
 <code class="language-plaintext highlighter-rouge">[BASE_URL]/metadata</code>. Within this CapabilityStatement it MUST be stated
@@ -356,15 +348,26 @@ in the respective CapabilityStatement instance under
 <p>Canonical:
 <code class="language-plaintext highlighter-rouge">https://www.medizininformatik-initiative.de/fhir/modul-symptom/CapabilityStatement/metadata</code></p>
 
-<!-- DERIVED:bridge source=TechnischeImplementierung-1.x/CapabilityStatement.page.md gate=B -->
 <blockquote class="ig-highlight ig-highlight-blue">
-  <p><strong>Written during migration - review before release.</strong> This module's
-CapabilityStatement with all mandatory interactions, profiles and search
-parameters:
-<strong><a href="CapabilityStatement-mii-cps-symptom-capabilitystatement.html">MII CPS Symptom CapabilityStatement</a></strong>
-(the source page embedded it via a Simplifier directive; the artifact page
-renders it natively).</p>
+  <p>This module's
+CapabilityStatement with its interactions, profiles and search parameters,
+each marked as SHALL, SHOULD or MAY:
+<strong><a href="CapabilityStatement-mii-cps-symptom-capabilitystatement.html">MII CPS Symptom CapabilityStatement</a></strong></p>
 </blockquote>
+
+<p>The CapabilityStatement lists the two abstract profiles of this module as
+supported profiles. Since no instance can use an abstract profile directly, this
+means that a server SHALL support resources that meet the constraints of these
+profiles. The server's own CapabilityStatement lists the concrete profiles it
+supports, see <a href="profiles.html#abstract-profiles">Abstract profiles</a>.</p>
+
+<p>Only the search parameters needed to find symptoms in general are mandatory
+(SHALL). The search parameter <code class="language-plaintext highlighter-rouge">body-site</code> for Observation is recommended (SHOULD).
+It is not part of FHIR R4 but defined by the
+<a href="https://medizininformatik-initiative.github.io/kerndatensatz-meta/2027.0.0/en/SearchParameter-mii-sp-meta-observation-bodysite.html">Meta module</a>
+and has to be loaded on the server. Examples are given under
+<a href="symptom-search.html">Finding and Analyzing Symptoms</a>.</p>
+
 
 
 
@@ -391,10 +394,10 @@ renders it natively).</p>
 
 
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0-ballot based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-16 16:15:00 +0000">
-    2026-12-16
+  <span title="2026-12-18 13:41:00 +0000">
+    2026-12-18
   </span>
 
           <br/>

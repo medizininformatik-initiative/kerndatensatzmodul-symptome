@@ -1,60 +1,61 @@
-<!-- markdownlint-disable MD041 -->
-<!-- Migrated from the Simplifier guide mii-ig-modul-symptom-2024-de, page 
-     TechnischeImplementierung-1.x/FHIR-Profile-1.x/Observation-1.x.page.md (page-map
-     branch 1: content about one artifact -> its intro note; verbatim transfer).
-     Directive translation: link-directive/metadata-FQL/tabs dropped (the artifact page below
-     renders header, structure tabs, description, XML/JSON natively); the mustSupport
-     and Logical-Model mapping tables are GENERATED mechanically from
-     fsh-generated/resources (source FQL equivalents; regenerate on profile change —
-     note: the source FQL filtered on the LEGACY LM element ids 'Symptom.Observation';
-     current ids are 'mii-lm-symptom.Observation'). -->
+**Description**
 
-**Beschreibung**
+Measurements and simple assertions made about a patient. Most observations are simple
+entity/value pairs, but they can also have a complex hierarchical structure.
 
-Messungen oder Zuweisungen zu einem Patienten. Die meisten Beobachtungen sind einfache Entity/Value Paare, sie können aber auch komplex hierarchisch aufgebaut sein.
+This Observation can be used to capture both present and absent symptoms as
+well as present or absent phenotypes. The modeling differs slightly and is
+based on two different FHIR implementation guides:
 
-Diese Observation kann zur Erfassung von sowohl vorhandenen als auch abwesenden Symptomen sowie vorhandenen oder abwesenden Phänotypen verwendet werden. Die Modellierung unterscheidet sich leicht und basiert auf zwei verschiedenen FHIR Implementation Guides:
+- [FHIR R4 Symptoms Implementation Guide](https://hl7.org/fhir/uv/symptoms/STU1/en/) for documenting symptoms
+- [Phenomics Exchange for Research and Diagnostics](https://hl7.org/fhir/uv/phenomics-exchange/2026Jan/en/) for documenting phenotypes
 
-- [FHIR R4 Symptoms Implementation Guide](https://hl7.org/fhir/uv/symptoms/2026Jan) für die Dokumentation von Symptomen
-- [Phenomics Exchange for Research and Diagnostics](https://hl7.org/fhir/uv/phenomics-exchange/2026Jan/en/) für die Dokumentation von Phänotypen
+**Note:** The Symptoms implementation guide is published as STU 1. The
+Phenomics implementation guide is so far only available as a ballot version,
+so changes are still possible.
 
-**Hinweis:** Beide Implementation Guides befanden sich zum Zeitpunkt der Erstellung in der Ballot-Phase, sodass noch Änderungen möglich sind.
+### Symptom Observations
 
-#### Symptom-Observations
+The following LOINC codes SHALL be used to capture symptoms:
 
-Für die Erfassung von Symptomen SOLLEN folgende LOINC-Codes verwendet werden:
+- **Present symptoms**: `Observation.code` with LOINC `75325-1` (Symptom)
+- **Absent symptoms**: `Observation.code` with LOINC `111551-8` (Symptom absent), contained in LOINC 2.83
 
-- **Vorhandene Symptome**: `Observation.code` mit LOINC `75325-1` (Symptom)
-- **Abwesende Symptome**: `Observation.code` mit LOINC `111551-8` (Symptom absent) - vorläufiger Code und nicht in LOINC v2.81 veröffentlicht
+Both Observation types use `valueCodeableConcept` to identify the specific
+symptom. The coded value SHOULD come from the SNOMED
+`404684003 |Clinical finding (finding)|` hierarchy.
 
-Beide Observation-Typen verwenden `valueCodeableConcept`, um das spezifische Symptom zu identifizieren. Der codierte Werte SOLLTE aus der SNOMED `404684003 |Clinical finding (finding)|` Hierarchie stammen.
+**Component Observations**: Part of the symptom's structured information MAY
+be modeled in `Observation.component`. See:
+[Profile: Symptom Observation](https://hl7.org/fhir/uv/symptoms/STU1/en/StructureDefinition-SymptomObservation.html).
 
-**Component Observations**: Ein Teil der strukturierten Informationen des Symptoms KANN in `Observation.component` modelliert werden. Siehe: [Profile: Symptom Observation](https://hl7.org/fhir/uv/symptoms/2026Jan/en/StructureDefinition-SymptomObservation.html).
+For the concrete implementation of these profiles, see the
+[Symptoms IG](https://hl7.org/fhir/uv/symptoms/STU1/en/).
 
-Für die konkrete Implementierung dieser Profile siehe den [Symptoms IG](https://hl7.org/fhir/uv/symptoms/2026Jan).
+### Phenotype Observations
 
-#### Phänotyp-Observations
+A phenotype Observation allows stating the **presence or absence** of a
+phenotype:
 
-Eine Phänotyp-Observation ermöglicht die Angabe von **Vorhandensein oder Abwesenheit** eines Phänotyps:
+- **`Observation.code`**: captures the phenotype (e.g. from HPO or SNOMED)
+- **`Observation.valueCodeableConcept`**: uses the LOINC ValueSet [LL1937-3](https://loinc.org/LL1937-3/) with the values:
+  - Present
+  - Absent
 
-- **`Observation.code`**: Erfasst den Phänotyp (z.B. aus HPO oder SNOMED)
-- **`Observation.valueCodeableConcept`**: Verwendet LOINC ValueSet [LL1937-3](https://loinc.org/LL1937-3/) mit den Werten:
-  - Present (Vorhandensein)
-  - Absent (Abwesenheit)
+**Observation components**: Additional aspects of the phenotype are captured
+via `Observation.component`.
 
-**Observation Components**: Zusätzliche Aspekte des Phänotyps werden mittels `Observation.component` erfasst.
-
-Für die konkrete Implementierung dieser Profile siehe den [Phenomics Exchange IG](https://hl7.org/fhir/uv/phenomics-exchange/2026Jan/en/).
+For the concrete implementation of these profiles, see the
+[Phenomics Exchange IG](https://hl7.org/fhir/uv/phenomics-exchange/2026Jan/en/).
 
 <div class="ig-highlight ig-highlight-orange">
-<h5>Abstraktes Profil</h5>
-<p>Diese StructureDefinition ist als abstrakt markiert und kann nicht direkt instanziiert werden. Sie dient ausschließlich als Grundlage für konkrete Profile, die von ihr ableiten. In Instanzen muss immer ein konkreter Sub-Typ verwendet werden.</p>
+<h3>Abstract profile</h3>
+<p>This StructureDefinition is marked abstract and cannot be instantiated
+directly. It serves exclusively as the basis for concrete profiles deriving
+from it. Instances must always use a concrete sub-type.</p>
 </div>
 
-#### Must-Support-Elemente
-
-<!-- GENERATED from fsh-generated/resources/StructureDefinition-mii-pr-symptom-observation.json
-     (differential elements with mustSupport=true; source directive: Simplifier FQL). -->
+### Must-support elements
 
 <table class="grid">
 <thead><tr><th>Feldname</th><th>Kurzbeschreibung</th><th>Hinweise</th></tr></thead>
@@ -64,11 +65,23 @@ Für die konkrete Implementierung dieser Profile siehe den [Phenomics Exchange I
 <tr><td><code>Observation.category</code></td><td></td><td></td></tr>
 <tr><td><code>Observation.code</code></td><td></td><td></td></tr>
 <tr><td><code>Observation.subject</code></td><td></td><td></td></tr>
+<tr><td><code>Observation.encounter</code></td><td></td><td></td></tr>
 <tr><td><code>Observation.effective[x]</code></td><td></td><td></td></tr>
+<tr><td><code>Observation.effective[x]:effectiveDateTime</code></td><td></td><td></td></tr>
+<tr><td><code>Observation.effective[x]:effectivePeriod</code></td><td></td><td></td></tr>
 <tr><td><code>Observation.issued</code></td><td></td><td></td></tr>
+<tr><td><code>Observation.performer</code></td><td></td><td></td></tr>
 <tr><td><code>Observation.value[x]</code></td><td></td><td></td></tr>
+<tr><td><code>Observation.value[x]:valueQuantity</code></td><td></td><td></td></tr>
+<tr><td><code>Observation.value[x]:valueCodeableConcept</code></td><td></td><td></td></tr>
+<tr><td><code>Observation.value[x]:valueString</code></td><td></td><td></td></tr>
+<tr><td><code>Observation.value[x]:valueBoolean</code></td><td></td><td></td></tr>
+<tr><td><code>Observation.value[x]:valueInteger</code></td><td></td><td></td></tr>
+<tr><td><code>Observation.value[x]:valueRange</code></td><td></td><td></td></tr>
 <tr><td><code>Observation.dataAbsentReason</code></td><td></td><td></td></tr>
 <tr><td><code>Observation.interpretation</code></td><td></td><td></td></tr>
+<tr><td><code>Observation.note</code></td><td></td><td></td></tr>
+<tr><td><code>Observation.bodySite</code></td><td></td><td></td></tr>
 <tr><td><code>Observation.method</code></td><td></td><td></td></tr>
 <tr><td><code>Observation.specimen</code></td><td></td><td></td></tr>
 <tr><td><code>Observation.device</code></td><td></td><td></td></tr>
@@ -78,11 +91,8 @@ Für die konkrete Implementierung dieser Profile siehe den [Phenomics Exchange I
 <tr><td><code>Observation.component</code></td><td></td><td></td></tr>
 </tbody>
 </table>
-#### Mapping auf das Logical Model
 
-<!-- GENERATED from fsh-generated/resources/StructureDefinition-mii-lm-symptom.json
-     (differential elements mii-lm-symptom.Observation.*; source directive: Simplifier FQL
-     against the legacy LM canonical). -->
+### Mapping to the Logical Model
 
 <table class="grid">
 <thead><tr><th>FHIR</th><th>Datensatz</th><th>Erklärung</th></tr></thead>
@@ -100,7 +110,7 @@ Für die konkrete Implementierung dieser Profile siehe den [Phenomics Exchange I
 <tr><td><code>Observation.issued</code></td><td>mii-lm-symptom.Observation.Dokumentationsdatum</td><td>Zeitpunkt der Dokumentation der Observation.</td></tr>
 <tr><td><code>Observation.value[x]</code></td><td>mii-lm-symptom.Observation.Wert[x]</td><td>Wert der Observation</td></tr>
 <tr><td><code>Observation.referenceRange</code></td><td>mii-lm-symptom.Observation.ReferenzIntervall</td><td>Referenz-Intervall entsprechend des eingebetteten komplexen Typs (Observation.referenceRange)</td></tr>
-<tr><td><code>Observation.dataAbesentReason</code></td><td>mii-lm-symptom.Observation.GrundNichtVorhandenerDaten</td><td>Grund für nicht vorhandene Daten der Observation</td></tr>
+<tr><td><code>Observation.dataAbsentReason</code></td><td>mii-lm-symptom.Observation.GrundNichtVorhandenerDaten</td><td>Grund für nicht vorhandene Daten der Observation</td></tr>
 <tr><td><code>Observation.interpretation</code></td><td>mii-lm-symptom.Observation.Interpretation</td><td>Interpretation einer Observation</td></tr>
 <tr><td><code>Observation.note</code></td><td>mii-lm-symptom.Observation.Kommentar</td><td>Natürlichsprachiger Kommentar zur Observation.</td></tr>
 <tr><td><code>Observation.bodySite</code></td><td>mii-lm-symptom.Observation.Lokalisation</td><td>Lokalisation der Observation als SNOMED CT Body Structure codiert.</td></tr>
@@ -110,11 +120,12 @@ Für die konkrete Implementierung dieser Profile siehe den [Phenomics Exchange I
 <tr><td><code>Observation.device</code></td><td>mii-lm-symptom.Observation.Messgeraet</td><td>Referenz auf das verwendete Mess-/Untersuchungsgerät</td></tr>
 <tr><td><code>Observation.method</code></td><td>mii-lm-symptom.Observation.Methode</td><td>Methode der Untersuchung</td></tr>
 <tr><td><code>Observation.hasMember</code></td><td>mii-lm-symptom.Observation.BezugZuHatTeil</td><td>Bezug zu Ressourcen, die zu dieser Observation gehören (Observation, QuestionnaireResponse, MolecularSequence)</td></tr>
-<tr><td><code>Observation.derivedFrom</code></td><td>mii-lm-symptom.Observation.BezugVonIstTeilVon</td><td>Referenz auf Messunger/Beobachtungen, aus denen diese Observation hervorgeht.</td></tr>
+<tr><td><code>Observation.derivedFrom</code></td><td>mii-lm-symptom.Observation.BezugVonIstTeilVon</td><td>Referenz auf Messungen/Beobachtungen, aus denen diese Observation abgeleitet ist.</td></tr>
 <tr><td><code>Observation.component</code></td><td>mii-lm-symptom.Observation.Komponente</td><td>Komponente einer Observation mit mehreren Komponenten (z. B. Blutdruck) entsprechend des komplexen Typs (Observation.component) mit .code, .value, .dataAbsentReason, .interpretation, .referenceRange (alle wie oben beschrieben)</td></tr>
 </tbody>
 </table>
-#### Beispiele
 
-- Beispiel einer Symptom-Observation: [mii-exa-symptom-chestpain](Observation-mii-exa-symptom-chestpain.html)
-- Beispiel einer Phänotyp-Observation: [mii-exa-symptom-arachnodactyly](Observation-mii-exa-symptom-arachnodactyly.html)
+### Examples
+
+- Example of a symptom Observation: [mii-exa-symptom-chestpain](Observation-mii-exa-symptom-chestpain.html)
+- Example of a phenotype Observation: [mii-exa-symptom-arachnodactyly](Observation-mii-exa-symptom-arachnodactyly.html)

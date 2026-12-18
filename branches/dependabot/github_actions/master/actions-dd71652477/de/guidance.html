@@ -7,7 +7,7 @@
 <html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Anleitung - MII IG Symptom v2027.0.0-ballot</title>
+    <title>Anleitung - MII IG Symptom v2027.0.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -144,7 +144,7 @@
         <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG Symptom</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot - ci-build
+            <span style="display:inline-block;">2027.0.0 - Release
 
 
 
@@ -185,6 +185,7 @@
     <ul class="dropdown-menu">
       <li><a href="guidance.html">Anleitung</a></li>
       <li><a href="implementer-guidance.html">Anleitung für Implementierende</a></li>
+      <li><a href="symptom-search.html">Symptome finden und auswerten</a></li>
       <!-- Nur-Link-Eintrag: die Seite "Logische Modelle" (Begründung im Quell-Menü) -->
       <li><a href="logical-models.html">Datensätze und Beschreibungen</a></li>
       <li><a href="uml-diagrams.html">UML-Diagramme</a></li>
@@ -259,7 +260,7 @@
     <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
-          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><b>Anleitung</b></li>
+          <li><a href='toc.html'><b>Inhaltsverzeichnis</b></a></li><li><b>Anleitung</b></li>
 
         </ul>
       </div>  <!-- /container -->
@@ -279,12 +280,19 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">MII IG Symptom - Local Development build (v2027.0.0-ballot) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/modul-symptom/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">MII IG Symptom - Local Development build (v2027.0.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/modul-symptom/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Anleitung</h2>
   
 
 
 
+
+<div class="ig-highlight ig-highlight-grey">
+
+<p>Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde.  Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie <a href="translationinfo.html">hier</a>.</p>
+
+
+</div>
 
 
 
@@ -296,22 +304,24 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
     <p><!-- white space is critical inside of capture --></p>
-<div>
-<!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
+<div class="markdown-toc">
+<ul id="markdown-toc">
+  <li><a href="#beschreibung-von-szenarien-für-die-anwendung-der-module" id="markdown-toc-beschreibung-von-szenarien-für-die-anwendung-der-module">Beschreibung von Szenarien für die Anwendung der Module</a></li>
+  <li><a href="#patientenverlauf" id="markdown-toc-patientenverlauf">Patientenverlauf</a></li>
+</ul>
+
 </div>
 <!-- markdownlint-disable MD041 -->
-<!-- Migrated from the Simplifier guide mii-ig-modul-symptom-2024-de, page 
-     AnwendungsflleInformationsmodell-1.x/BeschreibungvonSzenarienfrdieAnwendungderModule-1.x.page.md
-     (page-map branch 3, verbatim transfer). -->
 
-<!-- DERIVED:bridge source=none gate=B -->
 <blockquote class="ig-highlight ig-highlight-blue">
-  <p><strong>Written during migration - review before release.</strong> Diese Seite beschreibt
+  <p>Diese Seite beschreibt
 Szenarien für die Anwendung des Moduls Symptome/klinischer Phänotyp. Die
 fachlichen Bezüge zu anderen KDS-Modulen beschreibt die
 <a href="implementer-guidance.html">Anleitung für Implementierende</a>; das
 Informationsmodell die Seiten <a href="logical-models.html">Logische Modelle</a> und
-<a href="uml-diagrams.html">UML-Diagramme</a>.</p>
+<a href="uml-diagrams.html">UML-Diagramme</a>.
+Der Abschnitt <a href="#patientenverlauf">Patientenverlauf</a> zeigt, wie die Beispielinstanzen
+zusammenhängen.</p>
 </blockquote>
 
 <h3 id="beschreibung-von-szenarien-für-die-anwendung-der-module">Beschreibung von Szenarien für die Anwendung der Module</h3>
@@ -343,6 +353,9 @@ Unterstützung, kognitiver Status</li>
   <li>Parameter einer Lungenfunktionstestung vor und nach Bronchospasmolyse</li>
   <li>Blutdruckmessungen, systolisch/diastolisch oder vor und nach Belastung</li>
 </ol>
+
+<p>Beispiel: <a href="Observation-mii-exa-symptom-blood-pressure.html">Blutdruck</a> mit systolischer und diastolischer
+Komponente.</p>
 
 <p>Die Bezugsstruktur von klinisch aufeinander bezogenen Messungen können durch
 hierarchische Verlinkung in Teile-Ganzes-Strukturen repräsentiert werden.
@@ -378,10 +391,15 @@ werden:</p>
 <ol>
   <li>Herzfrequenz bei 80/min im Normbereich</li>
   <li>Körpergewicht (80 kg) bei Körpergröße (180 cm) im Normbereich</li>
-  <li>Herzfrequenz</li>
 </ol>
 
-<h4 id="symptome-von-patientientinnen-berichtet">Symptome (von Patientient*innen berichtet)</h4>
+<p>Beispiel: Die Condition <a href="Condition-mii-exa-symptom-chestpain-condition.html">wiederkehrender Brustschmerz</a>
+verweist in <code class="language-plaintext highlighter-rouge">evidence.detail</code> auf die zugrundeliegende Observation.</p>
+
+<h4 id="symptome-von-patientinnen-berichtet">Symptome (von Patient*innen berichtet)</h4>
+
+<p>Berichtete Symptome werden in der Regel als Observation abgebildet, siehe
+<a href="profiles.html#symptom-als-observation-oder-condition">Symptom als Observation oder Condition</a>.</p>
 
 <ol>
   <li>Husten</li>
@@ -395,8 +413,10 @@ werden:</p>
   <li>Übelkeit</li>
   <li>Erbrechen</li>
   <li>Schwindel</li>
-  <li>Bewußtlosigkeit</li>
+  <li>Bewusstlosigkeit</li>
 </ol>
+
+<p>Beispiel: <a href="Observation-mii-exa-symptom-chestpain.html">Brustschmerz</a>.</p>
 
 <h4 id="gruppenkomplexe-von-symptomenklinischen-zeichen">Gruppen/Komplexe von Symptomen/klinischen Zeichen</h4>
 
@@ -407,6 +427,63 @@ werden:</p>
   <li>Ptosis, Miosis, Enophthalmus ⇒ Horner Syndrom</li>
   <li>SARS</li>
 </ol>
+
+<h3 id="patientenverlauf">Patientenverlauf</h3>
+
+<p>Die <a href="examples.html">Beispielinstanzen</a> eines synthetischen
+<a href="Patient-mii-exa-symptom-patient-1.html">Patienten</a> zeigen, wie die Szenarien zusammenwirken. Jeder Schritt
+verlinkt die zugehörigen Instanzen.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Schritt</th>
+      <th>Was geschieht</th>
+      <th>Wie es abgebildet wird</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1. 10.03.2026: <a href="Encounter-mii-exa-symptom-encounter-1.html">erster Kontakt</a></td>
+      <td>Die Funktionsfähigkeit des Patienten wird erhoben.</td>
+      <td>Der <a href="Observation-mii-exa-symptom-barthel-index-collection.html">Barthel-Index</a> gruppiert den <a href="Observation-mii-exa-symptom-barthel-index-total.html">Gesamtwert</a> und zehn Einzelfunktionen über <code class="language-plaintext highlighter-rouge">hasMember</code>. Das Ergebnis des <a href="Observation-mii-exa-symptom-whodas-collection.html">WHODAS 2.0</a> ist ebenso abgebildet.</td>
+    </tr>
+    <tr>
+      <td>2. September 2026</td>
+      <td>Erstmals treten Brustschmerzen auf. Der genaue Tag ist nicht bekannt.</td>
+      <td>Dies wird später dokumentiert, in <code class="language-plaintext highlighter-rouge">onsetPeriod</code> der Condition aus Schritt 4.</td>
+    </tr>
+    <tr>
+      <td>3. 30.11.2026: <a href="Encounter-mii-exa-symptom-encounter-2.html">zweiter Kontakt</a></td>
+      <td>Der Patient berichtet über Brustschmerzen. Der Blutdruck wird gemessen, und lange, schmale Finger fallen auf. Eine Trichterbrust wird ausgeschlossen.</td>
+      <td>Vier Observations: <a href="Observation-mii-exa-symptom-chestpain.html">Brustschmerz</a> als Symptom, <a href="Observation-mii-exa-symptom-blood-pressure.html">Blutdruck</a> mit Komponenten, <a href="Observation-mii-exa-symptom-arachnodactyly.html">Arachnodaktylie</a> als vorhandener und <a href="Observation-mii-exa-symptom-pectus-excavatum-absent.html">Trichterbrust</a> als abwesender Phänotyp, beide mit HPO kodiert.</td>
+    </tr>
+    <tr>
+      <td>4. Derselbe Kontakt</td>
+      <td>Die Schmerzen kehren immer wieder, und es gibt noch keine Diagnose. Sie sollen längerfristig beobachtet werden.</td>
+      <td>Zusätzlich zur Observation eine Condition: <a href="Condition-mii-exa-symptom-chestpain-condition.html">wiederkehrender Brustschmerz</a>. <code class="language-plaintext highlighter-rouge">evidence.detail</code> verweist auf die Observation zum Brustschmerz aus Schritt 3.</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Alle Instanzen verweisen in <code class="language-plaintext highlighter-rouge">subject</code> auf den Patienten und in <code class="language-plaintext highlighter-rouge">encounter</code> auf den
+Kontakt. Die folgende Suche liefert die Condition zusammen mit der
+zugrundeliegenden Observation und dem Kontakt:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>GET [base]/Condition?patient=mii-exa-symptom-patient-1&amp;_include=Condition:evidence-detail&amp;_include=Condition:encounter
+</code></pre></div></div>
+
+<p>Zwei Beispiele gehören nicht zu diesem Verlauf:</p>
+
+<ul>
+  <li><a href="Observation-mii-exa-symptom-chestpain-precoordinated.html">Brustschmerz, präkoordiniert</a> ist eine alternative
+Darstellung des Symptoms aus Schritt 3, kein zweites Symptom. Siehe
+<a href="symptom-search.html">Symptome finden und auswerten</a>.</li>
+  <li><a href="Condition-mii-exa-symptom-vitreoretinochoroidopathy.html">Vitreoretinochoroidopathie</a> gehört zu einer
+<a href="Patient-mii-exa-symptom-patient-2.html">zweiten Patientin</a>. Das Beispiel zeigt, wie eine Lebensphase angegeben wird,
+wenn der genaue Beginn nicht bekannt ist.</li>
+</ul>
+
 
 
 
@@ -433,10 +510,10 @@ werden:</p>
 
 
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-16 16:15:00 +0000">
-    2026-12-16
+  <span title="2026-12-18 13:41:00 +0000">
+    2026-12-18
   </span>
 
           <br/>

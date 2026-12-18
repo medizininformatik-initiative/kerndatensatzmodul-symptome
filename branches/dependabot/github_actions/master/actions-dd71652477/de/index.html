@@ -7,7 +7,7 @@
 <html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Startseite - MII IG Symptom v2027.0.0-ballot</title>
+    <title>Startseite - MII IG Symptom v2027.0.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -144,7 +144,7 @@
         <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG Symptom</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot - ci-build
+            <span style="display:inline-block;">2027.0.0 - Release
 
 
 
@@ -185,6 +185,7 @@
     <ul class="dropdown-menu">
       <li><a href="guidance.html">Anleitung</a></li>
       <li><a href="implementer-guidance.html">Anleitung für Implementierende</a></li>
+      <li><a href="symptom-search.html">Symptome finden und auswerten</a></li>
       <!-- Nur-Link-Eintrag: die Seite "Logische Modelle" (Begründung im Quell-Menü) -->
       <li><a href="logical-models.html">Datensätze und Beschreibungen</a></li>
       <li><a href="uml-diagrams.html">UML-Diagramme</a></li>
@@ -259,7 +260,7 @@
     <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
-          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><b>Startseite</b></li>
+          <li><a href='toc.html'><b>Inhaltsverzeichnis</b></a></li><li><b>Startseite</b></li>
 
         </ul>
       </div>  <!-- /container -->
@@ -279,7 +280,7 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">MII IG Symptom - Local Development build (v2027.0.0-ballot) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/modul-symptom/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">MII IG Symptom - Local Development build (v2027.0.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/modul-symptom/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Startseite</h2>
   
 
@@ -292,7 +293,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
       <td colspan="4"><i>Offizielle URL</i>: <span class="copy-text">https://www.medizininformatik-initiative.de/fhir/modul-symptom/ImplementationGuide/mii-ig-symptom<button title="Klicken zum Kopieren der URL" class="btn-copy" data-clipboard-text="https://www.medizininformatik-initiative.de/fhir/modul-symptom/ImplementationGuide/mii-ig-symptom"/></span>
       </td>
       <td><i>Version</i>:
-      <span class="copy-text">2027.0.0-ballot<button title="Klicken zum Kopieren der versionierten URL" class="btn-copy" data-clipboard-text="https://www.medizininformatik-initiative.de/fhir/modul-symptom/ImplementationGuide/mii-ig-symptom|2027.0.0-ballot"/></span>
+      <span class="copy-text">2027.0.0<button title="Klicken zum Kopieren der versionierten URL" class="btn-copy" data-clipboard-text="https://www.medizininformatik-initiative.de/fhir/modul-symptom/ImplementationGuide/mii-ig-symptom|2027.0.0"/></span>
       </td>
       <td style="text-align: right;border-left-style: hidden" title="Aktivieren Sie dies, um Änderungen seit der letzten offiziellen Veröffentlichung zu sehen">
         <span id="toggle-change-display"><label style="margin:0;font-weight:normal" for="showChanges">Textänderungen hervorheben?</label>
@@ -317,7 +318,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
           
 
             Stand: 
-2026-09-11
+2026-12-18
 
           
         
@@ -334,6 +335,13 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   </table>
 
 
+
+<div class="ig-highlight ig-highlight-grey">
+
+<p>Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde.  Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie <a href="translationinfo.html">hier</a>.</p>
+
+
+</div>
 
 
 
@@ -361,15 +369,13 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 </div>
 <!-- markdownlint-disable MD041 -->
-<!-- Migrated from the Simplifier guide mii-ig-modul-symptom-2024-de, page Index.page.md
-     + BeschreibungModul-1.x.page.md (verbatim transfer, 2026-08-31). German is this module's DEFAULT language (DE-first). -->
 
 <h3 id="einleitung">Einleitung</h3>
 
 <p>Die vorliegende Spezifikation beschreibt die FHIR-Repräsentation des
 Kerndatensatz-Moduls 'Symptom/klinischer Phänotyp' der
-Medizinformatik-Initative. Im Folgenden werden die Use Cases des Moduls, sowie
-die dazuhegörigen FHIR-Profile und Terminologie-Ressourcen in ihrer
+Medizininformatik-Initiative. Im Folgenden werden die Use Cases des Moduls, sowie
+die dazugehörigen FHIR-Profile und Terminologie-Ressourcen in ihrer
 verbindlichen Form beschrieben.</p>
 
 <table>
@@ -382,11 +388,11 @@ verbindlichen Form beschrieben.</p>
   <tbody>
     <tr>
       <td>Datum</td>
-      <td>2026-08-31</td>
+      <td>2026-12-18</td>
     </tr>
     <tr>
       <td>Version</td>
-      <td>2027.0.0-ballot (CalVer <code class="language-plaintext highlighter-rouge">JJJJ.n.n</code>)</td>
+      <td>2027.0.0 (CalVer <code class="language-plaintext highlighter-rouge">JJJJ.n.n</code>)</td>
     </tr>
     <tr>
       <td>Status</td>
@@ -415,10 +421,12 @@ Dieses Modul kann immer dann eingesetzt werden, wenn es keine spezifischen
 Repräsentationen in bereits vorhandenen dedizierten Modulen wie z. B. Diagnose
 oder Labor gibt oder wenn diese aus verschiedensten Gründen nicht anwendbar
 sind. Es ist jeweils im Kontext einer spezifischen Anwendung zu prüfen, ob
-dieses Erweiterungsmodul eingesetzt werden kann und soll. Innerhalb einer
-Condition erfolgt keine Unterscheidung zwischen Symptomen, Erkrankungen und
-Dispositionen, da sie schwierig und ambivalent ist und daher in der klinischen
-Medizin kaum eine Bedeutung hat. Die Unterscheidung zwischen Zustand
+dieses Erweiterungsmodul eingesetzt werden kann und soll. Ein Symptom wird in der
+Regel als Observation und nur in bestimmten Fällen als Condition abgebildet,
+siehe <a href="profiles.html#symptom-als-observation-oder-condition">Symptom als Observation oder Condition</a>.
+Das Condition-Profil selbst unterscheidet nicht zwischen Symptomen,
+Erkrankungen und Dispositionen, da diese Unterscheidung schwierig und
+ambivalent ist und daher in der klinischen Medizin kaum eine Bedeutung hat. Die Unterscheidung zwischen Zustand
 (Condition) und Beobachtung (Observation) hingegen ist von praktischer
 Bedeutung. Charakteristisch für Observations ist, vereinfacht formuliert, die
 Repräsentation von Messungen oder Befragungen über Attribut-Wert- oder
@@ -428,21 +436,22 @@ Folgenden beziehen.</p>
 
 <p>(Krankheits-) Zustände können von den zugrundeliegenden Beobachtungen eindeutig
 abgegrenzt werden: Zustände sind zusammenfassende/beurteilende Feststellungen
-(z. B. Anämie) oder anamnestische Auskünfte über zugrundeliegende Beobachtungen
-oder Messungen (Hämoglobin-Gehalt mit einem Wert/Quantität).</p>
+(z. B. Anämie). Die zugrundeliegenden Beobachtungen sind Messungen (z. B.
+Hämoglobin-Gehalt mit einem Wert/Quantität) oder von Patient:innen berichtete
+Symptome (z. B. Müdigkeit).</p>
 
 <h3 id="zielgruppe">Zielgruppe</h3>
 
 <p>Dieser Implementierungsleitfaden richtet sich an:</p>
 
 <div class="ig-highlight ig-highlight-blue">
-<h5>Implementierende</h5>
+<h4>Implementierende</h4>
 <p>Datenintegrationszentren (DIZ), Software-Entwickelnde und System-Architekt:innen, die FHIR-basierte Lösungen umsetzen.<br />
 → siehe <a href="profiles.html">Profile</a> und <a href="logical-models.html">Logische Modelle</a>.</p>
 </div>
 
 <div class="ig-highlight ig-highlight-green">
-<h5>Forschende</h5>
+<h4>Forschende</h4>
 <p>Wissenschaftler:innen, die KDS-Daten für die medizinische Forschung nutzen.<br />
 → siehe <a href="guidance.html">Anleitung</a>.</p>
 </div>
@@ -472,14 +481,13 @@ Abhängigkeiten sind unter
 <a href="https://www.medizininformatik-initiative.de/">medizininformatik-initiative.de</a>
 beschrieben.</p>
 
-<!-- DERIVED:bridge source=none gate=B -->
 <blockquote class="ig-highlight ig-highlight-blue">
   <p>Formale Abhängigkeiten
 dieses Moduls (siehe <code class="language-plaintext highlighter-rouge">dependencies</code> in <code class="language-plaintext highlighter-rouge">sushi-config.yaml</code>): das
 <a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta">Meta-Modul</a>
-(<code class="language-plaintext highlighter-rouge">2027.0.0-ballot</code>), die
-<a href="https://ig.fhir.de/basisprofile-de/1.6.0/">Deutschen Basisprofile</a> (<code class="language-plaintext highlighter-rouge">1.6.0</code>)
-und <a href="http://hl7.eu/fhir/base/">HL7 Europe Base</a> (<code class="language-plaintext highlighter-rouge">2.0.0</code>). Die fachlichen
+(<code class="language-plaintext highlighter-rouge">2027.0.0</code>) und die
+<a href="https://ig.fhir.de/basisprofile-de/1.6.0/Home.html">Deutschen Basisprofile</a>
+(<code class="language-plaintext highlighter-rouge">1.6.0</code>). Die fachlichen
 Bezüge zu den Modulen Diagnose, Labor und Person beschreibt die
 <a href="implementer-guidance.html">Anleitung für Implementierende</a>.</p>
 </blockquote>
@@ -490,9 +498,9 @@ Bezüge zu den Modulen Diagnose, Labor und Person beschreibt die
 
 <h3 id="impressum">Impressum</h3>
 
-<p>Dieser Leitfaden ist im Rahmen der Medizininformatik-Initiative erstellt wurden
+<p>Dieser Leitfaden ist im Rahmen der Medizininformatik-Initiative erstellt worden
 und unterliegt per Governance-Prozess dem Abstimmungsverfahren des
-Interoperabilitätsforums und der Technischen Komitees von HL7 Deutschland e. V..</p>
+Interoperabilitätsforums und der Technischen Komitees von HL7 Deutschland e. V.</p>
 
 <h3 id="ansprechpartner">Ansprechpartner</h3>
 
@@ -552,6 +560,7 @@ der durch den Inhalt dieser Spezifikation entstehen könnte.</li>
 
 
 
+
 </div>
         </div>  <!-- /inner-wrapper -->
       </div>  <!-- /row -->
@@ -575,10 +584,10 @@ der durch den Inhalt dieser Spezifikation entstehen könnte.</li>
 
 
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-16 16:15:00 +0000">
-    2026-12-16
+  <span title="2026-12-18 13:41:00 +0000">
+    2026-12-18
   </span>
 
           <br/>

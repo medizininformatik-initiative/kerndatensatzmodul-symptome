@@ -2,21 +2,54 @@
 
 <Observation xmlns="http://hl7.org/fhir">
   <id value="mii-exa-symptom-arachnodactyly"/>
+  <meta>
+    <security>
+      <system value="http://terminology.hl7.org/CodeSystem/v3-ActReason"/>
+      <code value="HTEST"/>
+      <display value="test health data"/>
+    </security>
+  </meta>
   <language value="de"/>
   <text>
-    <status value="generated"/><div xml:lang="de" lang="de"><hr/><p><b>German</b></p><hr/><p class="res-header-id"><b>Generated Narrative: Observation mii-exa-symptom-arachnodactyly</b></p><a name="mii-exa-symptom-arachnodactyly"> </a><a name="hcmii-exa-symptom-arachnodactyly"> </a><p><b>status</b>: Final</p><p><b>code</b>: <span title="Codes:{http://github.com/phenopackets/core-ig/CodeSystem/hpo HP:0001166}">Arachnodactyly</span></p><p><b>subject</b>: <a href="Patient-example.html">Max Mustermann-Testpatient  (no stated gender), DoB: 1970-01-01</a></p><p><b>value</b>: <span title="Codes:{http://loinc.org LA9633-4}">Present</span></p></div>
+    <status value="generated"/><div xml:lang="de" lang="de"><hr/><p><b>German</b></p><hr/><p class="res-header-id"><b>Generated Narrative: Observation mii-exa-symptom-arachnodactyly</b></p><a name="de-mii-exa-symptom-arachnodactyly"> </a><a name="de-hcmii-exa-symptom-arachnodactyly"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Security Label: <a href="http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html">test health data (Details: ActReason code HTEST = 'test health data')</a></p></div><p><b>identifier</b>: <a href="http://terminology.hl7.org/7.5.0/NamingSystem-uri.html" title="As defined by RFC 3986 (http://www.ietf.org/rfc/rfc3986.txt)(with many schemes defined in many RFCs). For OIDs and UUIDs, use the URN form (urn:oid:(note: lowercase) and urn:uuid:). See http://www.ietf.org/rfc/rfc3001.txt and http://www.ietf.org/rfc/rfc4122.txt 
+
+This oid is used as an identifier II.root to indicate the the extension is an absolute URI (technically, an IRI). Typically, this is used for OIDs and GUIDs. Note that when this OID is used with OIDs and GUIDs, the II.extension should start with urn:oid or urn:uuid: 
+
+Note that this OID is created to aid with interconversion between CDA and FHIR - FHIR uses urn:ietf:rfc:3986 as equivalent to this OID. URIs as identifiers appear more commonly in FHIR.
+
+This OID may also be used in CD.codeSystem.">Uniform Resource Identifier (URI)</a>/urn:uuid:117e08c2-577a-43a8-b03a-342afbe933ca</p><p><b>status</b>: Final</p><p><b>category</b>: <span title="Codes:{http://terminology.hl7.org/CodeSystem/observation-category exam}">Exam</span></p><p><b>code</b>: <span title="Codes:{http://human-phenotype-ontology.org HP:0001166}">Arachnodactyly</span></p><p><b>subject</b>: <a href="Patient-mii-exa-symptom-patient-1.html">Max Mustermann-Testpatient (official) Male, DoB: 1970-01-01 ( Krankenaktennummer: SYMPTOM-PAT-1 (use: usual))</a></p><p><b>encounter</b>: <a href="Encounter-mii-exa-symptom-encounter-2.html">Encounter: identifier = Fallnummer: F_20261130_001; status = finished; class = ambulatory (ActCode#AMB); period = 2026-11-30 09:00:00+0100 --&gt; 2026-11-30 10:30:00+0100</a></p><p><b>effective</b>: 2026-11-30</p><p><b>performer</b>: ?rref?</p><p><b>value</b>: <span title="Codes:{http://loinc.org LA9633-4}">Present</span></p></div>
   </text>
+  <identifier>
+    <system value="urn:ietf:rfc:3986"/>
+    <value value="urn:uuid:117e08c2-577a-43a8-b03a-342afbe933ca"/>
+  </identifier>
   <status value="final"/>
+  <category>
+    <coding>
+      <system value="http://terminology.hl7.org/CodeSystem/observation-category"/>
+      <code value="exam"/>
+      <display value="Exam"/>
+    </coding>
+  </category>
   <code>
     <coding>
-      <system value="http://github.com/phenopackets/core-ig/CodeSystem/hpo"/>
+      <system value="http://human-phenotype-ontology.org"/>
       <code value="HP:0001166"/>
       <display value="Arachnodactyly"/>
     </coding>
   </code>
   <subject>
-    <reference value="Patient/example"/>
+    <reference value="Patient/mii-exa-symptom-patient-1"/>
   </subject>
+  <encounter>
+    <reference value="Encounter/mii-exa-symptom-encounter-2"/>
+  </encounter>
+  <effectiveDateTime value="2026-11-30"/>
+  <performer>
+    <extension url="http://hl7.org/fhir/StructureDefinition/data-absent-reason">
+      <valueCode value="masked"/>
+    </extension>
+  </performer>
   <valueCodeableConcept>
     <coding>
       <system value="http://loinc.org"/>

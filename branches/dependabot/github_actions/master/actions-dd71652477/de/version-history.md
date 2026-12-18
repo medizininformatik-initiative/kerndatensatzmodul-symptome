@@ -1,12 +1,14 @@
-# Versionierung - MII IG Symptom v2027.0.0-ballot
+# Versionierung - MII IG Symptom v2027.0.0
 
 ## Versionierung
+
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 ### Versionsschema
 
 Das Modul **Symptom** folgt dem KDS-Schema der Kalender-Versionierung (CalVer) in einer SemVer-kompatiblen numerischen Form:
 
-* Format **`JJJJ.MINOR.PATCH[-label]`** — die aktuelle Version ist `2027.0.0-ballot`;
+* Format **`JJJJ.MINOR.PATCH[-label]`** — die aktuelle Version ist `2027.0.0`;
 * **`JJJJ`** — das Jahr, in dem der Leitfaden gilt und genutzt werden soll; es tritt an die Stelle der Major-Version;
 * **`MINOR`** — wird für nicht brechende Ergänzungen und Präzisierungen erhöht;
 * **`PATCH`** — wird für Korrekturen und Fehlerbehebungen erhöht;
@@ -18,7 +20,7 @@ Stabile Releases lassen sich vergleichen, indem die numerischen Bestandteile als
 
 ### Artefakt-Versionen
 
-Alle veröffentlichten FHIR-Artefakte im Paket tragen dieselbe Version wie der Leitfaden und sein Paket. Ein Artefakt kann daher beim Release eine neue Version erhalten, obwohl es selbst unverändert geblieben ist. Die maschinenlesbaren Metadaten (Versionsalgorithmus, Versionierungs-Politik, Paketquelle und Manifest-Parameter) deklariert die [ImplementationGuide-Ressource](ImplementationGuide-mii-ig-symptom.md) dieses Moduls.
+Alle veröffentlichten FHIR-Artefakte im Paket tragen dieselbe Version wie der Leitfaden und sein Paket. Ein Artefakt kann daher beim Release eine neue Version erhalten, obwohl es selbst unverändert geblieben ist. Die maschinenlesbaren Metadaten (Versionsalgorithmus, Versionierungs-Politik und Paketquelle) deklarieren die [ImplementationGuide-Ressource](ImplementationGuide-mii-ig-symptom.md) sowie jedes Profil, das logische Modell und das CapabilityStatement. Die Manifest-Parameter deklariert nur die ImplementationGuide-Ressource.
 
 ### Release-Prozess
 
@@ -34,5 +36,5 @@ Ab der zweiten **formalen Publikation** veröffentlicht dieser Leitfaden zusätz
 
 **Wo er liegt.** Der Bericht ist Teil der veröffentlichten Website selbst: `comparison-v<Vorversion>/index.html` neben den Seiten des Leitfadens, verlinkt aus dem QA-Bericht. Der Index listet die verglichenen Artefakt-Paare; jedes Paar verlinkt eine Detailseite mit drei Ansichten — der **Differenz**-Analyse (was sich Element für Element geändert hat), der **Vereinigung** (alles, was eine der beiden Versionen erlaubt) und dem **Schnitt** (nur was beide Versionen erlauben).
 
-**Wie er erzeugt wird.** Der Vorversions-Vergleicher des IG Publishers lädt das Paket des vorherigen Releases, ordnet jedes Profil, ValueSet und CodeSystem über die kanonische URL seinem Gegenstück zu, vergleicht die Paare und rendert den Bericht in die Build-Ausgabe — er wird also mit der Website veröffentlicht, ohne zusätzlichen Deployment-Schritt. Aktiviert wird er über den Parameter `version-comparison` — einen offiziellen IG-Publisher-Parameter aus der [ig-parameters-Registry](https://build.fhir.org/ig/FHIR/fhir-tools-ig/CodeSystem-ig-parameters.html), durchgereicht über die `sushi-config.yaml` (der auskommentierte Block dort erklärt die Einrichtung und ihre beiden Voraussetzungen: eine Publikationshistorie an der kanonischen URL und ein ladbares Vorversions-Paket). Fehlt der Parameter, gilt der Standard `{last}`; der Wert `n/a` ist der dokumentierte Weg, den Vergleich abzuschalten.
+**Wie er erzeugt wird.** Der Vorversions-Vergleicher des IG Publishers lädt das Paket des vorherigen Releases, ordnet jedes Profil, ValueSet und CodeSystem über die kanonische URL seinem Gegenstück zu, vergleicht die Paare und rendert den Bericht in die Build-Ausgabe — er wird also mit der Website veröffentlicht, ohne zusätzlichen Deployment-Schritt. Aktiviert wird er über den Parameter `version-comparison` — einen offiziellen IG-Publisher-Parameter aus der [ig-parameters-Registry](https://build.fhir.org/ig/FHIR/fhir-tools-ig/CodeSystem-ig-parameters.html), durchgereicht über die `sushi-config.yaml`. Voraussetzung sind eine Publikationshistorie und ein ladbares Vorversions-Paket. Fehlt der Parameter, gilt der Standard `{last}`; der Wert `n/a` ist der dokumentierte Weg, den Vergleich abzuschalten.
 
