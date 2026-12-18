@@ -29,8 +29,8 @@ Die beiden Conditions haben keines, weil die Profile dieses Moduls abstrakt sind
 beiden Phänotyp-Observations sind mit HPO kodiert und entsprechen dem Profil Phenotype
 Observation des [Phenomics Exchange IG](https://hl7.org/fhir/uv/phenomics-exchange/2026Jan/en/).
 Sie geben es nicht an, weil dieser Leitfaden nur als Ballot-Version (1.0.0-ballot)
-vorliegt und sich noch ändern kann. Die Kontakte entsprechen dem Profil
-`KontaktGesundheitseinrichtung` des Basismoduls 2027.0.0. Alle Beispiele sind
+vorliegt und sich noch ändern kann. Die Patienten und Kontakte entsprechen den Profilen
+`Patient` und `KontaktGesundheitseinrichtung` des Basismoduls 2027.0.0. Alle Beispiele sind
 synthetisch und in `meta.security` als Testdaten gekennzeichnet (`HTEST`).
 
 Jede Artefakt-Seite zeigt die Beispielinstanz in den Reitern *XML* und *JSON*.

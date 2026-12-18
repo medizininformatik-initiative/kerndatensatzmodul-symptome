@@ -29,8 +29,9 @@ Conditions have none, because the profiles of this module are abstract. The two
 phenotype Observations are coded with HPO and conform to the Phenotype Observation
 profile of the [Phenomics Exchange IG](https://hl7.org/fhir/uv/phenomics-exchange/2026Jan/en/).
 They do not declare it, because that guide is only a ballot version (1.0.0-ballot)
-and may still change. The encounters conform to the profile
-`KontaktGesundheitseinrichtung` of the Basis module 2027.0.0. All examples are
+and may still change. The patients and encounters conform to
+the profiles `Patient` and `KontaktGesundheitseinrichtung` of the Basis module
+2027.0.0. All examples are
 synthetic and labeled as test data in `meta.security` (`HTEST`).
 
 Each artifact page shows the example instance in its *XML* and *JSON* tabs.
