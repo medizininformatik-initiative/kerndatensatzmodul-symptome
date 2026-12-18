@@ -15,14 +15,6 @@ the use cases of the Medical Informatics Initiative, are described below in
 the form of FHIR StructureDefinitions. The necessity of adapting the FHIR
 profiles is explained in textual form beneath the respective profiles.
 
-<div class="ig-highlight ig-highlight-orange">
-<h4>Mandatory / must-support elements</h4>
-<p>For mandatory or must-support elements, reference is made to the
-corresponding
-<a href="https://hl7.org/fhir/uv/ips/design.html#must-support">IPS rules</a>,
-which also apply to this implementation guide.</p>
-</div>
-
 > This module's
 > profiles:
 > **[MII PR Symptom Observation](StructureDefinition-mii-pr-symptom-observation.html)**

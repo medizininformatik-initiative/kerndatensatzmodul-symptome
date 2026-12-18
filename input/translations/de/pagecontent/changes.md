@@ -148,6 +148,8 @@ Weitere Änderungen:
   Konformitätsregeln ändern sich nicht.
 * `Removed`: [ImplementationGuide](ImplementationGuide-mii-ig-symptom.html) — veraltete
   Lizenz-Extension des Metamoduls. Die Lizenz steht weiterhin in `ImplementationGuide.license`.
+* `Removed`: [Profile](profiles.html) — veraltete Aussage, dass die Must-Support-Regeln der
+  International Patient Summary gelten. Die MII-weiten Regeln sind im Menü unter Konformität verlinkt.
 
 **Version 2027.0.0-ballot** — 11.09.2026
 

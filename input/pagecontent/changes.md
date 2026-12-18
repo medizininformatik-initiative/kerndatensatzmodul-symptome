@@ -144,6 +144,8 @@ Other changes:
   date, effective period, topic, contributors, usage and purpose. The conformance rules do not change.
 * `Removed`: [ImplementationGuide](ImplementationGuide-mii-ig-symptom.html) — deprecated license
   extension of the Meta module. The license is still given in `ImplementationGuide.license`.
+* `Removed`: [Profiles](profiles.html) — outdated statement that the must-support rules of the
+  International Patient Summary apply. The MII-wide rules are linked in the menu under Conformance.
 
 **Version 2027.0.0-ballot** — 2026-09-11
 

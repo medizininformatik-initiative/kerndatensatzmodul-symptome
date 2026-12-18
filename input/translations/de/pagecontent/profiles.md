@@ -16,14 +16,6 @@ von FHIR StructureDefinitions beschrieben. Die Notwendigkeit der Anpassung der
 FHIR-Profile wird in textueller Form unterhalb der jeweiligen Profile
 erläutert.
 
-<div class="ig-highlight ig-highlight-orange">
-<h4>Verpflichtende / must-support Elemente</h4>
-<p>Für verpflichtende oder als must-support markierte Elemente sei an dieser
-Stelle auf die entsprechenden
-<a href="https://hl7.org/fhir/uv/ips/design.html#must-support">Regeln der IPS</a>
-verwiesen, die auch für diesen ImplementationGuide gelten.</p>
-</div>
-
 > Die Profile dieses
 > Moduls:
 > **[MII PR Symptom Observation](StructureDefinition-mii-pr-symptom-observation.html)**
