@@ -6,6 +6,8 @@
 > [Anleitung für Implementierende](implementer-guidance.html); das
 > Informationsmodell die Seiten [Logische Modelle](logical-models.html) und
 > [UML-Diagramme](uml-diagrams.html).
+> Der Abschnitt [Patientenverlauf](#patientenverlauf) zeigt, wie die Beispielinstanzen
+> zusammenhängen.
 {: .ig-highlight .ig-highlight-blue}
 
 ### Beschreibung von Szenarien für die Anwendung der Module
@@ -33,6 +35,9 @@ Inhaltlich zusammengehörige Messungen können als Komponenten einer
 
 12. Parameter einer Lungenfunktionstestung vor und nach Bronchospasmolyse
 13. Blutdruckmessungen, systolisch/diastolisch oder vor und nach Belastung
+
+Beispiel: [Blutdruck](Observation-mii-exa-symptom-blood-pressure.html) mit systolischer und diastolischer
+Komponente.
 
 Die Bezugsstruktur von klinisch aufeinander bezogenen Messungen können durch
 hierarchische Verlinkung in Teile-Ganzes-Strukturen repräsentiert werden.
@@ -66,6 +71,9 @@ werden:
 1. Herzfrequenz bei 80/min im Normbereich
 2. Körpergewicht (80 kg) bei Körpergröße (180 cm) im Normbereich
 
+Beispiel: Die Condition [wiederkehrender Brustschmerz](Condition-mii-exa-symptom-chestpain-condition.html)
+verweist in `evidence.detail` auf die zugrundeliegende Observation.
+
 #### Symptome (von Patient*innen berichtet)
 
 Berichtete Symptome werden in der Regel als Observation abgebildet, siehe
@@ -84,6 +92,8 @@ Berichtete Symptome werden in der Regel als Observation abgebildet, siehe
 11. Schwindel
 12. Bewusstlosigkeit
 
+Beispiel: [Brustschmerz](Observation-mii-exa-symptom-chestpain.html).
+
 #### Gruppen/Komplexe von Symptomen/klinischen Zeichen
 
 Symptome/klinische Zeichen können zu zusammengehörenden Symptomkomplexen
@@ -91,3 +101,33 @@ Symptome/klinische Zeichen können zu zusammengehörenden Symptomkomplexen
 
 1. Ptosis, Miosis, Enophthalmus ⇒ Horner Syndrom
 2. SARS
+
+### Patientenverlauf
+
+Die [Beispielinstanzen](examples.html) eines synthetischen
+[Patienten](Patient-mii-exa-symptom-patient-1.html) zeigen, wie die Szenarien zusammenwirken. Jeder Schritt
+verlinkt die zugehörigen Instanzen.
+
+| Schritt | Was geschieht | Wie es abgebildet wird |
+|---------|---------------|------------------------|
+| 1. 10.03.2026: [erster Kontakt](Encounter-mii-exa-symptom-encounter-1.html) | Die Funktionsfähigkeit des Patienten wird erhoben. | Der [Barthel-Index](Observation-mii-exa-symptom-barthel-index-collection.html) gruppiert den [Gesamtwert](Observation-mii-exa-symptom-barthel-index-total.html) und zehn Einzelfunktionen über `hasMember`. Das Ergebnis des [WHODAS 2.0](Observation-mii-exa-symptom-whodas-collection.html) ist ebenso abgebildet. |
+| 2. September 2026 | Erstmals treten Brustschmerzen auf. Der genaue Tag ist nicht bekannt. | Dies wird später dokumentiert, in `onsetPeriod` der Condition aus Schritt 4. |
+| 3. 30.11.2026: [zweiter Kontakt](Encounter-mii-exa-symptom-encounter-2.html) | Der Patient berichtet über Brustschmerzen. Der Blutdruck wird gemessen, und lange, schmale Finger fallen auf. Eine Trichterbrust wird ausgeschlossen. | Vier Observations: [Brustschmerz](Observation-mii-exa-symptom-chestpain.html) als Symptom, [Blutdruck](Observation-mii-exa-symptom-blood-pressure.html) mit Komponenten, [Arachnodaktylie](Observation-mii-exa-symptom-arachnodactyly.html) als vorhandener und [Trichterbrust](Observation-mii-exa-symptom-pectus-excavatum-absent.html) als abwesender Phänotyp, beide mit HPO kodiert. |
+| 4. Derselbe Kontakt | Die Schmerzen kehren immer wieder, und es gibt noch keine Diagnose. Sie sollen längerfristig beobachtet werden. | Zusätzlich zur Observation eine Condition: [wiederkehrender Brustschmerz](Condition-mii-exa-symptom-chestpain-condition.html). `evidence.detail` verweist auf die Observation zum Brustschmerz aus Schritt 3. |
+
+Alle Instanzen verweisen in `subject` auf den Patienten und in `encounter` auf den
+Kontakt. Die folgende Suche liefert die Condition zusammen mit der
+zugrundeliegenden Observation und dem Kontakt:
+
+```
+GET [base]/Condition?patient=mii-exa-symptom-patient-1&_include=Condition:evidence-detail&_include=Condition:encounter
+```
+
+Zwei Beispiele gehören nicht zu diesem Verlauf:
+
+- [Brustschmerz, präkoordiniert](Observation-mii-exa-symptom-chestpain-precoordinated.html) ist eine alternative
+  Darstellung des Symptoms aus Schritt 3, kein zweites Symptom. Siehe
+  [Symptome finden und auswerten](symptom-search.html).
+- [Vitreoretinochoroidopathie](Condition-mii-exa-symptom-vitreoretinochoroidopathy.html) gehört zu einer
+  [zweiten Patientin](Patient-mii-exa-symptom-patient-2.html). Das Beispiel zeigt, wie eine Lebensphase angegeben wird,
+  wenn der genaue Beginn nicht bekannt ist.

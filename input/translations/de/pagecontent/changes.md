@@ -106,9 +106,15 @@ Weitere Änderungen seit 2024.0.0-ballot:
   kodiert, wie in HL7 Terminology ([HDB-1083](https://hl7germany.atlassian.net/browse/HDB-1083)).
 * `Fixed`: [MII LM Symptom](StructureDefinition-mii-lm-symptom.html), [MII PR Symptom Observation](StructureDefinition-mii-pr-symptom-observation.html), [MII PR Symptom Condition](StructureDefinition-mii-pr-symptom-condition.html) — Tippfehler in Mapping-Pfaden und Beschreibungen korrigiert, z. B.
   `Conditon.bodySite`. Beide Profile haben jetzt einen `title`, und das logische Modell ist als Erweiterungsmodul beschrieben ([HDB-1097](https://hl7germany.atlassian.net/browse/HDB-1097)).
-* `Changed`: [Beispiele](examples.html) — die Observation zur Arachnodaktylie hat jetzt Kategorie, Datum und Performer, die
-  Condition zur Vitreoretinochoroidopathie ein `recordedDate`. Die Beispiel-Patienten heißen jetzt
-  `mii-exa-symptom-patient-1` und `mii-exa-symptom-patient-2` ([HDB-1088](https://hl7germany.atlassian.net/browse/HDB-1088)).
+* `Added`: [Beispiele](examples.html) — neue Beispiele für eine Messung mit Komponenten
+  ([Blutdruck](Observation-mii-exa-symptom-blood-pressure.html)) und für ein Symptom als Condition mit `evidence.detail`
+  ([wiederkehrender Brustschmerz](Condition-mii-exa-symptom-chestpain-condition.html)). Ein zweites Phänotyp-Beispiel zeigt einen
+  abwesenden HPO-Phänotyp ([Trichterbrust](Observation-mii-exa-symptom-pectus-excavatum-absent.html)). Die Condition zur Vitreoretinochoroidopathie
+  zeigt jetzt eine Lebensphase. Die bestehenden Beispiele sind um fehlende Angaben zu Kategorie, Kontakt, Datum,
+  Identifier und Performer ergänzt und verweisen auf drei neue Beispiel-Kontakte.
+  Alle Beispiele sind als Testdaten gekennzeichnet (`HTEST`). Ein [Patientenverlauf](guidance.html#patientenverlauf)
+  auf der Seite Anleitung erklärt, wie sie zusammenhängen. Die Beispiel-Patienten heißen
+  jetzt `mii-exa-symptom-patient-1` und `mii-exa-symptom-patient-2` ([HDB-1088](https://hl7germany.atlassian.net/browse/HDB-1088)).
 
 Weitere Änderungen:
 

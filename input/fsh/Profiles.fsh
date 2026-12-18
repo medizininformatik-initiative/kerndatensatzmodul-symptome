@@ -67,25 +67,47 @@ InstanceOf: Observation
 Usage: #example
 Title: "Beispiel Phänotyp-Observation (Arachnodaktylie)"
 Description: "Phänotyp Arachnodaktylie, kodiert mit HPO. Der Wert gibt an, dass das Merkmal vorhanden ist."
+* insert TestDataLabel
 * status = #final "final"
 * category = http://terminology.hl7.org/CodeSystem/observation-category#exam "Exam"
 * effectiveDateTime = "2026-11-30"
 * performer.extension.url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
 * performer.extension.valueCode = #masked
 * subject = Reference(Patient/mii-exa-symptom-patient-1)
+* encounter = Reference(Encounter/mii-exa-symptom-encounter-2)
 * code = $HPO#HP:0001166 "Arachnodactyly"
 * valueCodeableConcept = $LOINC#LA9633-4 "Present"
+* insert ExampleIdentifier(117e08c2-577a-43a8-b03a-342afbe933ca)
+
+Instance: mii-exa-symptom-pectus-excavatum-absent
+InstanceOf: Observation
+Usage: #example
+Title: "Beispiel Phänotyp-Observation (Trichterbrust, abwesend)"
+Description: "Phänotyp Trichterbrust (Pectus excavatum), kodiert mit HPO. Der Wert gibt an, dass das Merkmal untersucht wurde und nicht vorhanden ist."
+* insert TestDataLabel
+* status = #final "final"
+* category = http://terminology.hl7.org/CodeSystem/observation-category#exam "Exam"
+* effectiveDateTime = "2026-11-30"
+* performer.extension.url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
+* performer.extension.valueCode = #masked
+* subject = Reference(Patient/mii-exa-symptom-patient-1)
+* encounter = Reference(Encounter/mii-exa-symptom-encounter-2)
+* code = $HPO#HP:0000767 "Pectus excavatum"
+* valueCodeableConcept = $LOINC#LA9634-2 "Absent"
+* insert ExampleIdentifier(ea3669a7-8c18-4c81-a460-1c843c75a232)
 
 Instance: mii-exa-symptom-chestpain
 InstanceOf: Observation
 Usage: #example
 Title: "Beispiel Symptom-Observation (Brustschmerz)"
 Description: "Symptom Brustschmerz, postkoordiniert nach dem HL7 Symptoms IG: Symptom in value, Körperstelle in bodySite, Schweregrad in component. Der ursprünglich dokumentierte präkoordinierte Code ist als zweites Coding mit userSelected angegeben."
+* insert TestDataLabel
 * meta.profile = "http://hl7.org/fhir/uv/symptoms/StructureDefinition/SymptomObservation"
 * status = #final "final"
 * category = http://hl7.org/fhir/uv/symptoms/CodeSystem/SymptomTemporary#symptom "Symptom"
 * code = $LOINC#75325-1 "Symptom"
 * subject = Reference(Patient/mii-exa-symptom-patient-1)
+* encounter = Reference(Encounter/mii-exa-symptom-encounter-2)
 * effectiveDateTime = "2026-11-30"
 // performer is mandatory in the Symptoms IG and withheld for privacy reasons.
 * performer.extension.url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
@@ -96,6 +118,7 @@ Description: "Symptom Brustschmerz, postkoordiniert nach dem HL7 Symptoms IG: Sy
 * bodySite = $SCT#51185008 "Thoracic structure"
 * component.code = $LOINC#64750-3 "Severity of symptoms"
 * component.valueCodeableConcept = $SCT#6736007 "Moderate severity"
+* insert ExampleIdentifier(af528d99-8a82-46c1-a71b-8f9b27c963c7)
 
 // Same statement as mii-exa-symptom-chestpain, as a source system may document it.
 Instance: mii-exa-symptom-chestpain-precoordinated
@@ -103,17 +126,20 @@ InstanceOf: Observation
 Usage: #example
 Title: "Beispiel Symptom-Observation (Brustschmerz, präkoordiniert)"
 Description: "Symptom Brustschmerz, präkoordiniert: Ein einziger SNOMED-CT-Code enthält Symptom und Körperstelle."
+* insert TestDataLabel
 * meta.profile = "http://hl7.org/fhir/uv/symptoms/StructureDefinition/SymptomObservation"
 * status = #final "final"
 * category = http://hl7.org/fhir/uv/symptoms/CodeSystem/SymptomTemporary#symptom "Symptom"
 * code = $LOINC#75325-1 "Symptom"
 * subject = Reference(Patient/mii-exa-symptom-patient-1)
+* encounter = Reference(Encounter/mii-exa-symptom-encounter-2)
 * effectiveDateTime = "2026-11-30"
 * performer.extension.url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
 * performer.extension.valueCode = #masked
 * valueCodeableConcept = $SCT#29857009 "Chest pain"
 * component.code = $LOINC#64750-3 "Severity of symptoms"
 * component.valueCodeableConcept = $SCT#6736007 "Moderate severity"
+* insert ExampleIdentifier(650e3a25-7471-40bf-a1e7-c027924dc9c9)
 
 Profile: MII_PR_Symptom_Condition
 Parent: Condition
@@ -192,11 +218,63 @@ Instance: mii-exa-symptom-vitreoretinochoroidopathy
 InstanceOf: Condition
 Usage: #example
 Title: "Beispiel Condition (Vitreoretinochoroidopathie)"
-Description: "Condition Autosomal-dominante Vitreoretinochoroidopathie"
+Description: "Condition Autosomal-dominante Vitreoretinochoroidopathie. Der genaue Beginn ist unbekannt, daher ist die Lebensphase des Beginns angegeben."
+* insert TestDataLabel
 * extension[0].url = $assertedDate
 * extension[=].valueDateTime = "2023-10-30"
 * clinicalStatus = http://terminology.hl7.org/CodeSystem/condition-clinical#active "Active"
 * verificationStatus = http://terminology.hl7.org/CodeSystem/condition-ver-status#confirmed "Confirmed"
+* category = http://terminology.hl7.org/CodeSystem/condition-category#problem-list-item "Problem List Item"
 * code = $SCT#711162004 "Autosomal dominant vitreoretinochoroidopathy"
 * subject = Reference(Patient/mii-exa-symptom-patient-2)
+* encounter = Reference(Encounter/mii-exa-symptom-encounter-3)
 * recordedDate = "2023-10-30"
+* insert ExampleIdentifier(aa4d7f0c-4335-4348-8058-e2a42ab99bb8)
+* onsetRange.extension.url = $lebensphase
+* onsetRange.extension.valueCodeableConcept = $SCT#255398004 "Childhood"
+
+// Chest pain tracked over a longer period without a diagnosis, therefore a Condition.
+Instance: mii-exa-symptom-chestpain-condition
+InstanceOf: Condition
+Usage: #example
+Title: "Beispiel Condition (wiederkehrender Brustschmerz)"
+Description: "Wiederkehrender Brustschmerz, der längerfristig beobachtet wird und für den noch keine Diagnose gestellt ist. evidence.detail verweist auf die zugrundeliegende Observation."
+* insert TestDataLabel
+* extension[0].url = $assertedDate
+* extension[=].valueDateTime = "2026-11-30"
+* clinicalStatus = http://terminology.hl7.org/CodeSystem/condition-clinical#active "Active"
+* verificationStatus = http://terminology.hl7.org/CodeSystem/condition-ver-status#confirmed "Confirmed"
+* category = http://terminology.hl7.org/CodeSystem/condition-category#problem-list-item "Problem List Item"
+* severity = $SCT#6736007 "Moderate severity"
+* code = $SCT#29857009 "Chest pain"
+* bodySite = $SCT#51185008 "Thoracic structure"
+* subject = Reference(Patient/mii-exa-symptom-patient-1)
+* encounter = Reference(Encounter/mii-exa-symptom-encounter-2)
+// The symptom began some time in September 2026.
+* onsetPeriod.start = "2026-09-01"
+* onsetPeriod.end = "2026-09-30"
+* recordedDate = "2026-11-30"
+* evidence.detail = Reference(Observation/mii-exa-symptom-chestpain)
+* note.text = "Wiederkehrende Beschwerden seit September, Abklärung läuft."
+* insert ExampleIdentifier(b3341aca-355f-4134-a0e6-639da06b908f)
+
+Instance: mii-exa-symptom-blood-pressure
+InstanceOf: Observation
+Usage: #example
+Title: "Beispiel Messung mit Komponenten (Blutdruck)"
+Description: "Blutdruckmessung mit systolischem und diastolischem Wert als Komponenten, konform zum FHIR-Profil Blood Pressure."
+* insert TestDataLabel
+* meta.profile = "http://hl7.org/fhir/StructureDefinition/bp"
+* status = #final "final"
+* category = http://terminology.hl7.org/CodeSystem/observation-category#vital-signs "Vital Signs"
+* code = $LOINC#85354-9 "Blood pressure panel with all children optional"
+* subject = Reference(Patient/mii-exa-symptom-patient-1)
+* encounter = Reference(Encounter/mii-exa-symptom-encounter-2)
+* effectiveDateTime = "2026-11-30T09:15:00+01:00"
+* performer.extension.url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
+* performer.extension.valueCode = #masked
+* component[0].code = $LOINC#8480-6 "Systolic blood pressure"
+* component[0].valueQuantity = 150 'mm[Hg]' "mmHg"
+* component[1].code = $LOINC#8462-4 "Diastolic blood pressure"
+* component[1].valueQuantity = 95 'mm[Hg]' "mmHg"
+* insert ExampleIdentifier(5314e7d5-f8af-4b73-87b7-1a2110fca724)

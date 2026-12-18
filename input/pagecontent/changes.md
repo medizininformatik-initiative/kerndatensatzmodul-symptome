@@ -103,8 +103,14 @@ Changes from the ballot reconciliation of 2027.0.0-ballot:
   as in HL7 Terminology ([HDB-1083](https://hl7germany.atlassian.net/browse/HDB-1083)).
 * `Fixed`: [MII LM Symptom](StructureDefinition-mii-lm-symptom.html), [MII PR Symptom Observation](StructureDefinition-mii-pr-symptom-observation.html), [MII PR Symptom Condition](StructureDefinition-mii-pr-symptom-condition.html) — typing errors in mapping paths and descriptions corrected, for example
   `Conditon.bodySite`. Both profiles now have a `title`, and the logical model is described as an extension module ([HDB-1097](https://hl7germany.atlassian.net/browse/HDB-1097)).
-* `Changed`: [Examples](examples.html) — the arachnodactyly Observation now has a category, a date and a performer, and the
-  vitreoretinochoroidopathy Condition has a `recordedDate`. The example patients are renamed to
+* `Added`: [Examples](examples.html) — new examples for a measurement with components
+  ([blood pressure](Observation-mii-exa-symptom-blood-pressure.html)) and for a symptom as a Condition with `evidence.detail`
+  ([recurrent chest pain](Condition-mii-exa-symptom-chestpain-condition.html)). A second phenotype example shows an absent
+  HPO phenotype ([pectus excavatum](Observation-mii-exa-symptom-pectus-excavatum-absent.html)). The vitreoretinochoroidopathy Condition now shows
+  a life phase. The existing examples are completed with category, encounter, dates, identifier and
+  performer where missing, and refer to three new example encounters.
+  All examples are labeled as test data (`HTEST`). A [patient journey](guidance.html#patient-journey)
+  on the Guidance page explains how they fit together. The example patients are renamed to
   `mii-exa-symptom-patient-1` and `mii-exa-symptom-patient-2` ([HDB-1088](https://hl7germany.atlassian.net/browse/HDB-1088)).
 
 Other changes:
