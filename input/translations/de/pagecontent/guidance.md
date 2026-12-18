@@ -68,6 +68,9 @@ werden:
 
 #### Symptome (von Patient*innen berichtet)
 
+Berichtete Symptome werden in der Regel als Observation abgebildet, siehe
+[Symptom als Observation oder Condition](profiles.html#symptom-als-observation-oder-condition).
+
 1. Husten
 2. Heiserkeit
 3. Luftnot (bei Belastung)

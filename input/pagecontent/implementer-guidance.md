@@ -15,12 +15,13 @@ individual consortium use cases (e.g. the SMITH phenotyping pipeline) and the
 overarching joint projects CORD_MI, POLAR_MI and COVID-19-associated
 projects.
 
-Conditions are health statuses (such as symptoms of a disease or diagnoses)
-expressed by patients or assigned by physicians. They are specified by a
-single code, e.g. from the findings hierarchy of SNOMED CT.
+Conditions are health statuses, such as diagnoses or problems, usually assigned
+by health professionals. They are specified by a single code, e.g. from the findings hierarchy of SNOMED CT.
 
-Observations are usually collected by physicians in a diagnostic process or
-measured by sensors, and always consist of a code/value pair. The code specifies what is measured/observed (e.g. heart rate, skin
+Observations are reported by patients, collected by health professionals in a
+diagnostic process or measured by sensors, and consist of a code/value pair.
+Symptoms are usually Observations; the exceptions are described under
+[Symptom as Observation or Condition](profiles.html#symptom-as-observation-or-condition). The code specifies what is measured/observed (e.g. heart rate, skin
 color, weight, temperature). The value specifies the measured value (e.g. 80,
 pale, 80.5 kg, 37.0 ˚C). It can have different levels of measurement and
 corresponding units.
@@ -31,16 +32,14 @@ is to be understood as a template for module authors for modeling diagnoses,
 symptoms and observations, applied in superordinate modules so that
 consistency of Condition and Observation can be maintained across modules.
 
-1. Diagnoses can be represented in a differentiated way in the
-   Symptom/clinical phenotype module. It must therefore be evaluated in
-   parallel with entries in the Diagnosis module. In contrast to the
-   Diagnosis module, the Symptom/phenotype module does not prescribe a
-   terminology system for the code with which a Condition is to be coded, in
-   order to allow the greatest possible flexibility.
+1. Diagnoses coded with ICD-10-GM are provided according to the Diagnosis
+   module. This module covers symptoms, findings and states for which there is
+   no more specific module. It does not prescribe a terminology system for
+   `Condition.code`, in order to allow the greatest possible flexibility.
 2. The Laboratory module contains observations in the form of laboratory
-   findings and is generally to be preferred for laboratory values. If
-   laboratory values for a complex phenotype are also represented via the
-   Symptom/clinical phenotype module, it must be evaluated in parallel.
+   findings and is generally to be preferred for laboratory values. A
+   laboratory value is identified by `Observation.category` (`laboratory`) and
+   `Observation.code`, not by the profile it conforms to.
 3. Where coded findings/observations exist in specific modules intended for
    them, entries in the Symptom/clinical phenotype module count as additional
    (supplementary) information.
@@ -51,6 +50,34 @@ consistency of Condition and Observation can be maintained across modules.
       phenotype module can and should be used.
 4. Family relationships, which are important for family histories and the
    description of hereditary diseases, are not represented in this module.
+
+#### Profiles do not establish context
+
+Modules and their profiles are not mutually exclusive. They are different views
+of, and constraints on, the same data, so one resource can conform to profiles
+from several modules.
+
+Conformance to a profile only means that a resource meets the constraints of
+that profile. The module that defines the profile says nothing about the context
+in which the data was collected:
+
+- A Condition that conforms to the Condition profile of this module is not
+  necessarily a symptom. It can also be a diagnosis or a problem.
+- An Observation that conforms to the Observation profile of this module is not
+  necessarily a symptom reported by the patient. It can also be a measurement or
+  a phenotype.
+
+`meta.profile` is metadata. It states which profiles a resource claims to conform
+to, not where the data comes from. Evaluations SHOULD therefore select data by
+its content:
+
+| Question | Elements |
+|----------|----------|
+| What is stated? | `code`, `value[x]`, `category` |
+| In which setting? | `encounter` |
+| By whom and how? | `Observation.performer`, `Observation.method`, `Observation.device` |
+| When? | `effective[x]`, `onset[x]`, `recordedDate` |
+| How certain is it? | `Condition.verificationStatus` |
 
 #### Relationship to the Person module
 

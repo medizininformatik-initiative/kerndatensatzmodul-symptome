@@ -81,9 +81,9 @@ Description: "Observation Symptom Chest Pain"
 Profile: MII_PR_Symptom_Condition
 Parent: Condition
 Id: mii-pr-symptom-condition
-Description: "Klinische Zustände, Probleme, Diagnosen oder andere Ereignisse und Situationen. Conditions können als Beschreibung von Krankheiten von Health Professionals dokumentiert sein. Conditions können im Rahmen einer Anamnese vom Patienten selber geäußert werden (Symptom)."
+Description: "Klinische Zustände, Probleme, Diagnosen oder andere Ereignisse und Situationen. Conditions können als Beschreibung von Krankheiten von Health Professionals dokumentiert sein. Ein Symptom wird nur dann als Condition abgebildet, wenn es längerfristig behandelt oder beobachtet wird oder für eine noch nicht gestellte Diagnose steht, sonst als Observation."
 * ^url = "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/finding-condition"
-* insert Translation(^description, en-US, Clinical states\, problems\, diagnoses or other events and situations. Conditions can be documented by health professionals as descriptions of diseases. Patients can also report conditions themselves as symptoms during history taking.)
+* insert Translation(^description, en-US, Clinical states\, problems\, diagnoses or other events and situations. Conditions can be documented by health professionals as descriptions of diseases. A symptom is represented as a Condition only if it requires long-term management or tracking or stands in for a diagnosis that is not yet determined\, otherwise as an Observation.)
 * insert PR_CS_VS_Version
 * insert Publisher
 * ^abstract = true

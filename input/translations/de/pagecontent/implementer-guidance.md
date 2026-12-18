@@ -15,14 +15,15 @@ konsortialen Use Cases (z.B. SMITH Phänotypisierungspipeline) und den
 übergreifenden Verbundprojekten CORD_MI, POLAR_MI und COVID-19 assoziierten
 Projekten benötigt.
 
-Conditions sind Gesundheitsstatus (wie Symptome einer Erkrankung oder
-Diagnosen), die von Patient:innen geäußert bzw. von Ärzt:innen zugeordnet
-werden. Sie werden durch einen einzelnen Code angegeben, z. B. aus der
+Conditions sind Gesundheitsstatus wie Diagnosen oder Probleme, die in der Regel
+von medizinischem Fachpersonal zugeordnet werden. Sie werden durch einen einzelnen Code angegeben, z. B. aus der
 Findings-Hierarchie aus Snomed CT.
 
-Observations sind Beobachtungen, die in der Regel von Ärzt:innen in einem
-diagnostischen Prozess erhoben werden oder auch durch Sensoren gemessen werden,
-und immer aus einem Code/Werte-Paar bestehen. Mit dem Code wird angegeben, was
+Observations sind Beobachtungen, die von Patient:innen berichtet, von
+medizinischem Fachpersonal in einem diagnostischen Prozess erhoben oder durch
+Sensoren gemessen werden und aus einem Code/Werte-Paar bestehen. Symptome sind
+in der Regel Observations; die Ausnahmen beschreibt der Abschnitt
+[Symptom als Observation oder Condition](profiles.html#symptom-als-observation-oder-condition). Mit dem Code wird angegeben, was
 gemessen/beobachtet wird (z. B. Herzfrequenz, Hautfarbe, Gewicht, Temperatur).
 Der Wert gibt den Messwert an (z. B. 80, blass, 80,5 kg, 37,0 ˚C). Er kann
 unterschiedliche Skalenniveaus annehmen und entsprechende Einheiten besitzen.
@@ -34,15 +35,14 @@ von Diagnosen, Symptomen und Observations verstanden werden, das in
 übergeordneten Modulen Anwendung findet, damit über Module hinweg Konsistenz
 von Condition und Observation erhalten werden kann.
 
-1. Im Modul Symptom/klinischer Phänotyp können Diagnosen differenziert
-   abgebildet werden. Es muss daher parallel zu Einträgen im Modul Diagnosen
-   ausgewertet werden. Im Gegensatz zum Modul Diagnose wird im Modul
-   Symptom/Phänotyp kein Terminologiesystem für den Code vorgegeben, mit dem
-   Condition kodiert werden soll, um möglichst große Flexibilität zu erlauben.
+1. Mit ICD-10-GM kodierte Diagnosen werden nach den Vorgaben des Moduls Diagnose
+   bereitgestellt. Dieses Modul deckt Symptome, Befunde und Zustände ab, für die
+   es kein spezifischeres Modul gibt. Es gibt für `Condition.code` kein
+   Terminologiesystem vor, um möglichst große Flexibilität zu erlauben.
 2. Das Modul Labor enthält Beobachtungen in Form von Laborbefunden und ist für
-   Laborwerte in der Regel zu bevorzugen. Sind Laborwerte für einen komplexen
-   Phänotyp auch über das Modul Symptom/klinischer Phänotyp abgebildet, muss es
-   parallel ausgewertet werden.
+   Laborwerte in der Regel zu bevorzugen. Ein Laborwert ist an
+   `Observation.category` (`laboratory`) und `Observation.code` zu erkennen,
+   nicht an dem Profil, zu dem er konform ist.
 3. Dort wo kodierte Befunde/Beobachtungen in dafür vorgesehen spezifischen
    Modulen vorhanden sind, gelten Eintragungen im Modul Symptome/klinischer
    Phänotyp als zusätzliche (ergänzende) Informationen.
@@ -54,6 +54,34 @@ von Condition und Observation erhalten werden kann.
 4. Familienbeziehungen, die für Familienanamnesen und die Beschreibung von
    erblichen Erkrankungen von Bedeutung sind, werden nicht in diesem Modul
    abgebildet.
+
+#### Profile legen keinen Kontext fest
+
+Module und ihre Profile schließen sich nicht gegenseitig aus. Sie sind
+unterschiedliche Sichten auf dieselben Daten mit jeweils eigenen Vorgaben. Eine
+Ressource kann daher zu Profilen aus mehreren Modulen konform sein.
+
+Konformität zu einem Profil bedeutet nur, dass eine Ressource die Vorgaben dieses
+Profils erfüllt. Das Modul, das ein Profil definiert, sagt nichts darüber aus, in
+welchem Kontext die Daten erhoben wurden:
+
+- Eine Condition, die zum Condition-Profil dieses Moduls konform ist, ist nicht
+  zwangsläufig ein Symptom. Sie kann auch eine Diagnose oder ein Problem sein.
+- Eine Observation, die zum Observation-Profil dieses Moduls konform ist, ist
+  nicht zwangsläufig ein von Patient:innen berichtetes Symptom. Sie kann auch
+  eine Messung oder ein Phänotyp sein.
+
+`meta.profile` enthält Metadaten. Es gibt an, zu welchen Profilen eine Ressource
+konform sein soll, nicht woher die Daten stammen. Auswertungen SOLLEN Daten daher
+anhand ihres Inhalts auswählen:
+
+| Frage | Elemente |
+|-------|----------|
+| Was wird ausgesagt? | `code`, `value[x]`, `category` |
+| In welchem Behandlungskontext? | `encounter` |
+| Durch wen und wie? | `Observation.performer`, `Observation.method`, `Observation.device` |
+| Wann? | `effective[x]`, `onset[x]`, `recordedDate` |
+| Wie gesichert ist es? | `Condition.verificationStatus` |
 
 #### Beziehung zum Modul Person
 

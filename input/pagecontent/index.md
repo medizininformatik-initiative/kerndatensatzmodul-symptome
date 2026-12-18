@@ -29,9 +29,11 @@ hierarchically into complex aggregates (clinical phenotypes). This module can
 be used whenever no specific representation exists in already available
 dedicated modules such as Diagnosis or Laboratory, or when those are not
 applicable for various reasons. Whether this extension module can and should
-be used must be examined in the context of each specific application. Within
-a Condition, no distinction is made between symptoms, diseases and
-dispositions, since that distinction is difficult and ambivalent and
+be used must be examined in the context of each specific application. A
+symptom is usually represented as an Observation and only in certain cases as
+a Condition, see [Symptom as Observation or Condition](profiles.html#symptom-as-observation-or-condition).
+The Condition profile itself does not distinguish between symptoms, diseases
+and dispositions, since that distinction is difficult and ambivalent and
 therefore of little relevance in clinical medicine. The distinction between a
 state (Condition) and an observation (Observation), however, is of practical
 importance. Put simply, Observations characteristically represent
@@ -40,9 +42,9 @@ Reference is made here to the descriptions of the FHIR resources Condition
 and Observation, to which the following also refers.
 
 (Disease) states can be clearly distinguished from the underlying
-observations: states are summarizing/assessing determinations (e.g. anemia)
-or statements from the patient's history about underlying observations or measurements
-(hemoglobin content with a value/quantity).
+observations: states are summarizing/assessing determinations (e.g. anemia).
+The underlying observations are measurements (e.g. hemoglobin content with a
+value/quantity) or symptoms reported by the patient (e.g. fatigue).
 
 ### Audience
 

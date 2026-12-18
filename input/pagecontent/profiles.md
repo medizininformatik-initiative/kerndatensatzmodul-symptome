@@ -35,12 +35,31 @@ which also apply to this implementation guide.</p>
 > — single result of a functional assessment.
 {: .ig-highlight .ig-highlight-blue}
 
+### Abstract profiles
+
+The profiles MII PR Symptom Observation and MII PR Symptom Condition are
+deliberately abstract. They define a common basis for symptoms, measurements,
+phenotypes and clinical states. The module has not yet had enough discussion to
+define more specific profiles.
+
+- **Symptoms**: the profiles
+  [Symptom Observation](https://hl7.org/fhir/uv/symptoms/STU1/en/StructureDefinition-SymptomObservation.html)
+  and
+  [Symptom Absent Observation](https://hl7.org/fhir/uv/symptoms/STU1/en/StructureDefinition-SymptomAbsentObservation.html)
+  of the HL7 Symptoms IG SHOULD be used. That guide applies internationally
+  (universal realm), and its profiles are compatible with MII PR Symptom
+  Observation.
+- **Other use cases**: other modules or projects derive concrete profiles from
+  the abstract profiles.
+
+Conformance is declared and validated against these concrete profiles.
+
 ### Relationship between Observation and Condition
 
 **Note**: The content of this section is based on the
 [HL7 FHIR Symptoms Implementation Guide](https://hl7.org/fhir/uv/symptoms/STU1/en/diagnosis.html).
-The development of that implementation guide is being followed closely and
-serves as a template for this guide.
+It is published as STU 1 (version 1.0.0) and serves as a template for this
+guide.
 
 #### Relationship between symptoms and diagnoses
 
@@ -62,6 +81,29 @@ complementary resources:
 Both resource types can coexist within a patient record and are frequently
 linked to support clinical reasoning, quality measurement and clinical
 decision support use cases.
+
+#### Symptom as Observation or Condition
+
+As in the Symptoms IG, a symptom SHOULD be represented as an **Observation**,
+whether it is reported by the patient or observed by a health professional. The
+FHIR specification describes when a symptom is represented as a **Condition**
+instead ([Condition, Boundaries and Relationships](https://hl7.org/fhir/R4/condition.html#bnr)):
+
+> Use the Observation resource when a symptom is resolved without long term
+> management, tracking, or when a symptom contributes to the establishment of a
+> condition.
+>
+> Use Condition when a symptom requires long term management, tracking, or is
+> used as a proxy for a diagnosis or problem that is not yet determined.
+
+| Situation | Resource | Example |
+|-----------|----------|---------|
+| The symptom resolves without long-term management or tracking | Observation | Headache for one day |
+| The symptom contributes to establishing a diagnosis | Observation | Headache that leads to the diagnosis of meningitis (Condition) |
+| The symptom requires long-term management or tracking | Condition | Persistent headache under treatment |
+| The symptom stands in for a diagnosis that is not yet determined | Condition | Persistent fever of unknown cause |
+
+Who states the symptom does not determine the resource.
 
 #### Linking symptoms and diagnoses in FHIR
 

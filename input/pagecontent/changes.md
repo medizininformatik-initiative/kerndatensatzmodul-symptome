@@ -20,6 +20,18 @@ Changes from the ballot reconciliation of 2027.0.0-ballot:
 * `Added`: [MII PR Symptom Condition](StructureDefinition-mii-pr-symptom-condition.html) — an optional slice `snomed-ct` on `bodySite.coding`, named as in the Diagnosis
   module, documents the system URL. It carries no binding, and other code systems stay
   allowed ([HDB-1095](https://hl7germany.atlassian.net/browse/HDB-1095)).
+* `Changed`: [Profiles](profiles.html#symptom-as-observation-or-condition), [Home](index.html), [Guidance for Implementers](implementer-guidance.html), [Guidance](guidance.html) —
+  one rule for symptoms, based on the HL7 Symptoms IG 1.0.0 and the FHIR R4 specification: a symptom
+  is an Observation. It is a Condition only if it requires long-term management or tracking or
+  stands in for a diagnosis that is not yet determined. Contradicting statements on the pages and in
+  the descriptions of the Condition profile and the logical model are corrected ([HDB-1080](https://hl7germany.atlassian.net/browse/HDB-1080)).
+* `Changed`: [Guidance for Implementers](implementer-guidance.html) — relationship to the Diagnosis
+  module clarified: diagnoses coded with ICD-10-GM are provided according to the Diagnosis module.
+  A new section explains that modules are not mutually exclusive and that
+  neither a profile nor `meta.profile` establishes the context or origin of the data ([HDB-1084](https://hl7germany.atlassian.net/browse/HDB-1084)).
+* `Added`: [Profiles](profiles.html#abstract-profiles), [CapabilityStatement](capability-statements.html) —
+  explanation of why the two profiles are abstract and how conformance is declared. For symptoms, the
+  profiles of the HL7 Symptoms IG should be used ([HDB-1079](https://hl7germany.atlassian.net/browse/HDB-1079)).
 * `Changed`: [Profiles](profiles.html) — `Condition.evidence.detail` is authoritative for stating that a
   symptom supports a diagnosis. The optional extension `associatedSymptomOrCondition` may also
   state the reverse, as in the HL7 Symptoms IG, but does not replace that link ([HDB-1094](https://hl7germany.atlassian.net/browse/HDB-1094)).

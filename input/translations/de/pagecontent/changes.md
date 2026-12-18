@@ -21,6 +21,19 @@ Finale Version, freigegeben am 08.12.2026.
 * `Added`: [MII PR Symptom Condition](StructureDefinition-mii-pr-symptom-condition.html) — ein optionaler Slice `snomed-ct` auf `bodySite.coding`, benannt wie im Modul
   Diagnose, dokumentiert die System-URL. Er enthält kein Binding, andere Codesysteme bleiben
   erlaubt ([HDB-1095](https://hl7germany.atlassian.net/browse/HDB-1095)).
+* `Changed`: [Profile](profiles.html#symptom-als-observation-oder-condition), [Startseite](index.html), [Anleitung für Implementierende](implementer-guidance.html), [Anleitung](guidance.html) —
+  eine Regel für Symptome auf Basis des HL7 Symptoms IG 1.0.0 und der FHIR-R4-Spezifikation: Ein
+  Symptom ist eine Observation. Es ist nur dann eine Condition, wenn es längerfristig behandelt oder
+  beobachtet wird oder für eine noch nicht gestellte Diagnose steht. Widersprüchliche Aussagen auf
+  den Seiten und in den Beschreibungen des Condition-Profils und des Logical Model sind korrigiert
+  ([HDB-1080](https://hl7germany.atlassian.net/browse/HDB-1080)).
+* `Changed`: [Anleitung für Implementierende](implementer-guidance.html) — Verhältnis zum Modul
+  Diagnose klargestellt: Mit ICD-10-GM kodierte Diagnosen werden nach den Vorgaben des Moduls
+  Diagnose bereitgestellt. Ein neuer Abschnitt erläutert, dass sich Module nicht ausschließen und weder ein
+  Profil noch `meta.profile` Kontext oder Herkunft der Daten festlegt ([HDB-1084](https://hl7germany.atlassian.net/browse/HDB-1084)).
+* `Added`: [Profile](profiles.html#abstrakte-profile), [CapabilityStatement](capability-statements.html) —
+  Erläuterung, warum die beiden Profile abstrakt sind und wie Konformität deklariert wird. Für
+  Symptome sollen die Profile des HL7 Symptoms IG verwendet werden ([HDB-1079](https://hl7germany.atlassian.net/browse/HDB-1079)).
 * `Changed`: [Profile](profiles.html) — `Condition.evidence.detail` ist führend für die Aussage, dass ein
   Symptom eine Diagnose stützt. Die optionale Extension `associatedSymptomOrCondition` kann wie im
   HL7 Symptoms IG auch die Umkehrung angeben, ersetzt diese Beziehung aber nicht ([HDB-1094](https://hl7germany.atlassian.net/browse/HDB-1094)).

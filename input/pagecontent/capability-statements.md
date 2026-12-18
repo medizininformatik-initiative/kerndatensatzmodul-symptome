@@ -23,3 +23,9 @@ Canonical:
 > parameters:
 > **[MII CPS Symptom CapabilityStatement](CapabilityStatement-mii-cps-symptom-capabilitystatement.html)**
 {: .ig-highlight .ig-highlight-blue}
+
+The CapabilityStatement lists the two abstract profiles of this module as
+supported profiles. Since no instance can use an abstract profile directly, this
+means that a server SHALL support resources that meet the constraints of these
+profiles. The server's own CapabilityStatement lists the concrete profiles it
+supports, see [Abstract profiles](profiles.html#abstract-profiles).

@@ -69,6 +69,9 @@ observation/measurement):
 
 #### Symptoms (reported by patients)
 
+Reported symptoms are usually represented as Observations, see
+[Symptom as Observation or Condition](profiles.html#symptom-as-observation-or-condition).
+
 1. Cough
 2. Hoarseness
 3. Shortness of breath (on exertion)
