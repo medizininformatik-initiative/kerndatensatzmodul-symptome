@@ -2,11 +2,8 @@
 
 ### Datasets including descriptions
 
-The official and approved version of the information model for the
-Symptoms/clinical phenotype module can be found on
-[ArtDecor](https://art-decor.org/art-decor/decor-datasets--mide-). To unify
-the representation, the information model was additionally mapped as a FHIR
-Logical Model:
+The information model for the Symptoms/clinical phenotype module is
+represented as a FHIR Logical Model:
 
 > This module's Logical
 > Model is **[MII LM Symptom](StructureDefinition-mii-lm-symptom.html)** — the

@@ -2,11 +2,8 @@
 
 ### Datensätze inkl. Beschreibungen
 
-Die offizielle und abgenommene Version des Informationsmodells für das Modul
-Symptome/klinischer Phänotyp findet sich auf
-[ArtDecor](https://art-decor.org/art-decor/decor-datasets--mide-). Zur
-Vereinheitlichung der Repräsentation wurde das Informationsmodell zusätzlich
-als FHIR Logical Model abgebildet:
+Das Informationsmodell für das Modul Symptome/klinischer Phänotyp ist als
+FHIR Logical Model abgebildet:
 
 > Das Logical Model
 > dieses Moduls ist **[MII LM Symptom](StructureDefinition-mii-lm-symptom.html)**

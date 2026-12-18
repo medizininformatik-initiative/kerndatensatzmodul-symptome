@@ -146,6 +146,8 @@ Other changes:
   extension of the Meta module. The license is still given in `ImplementationGuide.license`.
 * `Removed`: [Profiles](profiles.html) — outdated statement that the must-support rules of the
   International Patient Summary apply. The MII-wide rules are linked in the menu under Conformance.
+* `Removed`: [Logical Models](logical-models.html), [UML Diagrams](uml-diagrams.html) — references
+  to ART-DECOR, because the link no longer responds.
 
 **Version 2027.0.0-ballot** — 2026-09-11
 

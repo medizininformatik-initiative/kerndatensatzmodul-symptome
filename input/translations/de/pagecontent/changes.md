@@ -150,6 +150,8 @@ Weitere Änderungen:
   Lizenz-Extension des Metamoduls. Die Lizenz steht weiterhin in `ImplementationGuide.license`.
 * `Removed`: [Profile](profiles.html) — veraltete Aussage, dass die Must-Support-Regeln der
   International Patient Summary gelten. Die MII-weiten Regeln sind im Menü unter Konformität verlinkt.
+* `Removed`: [Logische Modelle](logical-models.html), [UML-Diagramme](uml-diagrams.html) — Verweise
+  auf ART-DECOR, weil der Link nicht mehr antwortet.
 
 **Version 2027.0.0-ballot** — 11.09.2026
 
