@@ -2,11 +2,27 @@ Logical: MII_LM_Symptom
 Parent: Element
 Id: mii-lm-symptom
 Title: "MII LM Symptom"
-Description: "Logische Repräsentation des Basismoduls Symptom/klinischer Phänotyp"
+Description: "Logische Repräsentation des Erweiterungsmoduls Symptom/klinischer Phänotyp"
 //* ^url = "https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/LogicalModel/Symptom"
 * insert PR_CS_VS_Version
+* insert Translation(^description, en-US, Logical representation of the Symptom/clinical phenotype extension module)
 * insert Publisher
-* Condition 0..* BackboneElement "Im Sinne einer FHIR Condition: klinische Zustände, Probleme, Diagnosen oder andere Ereignisse und Situationen. Conditions können als Beschreibung von Krankheiten von Health Professionals dokumentiert sein. Conditions können im Rahmen einer Anamnese vom Patienten selber geäußert werden (Symptom)."
+* insert LicenseCodeableCCBY40
+* insert CRMIShareableStructureDefinition
+* insert CRMIPublishableStructureDefinition
+* insert CRMIKnowledgeCapabilitiesStructureDefinition
+* insert CRMIVersionPolicyStrict
+* insert CRMIPackageSourceDefinitionalResource
+* insert CRMIArtifactUsageLogicalModel
+* insert CRMIApprovalDate(2026-12-18)
+* insert CRMIResourceEffectivePeriod
+* insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C4876)
+* insert CRMIArtifactContributors
+* ^status = #active
+* ^experimental = false
+* ^date = "2026-12-18"
+* ^purpose = "Define the information model for symptoms and clinical phenotypes independently of a concrete FHIR resource representation."
+* Condition 0..* BackboneElement "Im Sinne einer FHIR Condition: klinische Zustände, Probleme, Diagnosen oder andere Ereignisse und Situationen. Conditions können als Beschreibung von Krankheiten von Health Professionals dokumentiert sein. Ein Symptom wird nur dann als Condition abgebildet, wenn es längerfristig behandelt oder beobachtet wird oder für eine noch nicht gestellte Diagnose steht, sonst als Observation."
   * Code 0..1 CodeableConcept "Code für ein Symptom, Phänomen, Erkrankung, Disposition: SNOMED CT (Findings), ICD-10, OrphaCodes, HPO, MedDRA"
   * Identifikator 0..* Identifier "Externer Identifikator für die Condition"
   * Bezeichnung 0..1 string "Natürlichsprachige Bezeichnung für ein Symptom, Diagnose, Erkrankung, Phänotyp, Disposition"
@@ -16,19 +32,19 @@ Description: "Logische Repräsentation des Basismoduls Symptom/klinischer Phäno
   * KlinischRelevanterZeitraum 0..1 BackboneElement "Zeitspanne des Vorhandenseins des Symptoms, der Erkrankung, der Diagnose, der Disposition, des Phänotyps"
     * Zeitraum 0..1 Period "Klinisch relevanter Zeitraum als Zeitintervall mit von/am und bis."
       * start 0..1 dateTime "Startzeitpunkt: Zeitpunkt des Beginns des Symptoms, der Erkrankung, der Diagnose, der Disposition, des Phänotyps"
-      * end 0..1 dateTime " Endzeitpunkt: Zeitpunkt des Verschwindens des Symptoms, der Erkrankung, der Diagnose, der Disposition, des Phänotyps"
-    * Lebensphase 0..1 BackboneElement "Zusätzlich zu einem Zeitraum ist die Angabe der Lebensphase, zu der eine Krankheit vorlag/vorliegt, möglich. Hiermit lässt sich beispielsweise angeben, dass eine Person eine Krankheit bereits als Säugling gehabt hat. Das entsprechende ValueSet ist derzeit noch in Arbeit."
+      * end 0..1 dateTime "Endzeitpunkt: Zeitpunkt des Verschwindens des Symptoms, der Erkrankung, der Diagnose, der Disposition, des Phänotyps"
+    * Lebensphase 0..1 BackboneElement "Ist kein genauerer Zeitpunkt oder Zeitraum bekannt, kann stattdessen die Lebensphase angegeben werden, in der eine Krankheit begann oder endete. Hiermit lässt sich beispielsweise angeben, dass eine Person eine Krankheit bereits als Säugling gehabt hat."
       * von 0..1 CodeableConcept "Lebensphase Start"
       * bis 0..1 CodeableConcept "Lebensphase Ende"
   * Beobachtungszeitpunkt 0..1 dateTime "Zeitpunkt der Beobachtung/Feststellung des Symptoms, Erkrankung, Diagnose, Disposition."
-  * Dokumentationszeitpunkt 0..1 dateTime "Zeitpunkt der Dokumentation das Symptoms, Erkrankung, Diagnose, Disposition"
-  * Status 1..1 CodeableConcept "Status des Symptoms, Erkrankung, Diagnose, Disposition: \"Aktiv\", \"Zustand nach\", \"in Remission\", \"beseitigt/geheilt\"). Codiert z. B. mit ValueSet aus FHIR oder SNOMED CT."
+  * Dokumentationszeitpunkt 0..1 dateTime "Zeitpunkt der Dokumentation des Symptoms, Erkrankung, Diagnose, Disposition"
+  * Status 0..1 CodeableConcept "Status des Symptoms, Erkrankung, Diagnose, Disposition: \"Aktiv\", \"Zustand nach\", \"in Remission\", \"beseitigt/geheilt\"). Codesystem: http://terminology.hl7.org/CodeSystem/condition-clinical."
   * Schweregrad 0..1 CodeableConcept "Schweregrad des Symptoms, Erkrankung, Diagnose, Disposition. Codesystem: SNOMED CT."
-  * Verifikationsstatus 0..1 CodeableConcept "Empirische, epistemologische, algorithmische, diagnostische Gewissheit  des Symptoms, Erkrankung, Diagnose, Disposition. Codesystem: SNOMED CT."
-  * ZugrundeliegendeBeobachtungEvidenz 0..* BackboneElement "Die dem Symptom, Erkrankung, Diagnose, Disposition zugrundeliegend Beobachtung"
-    * BeschreibungZugrundeliegendeBeobachtung 0..1 string "Natürlichsprachige Beschreibung einer dem Symptom zugrundeliegenden Beobachtung,  Symptoms, Erkrankung, Diagnose, Disposition"
-    * CodeZugrundeliegendeBeobachtung 0..* CodeableConcept "Code der zugrundeliegenden Beobachtung des  Symptoms, Erkrankung, Diagnose, Disposition: SNOMED CT, LOINC"
-    * LinkAufZugrundeliegendeBeobachtung 0..* Reference "Link auf die dem Symptom zugrundeliegenden Beobachtung für das  Symptoms, Erkrankung, Diagnose, Disposition"
+  * Verifikationsstatus 0..1 CodeableConcept "Empirische, epistemologische, algorithmische, diagnostische Gewissheit des Symptoms, Erkrankung, Diagnose, Disposition. Codesystem: http://terminology.hl7.org/CodeSystem/condition-ver-status."
+  * ZugrundeliegendeBeobachtungEvidenz 0..* BackboneElement "Die dem Symptom, Erkrankung, Diagnose, Disposition zugrundeliegende Beobachtung"
+    * BeschreibungZugrundeliegendeBeobachtung 0..1 string "Natürlichsprachige Beschreibung einer dem Symptom zugrundeliegenden Beobachtung, Symptoms, Erkrankung, Diagnose, Disposition"
+    * CodeZugrundeliegendeBeobachtung 0..* CodeableConcept "Code der zugrundeliegenden Beobachtung des Symptoms, Erkrankung, Diagnose, Disposition: SNOMED CT, LOINC"
+    * LinkAufZugrundeliegendeBeobachtung 0..* Reference "Link auf die dem Symptom zugrundeliegende Beobachtung für das Symptom, Erkrankung, Diagnose, Disposition"
   * Stadium 0..* BackboneElement "Stadium der Condition"
     * Zusammenfassung 0..1 CodeableConcept "Einfache Zusammenfassung des Stadiums"
     * Einschaetzung 0..* Reference "Referenz auf eine formale Einschätzung des Stadiums (ClinicalImpression, DiagnosticReport, Observation)"
@@ -58,7 +74,7 @@ Description: "Logische Repräsentation des Basismoduls Symptom/klinischer Phäno
   * Messgeraet 0..1 Reference "Referenz auf das verwendete Mess-/Untersuchungsgerät"
   * Methode 0..1 CodeableConcept "Methode der Untersuchung"
   * BezugZuHatTeil 0..* Reference "Bezug zu Ressourcen, die zu dieser Observation gehören (Observation, QuestionnaireResponse, MolecularSequence)"
-  * BezugVonIstTeilVon 0..* Reference "Referenz auf Messunger/Beobachtungen, aus denen diese Observation hervorgeht."
+  * BezugVonIstTeilVon 0..* Reference "Referenz auf Messungen/Beobachtungen, aus denen diese Observation abgeleitet ist."
   * Komponente 0..* BackboneElement "Komponente einer Observation mit mehreren Komponenten (z. B. Blutdruck) entsprechend des komplexen Typs (Observation.component) mit .code, .value, .dataAbsentReason, .interpretation, .referenceRange (alle wie oben beschrieben)"
 
 Mapping: Symptom-LogicalModel
@@ -71,20 +87,18 @@ Source: MII_LM_Symptom
   * Bezeichnung -> "Condition.code.coding.display"
   * Beschreibung -> "Condition.code.text"
   * Kategorie -> "Condition.category"
-  * Lokalisation -> "Conditon.bodySite"
-  * KlinischRelevanterZeitraum -> "Conditon.onset[x]"
-  * KlinischRelevanterZeitraum -> "Conditon.abatement[x]"
-    * Zeitraum -> "Conditon.onsetPeriod"
-    * Zeitraum -> "Conditon.abatementPeriod"
-      * start -> "Conditon.onsetPeriod.start"
-      * end -> "Conditon.onsetPeriod.end"
-      * start -> "Conditon.abatementPeriod.start"
-      * end -> "Conditon.abatementPeriod.end"
-    * Lebensphase -> "Condition.onsetPeriod.start.extension.where(url='http://fhir.de/StructureDefinition/lebensphase')"
-    * Lebensphase -> "Condition.onsetPeriod.end.extension.where(url='http://fhir.de/StructureDefinition/lebensphase')"
-      * von -> "Condition.onsetPeriod.start.extension.where(url='http://fhir.de/StructureDefinition/lebensphase').valueCodeableConcept"
-      * bis -> "Condition.onsetPeriod.end.extension.where(url='http://fhir.de/StructureDefinition/lebensphase').valueCodeableConcept"
-  * Beobachtungszeitpunkt -> "Conditon.extension.where(url='http://hl7.org/fhir/StructureDefinition/condition-assertedDate')"
+  * Lokalisation -> "Condition.bodySite"
+  * KlinischRelevanterZeitraum -> "Condition.onset[x]"
+  * KlinischRelevanterZeitraum -> "Condition.abatement[x]"
+    * Zeitraum -> "Condition.onset[x]"
+    * Zeitraum -> "Condition.abatement[x]"
+      * start -> "Condition.onset[x]"
+      * end -> "Condition.abatement[x]"
+    * Lebensphase -> "Condition.onsetRange.extension.where(url='http://fhir.de/StructureDefinition/lebensphase')"
+    * Lebensphase -> "Condition.abatementRange.extension.where(url='http://fhir.de/StructureDefinition/lebensphase')"
+      * von -> "Condition.onsetRange.extension.where(url='http://fhir.de/StructureDefinition/lebensphase').valueCodeableConcept"
+      * bis -> "Condition.abatementRange.extension.where(url='http://fhir.de/StructureDefinition/lebensphase').valueCodeableConcept"
+  * Beobachtungszeitpunkt -> "Condition.extension.where(url='http://hl7.org/fhir/StructureDefinition/condition-assertedDate')"
   * Dokumentationszeitpunkt -> "Condition.recordedDate"
   * Status -> "Condition.clinicalStatus"
   * Schweregrad -> "Condition.severity"
@@ -113,7 +127,7 @@ Source: MII_LM_Symptom
   * Dokumentationsdatum -> "Observation.issued"
   * Wert[x] -> "Observation.value[x]"
   * ReferenzIntervall -> "Observation.referenceRange"
-  * GrundNichtVorhandenerDaten -> "Observation.dataAbesentReason"
+  * GrundNichtVorhandenerDaten -> "Observation.dataAbsentReason"
   * Interpretation -> "Observation.interpretation"
   * Kommentar -> "Observation.note"
   * Lokalisation -> "Observation.bodySite"

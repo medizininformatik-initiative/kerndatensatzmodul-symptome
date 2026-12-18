@@ -26,8 +26,8 @@ Every pushed branch gets a rendered preview at
 the preview once the branch is deleted.
 
 `fsh-generated/` is build output and is never committed; edit the FSH sources
-under `input/fsh/`. Pages are written in German (`input/pagecontent/`), the
-English translation lives in `input/translations/en/`.
+under `input/fsh/`. Pages are written in English (`input/pagecontent/`), the
+German translation lives in `input/translations/de/`. Change both together.
 
 ### Flow — making one change
 

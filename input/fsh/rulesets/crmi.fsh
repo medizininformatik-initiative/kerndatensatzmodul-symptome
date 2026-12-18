@@ -17,18 +17,18 @@
 //   "2019+ Medical Informatics Initiative (MII)" → "2022+ …"
 //   the basis artifact-author contact email      → info@medizininformatik-initiative.de
 // The approval date and the artifact topic stay RuleSet PARAMETERS (as in
-// basis); pass 2026-08-31 / C4876 at the call site.
+// basis); pass 2026-12-18 / C4876 at the call site.
 // ─────────────────────────────────────────────────────────────────────────────
 
 // ── Resource-independent version policy ──────────────────────────────────────
 
 RuleSet: CRMIVersionPolicyStrict
 * ^extension[+].url = "http://hl7.org/fhir/StructureDefinition/artifact-versionPolicy"
-* ^extension[=].valueCodeableConcept = http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes#package "Package"
+* ^extension[=].valueCodeableConcept = http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0#package "Package"
 
 RuleSet: CRMIVersionPolicyStrictInstance
 * extension[+].url = "http://hl7.org/fhir/StructureDefinition/artifact-versionPolicy"
-* extension[=].valueCodeableConcept = http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes#package "Package"
+* extension[=].valueCodeableConcept = http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0#package "Package"
 
 // ── Copyright label ──────────────────────────────────────────────────────────
 // basis notes that there is currently no resource type in the module where
@@ -45,7 +45,7 @@ RuleSet: CRMICopyrightLabelInstance
 * extension[=].valueString = "2022+ Medical Informatics Initiative (MII)"
 
 // ── Approval date (StructureDefinition, CapabilityStatement, IG) ─────────────
-// Call with the module's approval date, e.g. `insert CRMIApprovalDate(2026-08-31)`.
+// Call with the module's approval date, e.g. `insert CRMIApprovalDate(2026-12-18)`.
 
 RuleSet: CRMIApprovalDate(approvalDate)
 * ^extension[+].url = "http://hl7.org/fhir/StructureDefinition/resource-approvalDate"

@@ -31,12 +31,14 @@ list — not a glob, because this directory now holds unrelated helpers too.
 
 | Script | What it does | Run by |
 | --- | --- | --- |
-| `first-run-bootstrap.sh` | One-time setup of a created module: branches, protection, removal of template-only files | a module author, once |
+| `first-run-bootstrap.sh` | One-time setup of a created module: branches, protection, removal of template-only files. **Not synced:** it runs once, from the copy a new module starts with | a module author, once |
 | `convention-check.mjs` | Asserts the MII metadata contract (id/canonical/name/packageId, pinned versions) and that OPTIONAL (0..1) menu pages are decided before a release (M9, `docs/optional-pages.md`) | `convention-check.yml` |
-| `language-model-check.sh` | Fails the build when prose contradicts this module's German-default / English-translation language model (DE-first) | `convention-check.yml` |
+| `language-model-check.sh` | Fails the build when prose contradicts the English-default / German-translation language model | `convention-check.yml` |
 | `check-updates.mjs` | Reports drift between the pinned toolchain and what upstream released | `dependency-check.yml` |
+| `sushi-dependencies.mjs` | The one reader of `sushi-config.yaml`'s `dependencies:` block, in every form SUSHI accepts (short, long with `version` + `uri`, inline map). Not run on its own | imported by `convention-check.mjs`, `check-updates.mjs` and, through it, `meta-pin-drift.mjs` |
+| `build-local.sh` | Builds the IG locally with exactly the toolchain CI pins: reads `PUBLISHER_VERSION` / `PUBLISHER_SHA256` / `SUSHI_VERSION` from the module's `ig-publisher.yml`, from the reusable `ci_build.yml` at the ref that file calls, or from the local `ci_build.yml`; verifies the publisher's checksum; `--sushi-only`, `--tx <url>`, `--print-pins` | a module author, locally |
 | `set-su-termserv-secrets.sh` | Validates an SU-TermServ client certificate and uploads it as repository secrets | a maintainer, once |
-| `seed-comparison-cache.sh` | Places the previous release's `package.tgz` (a GitHub Release asset) into `~/.fhir/packages` so the publisher's `version-comparison` can load it; no-op while the parameter is commented out | `ig-publisher.yml`, `module-release.yml`, `go-publish.yml`, `release-demo.yml` (before the publisher) |
+| `seed-comparison-cache.sh` | Places the previous release's package (the GitHub Release asset `<package-id>-<version>.tgz`, or the legacy `package.tgz`) into `~/.fhir/packages` so the publisher's `version-comparison` can load it; no-op while the parameter is commented out | `ig-publisher.yml`, `module-release.yml`, `go-publish.yml`, `release-demo.yml` (before the publisher) |
 | `self-check-substitute.sh` | **Template repo only.** The single source of truth for the self-check placeholder values; substitutes them into workspace copies of `sushi-config.yaml`, `ig.ini` and `input/**` — contents *and* file names. With `SELF_CHECK_RELEASE_TAG=vX.Y.Z` the demo IG's CalVer is derived from the tag instead of the fixed draft value, and the value it wrote is reported as `demo_version` | `ig-publisher.yml` (preview), `release-demo.yml` (released demo) |
 
 ## Moved out of this directory

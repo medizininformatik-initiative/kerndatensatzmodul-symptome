@@ -1,95 +1,133 @@
 <!-- markdownlint-disable MD041 -->
-<!-- Migrated from the Simplifier guide mii-ig-modul-symptom-2024-de, page 
-     AnwendungsflleInformationsmodell-1.x/BeschreibungvonSzenarienfrdieAnwendungderModule-1.x.page.md
-     (page-map branch 3, verbatim transfer). -->
 
-<!-- DERIVED:bridge source=none gate=B -->
-> **Written during migration - review before release.** Diese Seite beschreibt
-> Szenarien für die Anwendung des Moduls Symptome/klinischer Phänotyp. Die
-> fachlichen Bezüge zu anderen KDS-Modulen beschreibt die
-> [Anleitung für Implementierende](implementer-guidance.html); das
-> Informationsmodell die Seiten [Logische Modelle](logical-models.html) und
-> [UML-Diagramme](uml-diagrams.html).
+> This page describes
+> scenarios for applying the Symptoms/clinical phenotype module. The
+> subject-matter relationships to other KDS modules are described in the
+> [Guidance for Implementers](implementer-guidance.html); the information
+> model on the pages [Logical Models](logical-models.html) and
+> [UML Diagrams](uml-diagrams.html).
+> [Patient journey](#patient-journey) shows how the example instances fit together.
 {: .ig-highlight .ig-highlight-blue}
 
-### Beschreibung von Szenarien für die Anwendung der Module
+### Description of scenarios for applying the modules
 
-#### Messungen/Beobachtungen
+#### Measurements/observations
 
-1. Herzfrequenz = 80/min
-2. QT-Zeit = 400 ms
-3. Körpergewicht = 80 kg
-4. Systolischer Blutdruck = 150 mm Hg
-5. Laborwerte (diese würden eher im entsprechenden KDS Modul Labor abgebildet
-   werden)
-6. Knochendichte, T-Score < - 2,5
-7. Klinische Zeichen: abdominelle Spannung, Halsvenen gestaut
-8. Klinische Scores: APGAR Score, Glasgow Coma Score
-9. Persönliche Eigenschaften: Haar-, Augen- und Hautfarbe
-10. (Sozial-) anamnestische Eigenschaften: Tabak-Konsum, familiäre
-    Unterstützung, kognitiver Status
-11. Eigenschaften wie der Schwangerschaftsstatus
+1. Heart rate = 80/min
+2. QT interval = 400 ms
+3. Body weight = 80 kg
+4. Systolic blood pressure = 150 mm Hg
+5. Laboratory values (these would rather be represented in the corresponding
+   KDS Laboratory module)
+6. Bone density, T-score < - 2.5
+7. Clinical signs: abdominal tension, distended jugular veins
+8. Clinical scores: APGAR score, Glasgow Coma Score
+9. Personal characteristics: hair, eye and skin color
+10. (Social) history: tobacco use, family support,
+    cognitive status
+11. Characteristics such as pregnancy status
 
-#### Zusammengesetzte Messungen/Beobachtungen
+#### Composite measurements/observations
 
-Inhaltlich zusammengehörige Messungen können als Komponenten einer
-übergeordneten Messung dargestellt werden:
+Measurements that belong together in content can be represented as components
+of a superordinate measurement:
 
-12. Parameter einer Lungenfunktionstestung vor und nach Bronchospasmolyse
-13. Blutdruckmessungen, systolisch/diastolisch oder vor und nach Belastung
+12. Parameters of a pulmonary function test before and after bronchospasmolysis
+13. Blood pressure measurements, systolic/diastolic or before and after
+    exercise
 
-Die Bezugsstruktur von klinisch aufeinander bezogenen Messungen können durch
-hierarchische Verlinkung in Teile-Ganzes-Strukturen repräsentiert werden.
-Ebenso kann die Art der Messung und die Durchführung von Messungen (Procedure)
-in der Observation repräsentiert werden.
+Example: [blood pressure](Observation-mii-exa-symptom-blood-pressure.html) with systolic and diastolic
+components.
 
-#### Befunde und Diagnosen (von Ärzt*innen festgestellt)
+The reference structure of clinically related measurements can be represented
+by hierarchical linking into part–whole structures. Likewise, the type of
+measurement and the performance of measurements (Procedure) can be represented
+in the Observation.
 
-1. Herzfrequenz (altersgemäß) im Normbereich
-2. QT-Zeit im Normbereich
-3. Verkehrsunfall
-4. Risiko für Stürze
-5. Ehemaliger Raucher
-6. Familiäres Risiko für Herz-Kreislauf-Erkrankungen
-7. Erhöhte Belastung durch übertragbare Erkrankungen
-8. Risiko für spezifische Infektionen nach Auslandsaufenthalt
-9. Diagnosen: Diabetes, Tumor mit Lokalisation (würde aber in der Regel im
-   entsprechenden KDS-Modul repräsentiert werden)
+#### Findings and diagnoses (determined by physicians)
 
-Die Abgrenzung zwischen Befundung (Condition) und Messungen/Beobachtungen
-(Observation) ist oft nicht exakt möglich; im Grenzbereich würde eine
-Repräsentation als Observation der Condition oft vorgezogen. Eine Festlegung
-kann nur für einen konkreten Anwendungskontext (in einem spezifischen
-Implementation-Guide) erfolgen.
+1. Heart rate (age-appropriate) within the normal range
+2. QT interval within the normal range
+3. Traffic accident
+4. Risk of falls
+5. Former smoker
+6. Familial risk of cardiovascular disease
+7. Increased burden of communicable diseases
+8. Risk of specific infections after a stay abroad
+9. Diagnoses: diabetes, tumor with location (but would usually be
+   represented in the corresponding KDS module)
 
-#### Messung und zugehöriger Befund
+The distinction between findings (Condition) and measurements/observations
+(Observation) is often not exactly possible; in the borderline area a
+representation as Observation would often be preferred over the Condition. A
+determination can only be made for a concrete application context (in a
+specific implementation guide).
 
-Befunde können auf die Evidenz / den Grund (die Beobachtung/Messung) bezogen
-werden:
+#### Measurement and associated finding
 
-1. Herzfrequenz bei 80/min im Normbereich
-2. Körpergewicht (80 kg) bei Körpergröße (180 cm) im Normbereich
-3. Herzfrequenz
+Findings can be related to the evidence / the reason (the
+observation/measurement):
 
-#### Symptome (von Patientient*innen berichtet)
+1. Heart rate at 80/min within the normal range
+2. Body weight (80 kg) at body height (180 cm) within the normal range
 
-1. Husten
-2. Heiserkeit
-3. Luftnot (bei Belastung)
-4. Schwäche, Müdigkeit
-5. Schmerzen (in den Beinen (nach 50 m Gehstrecke))
-6. Niedergeschlagenheit
-7. Verletzung (an der Hand (nach Sport-Unfall))
-8. Kopfschmerzen
-9. Übelkeit
-10. Erbrechen
-11. Schwindel
-12. Bewußtlosigkeit
+Example: the Condition [recurrent chest pain](Condition-mii-exa-symptom-chestpain-condition.html) refers to
+the underlying Observation in `evidence.detail`.
 
-#### Gruppen/Komplexe von Symptomen/klinischen Zeichen
+#### Symptoms (reported by patients)
 
-Symptome/klinische Zeichen können zu zusammengehörenden Symptomkomplexen
-(Syndromen) zusammengefasst werden.
+Reported symptoms are usually represented as Observations, see
+[Symptom as Observation or Condition](profiles.html#symptom-as-observation-or-condition).
 
-1. Ptosis, Miosis, Enophthalmus ⇒ Horner Syndrom
+1. Cough
+2. Hoarseness
+3. Shortness of breath (on exertion)
+4. Weakness, fatigue
+5. Pain (in the legs (after walking 50 m))
+6. Low mood
+7. Injury (to the hand (after a sports accident))
+8. Headache
+9. Nausea
+10. Vomiting
+11. Dizziness
+12. Unconsciousness
+
+Example: [chest pain](Observation-mii-exa-symptom-chestpain.html).
+
+#### Groups/complexes of symptoms/clinical signs
+
+Symptoms/clinical signs can be combined into related symptom complexes
+(syndromes).
+
+1. Ptosis, miosis, enophthalmos ⇒ Horner syndrome
 2. SARS
+
+### Patient journey
+
+The [example instances](examples.html) of a synthetic
+[patient](Patient-mii-exa-symptom-patient-1.html) show how the scenarios work together. Each step links to the
+instances to follow.
+
+| Step | What happens | How it is represented |
+|------|--------------|-----------------------|
+| 1. March 10, 2026: [first contact](Encounter-mii-exa-symptom-encounter-1.html) | The patient's functioning is assessed. | The [Barthel index](Observation-mii-exa-symptom-barthel-index-collection.html) groups the [total score](Observation-mii-exa-symptom-barthel-index-total.html) and ten single functions with `hasMember`. The result of the [WHODAS 2.0](Observation-mii-exa-symptom-whodas-collection.html) is recorded in the same way. |
+| 2. September 2026 | Chest pain occurs for the first time. The exact day is not known. | This is recorded later, in `onsetPeriod` of the Condition in step 4. |
+| 3. November 30, 2026: [second contact](Encounter-mii-exa-symptom-encounter-2.html) | The patient reports chest pain. Blood pressure is measured, and long, slender fingers are noticed. A funnel chest is ruled out. | Four Observations: [chest pain](Observation-mii-exa-symptom-chestpain.html) as a symptom, [blood pressure](Observation-mii-exa-symptom-blood-pressure.html) with components, [arachnodactyly](Observation-mii-exa-symptom-arachnodactyly.html) as a present phenotype and [pectus excavatum](Observation-mii-exa-symptom-pectus-excavatum-absent.html) as an absent phenotype, both coded with HPO. |
+| 4. Same contact | The pain keeps recurring, and there is no diagnosis yet. It is to be tracked over a longer period. | In addition to the Observation, a Condition: [recurrent chest pain](Condition-mii-exa-symptom-chestpain-condition.html). `evidence.detail` refers to the chest pain Observation from step 3. |
+
+All instances refer to the patient in `subject` and to the contact in
+`encounter`. The following search returns the Condition together with its
+underlying Observation and the contact:
+
+```
+GET [base]/Condition?patient=mii-exa-symptom-patient-1&_include=Condition:evidence-detail&_include=Condition:encounter
+```
+
+Two examples are not part of this journey:
+
+- [Chest pain, precoordinated](Observation-mii-exa-symptom-chestpain-precoordinated.html) is an alternative
+  representation of the symptom from step 3, not a second symptom. See
+  [Finding and Analyzing Symptoms](symptom-search.html).
+- [Vitreoretinochoroidopathy](Condition-mii-exa-symptom-vitreoretinochoroidopathy.html) belongs to a
+  [second patient](Patient-mii-exa-symptom-patient-2.html). It shows how to state a life phase if the exact onset
+  is not known.

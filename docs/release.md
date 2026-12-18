@@ -231,8 +231,8 @@ gated **`go-publish.yml`** in step 8.
 
 1. Open the **draft** release the automation created.
 2. Edit the notes; remove the `<!-- DELETE START/END -->` blocks.
-3. Attach the module's `package.tgz` (from the `module-release-build` artifact
-   the `build` job uploaded).
+3. Check the attached package: the workflow attaches it automatically as
+   `<package-id>-<version>.tgz`.
 4. Change the release from **draft** to **published**.
 
 Publishing fires the **`notify_zulip`** job (automated): it posts to the MII

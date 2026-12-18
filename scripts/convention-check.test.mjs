@@ -147,6 +147,33 @@ test("a floating dependency pin fails M7 on every branch", () => {
   assert.ok(ids(findings, "fail").includes("M7 no floating pins"));
 });
 
+// #95: a long-form entry (version + uri) is one dependency under its own name.
+// Before, its `version:` and `uri:` lines were read as two more dependencies,
+// so M7 named "version" instead of the floating dependency.
+const IHE_LONG = `  de.ihe-d.terminology:
+    version: 3.0.1
+    uri: http://fhir.de/packages/de.ihe-d.terminology/ImplementationGuide/de.ihe-d.terminology
+`;
+
+test("readDependencies reads SUSHI's long form as one dependency (#95)", () => {
+  assert.deepEqual(readDependencies(CONCRETE + IHE_LONG), [
+    { name: "de.basisprofil.r4", version: "1.5.4" },
+    { name: "de.ihe-d.terminology", version: "3.0.1" },
+  ]);
+  const { ok, findings } = evaluate({ sushiConfig: CONCRETE + IHE_LONG, igIni: CONCRETE_IGINI, release: true });
+  assert.equal(ok, true);
+  assert.ok(ids(findings, "pass").includes("M7 no floating pins"));
+});
+
+test("a floating long-form version fails M7 under the dependency's own name (#95)", () => {
+  const floating = CONCRETE + IHE_LONG.replace("version: 3.0.1", "version: current");
+  const { ok, findings } = evaluate({ sushiConfig: floating, igIni: CONCRETE_IGINI, release: false });
+  assert.equal(ok, false);
+  const m7 = findings.find((f) => f.id === "M7 no floating pins");
+  assert.equal(m7.status, "fail");
+  assert.equal(m7.observed, "dependency de.ihe-d.terminology: current");
+});
+
 test("a floating ig.ini template fails M7", () => {
   const igIni = "template = fhir2.base.template#current\n";
   const { ok, findings } = evaluate({ sushiConfig: CONCRETE, igIni, release: false });
@@ -208,10 +235,10 @@ test("M8 — the demonstration page blocks a release, but not development", () =
   const msg = rel.findings.find((f) => f.id === "M8").message;
   for (const f of [
     "input/pagecontent/rendering-artifacts.md",
-    "input/translations/en/pagecontent/rendering-artifacts.md",
+    "input/translations/de/pagecontent/rendering-artifacts.md",
     "sushi-config.yaml",
     "input/includes/menu.xml",
-    "input/translations/en/includes/menu.xml",
+    "input/translations/de/includes/menu.xml",
   ]) {
     assert.ok(msg.includes(f), `the failure message should name ${f}`);
   }
@@ -236,7 +263,7 @@ test("M9 — undecided optional pages block a release, but not development", () 
   // The failure message must teach both exits: keep (delete banner in both
   // languages) and remove (the documented per-entry procedure).
   const msg = rel.findings.find((f) => f.id === "M9 optional pages").message;
-  for (const s of ["docs/optional-pages.md", "input/translations/en/pagecontent", "menu.xml", ".po"]) {
+  for (const s of ["docs/optional-pages.md", "input/translations/de/pagecontent", "menu.xml", ".po"]) {
     assert.ok(msg.includes(s), `the failure message should mention ${s}`);
   }
 });
@@ -286,7 +313,7 @@ test("M11 — scaffold illustrative examples block a release, but not developmen
   // The failure message must teach the exit: delete the box + marker in both
   // languages, then write own content or adopt the default text.
   const msg = rel.findings.find((f) => f.id === "M11 illustrative examples").message;
-  for (const s of ["input/pagecontent", "input/translations/en/pagecontent", "default text"]) {
+  for (const s of ["input/pagecontent", "input/translations/de/pagecontent", "default text"]) {
     assert.ok(msg.includes(s), `the failure message should mention ${s}`);
   }
 });

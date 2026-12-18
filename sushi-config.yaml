@@ -1,27 +1,17 @@
-# ╭──────────────────────────────────────ImplementationGuide───────────────────────────────────────╮
-# │ MII KDS Modul Symptome — migrated onto mii-kds-module-template v0.13.2                         │
-# │ (skill mii-ig-migration v0.25.0, 2026-08-31).                                                  │
-# │                                                                                                │
-# │ Identity fields (id, canonical, name, title, version, packageId, releaseLabel, publisher,      │
-# │ copyrightYear) are carried BYTE-IDENTICAL from the source sushi-config.yaml @ master d4ef9de   │
-# │ (guardrail: the source wins over template patterns). Template machinery added around them:     │
-# │ CRMI meta.profile + extensions, direct THO/extensions pins, expansion manifest, i18n.          │
-# │ The migration is DE-FIRST (owner decision D-1 2026-08-31): German is the default language,     │
-# │ English the translation — the template default is inverted, see parameters: below.             │
-# ╰────────────────────────────────────────────────────────────────────────────────────────────────╯
+# MII KDS module Symptome. English is the default language, German the translation.
 id: mii-ig-symptom
 canonical: https://www.medizininformatik-initiative.de/fhir/modul-symptom
 name: MII_IG_Symptom
 title: "MII IG Symptom"
 description: "Medizininformatik Initiative - Modul Symptom"
 status: active
-version: 2027.0.0-ballot
+version: 2027.0.0
 packageId: de.medizininformatikinitiative.kerndatensatz.symptom
 fhirVersion: 4.0.1
 copyrightYear: 2022+
-releaseLabel: ci-build
+releaseLabel: Release
 license: CC-BY-4.0
-date: "2026-09-11"
+date: "2026-12-18"
 jurisdiction: urn:iso:std:iso:3166#DE "Germany"
 publisher:
   name: Medizininformatik Initiative
@@ -33,17 +23,9 @@ meta:
     - http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-implementationguide
 experimental: false
 extension:
-  # ── source-carried extension (unchanged from the source sushi-config) ──
-  - url: https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-ex-meta-license-codeable
-    valueCodeableConcept:
-      coding:
-        - system: http://spdx.org/licenses/
-          code: CC-BY-4.0
-          display: Creative Commons Attribution 4.0 International License
-  # ── template CRMI machinery (module-template v0.13.2 scaffold; dates = migration snapshot,
-  #    to be re-set at the first real release via docs/release.md — reviewer queue ②) ──
+  # ── CRMI metadata; the approval date is set per release, see docs/release.md ──
   - url: http://hl7.org/fhir/StructureDefinition/resource-approvalDate
-    valueDate: "2026-09-11"
+    valueDate: "2026-12-18"
   - url: http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability
     valueCode: shareable
   - url: http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability
@@ -52,6 +34,7 @@ extension:
     valueCodeableConcept:
       coding:
         - system: http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes
+          version: "3.0.0"
           code: package
           display: Package
   - url: http://hl7.org/fhir/StructureDefinition/package-source
@@ -59,7 +42,7 @@ extension:
       - url: packageId
         valueId: de.medizininformatikinitiative.kerndatensatz.symptom
       - url: version
-        valueString: "2027.0.0-ballot"
+        valueString: "2027.0.0"
       - url: uri
         valueUri: https://www.medizininformatik-initiative.de/fhir/modul-symptom
   - url: http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod
@@ -128,51 +111,50 @@ dependencies:
   hl7.fhir.uv.extensions.r4: 5.4.1
   hl7.fhir.uv.symptoms: 1.0.0
 
-# pages: titles are GERMAN — the DEFAULT language of this DE-first module (the
-# IG resource carries default-language titles; English comes from the IG-level
-# .po under input/translations/en, generated per skill step 5.5).
+# pages: titles are English, the default language. The German titles come from the
+# IG-level .po under input/translations/de.
 pages:
   index.md:
-    title: Startseite
+    title: Home
   guidance.md:
-    title: Anleitung
+    title: Guidance
     implementer-guidance.md:
-      title: Anleitung für Implementierende
+      title: Guidance for Implementers
+    symptom-search.md:
+      title: Finding and Analyzing Symptoms
     uml-diagrams.md:
-      title: UML-Diagramme
+      title: UML Diagrams
   security-and-privacy.md:
-    title: Sicherheit und Datenschutz
+    title: Security and Privacy
   profiles.md:
-    title: Profile
+    title: Profiles
   capability-statements.md:
-    title: CapabilityStatements
+    title: Capability Statements
   logical-models.md:
-    title: Logische Modelle
+    title: Logical Models
   examples.md:
-    title: Beispiele
+    title: Examples
   downloads.md:
     title: Downloads
   changes.md:
-    title: Änderungshistorie
+    title: Changelog
   version-history.md:
-    title: Versionierung
+    title: Versioning
   ImplementationGuide-mii-ig-symptom.md:
-    title: MII ImplementationGuide Ressource
+    title: MII ImplementationGuide Resource
   translationinfo.md:
-    title: Hinweise zur Übersetzung
+    title: Translation Information
 
 parameters:
   path-resource:
     - input/predefined-resources
   path-pages:
     - input/intro-notes # Custom introductory notes
-  # ── DE-FIRST (inverted from the template default):
-  #    German is the DEFAULT language of this module's guide; English is the translation. ──
-  i18n-default-lang: de
+  i18n-default-lang: en # default language
   i18n-lang:
-    - en
+    - de # additional language
   translation-sources:
-    - input/translations/en
+    - input/translations/de
   excludexml: false
   excludejson: false
   excludettl: true
@@ -197,8 +179,8 @@ parameters:
     - https://www.medizininformatik-initiative.de/fhir/modul-symptom/StructureDefinition/finding-condition
     - https://www.medizininformatik-initiative.de/fhir/modul-symptom/CapabilityStatement/metadata
 
-# NOTE (deliberate omissions, run-log 5.2):
+# NOTE (deliberate omissions):
 # - no `menu:` property — the template uses input/includes/menu.xml (+ per-language mirror),
-#   which competes with a menu: property; the source's menu: (Home/Artifacts) is superseded.
-# - no `instanceOptions.manualSliceOrdering` — the source built with SUSHI defaults; setting the
-#   template's `true` would reorder generated slices and break artifact byte-identity.
+#   which competes with a menu: property.
+# - no `instanceOptions.manualSliceOrdering` — the module builds with SUSHI defaults; the
+#   template's `true` would reorder generated slices.

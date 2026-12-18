@@ -154,7 +154,7 @@ Usage: #example
 * status = #final
 * category[survey] = $ObsCat#survey
 * code = $LOINC#9269-2
-* subject = Reference(Patient/example)
+* subject = Reference(Patient/mii-exa-symptom-patient-1)
 * effectiveDateTime = "2013-04-02T09:30:10+01:00"
 * valueQuantity = 7 $UCUM#1 "Score"
 * component[eye].code = $LOINC#9267-6

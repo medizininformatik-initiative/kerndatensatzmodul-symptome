@@ -97,7 +97,7 @@ jobs:
     name: HL7 Java validator (SU-TermServ)
     needs: java-validation-guard
     if: ${{ vars.ENABLE_VALIDATION != 'false' && !endsWith(github.repository, '/mii-kds-module-template') && needs.java-validation-guard.outputs.has_cert == 'true' }}
-    uses: medizininformatik-initiative/mii-kds-module-template/.github/workflows/ci_java_validation.yml@0b9d3e449fff140d23f2c1facc2540e799d4f507 # v1.0.0
+    uses: medizininformatik-initiative/mii-kds-module-template/.github/workflows/ci_java_validation.yml@44cdb1bf6b48ce7d4098f6077091411a55a24700 # v1.0.2
     with:
       ref: ${{ github.event.pull_request.head.ref || github.ref }}
       PATH_TO_CONFORMANCE_RESOURCES: fsh-generated/resources
@@ -119,8 +119,11 @@ jobs:
       # renderer step reads (without it: "ENOENT ... ./validation.json"; see
       # mii-kds-module-template#42).
       JAVA_VALIDATION_OPTIONS: ${{ vars.JAVA_VALIDATION_OPTIONS || '-advisor-file advisor.json -output validation.json' }}
+      # Format: filename | messageId | detailsWildcard | location
+      # The HL7 Symptoms IG suggests a LOINC answer list for symptom severity.
+      # SU-TermServ cannot expand LOINC answer lists and returns an error.
       VALIDATION_REPORT_FILTERS: |
-        filename | messageId | detailsWildcard | location
+        | | *There is no declared filter called LIST on code system http://loinc.org* | Observation.component*.value.ofType(CodeableConcept)
     # Secret-name reconciliation: the MII reusable workflow declares
     # CDS_DEV_CLIENT_CERT / _KEY / _CERT_PASSWORD (all required), but THIS repo's
     # canonical name for the same SU-TermServ client certificate is

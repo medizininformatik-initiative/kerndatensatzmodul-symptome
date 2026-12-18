@@ -1,3 +1,3 @@
-Dieses Profil gruppiert die Ergebnisse eines Assessments der Funktionsfähigkeit über `hasMember`.
+This profile groups the results of an assessment of functioning through `hasMember`.
 
-Hinweise und Beispiele: [Anleitung für Implementierende](implementer-guidance.html).
+Guidance and examples: [Guidance for Implementers](implementer-guidance.html).

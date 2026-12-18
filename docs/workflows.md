@@ -128,6 +128,8 @@ The rows marked **template only** have no effect in a module: the bootstrap
 deletes `release-please.yml`, `notify-zulip.yml` and `release-demo.yml`, so a
 module's announcement is governed by `ZULIP_API_KEY` and `ENABLE_ZULIP_ANNOUNCE`
 alone.
+`SU_TERMSERV_HOST` (default `ontoserver.mii-termserv.de`) selects the SU-TermServ
+host the builds use.
 `IG_TEMPLATE_REPO_URL`, `SUSHI_VERSION` and `JAVA_VALIDATOR_VERSION` are plain
 variables, not toggles — the last two override the versions `validation.yml`
 passes to the MII reusable workflows, and unset means the pinned defaults there

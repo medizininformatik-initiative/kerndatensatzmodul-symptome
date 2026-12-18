@@ -21,7 +21,7 @@ reports the module's drift without any adaptation.
 
 | Layer | What it watches | When | Where results land | Switch |
 |---|---|---|---|---|
-| **A — Dependabot** (`.github/dependabot.yml`) | GitHub Actions pins; a root npm manifest (when present); dev container **feature** versions (`devcontainers` ecosystem — the dev container is image-only, so there is no Dockerfile for the `docker` ecosystem to read) | weekly, Monday | update PRs targeting `dev`; Dependabot alerts under **Security → Dependabot** | config-file presence + repo Dependabot settings (no `vars.*` toggle — Dependabot is not a gated job) |
+| **A — Dependabot** (`.github/dependabot.yml`) | GitHub Actions pins; those of the module template's reusable workflows arrive in their own pull request | weekly, Monday | update PRs targeting `master`; Dependabot alerts under **Security → Dependabot** | config-file presence + repo Dependabot settings (no `vars.*` toggle — Dependabot is not a gated job) |
 | **B — Version checker** (`.github/workflows/dependency-check.yml` + `scripts/check-updates.mjs`) | `de.medizininformatikinitiative.template` (from `ig.ini`), `fhir2.base.template` (transitive; local only when vendored), IG Publisher, SUSHI, Jekyll (from the build workflow env), the FHIR package dependencies (from `sushi-config.yaml`) | Monday 06:00 UTC + manual dispatch | one continuously-updated tracking issue **"Dependency status \<YYYYWww\>"** (label `dependencies`) + a `drift-report` workflow artifact | `vars.ENABLE_DEPENDENCY_CHECK` (ON by default) |
 | **C — Security scan** (`.github/workflows/security-scan.yml`) | known vulnerabilities (OSV database), misconfigurations, committed secrets — via OSV-Scanner + Trivy `fs`; plus Trivy `image` over the dev container's digest-pinned base image (OS/base-image vulnerabilities the other scans miss) | Monday 07:00 UTC + every PR to `dev` + manual dispatch | **Security → Code scanning** (SARIF categories `osv-scanner`, `trivy-fs`, `trivy-image`) | `vars.ENABLE_SECURITY_SCAN` (ON by default) |
 
@@ -84,10 +84,10 @@ Two further dev-container limits, stated plainly:
   container: feature layers and the `postCreateCommand` installs (SUSHI,
   Jekyll) are not in the scanned image. Their manifests are covered by the
   fs/OSV scans and layer B.
-- **Nothing auto-bumps the base-image digest.** Dependabot's `devcontainers`
-  ecosystem updates feature versions only. A `trivy-image` finding against the
+- **Nothing auto-bumps the dev container.** Its feature versions and base-image
+  digest are raised by hand, following the template. A `trivy-image` finding against the
   base image is the signal to bump the digest manually (resolve the new digest
-  for the tag, update `devcontainer.json`, PR to `dev`).
+  for the tag, update `devcontainer.json`, PR to `master`).
 
 ## Ground rules
 

@@ -1,3 +1,3 @@
-Dieses Profil enthält ein einzelnes Ergebnis eines Assessments der Funktionsfähigkeit, z. B. ein Item oder einen Gesamtwert.
+This profile holds a single result of an assessment of functioning, e.g. an item or a total score.
 
-Hinweise und Beispiele: [Anleitung für Implementierende](implementer-guidance.html).
+Guidance and examples: [Guidance for Implementers](implementer-guidance.html).

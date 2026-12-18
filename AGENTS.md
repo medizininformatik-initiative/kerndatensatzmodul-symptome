@@ -26,8 +26,8 @@ or SemVer — those belong to the template repository only.
 
 ## Sources and generated files
 
-- FSH sources live in `input/fsh/`; pages in `input/pagecontent/` (German, the
-  source) and `input/translations/en/` (English).
+- FSH sources live in `input/fsh/`; pages in `input/pagecontent/` (English, the
+  default) and `input/translations/de/` (German).
 - The root-level `translations/` directory is IG Publisher output and is
   gitignored; translation sources live only under `input/translations/`.
 - `fsh-generated/` is **build output and is never committed** (it is in
@@ -77,10 +77,9 @@ Author identity is the configured human committer.
   `scripts/convention-check.mjs`. Do not add a second metadata linter.
   `convention-check.yml` also runs `scripts/language-model-check.sh` — a
   separate concern, not a second metadata linter.
-- **German is the IG's default language, English the translation**
-  (`i18n-default-lang: de`, sources under `input/translations/en/`) — the
-  "DE first" model of the MII 2027 release, the inverse of the template
-  default. Prose asserting the reverse fails `scripts/language-model-check.sh`
+- **English is the IG's default language, German the translation**
+  (`i18n-default-lang: en`, sources under `input/translations/de/`), the same
+  model as the template. Prose asserting the reverse fails `scripts/language-model-check.sh`
   in CI — fix the prose, never the guard.
 - Do not change canonical URLs of published artifacts.
 - Checker/analysis skills are report-only: they propose, humans decide; no

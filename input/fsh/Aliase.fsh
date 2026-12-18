@@ -1,4 +1,5 @@
-Alias: $HPO = http://github.com/phenopackets/core-ig/CodeSystem/hpo
+Alias: $HPO = http://human-phenotype-ontology.org
+Alias: $MEDDRA = https://www.meddra.org
 Alias: $LOINC = http://loinc.org
 Alias: $SCT = http://snomed.info/sct
 Alias: $UCUM = http://unitsofmeasure.org

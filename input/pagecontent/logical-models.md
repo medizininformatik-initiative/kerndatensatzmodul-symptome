@@ -1,41 +1,26 @@
 <!-- markdownlint-disable MD041 -->
-<!-- Migrated from the Simplifier guide mii-ig-modul-symptom-2024-de, page 
-     AnwendungsflleInformationsmodell-1.x/Datenstzeinkl.Beschreibungen-1.x.page.md
-     (page-map [MAP-EDIT]: an agreed page owns the concern; verbatim transfer).
-     The source's tree-directive and FQL element table referenced the LEGACY
-     canonical .../fhir/core/modul-diagnose/StructureDefinition/LogicalModel/Symptom —
-     this module's Logical Model is mii-lm-symptom; the artifact page renders its
-     element tree and definitions natively. TODO:REVIEW — confirm the legacy-canonical
-     reference carried no additional semantics. -->
 
-### Datensätze inkl. Beschreibungen
+### Datasets including descriptions
 
-Die offizielle und abgenommene Version des Informationsmodells für das Modul
-Symptome/klinischer Phänotyp findet sich auf
-[ArtDecor](https://art-decor.org/art-decor/decor-datasets--mide-). Zur
-Vereinheitlichung der Repräsentation wurde das Informationsmodell zusätzlich
-als FHIR Logical Model abgebildet:
+The information model for the Symptoms/clinical phenotype module is
+represented as a FHIR Logical Model:
 
-<!-- DERIVED:bridge source=AnwendungsflleInformationsmodell-1.x/Datenstzeinkl.Beschreibungen-1.x.page.md gate=B -->
-> **Written during migration - review before release.** Das Logical Model
-> dieses Moduls ist **[MII LM Symptom](StructureDefinition-mii-lm-symptom.html)**
-> — die Artefakt-Seite zeigt Elementbaum, Beschreibungen und das 1:1-Mapping
-> auf die FHIR-Profile (Reiter *Mappings*). Die Quellseite band das Modell über
-> eine Simplifier-Direktive gegen die veraltete kanonische URL
-> `.../fhir/core/modul-diagnose/StructureDefinition/LogicalModel/Symptom` ein.
+> This module's Logical
+> Model is **[MII LM Symptom](StructureDefinition-mii-lm-symptom.html)** — the
+> artifact page shows the element tree, the descriptions and the 1:1 mapping
+> to the FHIR profiles (*Mappings* tab).
 {: .ig-highlight .ig-highlight-blue}
 
-Es ist zu beachten, dass das Logical Model rein auf die Abbildung der
-Datenelemente und deren Beschreibung abzielt. Verwendete Datentypen und
-Kardinalitäten sind nicht als verpflichtend anzusehen. Dies wird abschließend
-durch die FHIR-Profile festgelegt. Für jedes Element innerhalb des Logical
-Models existiert ein 1:1 Mapping auf ein Element einer konkreten FHIR
-Ressource.
+Note that the Logical Model aims purely at representing the data elements and
+their descriptions. The data types and cardinalities used are not to be
+regarded as binding. This is finally determined by the FHIR profiles. For
+every element within the Logical Model there is a 1:1 mapping to an element
+of a concrete FHIR resource.
 
-<!-- DERIVED:bridge source=none gate=B -->
-> **Written during migration - review before release.** Die Zuordnung der
-> Datensatz-Elemente zu den FHIR-Elementen der beiden Profile ist auf den
-> Artefakt-Seiten [Observation](StructureDefinition-mii-pr-symptom-observation.html)
-> und [Condition](StructureDefinition-mii-pr-symptom-condition.html)
-> tabellarisch aufgeführt (siehe auch [Profile](profiles.html)).
+> The assignment of the
+> dataset elements to the FHIR elements of the two profiles is listed in
+> table form on the artifact pages
+> [Observation](StructureDefinition-mii-pr-symptom-observation.html) and
+> [Condition](StructureDefinition-mii-pr-symptom-condition.html)
+> (see also [Profiles](profiles.html)).
 {: .ig-highlight .ig-highlight-blue}
