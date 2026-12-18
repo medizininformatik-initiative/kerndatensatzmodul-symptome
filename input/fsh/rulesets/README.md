@@ -53,12 +53,12 @@ IG until you do:
 
 | Placeholder | Where |
 |---|---|
-| `2026.0.0-rc.1` | `version.fsh`, `meta-profile.fsh`, `cps-rules.fsh` |
+| `2027.0.0` | `version.fsh`, `meta-profile.fsh`, `cps-rules.fsh` |
 | `symptom` | `version.fsh` (package id + canonical of the package source) |
-| `2026` | `version.fsh` (`resource-effectivePeriod.start`) |
+| `2027` | `version.fsh` (`resource-effectivePeriod.start`) |
 | `2022` | `crmi.fsh` (`artifact-copyrightLabel`) |
 | `info@medizininformatik-initiative.de` | `crmi.fsh` (`artifact-author`) |
-| `2026-08-31` | passed in at the call site: `insert CRMIApprovalDate(2026-08-31)` |
+| `2026-12-18` | passed in at the call site: `insert CRMIApprovalDate(2026-12-18)` |
 | `C4876` | passed in at the call site: `insert CRMIArtifactTopic(…, C4876)` |
 
 `input/fsh/profiles/example-patient.fsh` and

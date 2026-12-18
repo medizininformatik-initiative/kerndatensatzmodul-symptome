@@ -4,7 +4,7 @@
 
 **Version 2027.0.0** — 18.12.2026
 
-Finale Version, freigegeben am 08.12.2026.
+Finale Version, freigegeben am 18.12.2026.
 
 <!-- Ab 2027.0.0 beginnt jeder Eintrag mit einem Link auf das betroffene Artefakt. -->
 
@@ -142,6 +142,12 @@ Weitere Änderungen:
   SNOMED-CT-Expansionen verwenden die German Edition
   `http://snomed.info/sct/11000274103/version/20261115` statt der International Edition vom
   01.07.2025, wie es die [Terminology Version Policy](https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Terminology-Version-Policy) der MII für 2027 vorgibt.
+* `Added`: [MII PR Symptom Observation](StructureDefinition-mii-pr-symptom-observation.html), [MII PR Symptom Condition](StructureDefinition-mii-pr-symptom-condition.html), [MII PR Symptom Functional Assessment Collection](StructureDefinition-mii-pr-symptom-functional-assessment-collection.html), [MII PR Symptom Functional Assessment Observation](StructureDefinition-mii-pr-symptom-functional-assessment-observation.html), [MII LM Symptom](StructureDefinition-mii-lm-symptom.html), [MII CPS Symptom CapabilityStatement](CapabilityStatement-mii-cps-symptom-capabilitystatement.html) —
+  CRMI-Metadaten wie im Basismodul: CRMI-Profile, Lizenz, Paketquelle, Versionierungsrichtlinie,
+  Freigabedatum, Gültigkeitszeitraum, Thema, Mitwirkende, Verwendung und Zweck. Die
+  Konformitätsregeln ändern sich nicht.
+* `Removed`: [ImplementationGuide](ImplementationGuide-mii-ig-symptom.html) — veraltete
+  Lizenz-Extension des Metamoduls. Die Lizenz steht weiterhin in `ImplementationGuide.license`.
 
 **Version 2027.0.0-ballot** — 11.09.2026
 

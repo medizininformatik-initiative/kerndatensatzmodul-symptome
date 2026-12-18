@@ -19,6 +19,21 @@ Alias: $symptoms-fa-observation = http://hl7.org/fhir/uv/symptoms/StructureDefin
 RuleSet: FunctionalAssessmentCommon
 * insert PR_CS_VS_Version
 * insert Publisher
+* insert LicenseCodeableCCBY40
+* insert CRMIShareableStructureDefinition
+* insert CRMIPublishableStructureDefinition
+* insert CRMIKnowledgeCapabilitiesStructureDefinition
+* insert CRMIVersionPolicyStrict
+* insert CRMIPackageSourceDefinitionalResource
+* insert CRMIArtifactUsageProfile
+* insert CRMIApprovalDate(2026-12-18)
+* insert CRMIResourceEffectivePeriod
+* insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C4876)
+* insert CRMIArtifactContributors
+* ^status = #active
+* ^experimental = false
+* ^date = "2026-12-18"
+* ^purpose = "Constrain the Functional Assessment profiles of the HL7 Symptoms IG for consistent exchange of functional assessments in the MII Core Data Set."
 * obeys mii-fa-1 and mii-fa-2
 * category[functionalDomain] MS
 * category[functionalDomain] ^short = "ICF-Kategorien, auf die sich das Assessment bezieht"

@@ -26,10 +26,11 @@ den Vorab- oder Build-Status; zwischen Labels wird keine Reihenfolge abgeleitet.
 Alle veröffentlichten FHIR-Artefakte im Paket tragen dieselbe Version wie der
 Leitfaden und sein Paket. Ein Artefakt kann daher beim Release eine neue Version
 erhalten, obwohl es selbst unverändert geblieben ist. Die maschinenlesbaren
-Metadaten (Versionsalgorithmus, Versionierungs-Politik, Paketquelle und
-Manifest-Parameter) deklariert die
-[ImplementationGuide-Ressource](ImplementationGuide-mii-ig-symptom.html)
-dieses Moduls.
+Metadaten (Versionsalgorithmus, Versionierungs-Politik und Paketquelle)
+deklarieren die
+[ImplementationGuide-Ressource](ImplementationGuide-mii-ig-symptom.html) sowie
+jedes Profil, das logische Modell und das CapabilityStatement. Die
+Manifest-Parameter deklariert nur die ImplementationGuide-Ressource.
 
 #### Release-Prozess
 

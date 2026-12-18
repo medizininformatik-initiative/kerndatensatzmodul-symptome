@@ -42,6 +42,18 @@ Usage: #definition
 * url = "https://www.medizininformatik-initiative.de/fhir/modul-symptom/CapabilityStatement/metadata"
 * insert Version
 * insert SP_Publisher
+* insert LicenseCodeableCCBY40Instance
+* insert CRMIShareableCapabilityStatement
+* insert CRMIPublishableCapabilityStatement
+* insert CRMIKnowledgeCapabilitiesCapabilityStatement
+* insert CRMIVersionPolicyStrictInstance
+* insert CRMIPackageSource
+* insert CRMIArtifactUsageCapabilityStatement
+* insert CRMIApprovalDateInstance(2026-12-18)
+* insert CRMIResourceEffectivePeriodInstance
+* insert CRMIArtifactTopicInstance(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C4876)
+* insert CRMIArtifactContributorsInstance
+* purpose = "Define the minimum capabilities a system must support to implement and claim conformance to the MII Symptom module."
 * name = "MII_CPS_Symptom_CapabilityStatement"
 * title = "MII CPS Symptom CapabilityStatement"
 * status = #active
