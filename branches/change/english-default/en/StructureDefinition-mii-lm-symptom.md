@@ -29,7 +29,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-symptom.cs
   "name" : "MII_LM_Symptom",
   "title" : "MII LM Symptom",
   "status" : "active",
-  "date" : "2026-12-18T09:16:00+00:00",
+  "date" : "2026-12-18T09:26:54+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

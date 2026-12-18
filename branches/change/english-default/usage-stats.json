@@ -65,6 +65,7 @@
     "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation": [
       "CapabilityStatement.rest.resource",
       "CapabilityStatement.rest.resource.interaction",
+      "CapabilityStatement.rest.resource.searchInclude",
       "CapabilityStatement.rest.resource.searchParam",
       "CapabilityStatement.rest.resource.supportedProfile"
     ],

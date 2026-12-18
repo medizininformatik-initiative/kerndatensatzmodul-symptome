@@ -1092,7 +1092,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "CapabilityStatement/mii-cps-symptom-capabilitystatement"
       },
       "name" : "MII CPS Symptom CapabilityStatement",
-      "description" : "Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktionen die ein konformes System unterstützen muss, um das Modul Symptom/klinischer Phänotyp der Medizininformatik Initiative zu implementieren.",
+      "description" : "Das vorliegende CapabilityStatement beschreibt die Interaktionen, Profile und Suchparameter, die ein konformes System unterstützen muss, sollte oder kann, um das Modul Symptom/klinischer Phänotyp der Medizininformatik Initiative zu implementieren.",
       "exampleBoolean" : false
     },
     {

@@ -351,6 +351,10 @@ Observation dieses Leitfadens (<a href="https://hl7germany.atlassian.net/browse/
   <li><code class="language-plaintext highlighter-rouge">Added</code>: <a href="symptom-search.html">Symptome finden und auswerten</a>, Beispiel <a href="Observation-mii-exa-symptom-chestpain-precoordinated.html">mii-exa-symptom-chestpain-precoordinated</a> —
 wie sich präkoordinierte und postkoordinierte Symptome mit der FHIR-API und SNOMED CT finden lassen
 (<a href="https://hl7germany.atlassian.net/browse/HDB-1028">HDB-1028</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="CapabilityStatement-mii-cps-symptom-capabilitystatement.html">MII CPS Symptom CapabilityStatement</a> — nur die
+Suchparameter, die allgemein zum Auffinden von Symptomen benötigt werden, bleiben SHALL, alle anderen sind nun
+MAY. Neu sind <code class="language-plaintext highlighter-rouge">body-site</code> aus dem Meta-Modul für Observation (SHOULD) sowie <code class="language-plaintext highlighter-rouge">_include</code> für Patient und
+Encounter (SHOULD) und für <code class="language-plaintext highlighter-rouge">Condition.evidence.detail</code> (MAY) (<a href="https://hl7germany.atlassian.net/browse/HDB-1085">HDB-1085</a>).</li>
   <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="profiles.html">Profile</a> — <code class="language-plaintext highlighter-rouge">Condition.evidence.detail</code> ist führend für die Aussage, dass ein
 Symptom eine Diagnose stützt. Die optionale Extension <code class="language-plaintext highlighter-rouge">associatedSymptomOrCondition</code> kann wie im
 HL7 Symptoms IG auch die Umkehrung angeben, ersetzt diese Beziehung aber nicht (<a href="https://hl7germany.atlassian.net/browse/HDB-1094">HDB-1094</a>).</li>
@@ -468,7 +472,7 @@ FSH-Quelltext erhalten).</li>
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-18 09:16:00 +0000">
+  <span title="2026-12-18 09:26:00 +0000">
     2026-12-18
   </span>
 

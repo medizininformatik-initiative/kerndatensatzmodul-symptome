@@ -411,7 +411,7 @@ Konformität<b class="caret"> </b>          </a>
           Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0 basiert auf           <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>
 .
           Erstellt 
-            <span title="2026-12-18 09:16:00 +0000">
+            <span title="2026-12-18 09:26:00 +0000">
     2026-12-18
   </span>
 
@@ -802,6 +802,25 @@ Siehe dazu auch Diagnosesicherheit in den           <a href="https://ig.fhir.de/
       </tr>
       <tr>
         <td>
+          <a href="de/capability-statements.html">web</a>
+        </td>
+        <td>
+          <a href="https://medizininformatik-initiative.github.io/kerndatensatz-meta/2027.0.0/de/SearchParameter-mii-sp-meta-observation-bodysite.html">medizininformatik-initiative.github.io</a>
+        </td>
+        <td>
+Verpflichtend (SHALL) sind nur die Suchparameter, die allgemein zum Auffinden von
+Symptomen benötigt werden. Der Suchparameter           <code class="language-plaintext highlighter-rouge">body-site</code>
+ für Observation ist
+empfohlen (SHOULD). Er ist nicht Teil von FHIR R4, sondern wird vom
+          <a href="https://medizininformatik-initiative.github.io/kerndatensatz-meta/2027.0.0/de/SearchParameter-mii-sp-meta-observation-bodysite.html">Meta-Modul</a>
+
+definiert und muss auf dem Server geladen sein. Beispiele zeigt die Seite
+          <a href="symptom-search.html">Symptome finden und auswerten</a>
+.
+        </td>
+      </tr>
+      <tr>
+        <td>
           <a href="de/changes.html">web</a>
         </td>
         <td>
@@ -981,6 +1000,26 @@ Observation dieses Leitfadens (          <a href="https://hl7germany.atlassian.n
  —
 wie sich präkoordinierte und postkoordinierte Symptome mit der FHIR-API und SNOMED CT finden lassen
 (          <a href="https://hl7germany.atlassian.net/browse/HDB-1028">HDB-1028</a>
+).
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="de/changes.html">web</a>
+        </td>
+        <td>
+          <a href="https://hl7germany.atlassian.net/browse/HDB-1085">hl7germany.atlassian.net</a>
+        </td>
+        <td>
+          <code class="language-plaintext highlighter-rouge">Changed</code>
+:           <a href="CapabilityStatement-mii-cps-symptom-capabilitystatement.html">MII CPS Symptom CapabilityStatement</a>
+ — nur die
+Suchparameter, die allgemein zum Auffinden von Symptomen benötigt werden, bleiben SHALL, alle anderen sind nun
+MAY. Neu sind           <code class="language-plaintext highlighter-rouge">body-site</code>
+ aus dem Meta-Modul für Observation (SHOULD) sowie           <code class="language-plaintext highlighter-rouge">_include</code>
+ für Patient und
+Encounter (SHOULD) und für           <code class="language-plaintext highlighter-rouge">Condition.evidence.detail</code>
+ (MAY) (          <a href="https://hl7germany.atlassian.net/browse/HDB-1085">HDB-1085</a>
 ).
         </td>
       </tr>
@@ -1768,7 +1807,7 @@ Conformance<b class="caret"> </b>          </a>
           Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0 based on           <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>
 .
           Generated 
-            <span title="2026-12-18 09:16:00 +0000">
+            <span title="2026-12-18 09:26:00 +0000">
     2026-12-18
   </span>
 
@@ -2140,6 +2179,25 @@ and in the           <a href="https://medizininformatik-initiative.github.io/ker
       </tr>
       <tr>
         <td>
+          <a href="en/capability-statements.html">web</a>
+        </td>
+        <td>
+          <a href="https://medizininformatik-initiative.github.io/kerndatensatz-meta/2027.0.0/en/SearchParameter-mii-sp-meta-observation-bodysite.html">medizininformatik-initiative.github.io</a>
+        </td>
+        <td>
+Only the search parameters needed to find symptoms in general are mandatory
+(SHALL). The search parameter           <code class="language-plaintext highlighter-rouge">body-site</code>
+ for Observation is recommended (SHOULD).
+It is not part of FHIR R4 but defined by the
+          <a href="https://medizininformatik-initiative.github.io/kerndatensatz-meta/2027.0.0/en/SearchParameter-mii-sp-meta-observation-bodysite.html">Meta module</a>
+
+and has to be loaded on the server. Examples are given under
+          <a href="symptom-search.html">Finding and Analyzing Symptoms</a>
+.
+        </td>
+      </tr>
+      <tr>
+        <td>
           <a href="en/changes.html">web</a>
         </td>
         <td>
@@ -2317,6 +2375,26 @@ original precoordinated code is kept. The example now conforms to Symptom Observ
  —
 how precoordinated and postcoordinated symptoms are found with the FHIR API and SNOMED CT
 (          <a href="https://hl7germany.atlassian.net/browse/HDB-1028">HDB-1028</a>
+).
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="en/changes.html">web</a>
+        </td>
+        <td>
+          <a href="https://hl7germany.atlassian.net/browse/HDB-1085">hl7germany.atlassian.net</a>
+        </td>
+        <td>
+          <code class="language-plaintext highlighter-rouge">Changed</code>
+:           <a href="CapabilityStatement-mii-cps-symptom-capabilitystatement.html">MII CPS Symptom CapabilityStatement</a>
+ — only the
+search parameters needed to find symptoms in general stay SHALL, all others are now MAY.           <code class="language-plaintext highlighter-rouge">body-site</code>
+ from
+the Meta module is added for Observation (SHOULD), as is           <code class="language-plaintext highlighter-rouge">_include</code>
+ for patient and encounter (SHOULD)
+and for           <code class="language-plaintext highlighter-rouge">Condition.evidence.detail</code>
+ (MAY) (          <a href="https://hl7germany.atlassian.net/browse/HDB-1085">HDB-1085</a>
 ).
         </td>
       </tr>

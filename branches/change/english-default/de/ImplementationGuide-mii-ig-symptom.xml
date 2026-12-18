@@ -770,7 +770,7 @@
         <reference value="CapabilityStatement/mii-cps-symptom-capabilitystatement"/>
       </reference>
       <name value="MII CPS Symptom CapabilityStatement"/>
-      <description value="Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktionen die ein konformes System unterstützen muss, um das Modul Symptom/klinischer Phänotyp der Medizininformatik Initiative zu implementieren."/>
+      <description value="Das vorliegende CapabilityStatement beschreibt die Interaktionen, Profile und Suchparameter, die ein konformes System unterstützen muss, sollte oder kann, um das Modul Symptom/klinischer Phänotyp der Medizininformatik Initiative zu implementieren."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>

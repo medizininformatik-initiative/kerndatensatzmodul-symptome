@@ -10,7 +10,9 @@ The contents that MUST be stated in the CapabilityStatement are listed below. In
 
 Canonical: `https://www.medizininformatik-initiative.de/fhir/modul-symptom/CapabilityStatement/metadata`
 
-> This module's CapabilityStatement with all mandatory interactions, profiles and search parameters: **[MII CPS Symptom CapabilityStatement](CapabilityStatement-mii-cps-symptom-capabilitystatement.md)**
+> This module's CapabilityStatement with its interactions, profiles and search parameters, each marked as SHALL, SHOULD or MAY: **[MII CPS Symptom CapabilityStatement](CapabilityStatement-mii-cps-symptom-capabilitystatement.md)**
 
 The CapabilityStatement lists the two abstract profiles of this module as supported profiles. Since no instance can use an abstract profile directly, this means that a server SHALL support resources that meet the constraints of these profiles. The server's own CapabilityStatement lists the concrete profiles it supports, see [Abstract profiles](profiles.md#abstract-profiles).
+
+Only the search parameters needed to find symptoms in general are mandatory (SHALL). The search parameter `body-site` for Observation is recommended (SHOULD). It is not part of FHIR R4 but defined by the [Meta module](https://medizininformatik-initiative.github.io/kerndatensatz-meta/2027.0.0/en/SearchParameter-mii-sp-meta-observation-bodysite.html) and has to be loaded on the server. Examples are given under [Finding and Analyzing Symptoms](symptom-search.md).
 

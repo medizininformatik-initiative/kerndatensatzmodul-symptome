@@ -1,11 +1,11 @@
 MII_IG_Symptom : Validation Results
 =========================================
 
-err = 0, warn = 202, info = 598, broken links = 0
+err = 0, warn = 202, info = 599, broken links = 0
 $--
 Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz.symptom#$-- (canonical = https://www.medizininformatik-initiative.de/fhir/modul-symptom)
  Build Errors : 0 / 4 / 0
- /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/CapabilityStatement-mii-cps-symptom-capabilitystatement : 0 / 1 / 62
+ /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/CapabilityStatement-mii-cps-symptom-capabilitystatement : 0 / 1 / 63
  /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/Condition-mii-exa-symptom-vitreoretinochoroidopathy : 0 / 0 / 1
  /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/ImplementationGuide-mii-ig-symptom : 0 / 5 / 62
  /home/runner/work/kerndatensatzmodul-symptome/kerndatensatzmodul-symptome/fsh-generated/resources/Observation-mii-exa-symptom-arachnodactyly : 0 / 2 / 2
@@ -48,37 +48,38 @@ INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[0].definition: 
 INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[1].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Resource-lastUpdated to 4.0.1
 INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[2].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Resource-profile to 4.0.1
 INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[3].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-based-on to 4.0.1
-INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[4].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-category to 4.0.1
-INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[5].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/clinical-code to 4.0.1
-INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[6].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-code-value-concept to 4.0.1
-INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[7].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-code-value-date to 4.0.1
-INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[8].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-code-value-quantity to 4.0.1
-INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[9].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-code-value-string to 4.0.1
-INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[10].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-component-code to 4.0.1
-INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[11].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-component-code-value-concept to 4.0.1
-INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[12].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-component-code-value-quantity to 4.0.1
-INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[13].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-component-data-absent-reason to 4.0.1
-INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[14].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-component-value-concept to 4.0.1
-INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[15].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-component-value-quantity to 4.0.1
-INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[16].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-data-absent-reason to 4.0.1
-INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[17].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/clinical-date to 4.0.1
-INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[18].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-derived-from to 4.0.1
-INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[19].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-device to 4.0.1
-INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[20].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/clinical-encounter to 4.0.1
-INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[21].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-focus to 4.0.1
-INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[22].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-has-member to 4.0.1
-INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[23].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/clinical-identifier to 4.0.1
-INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[24].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-method to 4.0.1
-INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[25].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-part-of to 4.0.1
-INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[26].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/clinical-patient to 4.0.1
-INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[27].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-performer to 4.0.1
-INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[28].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-specimen to 4.0.1
-INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[29].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-status to 4.0.1
-INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[30].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-subject to 4.0.1
-INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[31].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-value-concept to 4.0.1
-INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[32].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-value-date to 4.0.1
-INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[33].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-value-quantity to 4.0.1
-INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[34].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-value-string to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[4].definition: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-observation-bodysite to 2027.0.0
+INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[5].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-category to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[6].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/clinical-code to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[7].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-code-value-concept to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[8].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-code-value-date to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[9].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-code-value-quantity to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[10].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-code-value-string to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[11].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-component-code to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[12].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-component-code-value-concept to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[13].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-component-code-value-quantity to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[14].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-component-data-absent-reason to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[15].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-component-value-concept to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[16].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-component-value-quantity to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[17].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-data-absent-reason to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[18].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/clinical-date to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[19].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-derived-from to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[20].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-device to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[21].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/clinical-encounter to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[22].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-focus to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[23].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-has-member to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[24].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/clinical-identifier to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[25].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-method to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[26].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-part-of to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[27].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/clinical-patient to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[28].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-performer to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[29].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-specimen to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[30].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-status to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[31].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-subject to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[32].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-value-concept to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[33].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-value-date to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[34].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-value-quantity to 4.0.1
+INFORMATION: CapabilityStatement.rest[0].resource[0].searchParam[35].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Observation-value-string to 4.0.1
 INFORMATION: CapabilityStatement.rest[0].resource[1].profile: Pinned the version of http://hl7.org/fhir/StructureDefinition/Condition to 4.0.1
 INFORMATION: CapabilityStatement.rest[0].resource[1].searchParam[0].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Resource-id to 4.0.1
 INFORMATION: CapabilityStatement.rest[0].resource[1].searchParam[1].definition: Pinned the version of http://hl7.org/fhir/SearchParameter/Resource-lastUpdated to 4.0.1

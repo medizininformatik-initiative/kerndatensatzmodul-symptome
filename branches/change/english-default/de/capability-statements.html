@@ -331,8 +331,8 @@ angegeben werden.</p>
 
 <blockquote class="ig-highlight ig-highlight-blue">
   <p>Das CapabilityStatement
-dieses Moduls mit allen verpflichtenden Interaktionen, Profilen und
-Suchparametern:
+dieses Moduls mit Interaktionen, Profilen und Suchparametern, jeweils
+gekennzeichnet als SHALL, SHOULD oder MAY:
 <strong><a href="CapabilityStatement-mii-cps-symptom-capabilitystatement.html">MII CPS Symptom CapabilityStatement</a></strong></p>
 </blockquote>
 
@@ -341,6 +341,13 @@ unterstützte Profile auf. Da keine Instanz ein abstraktes Profil direkt verwend
 kann, bedeutet das: Ein Server MUSS Ressourcen unterstützen, die die Vorgaben
 dieser Profile erfüllen. Das CapabilityStatement des Servers führt die konkreten
 Profile auf, die er unterstützt, siehe <a href="profiles.html#abstrakte-profile">Abstrakte Profile</a>.</p>
+
+<p>Verpflichtend (SHALL) sind nur die Suchparameter, die allgemein zum Auffinden von
+Symptomen benötigt werden. Der Suchparameter <code class="language-plaintext highlighter-rouge">body-site</code> für Observation ist
+empfohlen (SHOULD). Er ist nicht Teil von FHIR R4, sondern wird vom
+<a href="https://medizininformatik-initiative.github.io/kerndatensatz-meta/2027.0.0/de/SearchParameter-mii-sp-meta-observation-bodysite.html">Meta-Modul</a>
+definiert und muss auf dem Server geladen sein. Beispiele zeigt die Seite
+<a href="symptom-search.html">Symptome finden und auswerten</a>.</p>
 
 
 
@@ -370,7 +377,7 @@ Profile auf, die er unterstützt, siehe <a href="profiles.html#abstrakte-profile
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-18 09:16:00 +0000">
+  <span title="2026-12-18 09:26:00 +0000">
     2026-12-18
   </span>
 

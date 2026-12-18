@@ -370,6 +370,10 @@ original precoordinated code is kept. The example now conforms to Symptom Observ
   <li><code class="language-plaintext highlighter-rouge">Added</code>: <a href="symptom-search.html">Finding and Analyzing Symptoms</a>, example <a href="Observation-mii-exa-symptom-chestpain-precoordinated.html">mii-exa-symptom-chestpain-precoordinated</a> —
 how precoordinated and postcoordinated symptoms are found with the FHIR API and SNOMED CT
 (<a href="https://hl7germany.atlassian.net/browse/HDB-1028">HDB-1028</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="CapabilityStatement-mii-cps-symptom-capabilitystatement.html">MII CPS Symptom CapabilityStatement</a> — only the
+search parameters needed to find symptoms in general stay SHALL, all others are now MAY. <code class="language-plaintext highlighter-rouge">body-site</code> from
+the Meta module is added for Observation (SHOULD), as is <code class="language-plaintext highlighter-rouge">_include</code> for patient and encounter (SHOULD)
+and for <code class="language-plaintext highlighter-rouge">Condition.evidence.detail</code> (MAY) (<a href="https://hl7germany.atlassian.net/browse/HDB-1085">HDB-1085</a>).</li>
   <li><code class="language-plaintext highlighter-rouge">Changed</code>: <a href="profiles.html">Profiles</a> — <code class="language-plaintext highlighter-rouge">Condition.evidence.detail</code> is authoritative for stating that a
 symptom supports a diagnosis. The optional extension <code class="language-plaintext highlighter-rouge">associatedSymptomOrCondition</code> may also
 state the reverse, as in the HL7 Symptoms IG, but does not replace that link (<a href="https://hl7germany.atlassian.net/browse/HDB-1094">HDB-1094</a>).</li>
@@ -487,7 +491,7 @@ FSH sources).</li>
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-18 09:16:00 +0000">
+  <span title="2026-12-18 09:26:00 +0000">
     2026-12-18
   </span>
 

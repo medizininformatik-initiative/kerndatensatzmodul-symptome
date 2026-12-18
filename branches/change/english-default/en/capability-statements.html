@@ -350,8 +350,8 @@ in the respective CapabilityStatement instance under
 
 <blockquote class="ig-highlight ig-highlight-blue">
   <p>This module's
-CapabilityStatement with all mandatory interactions, profiles and search
-parameters:
+CapabilityStatement with its interactions, profiles and search parameters,
+each marked as SHALL, SHOULD or MAY:
 <strong><a href="CapabilityStatement-mii-cps-symptom-capabilitystatement.html">MII CPS Symptom CapabilityStatement</a></strong></p>
 </blockquote>
 
@@ -360,6 +360,13 @@ supported profiles. Since no instance can use an abstract profile directly, this
 means that a server SHALL support resources that meet the constraints of these
 profiles. The server's own CapabilityStatement lists the concrete profiles it
 supports, see <a href="profiles.html#abstract-profiles">Abstract profiles</a>.</p>
+
+<p>Only the search parameters needed to find symptoms in general are mandatory
+(SHALL). The search parameter <code class="language-plaintext highlighter-rouge">body-site</code> for Observation is recommended (SHOULD).
+It is not part of FHIR R4 but defined by the
+<a href="https://medizininformatik-initiative.github.io/kerndatensatz-meta/2027.0.0/en/SearchParameter-mii-sp-meta-observation-bodysite.html">Meta module</a>
+and has to be loaded on the server. Examples are given under
+<a href="symptom-search.html">Finding and Analyzing Symptoms</a>.</p>
 
 
 
@@ -389,7 +396,7 @@ supports, see <a href="profiles.html#abstract-profiles">Abstract profiles</a>.</
           IG © 2022+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.symptom#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-18 09:16:00 +0000">
+  <span title="2026-12-18 09:26:00 +0000">
     2026-12-18
   </span>
 

@@ -2,7 +2,7 @@
   "openapi": "3.0.2",
   "info": {
     "title": "MII CPS Symptom CapabilityStatement",
-    "description": "Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktionen die ein konformes System unterstützen muss, um das Modul Symptom/klinischer Phänotyp der Medizininformatik Initiative zu implementieren.",
+    "description": "Das vorliegende CapabilityStatement beschreibt die Interaktionen, Profile und Suchparameter, die ein konformes System unterstützen muss, sollte oder kann, um das Modul Symptom/klinischer Phänotyp der Medizininformatik Initiative zu implementieren.",
     "license": {
       "name": "Creative Commons Attribution 4.0 International",
       "url": "http://spdx.org/licenses/CC-BY-4.0.html"
@@ -155,6 +155,14 @@
               "type": "string"
             },
             "description": "Reference to the service request."
+          },
+          {
+            "name": "body-site",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            },
+            "description": "SearchParameter for Observation.bodySite"
           },
           {
             "name": "category",

@@ -27,7 +27,7 @@
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktionen die ein konformes System unterstützen muss, um das Modul Symptom/klinischer Phänotyp der Medizininformatik Initiative zu implementieren.",
+  "description" : "Das vorliegende CapabilityStatement beschreibt die Interaktionen, Profile und Suchparameter, die ein konformes System unterstützen muss, sollte oder kann, um das Modul Symptom/klinischer Phänotyp der Medizininformatik Initiative zu implementieren.",
   "_description" : {
     "extension" : [{
       "extension" : [{
@@ -36,7 +36,7 @@
       },
       {
         "url" : "content",
-        "valueString" : "This CapabilityStatement describes all mandatory interactions a conformant system must support to implement the Symptom/clinical phenotype module of the Medical Informatics Initiative."
+        "valueString" : "This CapabilityStatement describes the interactions, profiles and search parameters a conformant system must, should or may support to implement the Symptom/clinical phenotype module of the Medical Informatics Initiative."
       }],
       "url" : "http://hl7.org/fhir/StructureDefinition/translation"
     }]
@@ -95,6 +95,19 @@
         }],
         "code" : "search-type"
       }],
+      "searchInclude" : ["Observation:patient", "Observation:encounter"],
+      "_searchInclude" : [{
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
+          "valueCode" : "SHOULD"
+        }]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
+          "valueCode" : "SHOULD"
+        }]
+      }],
       "searchParam" : [{
         "extension" : [{
           "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
@@ -125,11 +138,20 @@
       {
         "extension" : [{
           "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
-          "valueCode" : "SHALL"
+          "valueCode" : "MAY"
         }],
         "name" : "based-on",
         "definition" : "http://hl7.org/fhir/SearchParameter/Observation-based-on",
         "type" : "reference"
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
+          "valueCode" : "SHOULD"
+        }],
+        "name" : "body-site",
+        "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-observation-bodysite",
+        "type" : "token"
       },
       {
         "extension" : [{
@@ -161,7 +183,7 @@
       {
         "extension" : [{
           "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
-          "valueCode" : "SHALL"
+          "valueCode" : "MAY"
         }],
         "name" : "code-value-date",
         "definition" : "http://hl7.org/fhir/SearchParameter/Observation-code-value-date",
@@ -170,7 +192,7 @@
       {
         "extension" : [{
           "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
-          "valueCode" : "SHALL"
+          "valueCode" : "MAY"
         }],
         "name" : "code-value-quantity",
         "definition" : "http://hl7.org/fhir/SearchParameter/Observation-code-value-quantity",
@@ -179,7 +201,7 @@
       {
         "extension" : [{
           "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
-          "valueCode" : "SHALL"
+          "valueCode" : "MAY"
         }],
         "name" : "code-value-string",
         "definition" : "http://hl7.org/fhir/SearchParameter/Observation-code-value-string",
@@ -188,7 +210,7 @@
       {
         "extension" : [{
           "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
-          "valueCode" : "SHALL"
+          "valueCode" : "MAY"
         }],
         "name" : "component-code",
         "definition" : "http://hl7.org/fhir/SearchParameter/Observation-component-code",
@@ -197,7 +219,7 @@
       {
         "extension" : [{
           "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
-          "valueCode" : "SHALL"
+          "valueCode" : "MAY"
         }],
         "name" : "component-code-value-concept",
         "definition" : "http://hl7.org/fhir/SearchParameter/Observation-component-code-value-concept",
@@ -206,7 +228,7 @@
       {
         "extension" : [{
           "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
-          "valueCode" : "SHALL"
+          "valueCode" : "MAY"
         }],
         "name" : "component-code-value-quantity",
         "definition" : "http://hl7.org/fhir/SearchParameter/Observation-component-code-value-quantity",
@@ -215,7 +237,7 @@
       {
         "extension" : [{
           "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
-          "valueCode" : "SHALL"
+          "valueCode" : "MAY"
         }],
         "name" : "component-data-absent-reason",
         "definition" : "http://hl7.org/fhir/SearchParameter/Observation-component-data-absent-reason",
@@ -224,7 +246,7 @@
       {
         "extension" : [{
           "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
-          "valueCode" : "SHALL"
+          "valueCode" : "MAY"
         }],
         "name" : "component-value-concept",
         "definition" : "http://hl7.org/fhir/SearchParameter/Observation-component-value-concept",
@@ -233,7 +255,7 @@
       {
         "extension" : [{
           "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
-          "valueCode" : "SHALL"
+          "valueCode" : "MAY"
         }],
         "name" : "component-value-quantity",
         "definition" : "http://hl7.org/fhir/SearchParameter/Observation-component-value-quantity",
@@ -242,7 +264,7 @@
       {
         "extension" : [{
           "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
-          "valueCode" : "SHALL"
+          "valueCode" : "MAY"
         }],
         "name" : "data-absent-reason",
         "definition" : "http://hl7.org/fhir/SearchParameter/Observation-data-absent-reason",
@@ -260,7 +282,7 @@
       {
         "extension" : [{
           "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
-          "valueCode" : "SHALL"
+          "valueCode" : "MAY"
         }],
         "name" : "derived-from",
         "definition" : "http://hl7.org/fhir/SearchParameter/Observation-derived-from",
@@ -269,7 +291,7 @@
       {
         "extension" : [{
           "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
-          "valueCode" : "SHALL"
+          "valueCode" : "MAY"
         }],
         "name" : "device",
         "definition" : "http://hl7.org/fhir/SearchParameter/Observation-device",
@@ -287,7 +309,7 @@
       {
         "extension" : [{
           "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
-          "valueCode" : "SHALL"
+          "valueCode" : "MAY"
         }],
         "name" : "focus",
         "definition" : "http://hl7.org/fhir/SearchParameter/Observation-focus",
@@ -296,7 +318,7 @@
       {
         "extension" : [{
           "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
-          "valueCode" : "SHALL"
+          "valueCode" : "MAY"
         }],
         "name" : "has-member",
         "definition" : "http://hl7.org/fhir/SearchParameter/Observation-has-member",
@@ -314,7 +336,7 @@
       {
         "extension" : [{
           "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
-          "valueCode" : "SHALL"
+          "valueCode" : "MAY"
         }],
         "name" : "method",
         "definition" : "http://hl7.org/fhir/SearchParameter/Observation-method",
@@ -323,7 +345,7 @@
       {
         "extension" : [{
           "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
-          "valueCode" : "SHALL"
+          "valueCode" : "MAY"
         }],
         "name" : "part-of",
         "definition" : "http://hl7.org/fhir/SearchParameter/Observation-part-of",
@@ -341,7 +363,7 @@
       {
         "extension" : [{
           "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
-          "valueCode" : "SHALL"
+          "valueCode" : "MAY"
         }],
         "name" : "performer",
         "definition" : "http://hl7.org/fhir/SearchParameter/Observation-performer",
@@ -350,7 +372,7 @@
       {
         "extension" : [{
           "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
-          "valueCode" : "SHALL"
+          "valueCode" : "MAY"
         }],
         "name" : "specimen",
         "definition" : "http://hl7.org/fhir/SearchParameter/Observation-specimen",
@@ -368,7 +390,7 @@
       {
         "extension" : [{
           "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
-          "valueCode" : "SHALL"
+          "valueCode" : "MAY"
         }],
         "name" : "subject",
         "definition" : "http://hl7.org/fhir/SearchParameter/Observation-subject",
@@ -386,7 +408,7 @@
       {
         "extension" : [{
           "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
-          "valueCode" : "SHALL"
+          "valueCode" : "MAY"
         }],
         "name" : "value-date",
         "definition" : "http://hl7.org/fhir/SearchParameter/Observation-value-date",
@@ -395,7 +417,7 @@
       {
         "extension" : [{
           "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
-          "valueCode" : "SHALL"
+          "valueCode" : "MAY"
         }],
         "name" : "value-quantity",
         "definition" : "http://hl7.org/fhir/SearchParameter/Observation-value-quantity",
@@ -404,7 +426,7 @@
       {
         "extension" : [{
           "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
-          "valueCode" : "SHALL"
+          "valueCode" : "MAY"
         }],
         "name" : "value-string",
         "definition" : "http://hl7.org/fhir/SearchParameter/Observation-value-string",
@@ -439,6 +461,27 @@
         }],
         "code" : "search-type"
       }],
+      "searchInclude" : ["Condition:patient",
+      "Condition:encounter",
+      "Condition:evidence-detail"],
+      "_searchInclude" : [{
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
+          "valueCode" : "SHOULD"
+        }]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
+          "valueCode" : "SHOULD"
+        }]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
+          "valueCode" : "MAY"
+        }]
+      }],
       "searchParam" : [{
         "extension" : [{
           "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
@@ -469,7 +512,7 @@
       {
         "extension" : [{
           "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
-          "valueCode" : "SHALL"
+          "valueCode" : "MAY"
         }],
         "name" : "abatement-age",
         "definition" : "http://hl7.org/fhir/SearchParameter/Condition-abatement-age",
@@ -487,7 +530,7 @@
       {
         "extension" : [{
           "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
-          "valueCode" : "SHALL"
+          "valueCode" : "MAY"
         }],
         "name" : "abatement-string",
         "definition" : "http://hl7.org/fhir/SearchParameter/Condition-abatement-string",
@@ -496,7 +539,7 @@
       {
         "extension" : [{
           "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
-          "valueCode" : "SHALL"
+          "valueCode" : "MAY"
         }],
         "name" : "body-site",
         "definition" : "http://hl7.org/fhir/SearchParameter/Condition-body-site",
@@ -541,7 +584,7 @@
       {
         "extension" : [{
           "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
-          "valueCode" : "SHALL"
+          "valueCode" : "MAY"
         }],
         "name" : "evidence",
         "definition" : "http://hl7.org/fhir/SearchParameter/Condition-evidence",
@@ -550,7 +593,7 @@
       {
         "extension" : [{
           "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
-          "valueCode" : "SHALL"
+          "valueCode" : "MAY"
         }],
         "name" : "evidence-detail",
         "definition" : "http://hl7.org/fhir/SearchParameter/Condition-evidence-detail",
@@ -568,7 +611,7 @@
       {
         "extension" : [{
           "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
-          "valueCode" : "SHALL"
+          "valueCode" : "MAY"
         }],
         "name" : "onset-age",
         "definition" : "http://hl7.org/fhir/SearchParameter/Condition-onset-age",
@@ -586,7 +629,7 @@
       {
         "extension" : [{
           "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
-          "valueCode" : "SHALL"
+          "valueCode" : "MAY"
         }],
         "name" : "onset-info",
         "definition" : "http://hl7.org/fhir/SearchParameter/Condition-onset-info",
@@ -613,7 +656,7 @@
       {
         "extension" : [{
           "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
-          "valueCode" : "SHALL"
+          "valueCode" : "MAY"
         }],
         "name" : "severity",
         "definition" : "http://hl7.org/fhir/SearchParameter/Condition-severity",
@@ -622,7 +665,7 @@
       {
         "extension" : [{
           "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
-          "valueCode" : "SHALL"
+          "valueCode" : "MAY"
         }],
         "name" : "stage",
         "definition" : "http://hl7.org/fhir/SearchParameter/Condition-stage",
@@ -631,7 +674,7 @@
       {
         "extension" : [{
           "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
-          "valueCode" : "SHALL"
+          "valueCode" : "MAY"
         }],
         "name" : "subject",
         "definition" : "http://hl7.org/fhir/SearchParameter/Condition-subject",
